@@ -1,0 +1,54 @@
+{
+  "format_version": 1,
+  "model_kind": "vit",
+  "model_config": {
+    "image_size": 28,
+    "patch_size": 4,
+    "channels": 1,
+    "embed_dim": 64,
+    "depth": 2,
+    "num_heads": 2,
+    "mlp_ratio": 2,
+    "num_classes": 10,
+    "dropout": 0.1
+  },
+  "train_config": {
+    "epochs": 20,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "minimum_learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "warmup_epochs": 1,
+    "gradient_clip": 1.0,
+    "translation_pixels": 0,
+    "threads": 2,
+    "seed": 42,
+    "max_per_class": null
+  },
+  "classes": [
+    "airplane",
+    "apple",
+    "bicycle",
+    "cat",
+    "clock",
+    "fish",
+    "flower",
+    "house",
+    "star",
+    "umbrella"
+  ],
+  "preprocessing_version": "bright-strokes-28-v1",
+  "dataset_fingerprint": "e53a1b6b92e64fdbcda0811b56aaae28586e4cf68e79bfffbb03664bbf47b0d0",
+  "environment": {
+    "python": "3.12.3",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.2.6",
+    "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.39",
+    "processor": "AMD EPYC-Genoa Processor",
+    "logical_cpus": 8,
+    "threads": 2,
+    "device": "cpu"
+  },
+  "parameters": 72074,
+  "training_examples": 80000
+}

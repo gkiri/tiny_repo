@@ -1,0 +1,86 @@
+{
+  "chosen_by": "founder, 2026-10-11 (plan rev 3, decision 1): the from-scratch run on 80,000 drawings",
+  "classes": [
+    "airplane",
+    "apple",
+    "bicycle",
+    "cat",
+    "clock",
+    "fish",
+    "flower",
+    "house",
+    "star",
+    "umbrella"
+  ],
+  "dataset_fingerprint": "e53a1b6b92e64fdbcda0811b56aaae28586e4cf68e79bfffbb03664bbf47b0d0",
+  "epoch": 18,
+  "model": "doodlevit@7f134697",
+  "model_config": {
+    "channels": 1,
+    "depth": 2,
+    "dropout": 0.1,
+    "embed_dim": 64,
+    "image_size": 28,
+    "mlp_ratio": 2,
+    "num_classes": 10,
+    "num_heads": 2,
+    "patch_size": 4
+  },
+  "parameters": 72074,
+  "preprocessing_version": "bright-strokes-28-v1",
+  "run": "reference80k",
+  "selection": "best validation accuracy (ties: lower validation loss); test never used to choose",
+  "sha256": {
+    "best.pt": "7cc495fcbf7e8a84397a2ff7ed60e467e20bc19578696048715c8d8a6c98892f",
+    "config.json": "09f245a2fc4abe8ef8801a14c1648478e34414603b31abfc6884709ff3bf6ef0",
+    "data/manifest.json": "b6e3b8a371d1cba2fc7d0bed371e34322203efac486747f1702beb2029c2b139",
+    "data/test.npz": "ac2d3f970c891c2a301a4f81f057ee10e0344fd4af7fd937d5f603c4e8725de0",
+    "data/train.npz": "5a3720bf2c55ed329a8d4e8c3691525a093d8f6763589b5a285798f7f006ad53",
+    "data/val.npz": "8af9d6e6f9eb636132b862bc0b0c22b0cedaa668b89519b7202fb711781ff48f",
+    "history.csv": "5b6973f60275b9b92c7128ffff9640d832f62b30d1351cb7dc5221d71a7f1811",
+    "model.pt": "7f134697658b1e41d3006f90b75d9b80084ba845de939e0b65baa90de8be9788",
+    "source/model.py": "3445df8d63d9b8fb0f2334062eeede4718082f55397dcf5e3382b6796251a7c7",
+    "summary.json": "88da609cfa4f1ca95c548855244d8beccbec2c612da2a15009faed100a31251a",
+    "test-metrics.json": "50b79ae0dd0d52e7e34bc6d89364e3b7951dde9553e44145bdd4d64a8c630926",
+    "vendored/model.py": "2197f85d358e97b4fd81bd56ed17b64b8f68805bdf1f8b9d0fa30341f8bf5317"
+  },
+  "source": {
+    "best.pt": "runs/reference80k/best.pt",
+    "config.json": "runs/reference80k/config.json",
+    "data/manifest.json": "data/quickdraw10_80k/manifest.json",
+    "data/test.npz": "data/quickdraw10_80k/test.npz",
+    "data/train.npz": "data/quickdraw10_80k/train.npz",
+    "data/val.npz": "data/quickdraw10_80k/val.npz",
+    "history.csv": "runs/reference80k/history.csv",
+    "model.pt": "runs/reference80k/model.pt",
+    "source/model.py": "tinyvit_course/model.py",
+    "summary.json": "runs/reference80k/summary.json",
+    "test-metrics.json": "runs/reference80k/evaluation/test/metrics.json"
+  },
+  "test": {
+    "accuracy": 0.9038,
+    "evaluated": "once, 2026-10-11, after the pin",
+    "examples": 5000,
+    "loss": 0.3055078855860978,
+    "macro_f1": 0.9040265822968434
+  },
+  "train_config": {
+    "batch_size": 64,
+    "epochs": 20,
+    "gradient_clip": 1.0,
+    "learning_rate": 0.001,
+    "max_per_class": null,
+    "minimum_learning_rate": 1e-05,
+    "seed": 42,
+    "threads": 2,
+    "translation_pixels": 0,
+    "warmup_epochs": 1,
+    "weight_decay": 0.01
+  },
+  "training_examples": 80000,
+  "validation": {
+    "accuracy": 0.9006,
+    "loss": 0.32329848635196684
+  },
+  "vendored_logits_max_abs_diff": 0.0
+}

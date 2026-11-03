@@ -1,0 +1,12 @@
+{
+  "completed_epochs": 20,
+  "planned_epochs": 20,
+  "best_epoch": 18,
+  "best_val_accuracy": 0.9006,
+  "best_val_loss": 0.32329848635196684,
+  "parameters": 72074,
+  "epoch_seconds_total": 1205.6816406119615,
+  "process_peak_memory_mb": 454.84375,
+  "test_evaluated": false,
+  "dataset_fingerprint": "e53a1b6b92e64fdbcda0811b56aaae28586e4cf68e79bfffbb03664bbf47b0d0"
+}

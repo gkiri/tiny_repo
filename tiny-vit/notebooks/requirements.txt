@@ -1,0 +1,9 @@
+# Tiny ViT's notebooks (ADR 0026 §7): the environment pin, exactly as the course executes them (Python 3.12, CPU;
+# tools/notebooks/check.py). The pinned model and the 5,000 validation drawings are in the labs
+# (training/doodlevit/pin/model.pt, training/doodlevit/labdata/), so the Setup cell installs and downloads nothing;
+# Colab's own torch, numpy and matplotlib usually work (the Setup cell says when they differ).
+# On your own computer: pip install -r requirements.txt
+torch==2.10.0
+numpy==2.2.6
+matplotlib==3.10.8
+pillow==12.1.1

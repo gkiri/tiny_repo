@@ -95,6 +95,68 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
+## Tiny ViT
+
+The course is about one real model: **DoodleViT**, a small Vision Transformer (ViT) with 72,074 learned numbers, its
+parameters. It takes in a 28 × 28 grayscale image from Google's *Quick, Draw!* dataset and gives a probability to each of ten
+classes: airplane, apple, bicycle, cat, clock, fish, flower, house, star and umbrella. It was trained on 80,000 of those
+images, and the notebooks measure it on 5,000 more that it never trained on, the validation images. Most notebooks follow
+one input image all the way through the model: validation image 1502, a cat.
+
+There are two kinds of notebook. An **Explore** notebook re-measures what its video says, on the real model, then gives you
+one thing to try yourself. A **Build** notebook has you write the video's lines of PyTorch yourself, run them, and check them
+against the course's tested code in `training/doodlevit/model.py`. Each one runs on a CPU in under 5 minutes, and each number
+its video says is checked by an `assert`, so a run that finishes has computed the same numbers again.
+
+| Module | | Open |
+|---|---|---|
+| D1 · An image in, ten probabilities out | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D1-ten-classes.ipynb) |
+| D2 · The forward pass, end to end | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D2-forward-pass.ipynb) |
+| D3 · Splitting an image into patches | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D3-cutting-into-patches.ipynb) |
+| D4 · Patches in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D4-patches-in-code.ipynb) |
+| D5 · Patch embedding: 16 pixels to 64 features | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D5-patch-embedding.ipynb) |
+| D6 · Patch embedding in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D6-patch-embedding-in-code.ipynb) |
+| D7 · The class token and position embeddings | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D7-class-token-and-positions.ipynb) |
+| D8 · The class token and position embeddings in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D8-positions-in-code.ipynb) |
+| D9 · The encoder block: LayerNorm and residual connections | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D9-encoder-block.ipynb) |
+| D10 · The encoder block in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D10-block-in-code.ipynb) |
+| D11 · Self-attention: query, key and value | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D11-self-attention.ipynb) |
+| D12 · Scaled dot-product and multi-head attention | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D12-scale-and-heads.ipynb) |
+| D13 · Attention in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D13-attention-in-code.ipynb) |
+| D14 · The MLP and the GELU non-linearity | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D14-mlp.ipynb) |
+| D15 · The MLP in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D15-mlp-in-code.ipynb) |
+| D16 · The classification head: class token to logits | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D16-classification-head.ipynb) |
+| D17 · The whole model in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D17-model-in-code.ipynb) |
+| D18 · Training: loss, gradients and AdamW | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D18-twenty-epochs.ipynb) |
+| D19 · The training loop in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D19-training-step-in-code.ipynb) |
+| D20 · Why training accuracy is below validation | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D20-dropout.ipynb) |
+| D21 · What twenty epochs of training built | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D21-what-training-built.ipynb) |
+| D22 · Evaluating on the test set | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D22-one-honest-test.ipynb) |
+| D23 · Attention maps and occlusion | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D23-what-it-looks-at.ipynb) |
+| D24 · ViT or CNN: was attention worth it? | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D24-worth-it.ipynb) |
+| D25 · From image tokens to words: ViT in a VLM | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vit/notebooks/D25-vit-to-vlm.ipynb) |
+
+### How Setup finds the files
+
+Run the **Setup** cell (the first code cell) first, each time the notebook starts. In Google Colab it clones this repository
+into `/content/tiny_repo` and installs only what Colab lacks. On your own computer it starts in the notebook's folder and goes
+up one folder at a time until it finds `training/doodlevit/pin/model.pt`, so open the notebook inside your copy of this
+repository. Either way it then loads the trained model (`training/doodlevit/pin/model.pt`), the 5,000 validation images
+(`training/doodlevit/labdata/`) and the model's code (`training/doodlevit/`). Nothing is downloaded.
+
+### On your own computer
+
+```
+git clone https://github.com/gkiri/tiny_repo
+cd tiny_repo/tiny-vit/notebooks
+pip install -r requirements.txt
+jupyter notebook
+```
+
+`requirements.txt` pins the versions the course ran with Python 3.12 (torch 2.10.0, numpy 2.2.6, matplotlib 3.10.8, pillow
+12.1.1). Other versions usually work: Setup prints a note when your torch or numpy differ. Jupyter is not in the file;
+`pip install notebook` adds it.
+
 ## What is here
 
 - `tiny-transformer/notebooks/`: the notebooks, committed with their outputs. `T8-train-your-own.ipynb` is the
@@ -111,9 +173,16 @@ jupyter notebook
 - `tiny-llm/data/`: Phyll's chats (`train.jsonl.gz`, `eval.jsonl.gz`), its tokenizer and their datasheet (`PHYLL_CHATS.md`).
 - `tiny-llm/model/`: `model.py`, Phyll's model code, and `phyll-record.json`, Phyll's recorded training and the finished
   Phyll's scores, which the notebook draws your run against.
+- `tiny-vit/notebooks/`: Tiny ViT's 25 notebooks, D1 to D25, committed with their outputs, and their `requirements.txt`.
+- `training/doodlevit/`: DoodleViT's code (`model.py`, the whole model; `data.py`, which loads the images; `engine.py`, the
+  training loop; `visualize.py`; `baselines.py`, the two rival models of D24), the trained model and its run's records (`pin/`:
+  `model.pt`, `config.json`, `history.csv`, `PIN.json`, `summary.json`, `test-metrics.json`), and `labdata/`: the 5,000
+  validation images (`val.npz`, checked against `manifest.json`), 200 car images from outside the ten classes (D16), the
+  weights before training and after epochs 1 and 5 (`replay-epoch00.pt`, `replay-epoch01.pt`, `replay-epoch05.pt`, for D18 to
+  D21), the two rival models' weights (`baseline-linear.pt`, `baseline-cnn.pt`, for D24) and the dataset's `ATTRIBUTION.txt`.
 - `MANIFEST.json`: every file's sha256 and the course commit it was published from.
 
 ## Licences
 
-Code (`*.py`, notebook code cells): MIT, see `LICENSE`. Data, model numbers and prose: CC BY 4.0, see `LICENSE-DATA.md`.
+Code (`*.py`, notebook code cells): MIT, see `LICENSE`. Data, model numbers and prose: CC BY 4.0, see `LICENSE-DATA.md`. For Tiny ViT's files, see the Tiny ViT section of `LICENSE-DATA.md`.
 These files are published from the course repository by its own tooling; please report problems there rather than editing here.

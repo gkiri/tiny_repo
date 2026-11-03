@@ -1,0 +1,227 @@
+{
+  "format_version": 1,
+  "dataset": "Quick, Draw! course subset",
+  "classes": [
+    "airplane",
+    "apple",
+    "bicycle",
+    "cat",
+    "clock",
+    "fish",
+    "flower",
+    "house",
+    "star",
+    "umbrella"
+  ],
+  "counts_per_class": {
+    "train": 8000,
+    "val": 500,
+    "test": 500
+  },
+  "seed": 42,
+  "preprocessing_version": "bright-strokes-28-v1",
+  "attribution": "Quick, Draw! Dataset, Google, Inc.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_documentation": "https://github.com/googlecreativelab/quickdraw-dataset",
+  "duplicate_policy": "first selected exact image retained in class order, before splitting",
+  "sources": [
+    {
+      "class": "airplane",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/airplane.npy",
+      "sha256": "88c5a8801901e6841ee249115a2a1f8b72e79c0eb7b0fb507044122ad3e78843",
+      "source_examples": 151623,
+      "blank_candidates_skipped": 0,
+      "duplicate_candidates_skipped": 0
+    },
+    {
+      "class": "apple",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/apple.npy",
+      "sha256": "a70df0030c146cfe4aa9a17aa2a320d5f64ac166fdc3d2cfb439b8322fd8bb0d",
+      "source_examples": 144722,
+      "blank_candidates_skipped": 0,
+      "duplicate_candidates_skipped": 0
+    },
+    {
+      "class": "bicycle",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/bicycle.npy",
+      "sha256": "1211e79d1799e56734e2c2ce55d6af2405ae0a4e329fa46a6496670e90ac79d8",
+      "source_examples": 126527,
+      "blank_candidates_skipped": 0,
+      "duplicate_candidates_skipped": 0
+    },
+    {
+      "class": "cat",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/cat.npy",
+      "sha256": "21a281839d3f2eef601d57d2338a4eafdf24649f8d0a0e42d3ec3e595911463e",
+      "source_examples": 123202,
+      "blank_candidates_skipped": 0,
+      "duplicate_candidates_skipped": 0
+    },
+    {
+      "class": "clock",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/clock.npy",
+      "sha256": "a109294aab4f0f66be01d753879c3252ac1c0a4955a123b266c36a3c8a3109af",
+      "source_examples": 120536,
+      "blank_candidates_skipped": 0,
+      "duplicate_candidates_skipped": 0
+    },
+    {
+      "class": "fish",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/fish.npy",
+      "sha256": "7ed4f4ce04546a0935149780c73fdd3c376d121e7df5ac1307586a78769e5fc9",
+      "source_examples": 134150,
+      "blank_candidates_skipped": 0,
+      "duplicate_candidates_skipped": 0
+    },
+    {
+      "class": "flower",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/flower.npy",
+      "sha256": "f847687b1c6dd5497fb11ab815643e024dca2718a72bb93f5f270fba35e604ad",
+      "source_examples": 144818,
+      "blank_candidates_skipped": 0,
+      "duplicate_candidates_skipped": 0
+    },
+    {
+      "class": "house",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/house.npy",
+      "sha256": "92e1de1e129349525cb63f6dba6d1b54a0db0a3fc4f18b77cf9f1be4105b2a19",
+      "source_examples": 135420,
+      "blank_candidates_skipped": 0,
+      "duplicate_candidates_skipped": 0
+    },
+    {
+      "class": "star",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/star.npy",
+      "sha256": "db64f60d0e1f8cda1c836e3099cb7e48bead22bfefd753d70a6b5a6fdd13e7df",
+      "source_examples": 137619,
+      "blank_candidates_skipped": 0,
+      "duplicate_candidates_skipped": 0
+    },
+    {
+      "class": "umbrella",
+      "url": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/umbrella.npy",
+      "sha256": "5bf7d6d392246eba64c6b8e2baccf09c34b673d302cb3248636dcbef5a823015",
+      "source_examples": 124084,
+      "blank_candidates_skipped": 0,
+      "duplicate_candidates_skipped": 0
+    }
+  ],
+  "files": {
+    "train": {
+      "name": "train.npz",
+      "sha256": "5a3720bf2c55ed329a8d4e8c3691525a093d8f6763589b5a285798f7f006ad53"
+    },
+    "val": {
+      "name": "val.npz",
+      "sha256": "8af9d6e6f9eb636132b862bc0b0c22b0cedaa668b89519b7202fb711781ff48f"
+    },
+    "test": {
+      "name": "test.npz",
+      "sha256": "ac2d3f970c891c2a301a4f81f057ee10e0344fd4af7fd937d5f603c4e8725de0"
+    }
+  },
+  "fingerprint": "e53a1b6b92e64fdbcda0811b56aaae28586e4cf68e79bfffbb03664bbf47b0d0",
+  "training_extension": {
+    "parent_fingerprint": "1a56e62834ded5a66d2c7d77fbd120f4c0c3f264905126dba9e2ef4f18f85d01",
+    "additional_per_class": 4500,
+    "seed": 44,
+    "parent_files": {
+      "train": {
+        "name": "train.npz",
+        "sha256": "6c6edbba1153405097cdaaa5eb25e41b32cc4354fdf55ab636a840b91aab7570"
+      },
+      "val": {
+        "name": "val.npz",
+        "sha256": "8af9d6e6f9eb636132b862bc0b0c22b0cedaa668b89519b7202fb711781ff48f"
+      },
+      "test": {
+        "name": "test.npz",
+        "sha256": "ac2d3f970c891c2a301a4f81f057ee10e0344fd4af7fd937d5f603c4e8725de0"
+      }
+    },
+    "sources": [
+      {
+        "class": "airplane",
+        "source_samples": 151623,
+        "unused_source_rows_before_expansion": 147123,
+        "added": 4500,
+        "blank_candidates_skipped": 0,
+        "duplicate_candidates_skipped": 0
+      },
+      {
+        "class": "apple",
+        "source_samples": 144722,
+        "unused_source_rows_before_expansion": 140222,
+        "added": 4500,
+        "blank_candidates_skipped": 0,
+        "duplicate_candidates_skipped": 0
+      },
+      {
+        "class": "bicycle",
+        "source_samples": 126527,
+        "unused_source_rows_before_expansion": 122027,
+        "added": 4500,
+        "blank_candidates_skipped": 0,
+        "duplicate_candidates_skipped": 0
+      },
+      {
+        "class": "cat",
+        "source_samples": 123202,
+        "unused_source_rows_before_expansion": 118702,
+        "added": 4500,
+        "blank_candidates_skipped": 0,
+        "duplicate_candidates_skipped": 0
+      },
+      {
+        "class": "clock",
+        "source_samples": 120536,
+        "unused_source_rows_before_expansion": 116036,
+        "added": 4500,
+        "blank_candidates_skipped": 0,
+        "duplicate_candidates_skipped": 0
+      },
+      {
+        "class": "fish",
+        "source_samples": 134150,
+        "unused_source_rows_before_expansion": 129650,
+        "added": 4500,
+        "blank_candidates_skipped": 0,
+        "duplicate_candidates_skipped": 0
+      },
+      {
+        "class": "flower",
+        "source_samples": 144818,
+        "unused_source_rows_before_expansion": 140318,
+        "added": 4500,
+        "blank_candidates_skipped": 0,
+        "duplicate_candidates_skipped": 0
+      },
+      {
+        "class": "house",
+        "source_samples": 135420,
+        "unused_source_rows_before_expansion": 130920,
+        "added": 4500,
+        "blank_candidates_skipped": 0,
+        "duplicate_candidates_skipped": 0
+      },
+      {
+        "class": "star",
+        "source_samples": 137619,
+        "unused_source_rows_before_expansion": 133119,
+        "added": 4500,
+        "blank_candidates_skipped": 0,
+        "duplicate_candidates_skipped": 0
+      },
+      {
+        "class": "umbrella",
+        "source_samples": 124084,
+        "unused_source_rows_before_expansion": 119584,
+        "added": 4500,
+        "blank_candidates_skipped": 0,
+        "duplicate_candidates_skipped": 0
+      }
+    ],
+    "selection": "seeded source permutation; exclude all existing rows and exact images"
+  }
+}

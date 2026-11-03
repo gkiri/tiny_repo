@@ -1,0 +1,8 @@
+Quick, Draw! Dataset — Google, Inc.
+Source: https://github.com/googlecreativelab/quickdraw-dataset
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Changes: ten-category sampling, blank/exact-duplicate removal, and new fixed splits.
+This subset includes noisy drawings; recognition metadata is unavailable in bitmaps.
+Additional change: append 500 unused drawings per class to training; preserve held-out splits.
+Additional change: append 4500 unused drawings per class to training; preserve held-out splits.

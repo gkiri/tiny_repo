@@ -1,7 +1,7 @@
 {
  "repository": "gkiri/tiny_repo",
  "source": "gkiri/tiny-ai-courses",
- "commit": "776d25ee1e660f607df0d0babd9f5739244a8e81",
+ "commit": "0d11f4904536bee3be722e400046473cb8d2ea28",
  "generator": "tools/labs/publish.py",
  "files": {
   "tiny-llm/data/PHYLL_CHATS.md": {
@@ -387,6 +387,253 @@
    "source": "training/prompter/requirements.txt",
    "sha256": "b8a49cbb43ef0c9bee69ff77f777311f24ef5b4f4b34431c7ee4981e9f015477",
    "bytes": 351
+  },
+  "tiny-vit/notebooks/D1-ten-classes.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D1-ten-classes.ipynb",
+   "sha256": "3690f1f1e41090a6704a352b3efa4d47f416e7cc7692abe15e2a86186280f115",
+   "bytes": 57635
+  },
+  "tiny-vit/notebooks/D10-block-in-code.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D10-block-in-code.ipynb",
+   "sha256": "8e95de04eb7d96589af4726ceae04fee6c551297610dffa01df3bba22162cf66",
+   "bytes": 34681
+  },
+  "tiny-vit/notebooks/D11-self-attention.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D11-self-attention.ipynb",
+   "sha256": "5353b6171db00687d2e2771a1f317f2f5f5947772e97b4ecb873454d5abf7527",
+   "bytes": 161566
+  },
+  "tiny-vit/notebooks/D12-scale-and-heads.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D12-scale-and-heads.ipynb",
+   "sha256": "673eb6c7e96fcc4aa693205d89c388b192bd3560cd59756aaa67aab2ba62352c",
+   "bytes": 127057
+  },
+  "tiny-vit/notebooks/D13-attention-in-code.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D13-attention-in-code.ipynb",
+   "sha256": "8c8862b9b36aa7e048ee74b79a94103c8c2b24c9268c1d755fa651be646f0750",
+   "bytes": 79255
+  },
+  "tiny-vit/notebooks/D14-mlp.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D14-mlp.ipynb",
+   "sha256": "a8d846ff6ec336ff81a4280be0b97b7d8d9e31b90966faa97005514038877149",
+   "bytes": 226631
+  },
+  "tiny-vit/notebooks/D15-mlp-in-code.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D15-mlp-in-code.ipynb",
+   "sha256": "8603bd43977f9238e11f354d93fc1cb40c1b1ee4a7a2c7b39da7a9429484859c",
+   "bytes": 35408
+  },
+  "tiny-vit/notebooks/D16-classification-head.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D16-classification-head.ipynb",
+   "sha256": "7980b82504c24d0faf3f6bb9fbbbe3f851e7e7c5d0f6df85b33db2e374cd4040",
+   "bytes": 431665
+  },
+  "tiny-vit/notebooks/D17-model-in-code.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D17-model-in-code.ipynb",
+   "sha256": "3d542f3db959718e8a4cd1e2d385b5b386df330fe9c36511897c59624f3eca93",
+   "bytes": 110043
+  },
+  "tiny-vit/notebooks/D18-twenty-epochs.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D18-twenty-epochs.ipynb",
+   "sha256": "d2dbf5c3acd16946f1e03362f59232e24007d7a4d7bbd8647138725d0b26825d",
+   "bytes": 299364
+  },
+  "tiny-vit/notebooks/D19-training-step-in-code.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D19-training-step-in-code.ipynb",
+   "sha256": "d211090bc564c7aa7ad7ff7ef26eb6ffd97600f7be4148d35d460f02f254dc6e",
+   "bytes": 132660
+  },
+  "tiny-vit/notebooks/D2-forward-pass.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D2-forward-pass.ipynb",
+   "sha256": "54d8a51a7c5db54a5ff5ae68e3c2fb575728ef65258bb50171e8342fe6c8b3e7",
+   "bytes": 35255
+  },
+  "tiny-vit/notebooks/D20-dropout.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D20-dropout.ipynb",
+   "sha256": "1e4879940a24839d4b73ab0d9f2edb1aa1824c5deec64e3ad5f2d97508376d09",
+   "bytes": 109952
+  },
+  "tiny-vit/notebooks/D21-what-training-built.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D21-what-training-built.ipynb",
+   "sha256": "2db8b6ea0118d90420f051c44f2d0009b922de5aa04001d6d86d31f4befab3a1",
+   "bytes": 225646
+  },
+  "tiny-vit/notebooks/D22-one-honest-test.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D22-one-honest-test.ipynb",
+   "sha256": "cb110e388bf73c618d33f326779eb81054d6342efb93e5053f9ad6f700f02300",
+   "bytes": 295046
+  },
+  "tiny-vit/notebooks/D23-what-it-looks-at.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D23-what-it-looks-at.ipynb",
+   "sha256": "13ee616309032033ca507d2f1cf31aeaf772dfd236ddb64a870a8a09801cd54a",
+   "bytes": 285988
+  },
+  "tiny-vit/notebooks/D24-worth-it.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D24-worth-it.ipynb",
+   "sha256": "415e24e2d38b05eb56aca1b2f2c05d7dc631ba3c56faf5eef32b41b6a6da9433",
+   "bytes": 211986
+  },
+  "tiny-vit/notebooks/D25-vit-to-vlm.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D25-vit-to-vlm.ipynb",
+   "sha256": "8c4e99ae494f395a905acc3c11df5b5fa2e5b94ec2fa88166a285a4e49c629d1",
+   "bytes": 91502
+  },
+  "tiny-vit/notebooks/D3-cutting-into-patches.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D3-cutting-into-patches.ipynb",
+   "sha256": "3e3438d14dc9bd1bc8934a8c68ea774101314991ebee1381114f9b51c59c2017",
+   "bytes": 34297
+  },
+  "tiny-vit/notebooks/D4-patches-in-code.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D4-patches-in-code.ipynb",
+   "sha256": "eaba738c667cc020bc48a53789c21c55e0925b3f5713b0079d81523252a189f5",
+   "bytes": 54982
+  },
+  "tiny-vit/notebooks/D5-patch-embedding.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D5-patch-embedding.ipynb",
+   "sha256": "27310a84e0c5a867967d5437e1c83222ee105fa0a836e8a7fca1bde8779fddf0",
+   "bytes": 145235
+  },
+  "tiny-vit/notebooks/D6-patch-embedding-in-code.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D6-patch-embedding-in-code.ipynb",
+   "sha256": "1ecbe12d042dde365c41e65df8324bfe0379d9f548bd90453f5a79df394fb100",
+   "bytes": 52878
+  },
+  "tiny-vit/notebooks/D7-class-token-and-positions.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D7-class-token-and-positions.ipynb",
+   "sha256": "cbb54dd49ae6ae683578d5b12b0169f1eb8bb7e0049820a90e0d69ccf5d74cdd",
+   "bytes": 87840
+  },
+  "tiny-vit/notebooks/D8-positions-in-code.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D8-positions-in-code.ipynb",
+   "sha256": "7fb9298bdc7989d742616a4302a640428909217f6239d80085d0554fae6c84a3",
+   "bytes": 70081
+  },
+  "tiny-vit/notebooks/D9-encoder-block.ipynb": {
+   "source": "content/courses/tiny-vit/notebooks/D9-encoder-block.ipynb",
+   "sha256": "35d6045e831d2494ad2531eb591682075b4fba18e50c70412ef39bb7a6f6749b",
+   "bytes": 241449
+  },
+  "tiny-vit/notebooks/requirements.txt": {
+   "source": "content/courses/tiny-vit/notebooks/requirements.txt",
+   "sha256": "b6d4fbbde121acd18e3c514773740f272c5126a297881cd9e539677a356bfd2e",
+   "bytes": 539
+  },
+  "training/doodlevit/__init__.py": {
+   "source": "training/doodlevit/__init__.py",
+   "sha256": "8b866849fb213c2215d633ccff33df8d086e16e479df27169b89abfc00211a4b",
+   "bytes": 237
+  },
+  "training/doodlevit/baselines.py": {
+   "source": "training/doodlevit/baselines.py",
+   "source_sha256": "1381d08798a311e485e155ae175087320001bc61357535c7b32eca804c42a2b5",
+   "sha256": "c11d7838100d927d8b178712186dd17c739fc982e65cc838c0edeb915280dfc3",
+   "bytes": 6632,
+   "rewritten": "line 37: DOODLEVIT_SRC has an empty default (set it to the DoodleViT project's folder to retrain)"
+  },
+  "training/doodlevit/data.py": {
+   "source": "training/doodlevit/data.py",
+   "source_sha256": "44a3d0bc09b8331e135d4b8e01e32addc5a5784839800f2e43459314315de8e0",
+   "sha256": "3df74f08d544f5cdf610623ce0094ae860b7c2b635a5e103ba5d4d965c213971",
+   "bytes": 14244,
+   "rewritten": "line 1's provenance path: relative to the DoodleViT project (tinyvit_course/data.py)"
+  },
+  "training/doodlevit/engine.py": {
+   "source": "training/doodlevit/engine.py",
+   "source_sha256": "e7dfcc523321b20a22c551bafe4f4b0907446e5c9ff75376b21e166bd45989c7",
+   "sha256": "3113c1893a22430c0bd61f2140a4313e0eeaaecfad3781bcd9435846f132af1a",
+   "bytes": 17777,
+   "rewritten": "line 1's provenance path: relative to the DoodleViT project (tinyvit_course/engine.py)"
+  },
+  "training/doodlevit/labdata/ATTRIBUTION.txt": {
+   "source": "training/doodlevit/labdata/ATTRIBUTION.txt",
+   "sha256": "3d87322407653f24e24ae0d26fbeb2d6457c143d014a53138c555257851c4934",
+   "bytes": 563
+  },
+  "training/doodlevit/labdata/baseline-cnn.pt": {
+   "source": "training/doodlevit/labdata/baseline-cnn.pt",
+   "sha256": "6c9c9b6b56e9f3624042e86bcda351f069e386f6cb7f9df4be35814afa9dd99e",
+   "bytes": 292819
+  },
+  "training/doodlevit/labdata/baseline-linear.pt": {
+   "source": "training/doodlevit/labdata/baseline-linear.pt",
+   "sha256": "dc6b235ea6675df75a15c45533d9d3f84af21ce879c4383e83a0465dd5f14b2f",
+   "bytes": 33381
+  },
+  "training/doodlevit/labdata/manifest.json": {
+   "source": "training/doodlevit/labdata/manifest.json",
+   "sha256": "b6e3b8a371d1cba2fc7d0bed371e34322203efac486747f1702beb2029c2b139",
+   "bytes": 7547
+  },
+  "training/doodlevit/labdata/outside-car-first200.npy": {
+   "source": "training/doodlevit/labdata/outside-car-first200.npy",
+   "sha256": "23948c4498d01de2e66dcded703ff33fea1e67a41ec1e861c8aee1f8c4f2d305",
+   "bytes": 156928
+  },
+  "training/doodlevit/labdata/replay-epoch00.pt": {
+   "source": "training/doodlevit/labdata/replay-epoch00.pt",
+   "sha256": "9d868564074e37cb0699fd8cf6fd24fa8df35112e3caf3b806fa8c47012c880d",
+   "bytes": 300331
+  },
+  "training/doodlevit/labdata/replay-epoch01.pt": {
+   "source": "training/doodlevit/labdata/replay-epoch01.pt",
+   "sha256": "fb6cfab2aaef849bb11c5a281059a37c79ea4b49b4e7a65c55cbb7af19818376",
+   "bytes": 302315
+  },
+  "training/doodlevit/labdata/replay-epoch05.pt": {
+   "source": "training/doodlevit/labdata/replay-epoch05.pt",
+   "sha256": "6a6ed5cb78c99510e0de1131dbee76741e9d6fad5fac3325f713d2cf39d2dd45",
+   "bytes": 302315
+  },
+  "training/doodlevit/labdata/val.npz": {
+   "source": "training/doodlevit/labdata/val.npz",
+   "sha256": "8af9d6e6f9eb636132b862bc0b0c22b0cedaa668b89519b7202fb711781ff48f",
+   "bytes": 1372755
+  },
+  "training/doodlevit/model.py": {
+   "source": "training/doodlevit/model.py",
+   "source_sha256": "2197f85d358e97b4fd81bd56ed17b64b8f68805bdf1f8b9d0fa30341f8bf5317",
+   "sha256": "1a9c4521b4d85b62ee9b1f03f06121615cdbb617fc676bf1f3c5467a86f8355e",
+   "bytes": 9762,
+   "rewritten": "line 1's provenance path: relative to the DoodleViT project (tinyvit_course/model.py)"
+  },
+  "training/doodlevit/pin/PIN.json": {
+   "source": "training/doodlevit/pin/PIN.json",
+   "source_sha256": "0dd9c23909239da25bc16bb885195900da9d9c32688c321ddeb8ac485ea837cb",
+   "sha256": "9df5e072e627c5c7942eab824d094fecfd4b73ebe39407a6ea4eaafcabbe8d1c",
+   "bytes": 3133,
+   "rewritten": "source: each path relative to the DoodleViT project (runs/..., data/..., tinyvit_course/...)"
+  },
+  "training/doodlevit/pin/config.json": {
+   "source": "training/doodlevit/pin/config.json",
+   "sha256": "09f245a2fc4abe8ef8801a14c1648478e34414603b31abfc6884709ff3bf6ef0",
+   "bytes": 1168
+  },
+  "training/doodlevit/pin/history.csv": {
+   "source": "training/doodlevit/pin/history.csv",
+   "sha256": "5b6973f60275b9b92c7128ffff9640d832f62b30d1351cb7dc5221d71a7f1811",
+   "bytes": 2790
+  },
+  "training/doodlevit/pin/model.pt": {
+   "source": "training/doodlevit/pin/model.pt",
+   "sha256": "7f134697658b1e41d3006f90b75d9b80084ba845de939e0b65baa90de8be9788",
+   "bytes": 304281
+  },
+  "training/doodlevit/pin/summary.json": {
+   "source": "training/doodlevit/pin/summary.json",
+   "sha256": "88da609cfa4f1ca95c548855244d8beccbec2c612da2a15009faed100a31251a",
+   "bytes": 371
+  },
+  "training/doodlevit/pin/test-metrics.json": {
+   "source": "training/doodlevit/pin/test-metrics.json",
+   "sha256": "50b79ae0dd0d52e7e34bc6d89364e3b7951dde9553e44145bdd4d64a8c630926",
+   "bytes": 2900
+  },
+  "training/doodlevit/visualize.py": {
+   "source": "training/doodlevit/visualize.py",
+   "source_sha256": "29fc637e34ab9f539b19bdb1f0993409e80d9ea8f1c9a9cee5326cc36c85dc34",
+   "sha256": "dd114b3138baf6476225eb0b11f40891b291ee0687e6d4933094b4b0ba59632f",
+   "bytes": 6703,
+   "rewritten": "line 1's provenance path: relative to the DoodleViT project (tinyvit_course/visualize.py)"
   }
  }
 }
