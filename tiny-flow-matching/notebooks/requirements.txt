@@ -1,0 +1,4 @@
+# Tiny Flow Matching notebooks: the environment they were executed in (the course venv, CPU)
+torch==2.10.0
+numpy==2.2.6
+matplotlib==3.10.8

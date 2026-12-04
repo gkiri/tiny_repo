@@ -1,0 +1,4 @@
+# Tiny Generate notebooks: the environment they were executed in (the course venv, CPU); the same pins as Tiny Flow Matching
+torch==2.10.0
+numpy==2.2.6
+matplotlib==3.10.8
