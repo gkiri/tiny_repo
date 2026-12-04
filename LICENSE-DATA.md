@@ -35,3 +35,11 @@ This subset includes noisy drawings; recognition metadata is unavailable in bitm
 Additional change: append 500 unused drawings per class to training; preserve held-out splits.
 Additional change: append 4500 unused drawings per class to training; preserve held-out splits.
 ```
+
+## Tiny Generate and Tiny Flow Matching
+
+- `src/specimen/tiny-generate/data/doodleflow-weights.json` and `doodlediffusion-weights.json` are model weights
+  trained on the same ten-category Quick, Draw! subset as DoodleViT (Quick, Draw! Dataset, Google, Inc., CC BY 4.0;
+  see above). No drawing is stored in them.
+- `training/tiny_diffusion/vendor/pico_faces/` is vendored from cpldcpu/pico-faces under its MIT licence, kept beside it
+  as `LICENSE`.
