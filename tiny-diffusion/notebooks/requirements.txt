@@ -1,0 +1,9 @@
+# Tiny Diffusion notebooks: the environments they were executed in (CPU). S2, S4, S6, S8 and S12: the course venv, the same
+# pins as Tiny Flow Matching. S10 and S13: a second venv with the same torch and numpy, plus diffusers, onnx and ONNX Runtime
+# (records/s10/s10_parity.json and records/s13/crosscheck_diffusers.json record its versions). Colab installs only these three.
+torch==2.10.0
+numpy==2.2.6
+matplotlib==3.10.8
+diffusers==0.35.2
+onnx==1.18.0
+onnxruntime==1.22.0

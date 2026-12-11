@@ -8,7 +8,7 @@ and `training/doodlevit/labdata/manifest.json`), and the prose
 of the notebooks and documents in this repository are licensed under the Creative Commons Attribution 4.0 International licence
 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
-Attribution: "Tiny AI courses, Tiny Transformer (https://github.com/gkiri/tiny_repo)", or "Tiny AI courses, Tiny LLM" for `tiny-llm/`, or "Tiny AI courses, Tiny Vision Transformer (https://github.com/gkiri/tiny_repo)" for `tiny-vit/` and `training/doodlevit/`.
+Attribution: "Tiny AI courses, Tiny Transformer (https://github.com/gkiri/tiny_repo)", or "Tiny AI courses, Tiny LLM" for `tiny-llm/`, or "Tiny AI courses, Tiny Vision Transformer (https://github.com/gkiri/tiny_repo)" for `tiny-vit/` and `training/doodlevit/`, or "Tiny AI courses, Tiny Diffusion (https://github.com/gkiri/tiny_repo)" for `tiny-diffusion/`.
 
 `tiny-transformer/data/tinyshakespeare.txt` is not covered by this licence: it is Shakespeare's plays (public domain), as
 collected by Andrej Karpathy for char-rnn (https://github.com/karpathy/char-rnn, MIT licence).
@@ -43,3 +43,9 @@ Additional change: append 4500 unused drawings per class to training; preserve h
   see above). No drawing is stored in them.
 - `training/tiny_diffusion/vendor/pico_faces/` is vendored from cpldcpu/pico-faces under its MIT licence, kept beside it
   as `LICENSE`.
+
+## Tiny Diffusion
+
+- `content/courses/tiny-generate/facts/pictures-and-noise.json` holds one drawing from the Quick, Draw! Dataset (Google,
+  Inc., CC BY 4.0; see above): Tiny ViT's cat (`z2.c`, train image 27002 of the same ten-category subset as DoodleViT),
+  as its 28 × 28 pixels, unchanged. The S2 notebook adds noise to it.

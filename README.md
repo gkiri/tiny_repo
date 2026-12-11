@@ -157,6 +157,15 @@ jupyter notebook
 12.1.1). Other versions usually work: Setup prints a note when your torch or numpy differ. Jupyter is not in the file;
 `pip install notebook` adds it.
 
+## Tiny Diffusion
+
+DDPM from the forward process to DoodleDiffusion. Each notebook re-measures or rebuilds what its video says, and each number
+it prints is checked by an `assert` against the course's records.
+
+| Module | | Open |
+|---|---|---|
+| S2 · The forward process in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-diffusion/notebooks/S2-forward-in-code.ipynb) |
+
 ## What is here
 
 - `tiny-transformer/notebooks/`: the notebooks, committed with their outputs. `T8-train-your-own.ipynb` is the
@@ -180,9 +189,11 @@ jupyter notebook
   validation images (`val.npz`, checked against `manifest.json`), 200 car images from outside the ten classes (D16), the
   weights before training and after epochs 1 and 5 (`replay-epoch00.pt`, `replay-epoch01.pt`, `replay-epoch05.pt`, for D18 to
   D21), the two rival models' weights (`baseline-linear.pt`, `baseline-cnn.pt`, for D24) and the dataset's `ATTRIBUTION.txt`.
+- `tiny-diffusion/notebooks/`: Tiny Diffusion's notebooks, committed with their outputs, and their `requirements.txt`; the
+  code, records and facts they read keep their course paths (`training/tiny_diffusion/`, `content/courses/`).
 - `MANIFEST.json`: every file's sha256 and the course commit it was published from.
 
 ## Licences
 
-Code (`*.py`, notebook code cells): MIT, see `LICENSE`. Data, model numbers and prose: CC BY 4.0, see `LICENSE-DATA.md`. For Tiny ViT's files, see the Tiny ViT section of `LICENSE-DATA.md`.
+Code (`*.py`, notebook code cells): MIT, see `LICENSE`. Data, model numbers and prose: CC BY 4.0, see `LICENSE-DATA.md`. For Tiny ViT's files, see the Tiny ViT section of `LICENSE-DATA.md`. For Tiny Diffusion's third-party data, see the Tiny Diffusion section of `LICENSE-DATA.md`.
 These files are published from the course repository by its own tooling; please report problems there rather than editing here.
