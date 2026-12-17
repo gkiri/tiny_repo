@@ -462,8 +462,8 @@
   },
   "tiny-vit/notebooks/D17-model-in-code.ipynb": {
    "source": "content/courses/tiny-vit/notebooks/D17-model-in-code.ipynb",
-   "sha256": "3d542f3db959718e8a4cd1e2d385b5b386df330fe9c36511897c59624f3eca93",
-   "bytes": 110043
+   "sha256": "3629520bb9c4fda460928d7ff31a1aca46d91afaabfbab6f347fdad8793be1a2",
+   "bytes": 111053
   },
   "tiny-vit/notebooks/D18-twenty-epochs.ipynb": {
    "source": "content/courses/tiny-vit/notebooks/D18-twenty-epochs.ipynb",
@@ -537,8 +537,8 @@
   },
   "tiny-vit/notebooks/D8-positions-in-code.ipynb": {
    "source": "content/courses/tiny-vit/notebooks/D8-positions-in-code.ipynb",
-   "sha256": "7fb9298bdc7989d742616a4302a640428909217f6239d80085d0554fae6c84a3",
-   "bytes": 70081
+   "sha256": "549e3b66823b2dda194ed803281bd2e0c4f3111504a09ecbfb4cf8ebb94e77d6",
+   "bytes": 71125
   },
   "tiny-vit/notebooks/D9-encoder-block.ipynb": {
    "source": "content/courses/tiny-vit/notebooks/D9-encoder-block.ipynb",
