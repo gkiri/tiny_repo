@@ -702,9 +702,9 @@
   },
   "tiny-vlm/notebooks/V9-pretraining-in-code.ipynb": {
    "source": "content/courses/tiny-vlm/notebooks/V9-pretraining-in-code.ipynb",
-   "sha256": "6e87be93cfd89255822bfe5fe2756103bc1bdd59b177ee2593b8550bc8d822bf",
-   "bytes": 47045,
-   "commit": "230b70d02545d7c4600c6299fba541e0f72db62f"
+   "sha256": "273848e49d52c53335026251744728c3e07bbc26ed2553f4610464075595ae3a",
+   "bytes": 48151,
+   "commit": "1cd2c5064bd39ebc5480f1e0671f4727c0c73c76"
   },
   "tiny-vlm/notebooks/requirements.txt": {
    "source": "content/courses/tiny-vlm/notebooks/requirements.txt",
