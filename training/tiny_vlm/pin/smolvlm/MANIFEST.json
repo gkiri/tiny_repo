@@ -1,0 +1,144 @@
+{
+ "what": "SmolVLM-256M-Instruct (HuggingFaceTB), revision 7e3e67edbbed1bf9888184d9df282b700a323964: its processor files and config, the README, the model.safetensors header (metadata only), and the references the V26 facts read (SigLIP base-patch16-512 at 753a9495, SmolLM2-135M-Instruct at 12fd25f7, transformers v4.51.0 idefics3 sources). No weights.",
+ "status": "published with Tiny VLM's notebooks in gkiri/tiny_repo (2026-12-17): V26's notebook and facts read these files",
+ "weights": "none",
+ "stored_gzipped": "tokenizer.json, vocab.json, merges.txt are stored gzip -9 -n (size); sha256 and bytes are of the decompressed file, checked by the facts",
+ "folder_bytes_limit": 5000000,
+ "files": {
+  "README.md": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/README.md",
+   "stored": "README.md",
+   "bytes": 16400,
+   "sha256": "0b687c656b2587d84cb85003825746f8b3a08497dff4ed51b54b1090719fa512",
+   "gitBlob": "66dd9eda6724c2e696a44a05dba796bb707de9ff"
+  },
+  "added_tokens.json": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/added_tokens.json",
+   "stored": "added_tokens.json",
+   "bytes": 4739,
+   "sha256": "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a",
+   "gitBlob": "71dc811700b6aa9274d3697ee7d4fb2d5375e766"
+  },
+  "chat_template.json": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/chat_template.json",
+   "stored": "chat_template.json",
+   "bytes": 429,
+   "sha256": "a68ad1a42681ae44eacd109ff8dd56a840f761c03d72f4ff4c515d092f882168",
+   "gitBlob": "214a30563adf9598b26cdd3ad3bbafca9d7af45d"
+  },
+  "config.json": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/config.json",
+   "stored": "config.json",
+   "bytes": 7353,
+   "sha256": "b70fb4bfde88df9eeebc9d8ff523733b8bf70d6c9b06c610325960e06ae9db52",
+   "gitBlob": "1c09d62975f946e7e07f62ec4db3f16c9c701144"
+  },
+  "merges.txt": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/merges.txt",
+   "stored": "merges.txt.gz",
+   "storedBytes": 209095,
+   "bytes": 466391,
+   "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+   "gitBlob": "69503b13f727ba3812b6803e97442a6de05ef5eb"
+  },
+  "preprocessor_config.json": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/preprocessor_config.json",
+   "stored": "preprocessor_config.json",
+   "bytes": 486,
+   "sha256": "6cb6e36d6fcb88ca1502c4a26750715dc3e7dedddc9a8f17b27d8d167d1457e7",
+   "gitBlob": "893236748032d4bf033823d6a4a0d62b78b6bc0e"
+  },
+  "processor_config.json": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/processor_config.json",
+   "stored": "processor_config.json",
+   "bytes": 68,
+   "sha256": "e7bff42da73ae9eec9042ef20e066e11f1ee20f025358ff79131e3c0fb549b46",
+   "gitBlob": "b3b1deadd0e6e18c2070fdb0c29074892ea58ffe"
+  },
+  "special_tokens_map.json": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/special_tokens_map.json",
+   "stored": "special_tokens_map.json",
+   "bytes": 1069,
+   "sha256": "aa0ff906077086dfa9734a7f97f68c825877a48f9468807be65504495cdeef09",
+   "gitBlob": "647565708c361dc42350b5c7b79c46a4ff153b18"
+  },
+  "tokenizer.json": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/tokenizer.json",
+   "stored": "tokenizer.json.gz",
+   "storedBytes": 626334,
+   "bytes": 3548256,
+   "sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a",
+   "gitBlob": "a4005d1cf3170a31600a5c96f95768166cbc2b28"
+  },
+  "tokenizer_config.json": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/tokenizer_config.json",
+   "stored": "tokenizer_config.json",
+   "bytes": 28249,
+   "sha256": "36c6fd44d07d10fd8180ee6b46dcccf69fb7c06753968ff0d7e17b8bfe17b777",
+   "gitBlob": "c85c07d72e6ffca6b6ff138a8e8f09ae65740bfb"
+  },
+  "vocab.json": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/vocab.json",
+   "stored": "vocab.json.gz",
+   "storedBytes": 325792,
+   "bytes": 800662,
+   "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+   "gitBlob": "0ad5ecc2035b7031b88afb544ee95e2d49baa484"
+  },
+  "model.safetensors.header.bin": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolVLM-256M-Instruct/resolve/7e3e67edbbed1bf9888184d9df282b700a323964/model.safetensors (bytes 0 to 58951: the 8-byte length and the JSON header; no weights)",
+   "stored": "model.safetensors.header.bin",
+   "bytes": 58952,
+   "sha256": "aa10d06ce394f9f1ba247ab6445e44eb96993a1ec453be663deadb53292e0c75",
+   "jsonSha256": "adc761162432c980de1f609138576919dee4ec4e7b52a01f69154fb7ac1a055e"
+  },
+  "transformers_idefics3_image_processing.py": {
+   "source": "https://raw.githubusercontent.com/huggingface/transformers/v4.51.0/src/transformers/models/idefics3/image_processing_idefics3.py",
+   "stored": "transformers_idefics3_image_processing.py",
+   "bytes": 41317,
+   "sha256": "f436aea3ef32c5087ad1e0ae7b72d0c64ef04d741d7d0d1a31b9ebc66c8a13d7"
+  },
+  "transformers_idefics3_processing.py": {
+   "source": "https://raw.githubusercontent.com/huggingface/transformers/v4.51.0/src/transformers/models/idefics3/processing_idefics3.py",
+   "stored": "transformers_idefics3_processing.py",
+   "bytes": 16732,
+   "sha256": "2e0963d416e3684262d12d43a34f72181ae54f52891e2bc16ffeab8915e7a27c"
+  },
+  "transformers_idefics3_modeling.py": {
+   "source": "https://raw.githubusercontent.com/huggingface/transformers/v4.51.0/src/transformers/models/idefics3/modeling_idefics3.py",
+   "stored": "transformers_idefics3_modeling.py",
+   "bytes": 59941,
+   "sha256": "609e261d2da6bdc89a2a96e15fa4b134029358914b42c296031f653f68c7bab5"
+  },
+  "siglip512_model.safetensors.header.bin": {
+   "source": "https://huggingface.co/google/siglip-base-patch16-512/resolve/753a949581523b60257d93e18391e8c27f72eb22/model.safetensors (bytes 0 to 48447)",
+   "stored": "siglip512_model.safetensors.header.bin",
+   "bytes": 48448,
+   "sha256": "e814d14b9f78e085d224a8b4b45de6f17e65fc0a3d7b025f3e25f3f3d6b90575",
+   "jsonSha256": "05414edf4702f8b18218f72ac8e6b6103bf6903201334d745c99cab3622307f6"
+  },
+  "siglip512_README.md": {
+   "source": "https://huggingface.co/google/siglip-base-patch16-512/resolve/753a949581523b60257d93e18391e8c27f72eb22/README.md",
+   "stored": "siglip512_README.md",
+   "bytes": 4116,
+   "sha256": "b29f1544f8810fa8363ae0ee230b28c37e34f587f04c7dad99059e2cdd8c2848",
+   "gitBlob": "12dfe5ca9945de8f9de647a63ff8245260fa7bb8"
+  },
+  "smollm2_135m_config.json": {
+   "source": "https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/resolve/12fd25f77366fa6b3b4b768ec3050bf629380bac/config.json",
+   "stored": "smollm2_135m_config.json",
+   "bytes": 861,
+   "sha256": "8eb740e8bbe4cff95ea7b4588d17a2432deb16e8075bc5828ff7ba9be94d982a",
+   "gitBlob": "36293b6099200eb8aeb55ae2c01bca2ba46d80d0",
+   "gitBlobSource": "SmolLM2-135M-Instruct revision 12fd25f7 config.json"
+  },
+  "processor-record.json": {
+   "what": "the RESULT line of scratch_u5b_smolproc.out (the real processor on 30 rows), without peakRssMB and without the python version",
+   "command": "SMOLVLM_DIR=<the ten processor files> Newchar_LAB/phyll_VLM_data/.venv/bin/python -I -B training/tiny_vlm/scratch_u5b_smolproc.py",
+   "stored": "processor-record.json",
+   "bytes": 7569,
+   "sha256": "2a2cdc0ecd3ca0840ecd332061ddee34b8f4cca4d253c134f80da5fc190313ec"
+  }
+ },
+ "gitBlobNote": "gitBlob: the git blob id the revision lists for the file (the Hub tree); the facts check blob_sha1 of the bytes. SigLIP README and SmolLM2 config: the same, at their pinned revisions."
+}

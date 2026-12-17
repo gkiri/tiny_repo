@@ -1,0 +1,200 @@
+{
+ "run": "runs/talk_v5a_v4init",
+ "manifest": "v5_val",
+ "contract": "v1",
+ "setting": {
+  "temperature": 0.85,
+  "min_p": 0.2
+ },
+ "k": 5,
+ "rule": "sample a question type only if sampled accuracy >= greedy - 0.01 and the share naming an absent thing <= greedy + 0.005 (docs/DECISIONS.md 2026-10-19 (early)); unknown questions are sampled",
+ "steady": [
+  "colour yn",
+  "curtain yn",
+  "describe",
+  "light yn",
+  "side",
+  "side yn",
+  "sill yn",
+  "weather",
+  "weather yn"
+ ],
+ "types": {
+  "cat_where": {
+   "greedy": 1.0,
+   "sampled": 1.0,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 408,
+   "sample": true
+  },
+  "colour": {
+   "greedy": 0.9989,
+   "sampled": 0.9964,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0007,
+   "n": 2631,
+   "sample": true
+  },
+  "colour yn": {
+   "greedy": 0.877,
+   "sampled": 0.8624,
+   "ghost_greedy": 0.002,
+   "ghost_sampled": 0.0052,
+   "n": 1000,
+   "sample": false
+  },
+  "count": {
+   "greedy": 1.0,
+   "sampled": 1.0,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 126,
+   "sample": true
+  },
+  "curtain": {
+   "greedy": 1.0,
+   "sampled": 1.0,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 145,
+   "sample": true
+  },
+  "curtain yn": {
+   "greedy": 0.8578,
+   "sampled": 0.8363,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 689,
+   "sample": false
+  },
+  "day yn": {
+   "greedy": 1.0,
+   "sampled": 1.0,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 256,
+   "sample": true
+  },
+  "describe": {
+   "greedy": 0.873,
+   "sampled": 0.8444,
+   "ghost_greedy": 0.0317,
+   "ghost_sampled": 0.0492,
+   "n": 126,
+   "sample": false
+  },
+  "full yn": {
+   "greedy": 0.995,
+   "sampled": 0.9873,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 600,
+   "sample": true
+  },
+  "hungry yn": {
+   "greedy": 0.8447,
+   "sampled": 0.8595,
+   "ghost_greedy": 0.0081,
+   "ghost_sampled": 0.0059,
+   "n": 1230,
+   "sample": true
+  },
+  "lamp yn": {
+   "greedy": 0.7972,
+   "sampled": 0.8241,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 572,
+   "sample": true
+  },
+  "light": {
+   "greedy": 0.9569,
+   "sampled": 0.9741,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 603,
+   "sample": true
+  },
+  "light yn": {
+   "greedy": 0.9858,
+   "sampled": 0.9697,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 1200,
+   "sample": false
+  },
+  "night yn": {
+   "greedy": 0.9943,
+   "sampled": 0.996,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 348,
+   "sample": true
+  },
+  "season": {
+   "greedy": 1.0,
+   "sampled": 1.0,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 120,
+   "sample": true
+  },
+  "side": {
+   "greedy": 0.9955,
+   "sampled": 0.9747,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0002,
+   "n": 2008,
+   "sample": false
+  },
+  "side yn": {
+   "greedy": 0.8677,
+   "sampled": 0.8539,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0041,
+   "n": 786,
+   "sample": false
+  },
+  "sill yn": {
+   "greedy": 0.8636,
+   "sampled": 0.831,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.007,
+   "n": 374,
+   "sample": false
+  },
+  "there yn": {
+   "greedy": 0.9847,
+   "sampled": 0.9781,
+   "ghost_greedy": 0.0071,
+   "ghost_sampled": 0.0116,
+   "n": 12640,
+   "sample": true
+  },
+  "time": {
+   "greedy": 1.0,
+   "sampled": 1.0,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 263,
+   "sample": true
+  },
+  "weather": {
+   "greedy": 0.9634,
+   "sampled": 0.9396,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0,
+   "n": 573,
+   "sample": false
+  },
+  "weather yn": {
+   "greedy": 0.6503,
+   "sampled": 0.6217,
+   "ghost_greedy": 0.0,
+   "ghost_sampled": 0.0001,
+   "n": 2179,
+   "sample": false
+  }
+ }
+}

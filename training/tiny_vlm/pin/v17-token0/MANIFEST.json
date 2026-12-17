@@ -1,0 +1,12 @@
+{
+  "what": "V17 step 3: reply token 0, the teacher route's and the student route's (reconstructed start) probabilities for the, dim, that and lamp, ids 3..63 excluded, measured with facts_mods/v17's code",
+  "source": {
+    "weights": "training/tiny_vlm/pin/weights/llm_base.pt",
+    "sha256": "90e83dcf90db16ff7540eb1d8cbe5d85dbb383005dd1a10716c07ac9d2b6da9f",
+    "start": "training/tiny_vlm/pin/stage1/start.json"
+  },
+  "command": "OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 python -I -B training/tiny_vlm/pin_v17_token0.py --write",
+  "files": {
+    "values.json": "40ed82663122fddc43ccad6ad79aac59a18ebba7eeabbdf65f8b4d73bb436aef"
+  }
+}

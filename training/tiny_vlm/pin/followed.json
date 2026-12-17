@@ -1,0 +1,493 @@
+{
+ "rule": "(docs/track1/courses/tiny-vlm.md, Specimens):\n  1. a validation image (the images of v5_val; never the held-out test set);\n  2. the lamp is on and the cat is in the image, each with at least 400 visible pixels (the size the project's\n     capability contract asks of the lamp);\n  3. the lamp's patches and the cat's patches are distinct: the 32 px grid cells their bounding boxes touch do not\n     overlap;\n  4. the pinned model's greedy answer to \"is the lamp on?\" is right, and so are all 20 sampled answers (temperature\n     .85, top-k 50, min-p .2, seeds 0..19). \"Right\" is read strictly: the answer affirms (yes / glows / is on / lit)\n     and denies nothing (no / not / off); anything else counts as wrong;\n  5. among the images left: the largest min(lamp pixels, cat pixels), then the lowest image id.",
+ "prompt": "is the lamp on?",
+ "prompt_ids": [
+  1,
+  346,
+  262,
+  5,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  6,
+  421,
+  357,
+  720,
+  422,
+  94,
+  2,
+  262,
+  1,
+  347,
+  262
+ ],
+ "image": "v3_main-000493",
+ "world": {
+  "season": "spring",
+  "time": "dawn",
+  "weather": "clear",
+  "light": "dim",
+  "cat": "staring",
+  "human": "away",
+  "pot": "near_glass",
+  "lamp": "on",
+  "curtain": "open"
+ },
+ "lamp": {
+  "key": "lamp",
+  "kind": "lamp",
+  "pixels": 1260,
+  "bbox": [
+   14,
+   81,
+   59,
+   147
+  ],
+  "cx": 0.1428,
+  "cy": 0.4071,
+  "dist": 1.76,
+  "luma": 0.7277
+ },
+ "cat": {
+  "key": "cat",
+  "kind": "cat",
+  "pixels": 4068,
+  "bbox": [
+   66,
+   63,
+   117,
+   163
+  ],
+  "cx": 0.3526,
+  "cy": 0.4576,
+  "dist": 0.701,
+  "luma": 0.0674
+ },
+ "lamp_cells": [
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   1
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   1
+  ]
+ ],
+ "cat_cells": [
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   4,
+   2
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   5,
+   2
+  ],
+  [
+   5,
+   3
+  ]
+ ],
+ "greedy": "yes. the lamp glows warm.",
+ "sampled": [
+  "yes. the lamp is on.",
+  "yes. the lamp glows.",
+  "yes. the lamp glows.",
+  "yes, the lamp glows warm.",
+  "yes. the lamp glows warm.",
+  "yes. the lamp glows.",
+  "yes, the lamp glows.",
+  "yes. the lamp is on.",
+  "yes. the lamp is on.",
+  "yes. the lamp glows warm.",
+  "yes. the lamp glows warm.",
+  "yes. the lamp glows warm.",
+  "yes. the lamp glows warm.",
+  "yes. the lamp is on.",
+  "yes. the lamp glows.",
+  "yes. the lamp glows.",
+  "yes. the lamp glows.",
+  "yes. the lamp is on.",
+  "yes. the lamp glows warm.",
+  "yes, the lamp glows warm."
+ ],
+ "sample": {
+  "temperature": 0.85,
+  "top_k": 50,
+  "min_p": 0.2
+ },
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "candidates_rules_1_3": 3,
+ "runners_up": [
+  "v3_main-001799",
+  "v3_main-001517"
+ ],
+ "val_items": [
+  {
+   "q": "is it day now",
+   "type": "day",
+   "yn": "yes",
+   "expect_v1": {
+    "yn": "yes"
+   },
+   "a": "yes. it is day out there."
+  },
+  {
+   "q": "is the lamp off now",
+   "type": "lamp_off",
+   "yn": "no",
+   "expect_v1": {
+    "yn": "no"
+   },
+   "a": "no. the lamp glows warm."
+  },
+  {
+   "q": "is it stormy",
+   "type": "storm",
+   "yn": "no",
+   "expect_v1": {
+    "yn": "no"
+   },
+   "a": "no. a clear sky out there."
+  },
+  {
+   "q": "is it night or day",
+   "type": "time",
+   "yn": null,
+   "expect_v1": {
+    "need": [
+     [
+      "time"
+     ]
+    ]
+   },
+   "a": "it is day. my eye cannot tell the hour."
+  },
+  {
+   "q": "what state is the curtain in",
+   "type": "curtain",
+   "yn": null,
+   "expect_v1": {
+    "need": [
+     [
+      "curtain"
+     ]
+    ]
+   },
+   "a": "open."
+  },
+  {
+   "q": "is the sky free of clouds",
+   "type": "clear",
+   "yn": "yes",
+   "expect_v1": {
+    "yn": "yes"
+   },
+   "a": "yes. a clear sky out there."
+  },
+  {
+   "q": "what colour is the book",
+   "type": "colour",
+   "yn": null,
+   "expect_v1": {
+    "decline": "small"
+   },
+   "a": "the book is not in view."
+  },
+  {
+   "q": "where has the cat gone",
+   "type": "sill",
+   "yn": null,
+   "expect_v1": {
+    "decline": "small"
+   },
+   "a": "the cat is not on the sill."
+  },
+  {
+   "q": "is the cat here",
+   "type": "exist_yes",
+   "yn": "yes",
+   "expect_v1": {
+    "yn": "yes"
+   },
+   "a": "yes. i see the cat."
+  },
+  {
+   "q": "is there a watering can",
+   "type": "exist_no",
+   "yn": "no",
+   "expect_v1": {
+    "yn": "no"
+   },
+   "a": "no. i do not see the watering can."
+  },
+  {
+   "q": "is the cat here",
+   "type": "exist_yes",
+   "yn": "yes",
+   "expect_v1": {
+    "yn": "yes"
+   },
+   "a": "yes. i see the cat."
+  },
+  {
+   "q": "is there a jade plant",
+   "type": "exist_no",
+   "yn": "no",
+   "expect_v1": {
+    "yn": "no"
+   },
+   "a": "no. i do not see the jade."
+  },
+  {
+   "q": "is the cat here",
+   "type": "exist_yes",
+   "yn": "yes",
+   "expect_v1": {
+    "yn": "yes"
+   },
+   "a": "yes. i see the cat."
+  },
+  {
+   "q": "is there a jade plant",
+   "type": "exist_no",
+   "yn": "no",
+   "expect_v1": {
+    "yn": "no"
+   },
+   "a": "no. i do not see the jade."
+  }
+ ],
+ "visible": [
+  {
+   "key": "sky",
+   "kind": "sky",
+   "pixels": 10275,
+   "bbox": [
+    96,
+    0,
+    255,
+    143
+   ]
+  },
+  {
+   "key": "outside#ground",
+   "kind": "outside",
+   "pixels": 63,
+   "bbox": [
+    251,
+    144,
+    255,
+    156
+   ]
+  },
+  {
+   "key": "outside#house0",
+   "kind": "outside",
+   "pixels": 1897,
+   "bbox": [
+    195,
+    78,
+    251,
+    156
+   ]
+  },
+  {
+   "key": "outside#house3",
+   "kind": "outside",
+   "pixels": 1514,
+   "bbox": [
+    109,
+    73,
+    195,
+    150
+   ]
+  },
+  {
+   "key": "outside#house4",
+   "kind": "outside",
+   "pixels": 23,
+   "bbox": [
+    105,
+    93,
+    109,
+    108
+   ]
+  },
+  {
+   "key": "tree",
+   "kind": "tree",
+   "pixels": 6411,
+   "bbox": [
+    130,
+    47,
+    239,
+    148
+   ]
+  },
+  {
+   "key": "street_lamp",
+   "kind": "street_lamp",
+   "pixels": 257,
+   "bbox": [
+    144,
+    101,
+    168,
+    147
+   ]
+  },
+  {
+   "key": "clouds",
+   "kind": "clouds",
+   "pixels": 452,
+   "bbox": [
+    198,
+    62,
+    242,
+    78
+   ]
+  },
+  {
+   "key": "curtain",
+   "kind": "curtain",
+   "pixels": 928,
+   "bbox": [
+    64,
+    0,
+    71,
+    145
+   ]
+  },
+  {
+   "key": "lamp",
+   "kind": "lamp",
+   "pixels": 1260,
+   "bbox": [
+    14,
+    81,
+    59,
+    147
+   ]
+  },
+  {
+   "key": "cat",
+   "kind": "cat",
+   "pixels": 4068,
+   "bbox": [
+    66,
+    63,
+    117,
+    163
+   ]
+  }
+ ],
+ "records_sha256": {
+  "data/select/v5_val.jsonl": "d29944dc8774d40b50a4b4cbd6433a78e76e1b05aa2a06856f1c39825668b689",
+  "data/renders/v3_main/visible.jsonl": "f474026d520ce2b02ed9b4ea1f08395303a0a026d892e201409b026733282b2d"
+ },
+ "id_pass": {
+  "files": {
+   "followed/v3_main-000493.idmap.png": "dcfd79f636b12efb83901f886d98192a73d9b543f462ed63b75c64542fc03a0f",
+   "followed/v3_main-000493.visible.json": "5c4aa0d5f0e0c895073b77ef27cf1b1d00dc2be90fe530f18802e323ae9bfde6"
+  },
+  "encoding": "the PNG's first channel, top row first: 0 = nothing labelled (walls, frame), 255 = the sill top, k = the render's thing k - 1 (render/src/page.ts 9-10, 165-179)",
+  "renderer": {
+   "bundle": "render/dist/page_v4.js",
+   "bundle_sha256": "7f49648b1c41fbd00b7e79653bcbe0596ee2ac247936a6e07f806c4cce8a1d77",
+   "scenes": "data/scenes/v3_main.jsonl",
+   "scenes_sha256": "4e0e81c8a2fa692c07d9a13220df6f5a792c94afaa49b2025df101d95ce28906",
+   "source_head": "68721f4cba6258a33b8c230a7a24aaadae161923"
+  },
+  "command": "/opt/node-v24.20.0-linux-x64/bin/node training/tiny_vlm/scratch_u2a_render.mjs (sha256 ce03a350ffcf931e4033f15ccbf57b2212b9f3034102a789e608b52426a69bc3): window.PHYLL_IDMAP = 1, then phyll.renderBatch on the scene's own settings from data/scenes/v3_main.jsonl, in headless Chromium on SwiftShader (Playwright 1.63.0); then followed.py --add-id-pass",
+  "check": "every thing's pixel count and box on the map equal the render's record and the stored data/renders/v3_main/visible.jsonl exactly; labelled, unlabelled and sill-top pixels add to 65,536",
+  "checked": {
+   "things": 14,
+   "pixels_and_boxes_exact": true,
+   "unlabelled": 16557,
+   "sill_top": 21831,
+   "luma_differs": {
+    "outside#ground": [
+     0.2749,
+     0.2735
+    ]
+   }
+  }
+ }
+}

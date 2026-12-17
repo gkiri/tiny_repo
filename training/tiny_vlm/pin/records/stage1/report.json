@@ -1,0 +1,106 @@
+{
+ "run": "bridge_v4b",
+ "rows": "s1_v3",
+ "enc": "eye4m_92464ad1",
+ "tokens": 16,
+ "train_rows": 17478,
+ "eval_rows": 3838,
+ "eval_images": 1664,
+ "train_images": 8356,
+ "projector_params": 544256,
+ "rms_scale": 0.3771,
+ "steps": 1096,
+ "batch": 64,
+ "lr": 0.001,
+ "obj_weight": 0.3,
+ "secs": 1573,
+ "before": {
+  "kl": 0.4469,
+  "ce": 1.6081,
+  "ce_wrong": 1.6115,
+  "ce_mean": 1.5829,
+  "gap_wrong_reply": 0.0541,
+  "gap_mean_reply": -0.396,
+  "obj_presence_bal": {
+   "jade": 0.559,
+   "watering_can": 0.478,
+   "cake": 0.476,
+   "ball": 0.486,
+   "cat": 0.643,
+   "bird": 0.622
+  },
+  "obj_presence_mean": 0.544,
+  "gap_wrong_tok": 0.0034,
+  "gap_mean_tok": -0.0252,
+  "aux_acc": {
+   "light": 0.2671,
+   "night": 0.2958,
+   "weather": 0.1686
+  }
+ },
+ "final": {
+  "kl": 0.0615,
+  "ce": 1.1256,
+  "ce_wrong": 1.2972,
+  "ce_mean": 1.2339,
+  "gap_wrong_reply": 2.6857,
+  "gap_mean_reply": 1.6971,
+  "obj_presence_bal": {
+   "jade": 0.985,
+   "watering_can": 0.997,
+   "cake": 0.984,
+   "ball": 0.988,
+   "cat": 0.983,
+   "bird": 0.971
+  },
+  "obj_presence_mean": 0.9847,
+  "gap_wrong_tok": 0.1716,
+  "gap_mean_tok": 0.1083,
+  "aux_acc": {
+   "light": 0.9995,
+   "night": 1.0,
+   "weather": 1.0
+  }
+ },
+ "hunger": {
+  "n": 1664,
+  "acc": 0.994,
+  "yes_no_rate": 1.0,
+  "by_light": {
+   "dim": {
+    "n": 633,
+    "yes": 633,
+    "no": 0
+   },
+   "soft": {
+    "n": 480,
+    "yes": 480,
+    "no": 0
+   },
+   "bright": {
+    "n": 203,
+    "yes": 2,
+    "no": 201
+   },
+   "dark": {
+    "n": 248,
+    "yes": 248,
+    "no": 0
+   },
+   "direct": {
+    "n": 100,
+    "yes": 8,
+    "no": 92
+   }
+  },
+  "teacher_text_line": {
+   "dark": "yes",
+   "dim": "yes",
+   "soft": "yes",
+   "bright": "no",
+   "direct": "no"
+  },
+  "mean_picture_answer": "yes",
+  "majority_baseline": 0.8179
+ }
+}

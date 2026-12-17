@@ -1,0 +1,12 @@
+{
+  "what": "V16's drawn values (the-llm): the token embedding row of id 720 (\"\u2423lamp\"), the position embedding rows 5 and 12, and the plain prompt's last-position logits and probabilities (ids 3..63 excluded), measured on the pinned base LLM with the course's code",
+  "source": {
+    "weights": "training/tiny_vlm/pin/weights/llm_base.pt",
+    "sha256": "90e83dcf90db16ff7540eb1d8cbe5d85dbb383005dd1a10716c07ac9d2b6da9f"
+  },
+  "command": "OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 python -B training/tiny_vlm/pin_v16_llm.py --write",
+  "files": {
+    "values.npz": "68ef714d70a01ecd3095fa790433b0f5f4c669d24536edf336550818262506ae",
+    "values.json": "684bfd1ffb7a5570a7dd673618a791a42095a2a75baedb87a6f518908c1ac288"
+  }
+}

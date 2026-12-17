@@ -1,0 +1,63 @@
+{
+ "art": 3,
+ "counts": {
+  "cake": 1,
+  "curtain": 1,
+  "lamp": 1,
+  "spray_bottle": 1
+ },
+ "cover": false,
+ "glimpses": [],
+ "id": "v3_main-003297",
+ "luma": {
+  "frame": 0.4246,
+  "sill": 0.5626
+ },
+ "view_px": 0,
+ "visible": [
+  {
+   "dist": 1.107,
+   "key": "curtain",
+   "kind": "curtain",
+   "luma": 0.3918,
+   "pixels": 42616,
+   "where": "middle"
+  },
+  {
+   "dist": 1.761,
+   "key": "lamp",
+   "kind": "lamp",
+   "luma": 0.4776,
+   "pixels": 1272,
+   "where": "left"
+  },
+  {
+   "dist": 0.755,
+   "key": "cake#0",
+   "kind": "cake",
+   "luma": 0.3823,
+   "pixels": 173,
+   "where": "left"
+  },
+  {
+   "color": "white",
+   "dist": 0.38,
+   "key": "spray_bottle#0",
+   "kind": "spray_bottle",
+   "luma": 0.378,
+   "pixels": 2169,
+   "where": "left"
+  }
+ ],
+ "world": {
+  "cat": "staring",
+  "curtain": "half",
+  "human": "near",
+  "lamp": "off",
+  "light": "soft",
+  "pot": "near_glass",
+  "season": "winter",
+  "time": "noon",
+  "weather": "cloudy"
+ }
+}

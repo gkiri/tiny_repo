@@ -1,0 +1,75 @@
+{
+ "image": "v3_main-003297",
+ "split": "train",
+ "source": {
+  "line": 3298,
+  "file": "data/scenes/v3_main.jsonl"
+ },
+ "world": {
+  "season": "winter",
+  "time": "noon",
+  "weather": "cloudy",
+  "light": "soft",
+  "cat": "staring",
+  "human": "near",
+  "pot": "near_glass",
+  "lamp": "off",
+  "curtain": "half"
+ },
+ "truth": {
+  "line": 3298,
+  "file": "data/renders/v3_main/truth.jsonl",
+  "luma": {
+   "frame": 0.4246,
+   "sill": 0.5626
+  },
+  "visible": [
+   {
+    "kind": "curtain",
+    "key": "curtain",
+    "pixels": 42616,
+    "where": "middle",
+    "dist": 1.107,
+    "luma": 0.3918
+   },
+   {
+    "kind": "lamp",
+    "key": "lamp",
+    "pixels": 1272,
+    "where": "left",
+    "dist": 1.761,
+    "luma": 0.4776
+   },
+   {
+    "kind": "cake",
+    "key": "cake#0",
+    "pixels": 173,
+    "where": "left",
+    "dist": 0.755,
+    "luma": 0.3823
+   },
+   {
+    "kind": "spray_bottle",
+    "key": "spray_bottle#0",
+    "pixels": 2169,
+    "where": "left",
+    "dist": 0.38,
+    "luma": 0.378,
+    "color": "white"
+   }
+  ]
+ },
+ "row": {
+  "line": 48810,
+  "file": "data/talk/s2_v5a.jsonl",
+  "split": "train",
+  "type": "exist_no",
+  "question": "is the cat here",
+  "template": "no. i do not see the cat.",
+  "wordings": [
+   "i do not see the cat.",
+   "no. the cat is not in view."
+  ]
+ },
+ "picture": "v3_main-003297.jpg"
+}

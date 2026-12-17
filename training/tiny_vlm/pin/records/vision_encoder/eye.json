@@ -1,0 +1,35 @@
+{
+ "name": "eye4m_92464ad1",
+ "sha256": "92464ad1bbcdef807fd2707b62821234fb3e920d370d2b325dabcd0a73877335",
+ "size": "M",
+ "config": {
+  "size_name": "M",
+  "image": 256,
+  "patch": 32,
+  "mlp": 4,
+  "width": 256,
+  "depth": 8,
+  "heads": 4
+ },
+ "params": 7121664,
+ "train_sets": [
+  "eye_train_0",
+  "eye_train_1",
+  "eye_train_2",
+  "eye_train_3"
+ ],
+ "targets_sha": {
+  "eye_train_0": "df5a859697e84cda",
+  "eye_train_1": "0a5f81cfa1bc79d6",
+  "eye_train_2": "bfb85ecdd8a23f48",
+  "eye_train_3": "d05043f8bd54dffe"
+ },
+ "val_set": "eye_val",
+ "pictures": 100000,
+ "epochs": 15,
+ "lr": 0.001,
+ "wd": 0.05,
+ "batch": 64,
+ "steps": 23430,
+ "secs": 24011
+}

@@ -1,0 +1,28 @@
+{
+ "replyToken0": [
+  {
+   "token": "the",
+   "id": 436,
+   "teacher": 0.2209,
+   "student": 0.1437
+  },
+  {
+   "token": "dim",
+   "id": 1434,
+   "teacher": 0.1798,
+   "student": 0.0008
+  },
+  {
+   "token": "that",
+   "id": 661,
+   "teacher": 0.0788,
+   "student": 0.1773
+  },
+  {
+   "token": "lamp",
+   "id": 2040,
+   "teacher": 0.0432,
+   "student": 0.076
+  }
+ ]
+}

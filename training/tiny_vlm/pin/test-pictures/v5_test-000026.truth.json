@@ -1,0 +1,138 @@
+{
+ "art": 3,
+ "counts": {
+  "ball": 1,
+  "cake": 1,
+  "curtain": 1,
+  "jade": 1,
+  "lamp": 1,
+  "outside": 2,
+  "sky": 1,
+  "street_lamp": 1,
+  "sun": 1,
+  "tree": 1
+ },
+ "cover": false,
+ "glimpses": [
+  {
+   "key": "outside#ground",
+   "kind": "outside",
+   "luma": 0.6433,
+   "pixels": 46
+  },
+  {
+   "key": "outside#house4",
+   "kind": "outside",
+   "luma": 0.3055,
+   "pixels": 5
+  }
+ ],
+ "id": "v5_test-000026",
+ "luma": {
+  "frame": 0.4835,
+  "sill": 0.4115
+ },
+ "view_px": 17543,
+ "visible": [
+  {
+   "dist": 0.686,
+   "key": "sky",
+   "kind": "sky",
+   "luma": 0.6763,
+   "pixels": 10796,
+   "where": "right"
+  },
+  {
+   "dist": 19.807,
+   "key": "outside#house0",
+   "kind": "outside",
+   "luma": 0.2773,
+   "pixels": 3658,
+   "where": "right"
+  },
+  {
+   "dist": 20.197,
+   "key": "outside#house1",
+   "kind": "outside",
+   "luma": 0.2038,
+   "pixels": 391,
+   "where": "right"
+  },
+  {
+   "dist": 11.874,
+   "key": "tree",
+   "kind": "tree",
+   "luma": 0.2511,
+   "pixels": 2159,
+   "where": "middle"
+  },
+  {
+   "dist": 6.127,
+   "key": "street_lamp",
+   "kind": "street_lamp",
+   "luma": 0.164,
+   "pixels": 206,
+   "where": "right"
+  },
+  {
+   "dist": 80.6,
+   "key": "sun",
+   "kind": "sun",
+   "luma": 0.9895,
+   "pixels": 282,
+   "where": "middle"
+  },
+  {
+   "dist": 1.12,
+   "key": "curtain",
+   "kind": "curtain",
+   "luma": 0.4512,
+   "pixels": 1491,
+   "where": "middle"
+  },
+  {
+   "dist": 1.748,
+   "key": "lamp",
+   "kind": "lamp",
+   "luma": 0.7931,
+   "pixels": 740,
+   "where": "left"
+  },
+  {
+   "dist": 0.666,
+   "key": "jade#0",
+   "kind": "jade",
+   "luma": 0.2732,
+   "pixels": 1522,
+   "where": "left"
+  },
+  {
+   "color": "blue",
+   "dist": 0.582,
+   "key": "ball#0",
+   "kind": "ball",
+   "luma": 0.2035,
+   "pixels": 876,
+   "where": "middle"
+  },
+  {
+   "dist": 0.465,
+   "key": "cake#0",
+   "kind": "cake",
+   "luma": 0.4913,
+   "pixels": 1648,
+   "where": "right"
+  }
+ ],
+ "world": {
+  "cat": "away",
+  "curtain": "open",
+  "human": "near",
+  "lamp": "on",
+  "light": "direct",
+  "pot": "center",
+  "season": "autumn",
+  "time": "noon",
+  "weather": "clear"
+ }
+}

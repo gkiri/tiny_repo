@@ -1,0 +1,42 @@
+{
+ "what": "Tiny VLM's pinned weights, published as release assets of the labs repository: the six files the notebooks read. Each notebook's Setup cell downloads the ones it reads when they are not on disk, into training/tiny_vlm/pin/weights/, and checks each against its sha256 here.",
+ "repo": "gkiri/tiny_repo",
+ "tag": "tiny-vlm-weights-v1",
+ "url": "https://github.com/gkiri/tiny_repo/releases/download/tiny-vlm-weights-v1/",
+ "files": {
+  "eye.pt": {
+   "bytes": 28512137,
+   "sha256": "92464ad1bbcdef807fd2707b62821234fb3e920d370d2b325dabcd0a73877335",
+   "url": "https://github.com/gkiri/tiny_repo/releases/download/tiny-vlm-weights-v1/eye.pt"
+  },
+  "heads.pt": {
+   "bytes": 516669,
+   "sha256": "4989e3dbe3c1145e106060ada4f850337b10b72c0bffac0ecd3bef8b98290c1c",
+   "url": "https://github.com/gkiri/tiny_repo/releases/download/tiny-vlm-weights-v1/heads.pt"
+  },
+  "llm_base.pt": {
+   "bytes": 34927377,
+   "sha256": "90e83dcf90db16ff7540eb1d8cbe5d85dbb383005dd1a10716c07ac9d2b6da9f",
+   "url": "https://github.com/gkiri/tiny_repo/releases/download/tiny-vlm-weights-v1/llm_base.pt"
+  },
+  "phyllv.pt": {
+   "bytes": 37105161,
+   "sha256": "38a4a4affbc52646a758e05daa40515a282536924b5b1ba0d67cb68a08640afa",
+   "url": "https://github.com/gkiri/tiny_repo/releases/download/tiny-vlm-weights-v1/phyllv.pt"
+  },
+  "projector_stage1.pt": {
+   "bytes": 2349278,
+   "sha256": "9c149718caf42fddf4c64c5221544cb0e5a49dbb74de21504c9f32fa565e515b",
+   "url": "https://github.com/gkiri/tiny_repo/releases/download/tiny-vlm-weights-v1/projector_stage1.pt"
+  },
+  "tiny_vlm.pt": {
+   "bytes": 65633035,
+   "sha256": "40dede4e3a37993d41e93e6a61237b3c920b3bacd9d787b79351dd75e7a1e104",
+   "url": "https://github.com/gkiri/tiny_repo/releases/download/tiny-vlm-weights-v1/tiny_vlm.pt"
+  }
+ },
+ "leftOut": {
+  "m9.pt": "no notebook reads it"
+ },
+ "madeBy": "training/tiny_vlm/release_weights.py --write"
+}

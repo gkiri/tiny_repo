@@ -1,0 +1,19 @@
+{
+ "command": "TINY_VLM_SRC=<source> <source>/.venv/bin/python -I -B training/tiny_vlm/followed_golden.py",
+ "files": {
+  "followed.npy": "cfcd17988ba740323e5db0c679f496a7349a2d6a0291424336374a98a5196314"
+ },
+ "input": {
+  "image": "pin/followed/v3_main-000493.jpg",
+  "preprocess": "training/tiny_vlm/vision_encoder.py preprocess (the course's own)",
+  "sha256": "fbd0151610381d2024fae92ce34b63b25e353b6bc7634eb262d2ae95f08dbfb3"
+ },
+ "python": "3.12.3 torch 2.10.0+cpu",
+ "source": {
+  "eye_pt_sha256": "92464ad1bbcdef807fd2707b62821234fb3e920d370d2b325dabcd0a73877335",
+  "git_head": "68721f4cba6258a33b8c230a7a24aaadae161923",
+  "root": "Newchar_LAB/phyll_VLM_v5"
+ },
+ "used_by": "V6 vision-encoder and V7 vision-encoder-in-code: golden.followed (the course encoder against this)",
+ "what": "the source project's vision encoder on the followed image: its patch tokens, [1, 64, 256] float32"
+}

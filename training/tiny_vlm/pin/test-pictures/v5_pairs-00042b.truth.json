@@ -1,0 +1,141 @@
+{
+ "art": 3,
+ "counts": {
+  "book": 1,
+  "cat": 1,
+  "clouds": 1,
+  "curtain": 1,
+  "lamp": 1,
+  "outside": 4,
+  "sky": 1,
+  "spray_bottle": 1,
+  "street_lamp": 1
+ },
+ "cover": false,
+ "glimpses": [
+  {
+   "key": "tree",
+   "kind": "tree",
+   "luma": 0.2457,
+   "pixels": 113
+  }
+ ],
+ "id": "v5_pairs-00042b",
+ "luma": {
+  "frame": 0.32,
+  "sill": 0.4514
+ },
+ "view_px": 18337,
+ "visible": [
+  {
+   "dist": 0.686,
+   "key": "sky",
+   "kind": "sky",
+   "luma": 0.5231,
+   "pixels": 6688,
+   "where": "right"
+  },
+  {
+   "dist": 4.143,
+   "key": "outside#ground",
+   "kind": "outside",
+   "luma": 0.3827,
+   "pixels": 156,
+   "where": "right"
+  },
+  {
+   "dist": 18.478,
+   "key": "outside#house0",
+   "kind": "outside",
+   "luma": 0.2028,
+   "pixels": 4679,
+   "where": "right"
+  },
+  {
+   "dist": 20.802,
+   "key": "outside#house3",
+   "kind": "outside",
+   "luma": 0.2749,
+   "pixels": 619,
+   "where": "middle"
+  },
+  {
+   "dist": 23.855,
+   "key": "outside#house5",
+   "kind": "outside",
+   "luma": 0.2656,
+   "pixels": 619,
+   "where": "middle"
+  },
+  {
+   "dist": 7.252,
+   "key": "street_lamp",
+   "kind": "street_lamp",
+   "luma": 0.1673,
+   "pixels": 190,
+   "where": "middle"
+  },
+  {
+   "dist": 50.636,
+   "key": "clouds",
+   "kind": "clouds",
+   "luma": 0.2498,
+   "pixels": 5273,
+   "where": "right"
+  },
+  {
+   "dist": 1.122,
+   "key": "curtain",
+   "kind": "curtain",
+   "luma": 0.1489,
+   "pixels": 1398,
+   "where": "left"
+  },
+  {
+   "dist": 1.749,
+   "key": "lamp",
+   "kind": "lamp",
+   "luma": 0.2379,
+   "pixels": 1000,
+   "where": "left"
+  },
+  {
+   "color": "blue",
+   "dist": 0.433,
+   "key": "spray_bottle#0",
+   "kind": "spray_bottle",
+   "luma": 0.0418,
+   "pixels": 2229,
+   "where": "middle"
+  },
+  {
+   "color": "red",
+   "dist": 0.349,
+   "key": "book#0",
+   "kind": "book",
+   "luma": 0.1606,
+   "pixels": 3526,
+   "where": "left"
+  },
+  {
+   "color": "white",
+   "dist": 2.945,
+   "key": "cat",
+   "kind": "cat",
+   "luma": 0.259,
+   "pixels": 888,
+   "where": "left"
+  }
+ ],
+ "world": {
+  "cat": "near",
+  "curtain": "open",
+  "human": "away",
+  "lamp": "off",
+  "light": "dim",
+  "pot": "center",
+  "season": "winter",
+  "time": "noon",
+  "weather": "rain"
+ }
+}

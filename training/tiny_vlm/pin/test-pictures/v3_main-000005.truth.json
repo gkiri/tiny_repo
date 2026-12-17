@@ -1,0 +1,73 @@
+{
+ "art": 3,
+ "counts": {
+  "curtain": 1,
+  "jade": 1,
+  "lamp": 1,
+  "mug": 1,
+  "watering_can": 1
+ },
+ "cover": false,
+ "glimpses": [],
+ "id": "v3_main-000005",
+ "luma": {
+  "frame": 0.3762,
+  "sill": 0.2721
+ },
+ "view_px": 0,
+ "visible": [
+  {
+   "dist": 1.124,
+   "key": "curtain",
+   "kind": "curtain",
+   "luma": 0.4139,
+   "pixels": 25948,
+   "where": "right"
+  },
+  {
+   "dist": 1.749,
+   "key": "lamp",
+   "kind": "lamp",
+   "luma": 0.8581,
+   "pixels": 534,
+   "where": "left"
+  },
+  {
+   "color": "blue",
+   "dist": 0.445,
+   "key": "mug#0",
+   "kind": "mug",
+   "luma": 0.1259,
+   "pixels": 1557,
+   "where": "middle"
+  },
+  {
+   "color": "green",
+   "dist": 0.767,
+   "key": "watering_can#0",
+   "kind": "watering_can",
+   "luma": 0.2589,
+   "pixels": 1330,
+   "where": "left"
+  },
+  {
+   "dist": 0.388,
+   "key": "jade#0",
+   "kind": "jade",
+   "luma": 0.3013,
+   "pixels": 3752,
+   "where": "middle"
+  }
+ ],
+ "world": {
+  "cat": "away",
+  "curtain": "half",
+  "human": "near",
+  "lamp": "on",
+  "light": "soft",
+  "pot": "center",
+  "season": "winter",
+  "time": "morning",
+  "weather": "snow"
+ }
+}

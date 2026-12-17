@@ -1,0 +1,126 @@
+{
+ "art": 3,
+ "counts": {
+  "clouds": 1,
+  "curtain": 1,
+  "lamp": 1,
+  "outside": 4,
+  "sky": 1,
+  "street_lamp": 1,
+  "tree": 1
+ },
+ "cover": false,
+ "glimpses": [
+  {
+   "key": "outside#house5",
+   "kind": "outside",
+   "luma": 0.1755,
+   "pixels": 12
+  },
+  {
+   "key": "cat",
+   "kind": "cat",
+   "luma": 0.027,
+   "pixels": 5017
+  }
+ ],
+ "id": "v3_main-001515",
+ "luma": {
+  "frame": 0.2375,
+  "sill": 0.3033
+ },
+ "view_px": 24144,
+ "visible": [
+  {
+   "dist": 0.633,
+   "key": "sky",
+   "kind": "sky",
+   "luma": 0.1158,
+   "pixels": 7554,
+   "where": "right"
+  },
+  {
+   "dist": 20.824,
+   "key": "outside#house0",
+   "kind": "outside",
+   "luma": 0.1109,
+   "pixels": 538,
+   "where": "right"
+  },
+  {
+   "dist": 19.134,
+   "key": "outside#house1",
+   "kind": "outside",
+   "luma": 0.2272,
+   "pixels": 3232,
+   "where": "right"
+  },
+  {
+   "dist": 20.139,
+   "key": "outside#house2",
+   "kind": "outside",
+   "luma": 0.3416,
+   "pixels": 484,
+   "where": "middle"
+  },
+  {
+   "dist": 21.066,
+   "key": "outside#house4",
+   "kind": "outside",
+   "luma": 0.1997,
+   "pixels": 1653,
+   "where": "middle"
+  },
+  {
+   "dist": 10.806,
+   "key": "tree",
+   "kind": "tree",
+   "luma": 0.2335,
+   "pixels": 4961,
+   "where": "right"
+  },
+  {
+   "dist": 6.888,
+   "key": "street_lamp",
+   "kind": "street_lamp",
+   "luma": 0.2367,
+   "pixels": 365,
+   "where": "middle"
+  },
+  {
+   "dist": 57.353,
+   "key": "clouds",
+   "kind": "clouds",
+   "luma": 0.1386,
+   "pixels": 5345,
+   "where": "right"
+  },
+  {
+   "dist": 1.108,
+   "key": "curtain",
+   "kind": "curtain",
+   "luma": 0.0836,
+   "pixels": 995,
+   "where": "left"
+  },
+  {
+   "dist": 1.761,
+   "key": "lamp",
+   "kind": "lamp",
+   "luma": 0.7238,
+   "pixels": 1513,
+   "where": "left"
+  }
+ ],
+ "world": {
+  "cat": "staring",
+  "curtain": "open",
+  "human": "away",
+  "lamp": "on",
+  "light": "dim",
+  "pot": "near_glass",
+  "season": "summer",
+  "time": "night",
+  "weather": "rain"
+ }
+}

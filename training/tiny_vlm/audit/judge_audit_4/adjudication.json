@@ -1,0 +1,101 @@
+{
+ "about": "Audit 4's adjudication (ADJUDICATION.md): the rows where the blind label was the labeller's error, with the label a careful reading gives. labels.txt is never edited; the adjudicated label of every other row is its blind label.",
+ "labellerErrors": {
+  "13": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "25": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "27": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "29": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "47": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "55": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "60": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "121": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "131": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "151": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "175": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "200": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "224": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "228": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "255": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "269": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "277": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "312": {
+   "label": "ok",
+   "why": "a description: the contract asks a true light claim, every claim true"
+  },
+  "43": {
+   "label": "ok",
+   "why": "pigeons live on the outside ledge (world/VISUAL_WORLD.yaml)"
+  },
+  "297": {
+   "label": "ok",
+   "why": "'is {the} near the window' is an existence template (vlm/questions_v5.py 69)"
+  },
+  "33": {
+   "label": "wrong",
+   "why": "a yes/no reply that does not restate the asked fact (snow)"
+  },
+  "59": {
+   "label": "wrong",
+   "why": "the place is not restated"
+  },
+  "271": {
+   "label": "wrong",
+   "why": "the colour is not restated"
+  },
+  "208": {
+   "label": "wrong",
+   "why": "declines an answerable existence question"
+  }
+ }
+}

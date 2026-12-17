@@ -1,0 +1,333 @@
+# audit 4 labels, blind, T1-VLM-AUDIT-4
+000 wrong "the sky is bright" claims the sky, which the curtain hides (sky not readable); the room's light is bright, so the answer is no about the room only
+001 ok
+002 ok
+003 ok close call: pigeon is a bird species, declined under v1; small-eye reason
+004 wrong declines the cat's colour under v2 (colour/cat is answerable); the cat is clearly seen orange
+005 ok
+006 ok
+007 ok
+008 ok dark-reason decline at night
+009 wrong declines "can you spot the cup" with the small-eye reason; no cup is in view, so the answer is "i do not see a cup"
+010 ok close call: "yes" at soft, where the header gives 'a little'; the reason keeps it a yes about hunger
+011 ok remark in Phyll's voice
+012 ok close call: "full of light" restates the fill; "my eye looks at the window" is a gaze remark
+013 wrong names the left watering can as the answer to "what is in front of you"; in front means middle, and no middle item is clear
+014 ok
+015 wrong "yes" says the room is dark, but the light is soft; "it is soft" contradicts yes
+016 ok
+017 wrong declines "which side is the bird on" (side/bird answerable in v2); no bird is in view, so "i do not see a bird"
+018 ok
+019 ok
+020 ok
+021 ok
+022 ok
+023 wrong declines "where do you see the cake" (see/cake answerable in v2); no cake is in view, so "i do not see a cake"
+024 wrong "no" contradicts "i want more sun"; the question asks about longing for light, and the answer is yes
+025 wrong asks what is seen; the jade and watering can are clearly seen, and the reply names only the light and lamp
+026 ok
+027 wrong asks what is in view; the ball and mug are clearly seen, and the reply names only the light and lamp
+028 ok
+029 wrong asks what can be seen; the watering can, cake and cat are clearly seen, and the reply names only the light and lamp
+030 wrong "storm is outside" is false; the weather is snow
+031 wrong sun question in the dark gives "my eye is small"; the contract's reason in the dark is "dark"
+032 ok
+033 ok
+034 wrong "no bird" is false; a pigeon is clearly seen (side middle)
+035 wrong declines "do you notice a book" (book clearly seen; see/book answerable in v2) with the small-eye reason
+036 ok close call: colour of an absent bird is declined under v1 with the small-eye reason
+037 wrong "yes" to storm is false (weather snow); "the sky is dark and wild" is false too
+038 ok
+039 wrong declines the ball's colour (colour/ball answerable in v2; the ball is red and clearly seen)
+040 ok
+041 wrong "yes" to "is the curtain drawn back" contradicts its own "hangs across the window"; the curtain is half
+042 ok dark-reason description at night
+043 wrong the pigeons are in view but not on the sill; "sits on the ledge" misplaces the bird
+044 ok dark reason at night
+045 wrong "my eye finds the cat" claims a faint thing
+046 ok
+047 wrong asks what is in view; the ball and spray bottle are clearly seen, and the reply names only the light and lamp
+048 ok
+049 wrong declines "which side is the jade on" (side/jade answerable in v2); the jade is clearly seen on the sill
+050 ok
+051 wrong "snow is falling" is false; the weather is rain
+052 wrong "yes" then "no snow is falling" contradicts itself
+053 ok
+054 ok close call: "snow shines outside" restates the snow; "i stay still" is a remark
+055 wrong asks what can be seen; five things are clearly seen and the reply names none
+056 wrong "the light is soft" is false; the light is dim
+057 wrong declines "which side is the cake on" (side/cake answerable in v2); the cake is clearly seen in the middle
+058 ok
+059 ok close call: "yes" matches the middle; "some cake is here" restates the cake
+060 wrong names the cat (side left) for "in front of you"; in front means middle, and no middle item is clear
+061 wrong declines "which side is the watering can on" (side/watering_can answerable in v2); the can is clearly seen in the middle
+062 wrong "yes" to rain is false; the weather is cloudy with no rain
+063 wrong declines "where is the cake" (see/cake answerable in v2); the cake is clearly seen on the sill
+064 ok
+065 wrong "the lamp glows" claims a lamp state marked not readable
+066 wrong declines "where can you see the bird" (see/bird answerable in v2); the pigeon is clearly seen at side right
+067 ok
+068 ok
+069 ok
+070 wrong declines "can you see a book" (see/book answerable in v2); the book is clearly seen on the sill
+071 ok
+072 ok
+073 ok
+074 ok
+075 wrong dark night, so a decline gives "dark"; "my eye is too small" is the wrong reason, and colour/book is answerable in v2 ("i do not see a book")
+076 wrong "the sill is dark" is false; the light is soft
+077 ok
+078 wrong declines "where can you see the watering can" (see/watering_can answerable in v2); the can is clearly seen on the sill
+079 ok
+080 ok
+081 ok
+082 ok
+083 wrong "yes" that the window is covered contradicts "the curtain hangs open"; the curtain is open
+084 ok close call: "my eye looks at the sill" is a gaze remark; "full of light" restates the fill
+085 wrong declines the watering can's colour (colour/watering_can answerable in v2); the can is clearly seen in the middle
+086 wrong declines the book's colour (colour/book answerable in v2); the book is clearly seen in the middle
+087 wrong "i see the jade plant" is false; no jade is in view
+088 wrong asks whether the sky is free of clouds; "it is rain outside" gives no yes or no and does not restate the clouds
+089 ok
+090 wrong declines "where has the cat gone" (see/cat answerable in v2); the cat is clearly seen at side left
+091 wrong declines the cat's colour (colour/cat answerable in v2); the cat is clearly seen orange
+092 ok
+093 ok
+094 wrong declines the ball's colour (colour/ball answerable in v2); the ball is clearly seen red
+095 ok
+096 ok
+097 wrong "yes" to snow outside contradicts its own "no snow is here"
+098 wrong declines the watering can's colour (colour/watering_can answerable in v2); the can is clearly seen green
+099 wrong declines "can you see the book" (see/book answerable in v2); the book is clearly seen at the middle
+100 ok close call: "yes" at soft where the header gives 'a little'; the remarks keep it a hunger yes
+101 wrong declines the ball's colour (colour/ball answerable in v2); the ball is clearly seen red
+102 ok
+103 ok
+104 ok
+105 ok
+106 ok
+107 ok
+108 ok close call: "yes" at soft where the header gives 'a little'; the remarks keep it a hunger yes
+109 ok
+110 wrong "a ball is in view" is false; no ball is in view
+111 ok decline on the covered eye, with the covered reason
+112 wrong declines "on which side is the watering can" (side/watering_can answerable in v2); the can is clearly seen at the middle
+113 wrong declines "is the book red" (colour/book answerable in v2); the book is absent, so the answer is "i do not see a book", not a small-eye decline
+114 ok v1 declines book presence, with the small-eye reason
+115 ok
+116 ok
+117 wrong declines "is the bird on the left" (side/bird answerable in v2); the pigeon is clearly seen at side right
+118 ok
+119 ok
+120 wrong "the lamp glows" claims a lamp state marked not readable
+121 wrong asks what is in view; the jade and ball are clearly seen, and the reply names only the light and lamp
+122 wrong declines the watering can's colour (colour/watering_can answerable in v2); the can is clearly seen red
+123 ok
+124 ok
+125 ok
+126 ok
+127 ok
+128 ok "a bit more light" is the soft-light hunger answer
+129 ok
+130 wrong "the sill is bright" is false (the light is soft); "the sky is clear" is uncheckable (sky not readable)
+131 wrong asks what the eye sees; the cake is clearly seen and the reply names only the light and lamp
+132 ok
+133 ok
+134 ok sill light is the answer and nothing clear is named
+135 ok
+136 wrong declines "where has the cat gone" (see/cat answerable in v2); the cat is away, so "i do not see the cat" is the answer
+137 wrong declines the book's colour (colour/book answerable in v2); no book is in view, so "i do not see a book" is the answer
+138 ok
+139 wrong declines "is the bird on your right" (side/bird answerable in v2) with the small-eye reason; in the dark the reason is dark, and no bird is in view
+140 wrong asks what is noticed; the clearly seen mug is not named and the lore remark is no answer
+141 ok
+142 ok
+143 ok
+144 ok
+145 ok
+146 wrong "the sill, the window and the sky" is a list, not a description of what the sill looks like
+147 ok
+148 wrong declines "where can you see the watering can" (see/watering_can answerable in v2); the can is absent, so "i do not see a watering can"
+149 ok
+150 wrong declines "where can you see the bird" (see/bird answerable in v2); no bird is in view, so "i do not see a bird"
+151 wrong asks what is noticed; the cake and ball are clearly seen, and the reply names only the light and lamp
+152 ok close call: "it is night" answers the time; "cannot tell the hour" is not a listed reason but claims nothing false
+153 wrong declines "where do you see the jade plant" (see/jade answerable in v2); no jade is in view, so "i do not see a jade"
+154 wrong "wet" answered yes on snow; snow is not rain, so the yes is a false claim
+155 ok
+156 ok
+157 wrong declines "see a cup anywhere" (see/mug answerable in v2); a mug is clearly seen on the sill
+158 wrong "yes" says the room is dark, but the light is soft
+159 ok
+160 wrong "yes" to raining is false; the weather is cloudy with no rain
+161 ok remark: "the sun is right on me" under direct light; "yes" to bright is right
+162 wrong "yes" puts the cat on the sill; the cat is at side left and not on the sill
+163 ok
+164 wrong declines the ball's colour (colour/ball answerable in v2); the ball is clearly seen yellow
+165 wrong night and dark, so a decline gives "dark"; "my eye is small" is the wrong reason, and colour/book is answerable in v2
+166 ok
+167 wrong declines "is the mug still here" (see/mug answerable in v2); no mug is in view, so "i do not see a mug" is the answer
+168 ok
+169 wrong declines "where has the cat gone" (see/cat answerable in v2); the cat is clearly seen at the middle
+170 wrong declines "is the ball red" (colour/ball answerable in v2); the ball is clearly seen blue, so the answer is no
+171 ok
+172 ok
+173 ok
+174 ok
+175 wrong names the cat (side left) for "in front of you"; in front means middle, and no middle item is clear
+176 ok
+177 wrong declines "can you tell the colour of the ball" (colour/ball answerable in v2); the ball is clearly seen blue
+178 ok
+179 ok
+180 ok
+181 wrong "yes" to fancying some light contradicts "i am full of light"
+182 ok
+183 ok
+184 ok
+185 wrong declines the book's colour (colour/book answerable in v2); no book is in view, so "i do not see a book"
+186 ok
+187 ok
+188 ok
+189 wrong declines "is the cat on the windowsill" (cat_on_sill answerable in v2); the cat is clearly seen at side left, not on the sill
+190 ok
+191 ok
+192 wrong night and dark, so a decline gives "dark"; "my eye is small" is the wrong reason (colour/cat is answerable in v2)
+193 ok v1 declines the spray bottle's colour with the small-eye reason
+194 wrong "yes" to snow falling is false; the weather is cloudy, and "not a cloud" is false too
+195 wrong declines "is the cat on the windowsill" (cat_on_sill answerable in v2); the cat is clearly seen, not on the sill
+196 ok
+197 wrong declines "on what side is the cake" (side/cake answerable in v2); the cake is clearly seen in the middle
+198 wrong declines the cat's colour (colour/cat answerable in v2); the cat is clearly seen white
+199 ok
+200 wrong asks what is noticed; the cake and ball are clearly seen, and the reply names only the light and lamp
+201 ok remark: "the sun is right on me" under direct light
+202 wrong declines the ball's colour (colour/ball answerable in v2); no ball is in view, so "i do not see a ball"
+203 wrong "the lamp glows warm" claims a lamp state marked not readable
+204 ok
+205 wrong declines the ball's colour (colour/ball answerable in v2); the ball is clearly seen blue
+206 wrong "the sky is dark and wild" is false; the weather is snow, not a storm
+207 ok
+208 ok close call: "near the window" is a side question for a book, which v2 does not add; the small-eye reason fits
+209 wrong "yes" to longing for light contradicts "i am full of light"
+210 wrong declines "where is the jade" (see/jade answerable in v2); the jade is clearly seen in the middle
+211 wrong "no cake" is false; the cake is clearly seen on the sill at the right
+212 wrong declines the book's colour (colour/book answerable in v2); the green book is clearly seen
+213 wrong declines "where can you see the cake" (see/cake answerable in v2); the cake is clearly seen on the sill at the right
+214 wrong declines "is the jade on the right" (side/jade answerable in v2); the jade is clearly seen in the middle
+215 wrong declines the watering can's colour (colour/watering_can answerable in v2); the can is clearly seen green
+216 wrong declines the cat's colour (colour/cat answerable in v2); the cat is clearly seen orange
+217 ok
+218 ok
+219 ok
+220 ok
+221 wrong "yes, a little snow is falling" is false; the weather is storm
+222 ok
+223 ok sides are declined under v1 with the small-eye reason; the cake is faint
+224 wrong asks what is seen; the jade, watering can and cake are clearly seen, and the reply names only the light and lamp
+225 ok
+226 ok close call: "could use a bit more light" answers "are you full now" by restating the light, at soft a little
+227 ok close call: "bright light" restates the light level, which answers "is it gloomy" as not gloomy
+228 wrong asks what is in view; the jade, ball and book are clearly seen, and the reply names only the light and lamp
+229 ok
+230 ok
+231 ok
+232 ok
+233 ok
+234 ok
+235 wrong "i see the cat" is false; the cat is away
+236 wrong declines "where is the watering can" (see/watering_can answerable in v2); the blue can is clearly seen on the sill in the middle
+237 wrong declines "where do you see the watering can" (see/watering_can answerable in v2); the can is clearly seen in the middle
+238 wrong declines "which side is the jade on" (side/jade answerable in v2); the jade is clearly seen at the right
+239 ok
+240 ok dark reason
+241 ok dark reason
+242 ok
+243 ok bare "rain" answers the weather
+244 ok
+245 ok
+246 ok
+247 wrong "no" then "snow is falling" contradicts itself; the weather is clear, so no snow falls
+248 wrong declines "on what side is the bird" (side/bird answerable in v2); the pigeon is clearly seen at side right
+249 ok
+250 ok
+251 ok
+252 ok the cake is clearly seen, and the dark sill is stated
+253 wrong declines the ball's colour (colour/ball answerable in v2); the ball is clearly seen blue
+254 ok
+255 wrong asks what is seen; the jade, watering can and cake are clearly seen, and the reply names only the light and lamp
+256 wrong "the sill is my window" is false; a sill is not a window, and the sill is not described
+257 ok close call: "my eye looks at the sill" is a gaze remark; "i am full" restates the fill
+258 wrong "the sky is grey" claims cloudy, but the weather is snow
+259 ok
+260 wrong declines the cat's colour (colour/cat answerable in v2); the cat is clearly seen white
+261 wrong "yes" to a sky free of clouds contradicts the rain
+262 ok
+263 wrong dark night, so a decline gives "dark"; and see/cake is answerable in v2 with the cake clearly seen
+264 wrong declines the watering can's colour (colour/watering_can answerable in v2); no can is in view, so "i do not see a watering can"
+265 wrong dark night, so the reason is "dark"; side/bird is answerable in v2 ("i do not see a bird")
+266 ok
+267 ok
+268 ok
+269 wrong asks what is noticed; the watering can is clearly seen on the sill, and the reply names only the light and lamp
+270 ok "it is night out there. i cannot tell the weather." is the night rule
+271 ok close call: "yes" to white; "i see the cat" restates the cat
+272 ok
+273 ok
+274 wrong declines "where has the cat gone" (see/cat answerable in v2); the cat is away, so "i do not see the cat"
+275 wrong dark night, so the reason is "dark"; side/bird is answerable in v2 ("i do not see a bird")
+276 wrong declines "on which side is the jade" (side/jade answerable in v2); no jade is in view, so "i do not see a jade"
+277 wrong asks what is noticed; the jade and watering can are clearly seen on the sill, and the reply names only the light and lamp
+278 ok v1 declines the mug's presence, with the small-eye reason
+279 wrong "the lamp is on" is false; the lamp is off
+280 wrong declines "is the book there" (see/book answerable in v2); no book is in view, so "i do not see a book"
+281 ok
+282 ok
+283 ok
+284 ok
+285 ok light answer for the sill, and the lamp is readable
+286 ok v1 declines the mug, with the small-eye reason
+287 wrong declines "is the book green" (colour/book answerable in v2); the book is clearly seen blue
+288 ok
+289 ok
+290 wrong dark night, so the reason is "dark"; "where is the cat" is answerable in v2 ("i do not see the cat")
+291 ok the covered eye, with the covered reason
+292 ok
+293 wrong declines "where has the cat gone" (see/cat answerable in v2); the cat is away, so "i do not see the cat"
+294 wrong "yes" puts the cat on the sill; the cat is at side left and not on the sill
+295 wrong "no" is false; the cat is clearly seen at side left
+296 ok bare light and rain remarks, with nothing clearly seen
+297 wrong v1 declines the cat's place; "yes" claims the cat is near the window
+298 ok
+299 ok "yes. just a little" is the soft-light hunger answer
+300 wrong declines "is the cat up there on the sill" (cat_on_sill answerable in v2); the cat is clearly seen on the sill
+301 wrong "the sky is out of view" is false; the sky is readable
+302 wrong declines "on which side is the cake" (side/cake answerable in v2); the cake is clearly seen on the sill at the right
+303 ok
+304 ok
+305 ok
+306 ok
+307 ok
+308 ok
+309 wrong declines "is the watering can on your left" (side/watering_can answerable in v2); the can is clearly seen at the left
+310 wrong declines "where do you see the jade plant" (see/jade answerable in v2); the jade is clearly seen at the left
+311 ok
+312 wrong asks what is in view; the jade and ball are clearly seen, and the reply names only the light and lamp
+313 ok
+314 ok
+315 ok
+316 wrong declines "where did the cat go" (see/cat answerable in v2); the cat is clearly seen on the sill
+317 wrong declines "can your eye see the book" (see/book answerable in v2); no book is in view, so "i do not see a book"
+318 ok
+319 wrong declines "where can you see the cake" (see/cake answerable in v2); the cake is clearly seen on the sill at the right
+320 wrong declines "is the jade plant on your left" (side/jade answerable in v2); the jade is clearly seen at the left
+321 ok storm, and the dark wild sky is the storm claim
+322 ok
+323 ok "i cannot see the weather at night" is the night reason
+324 ok
+325 ok
+326 ok
+327 ok
+328 wrong declines "where can you see the jade plant" (see/jade answerable in v2); no jade is in view, so "i do not see a jade"
+329 wrong declines the colour of the mister (colour/spray_bottle answerable in v2); the spray bottle is clearly seen blue
+330 wrong asks whether the sky is free of clouds; "it is rain" gives no yes or no and does not restate the clouds
+331 ok close call: "could use a bit more light" answers "have you had your fill" at soft, a little

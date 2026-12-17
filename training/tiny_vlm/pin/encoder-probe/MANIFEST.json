@@ -1,0 +1,18 @@
+{
+ "what": "the followed image's 34 label targets: labels() of its truth row (the source's vlm/eye_labels.py 60-62); the encoder-probe Lab (V8) pins them here",
+ "command": "python -I -B training/tiny_vlm/pin_encoder_probe.py",
+ "source": {
+  "root": "Newchar_LAB/phyll_VLM_v5",
+  "commit": "68721f4cba6258a33b8c230a7a24aaadae161923",
+  "truth": "data/renders/v3_main/truth.jsonl",
+  "line": 494,
+  "truth_sha256": "437ba70727235852e5f4e3778794147c9feb275815516186be25068facb53cbf",
+  "pin_git_head": "68721f4cba6258a33b8c230a7a24aaadae161923",
+  "function": "vlm/eye_labels.py labels() 60-62"
+ },
+ "files": {
+  "labels.json": {
+   "sha256": "65bdbe3a9b148f0dea6664713da723377acdd4af3f46784605a34b96d5d4ef1e"
+  }
+ }
+}

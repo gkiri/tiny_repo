@@ -1,0 +1,73 @@
+{
+ "source": {
+  "file": "data/scenes/v3_main.jsonl",
+  "lines": {
+   "v3_main-000493": 494,
+   "v3_main-003297": 3298,
+   "v3_main-001036": 1037,
+   "v3_main-001515": 1516
+  }
+ },
+ "scenes": {
+  "v3_main-000493": {
+   "line": 494,
+   "cover": false,
+   "world": {
+    "season": "spring",
+    "time": "dawn",
+    "weather": "clear",
+    "light": "dim",
+    "cat": "staring",
+    "human": "away",
+    "pot": "near_glass",
+    "lamp": "on",
+    "curtain": "open"
+   }
+  },
+  "v3_main-001036": {
+   "line": 1037,
+   "cover": false,
+   "world": {
+    "season": "autumn",
+    "time": "night",
+    "weather": "rain",
+    "light": "dark",
+    "cat": "staring",
+    "human": "away",
+    "pot": "center",
+    "lamp": "off",
+    "curtain": "open"
+   }
+  },
+  "v3_main-001515": {
+   "line": 1516,
+   "cover": false,
+   "world": {
+    "season": "summer",
+    "time": "night",
+    "weather": "rain",
+    "light": "dim",
+    "cat": "staring",
+    "human": "away",
+    "pot": "near_glass",
+    "lamp": "on",
+    "curtain": "open"
+   }
+  },
+  "v3_main-003297": {
+   "line": 3298,
+   "cover": false,
+   "world": {
+    "season": "winter",
+    "time": "noon",
+    "weather": "cloudy",
+    "light": "soft",
+    "cat": "staring",
+    "human": "near",
+    "pot": "near_glass",
+    "lamp": "off",
+    "curtain": "half"
+   }
+  }
+ }
+}

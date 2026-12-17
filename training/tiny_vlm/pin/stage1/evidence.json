@@ -1,0 +1,123 @@
+{
+ "rows": 21316,
+ "kept": 21316,
+ "by_src_split": {
+  "gen/eval": 3302,
+  "gen/train": 13874,
+  "l3/eval": 536,
+  "l3/train": 3604
+ },
+ "train": {
+  "rows": 17478,
+  "pictures": 8356
+ },
+ "held_out": {
+  "rows": 3838,
+  "pictures": 1664
+ },
+ "disjoint_pictures": true,
+ "teacher_fields": {
+  "light": 15174,
+  "time": 8177,
+  "weather": 8067,
+  "season": 7233,
+  "human": 4085,
+  "pot": 3284,
+  "cat": 3018,
+  "soil": 1217,
+  "temp": 826,
+  "days": 746,
+  "health": 318,
+  "bloom": 211
+ },
+ "teacher_first_field": {
+  "light": 15174,
+  "time": 2822,
+  "season": 1393,
+  "weather": 795,
+  "soil": 410,
+  "days": 229,
+  "temp": 192,
+  "cat": 169,
+  "human": 132
+ },
+ "student_without_field": 656,
+ "steps": {
+  "epochs": 4,
+  "batch": 64,
+  "per_epoch": 274,
+  "steps": 1096,
+  "warmup": 32
+ },
+ "replaced": [
+  "cat",
+  "light"
+ ],
+ "transfer": {
+  "category": "hunger_thirst.hungry_state_yes",
+  "split": "eval",
+  "src": "gen",
+  "picture_held_out": true,
+  "picture_in_training": false,
+  "hunhry_rows": 24,
+  "hunhry_by_split": {
+   "train": 21,
+   "eval": 3
+  },
+  "same_student_text_in_training": 2,
+  "teacher_user": "[light dim | pot near_glass] Are you hunhry?",
+  "student_user": "[pot near_glass] Are you hunhry?",
+  "reply": "yes, dim light leaves me wanting more. i wait here."
+ },
+ "source_lines": [
+  {
+   "file": "tools/make_stage1.py",
+   "from": 75,
+   "to": 75,
+   "first": "def sample_replies(prompts: list[str], seed: int, temperature: float = 0.7, top_k: int = 50,",
+   "last": "def sample_replies(prompts: list[str], seed: int, temperature: float = 0.7, top_k: int = 50,"
+  },
+  {
+   "file": "tools/make_stage1.py",
+   "from": 148,
+   "to": 148,
+   "first": "replies = sample_replies(prompts, a.seed)",
+   "last": "replies = sample_replies(prompts, a.seed)"
+  },
+  {
+   "file": "vlm/train_stage1.py",
+   "from": 156,
+   "to": 162,
+   "first": "def reply_losses(vlm: PhyllVLM, batch: dict, vis: torch.Tensor, t_logp: torch.Tensor) -> tuple[torch.Tensor, ...]:",
+   "last": "return (kl * m).sum() / m.sum(), (ce * m).sum() / m.sum(), (ce * m).sum(1)"
+  },
+  {
+   "file": "vlm/train_stage1.py",
+   "from": 286,
+   "to": 288,
+   "first": "lm = load_m9()",
+   "last": "p.requires_grad_(False)"
+  },
+  {
+   "file": "vlm/train_stage1.py",
+   "from": 289,
+   "to": 292,
+   "first": "proj = Projector(feats.width, tokens=a.tokens)",
+   "last": "scale = proj.match_rms(feats.get(rng.sample(train_imgs, min(256, len(train_imgs)))), target)"
+  },
+  {
+   "file": "vlm/train_stage1.py",
+   "from": 296,
+   "to": 301,
+   "first": "params = [p for p in proj.parameters() if p.requires_grad] + list(heads.parameters())",
+   "last": "opt, lambda s: (s + 1) / warm if s < warm else 0.1 + 0.9 * 0.5 * (1 + math.cos(math.pi * (s - warm) / max(1, steps - warm))))"
+  },
+  {
+   "file": "vlm/train_stage1.py",
+   "from": 318,
+   "to": 331,
+   "first": "proj.train()",
+   "last": "sched.step()"
+  }
+ ]
+}

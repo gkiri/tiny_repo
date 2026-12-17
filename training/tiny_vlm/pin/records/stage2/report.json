@@ -1,0 +1,639 @@
+{
+ "run": "talk_v5a_v4init",
+ "rows": "s2_v5a",
+ "enc": "eye4m_92464ad1",
+ "tokens": 16,
+ "init": "runs/bridge_v4b/projector.pt",
+ "init_talk": "runs/v4/talk_v4b/phyllv.pt",
+ "train": {
+  "l1": 52160,
+  "l3": 3604,
+  "chat": 6619,
+  "lore": 3748,
+  "replay": 28341
+ },
+ "eval": {
+  "l1": 10311,
+  "l3": 536,
+  "chat": 1573,
+  "lore": 372,
+  "replay": 5482
+ },
+ "steps": 5906,
+ "batch": 32,
+ "lr_proj": 0.001,
+ "lr_lm": 0.0001,
+ "selected": {
+  "manifest": "v5_val",
+  "step": 4800,
+  "S": 0.0,
+  "mean": 0.868,
+  "passing": 130,
+  "contract": "v1",
+  "rule": "max (passing gates, mean) on the lower of greedy and sampled accuracy over eligible checkpoints (forgetting <= 0.07, unreadable <= 0.03)"
+ },
+ "secs": 9499,
+ "before": {
+  "ce": 2.3177,
+  "ce_wrong": 2.6542,
+  "ce_mean": 2.5581,
+  "lore_ce": 0.5166,
+  "gap_wrong_reply": 3.6647,
+  "gap_mean_reply": 2.6172,
+  "replay_ce": 1.9724,
+  "replay_ce_m9": 1.9859,
+  "replay_kl": 0.0395,
+  "forgetting_nats": -0.0135
+ },
+ "final": {
+  "ce": 0.5957,
+  "ce_wrong": 1.046,
+  "ce_mean": 0.8565,
+  "lore_ce": 0.1583,
+  "gap_wrong_reply": 4.9033,
+  "gap_mean_reply": 2.84,
+  "replay_ce": 1.965,
+  "replay_ce_m9": 1.9859,
+  "replay_kl": 0.0547,
+  "forgetting_nats": -0.0209
+ },
+ "selection": [
+  {
+   "step": 800,
+   "S": 0.0,
+   "mean": 0.7121,
+   "passing": 63,
+   "counted": 193,
+   "forgetting_nats": 0.0315,
+   "unreadable": 0.0166,
+   "eligible": true,
+   "worst": [
+    [
+     "skill/held/clear/weather:rain",
+     0.0,
+     0.9,
+     60
+    ],
+    [
+     "skill/held/clear/weather:snow",
+     0.0,
+     0.9,
+     34
+    ],
+    [
+     "skill/held/clear/weather:storm",
+     0.0,
+     0.9,
+     32
+    ],
+    [
+     "skill/held/curtain_shut/curtain:open",
+     0.0,
+     0.9,
+     60
+    ]
+   ],
+   "coverage_short": 0,
+   "coverage_empty": []
+  },
+  {
+   "step": 1600,
+   "S": 0.0,
+   "mean": 0.7902,
+   "passing": 86,
+   "counted": 193,
+   "forgetting_nats": 0.0236,
+   "unreadable": 0.0109,
+   "eligible": true,
+   "worst": [
+    [
+     "skill/held/clear/weather:snow",
+     0.0,
+     0.9,
+     34
+    ],
+    [
+     "skill/held/rain/weather:snow",
+     0.0,
+     0.9,
+     34
+    ],
+    [
+     "skill/held/snow/weather:rain",
+     0.0,
+     0.9,
+     60
+    ],
+    [
+     "skill/held/snow/weather:storm",
+     0.0,
+     0.9,
+     32
+    ]
+   ],
+   "coverage_short": 0,
+   "coverage_empty": []
+  },
+  {
+   "step": 2400,
+   "S": 0.0,
+   "mean": 0.8127,
+   "passing": 105,
+   "counted": 193,
+   "forgetting_nats": 0.013,
+   "unreadable": 0.0039,
+   "eligible": true,
+   "worst": [
+    [
+     "skill/held/clear/weather:snow",
+     0.0,
+     0.9,
+     34
+    ],
+    [
+     "skill/held/clear/weather:storm",
+     0.0,
+     0.9,
+     32
+    ],
+    [
+     "skill/held/rain/weather:snow",
+     0.0,
+     0.9,
+     34
+    ],
+    [
+     "skill/held/snow/weather:rain",
+     0.0,
+     0.9,
+     60
+    ]
+   ],
+   "coverage_short": 0,
+   "coverage_empty": []
+  },
+  {
+   "step": 3200,
+   "S": 0.0,
+   "mean": 0.8232,
+   "passing": 108,
+   "counted": 193,
+   "forgetting_nats": -0.0001,
+   "unreadable": 0.006,
+   "eligible": true,
+   "worst": [
+    [
+     "skill/held/clear/weather:rain",
+     0.0,
+     0.9,
+     60
+    ],
+    [
+     "skill/held/clear/weather:snow",
+     0.0,
+     0.9,
+     34
+    ],
+    [
+     "skill/held/clear/weather:storm",
+     0.0,
+     0.9,
+     32
+    ],
+    [
+     "skill/held/rain/weather:snow",
+     0.0,
+     0.9,
+     34
+    ]
+   ],
+   "coverage_short": 0,
+   "coverage_empty": []
+  },
+  {
+   "step": 4000,
+   "S": 0.0,
+   "mean": 0.8441,
+   "passing": 114,
+   "counted": 193,
+   "forgetting_nats": -0.0108,
+   "unreadable": 0.0032,
+   "eligible": true,
+   "worst": [
+    [
+     "skill/held/lamp_off/lamp:on",
+     0.0,
+     0.9,
+     60
+    ],
+    [
+     "skill/held/rain/weather:snow",
+     0.0,
+     0.9,
+     34
+    ],
+    [
+     "skill/held/snow/weather:rain",
+     0.0,
+     0.9,
+     60
+    ],
+    [
+     "skill/held/snow/weather:storm",
+     0.0,
+     0.9,
+     32
+    ]
+   ],
+   "coverage_short": 0,
+   "coverage_empty": []
+  },
+  {
+   "step": 4800,
+   "S": 0.0,
+   "mean": 0.868,
+   "passing": 130,
+   "counted": 193,
+   "forgetting_nats": -0.0209,
+   "unreadable": 0.0035,
+   "eligible": true,
+   "worst": [
+    [
+     "skill/held/rain/weather:snow",
+     0.0,
+     0.9,
+     34
+    ],
+    [
+     "skill/held/snow/weather:rain",
+     0.0,
+     0.9,
+     60
+    ],
+    [
+     "skill/trained/snow/weather:rain",
+     0.0,
+     0.9,
+     60
+    ],
+    [
+     "skill/trained/snow/weather:storm",
+     0.0,
+     0.9,
+     32
+    ]
+   ],
+   "coverage_short": 0,
+   "coverage_empty": []
+  },
+  {
+   "step": 5600,
+   "S": 0.0,
+   "mean": 0.8567,
+   "passing": 129,
+   "counted": 193,
+   "forgetting_nats": -0.0259,
+   "unreadable": 0.0026,
+   "eligible": true,
+   "worst": [
+    [
+     "skill/held/lamp_off/lamp:off",
+     0.0,
+     0.9,
+     60
+    ],
+    [
+     "skill/held/rain/weather:snow",
+     0.0,
+     0.9,
+     34
+    ],
+    [
+     "skill/held/snow/weather:rain",
+     0.0,
+     0.9,
+     60
+    ],
+    [
+     "skill/held/snow/weather:storm",
+     0.0,
+     0.9,
+     32
+    ]
+   ],
+   "coverage_short": 0,
+   "coverage_empty": []
+  },
+  {
+   "step": 5906,
+   "S": 0.0,
+   "mean": 0.8659,
+   "passing": 130,
+   "counted": 193,
+   "forgetting_nats": -0.0278,
+   "unreadable": 0.0026,
+   "eligible": true,
+   "worst": [
+    [
+     "skill/held/clear/weather:storm",
+     0.0,
+     0.9,
+     32
+    ],
+    [
+     "skill/held/hunger/light:bright",
+     0.0,
+     0.9,
+     60
+    ],
+    [
+     "skill/held/lamp_off/lamp:off",
+     0.0,
+     0.9,
+     60
+    ],
+    [
+     "skill/held/rain/weather:snow",
+     0.0,
+     0.9,
+     34
+    ]
+   ],
+   "coverage_short": 0,
+   "coverage_empty": []
+  }
+ ],
+ "answers": {
+  "by_type": {
+   "bright": 1.0,
+   "clear": 1.0,
+   "covered": 1.0,
+   "curtain": 1.0,
+   "curtain_dark": 1.0,
+   "curtain_shut": 1.0,
+   "dark": 0.963,
+   "day": 1.0,
+   "decline": 1.0,
+   "describe": 0.9861,
+   "exist_dark": 1.0,
+   "exist_no": 0.9803,
+   "exist_yes": 0.9593,
+   "full": 1.0,
+   "hunger": 0.9692,
+   "lamp": 1.0,
+   "lamp_off": 1.0,
+   "light": 0.9706,
+   "night": 1.0,
+   "night_sky": 1.0,
+   "outside_hidden": 0.9722,
+   "rain": 0.8,
+   "snow": 0.6667,
+   "storm": 1.0,
+   "time": 1.0,
+   "weather": 1.0
+  },
+  "n": {
+   "bright": 28,
+   "clear": 13,
+   "covered": 1,
+   "curtain": 26,
+   "curtain_dark": 7,
+   "curtain_shut": 28,
+   "dark": 27,
+   "day": 21,
+   "decline": 63,
+   "describe": 72,
+   "exist": 0,
+   "exist_dark": 22,
+   "exist_no": 152,
+   "exist_yes": 123,
+   "full": 45,
+   "hunger": 65,
+   "lamp": 19,
+   "lamp_off": 36,
+   "light": 34,
+   "night": 29,
+   "night_sky": 14,
+   "outside_hidden": 36,
+   "rain": 5,
+   "snow": 3,
+   "storm": 3,
+   "time": 8,
+   "weather": 20
+  },
+  "exist_acc": 0.9709,
+  "exist_yes_ratio": 0.3841,
+  "all": 0.9822,
+  "samples": [
+   {
+    "img": "l3_v3/l3_v3-004595",
+    "q": "have you had enough light",
+    "want": "no. dim light. i could use more light.",
+    "got": "no. only dim light here. i am hungry for light.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-000164",
+    "q": "is any cake there",
+    "want": "i spot some cake.",
+    "got": "yes. i spot some cake.",
+    "ok": true
+   },
+   {
+    "img": "l3_v3/l3_v3-004440",
+    "q": "[soil dry | bloom none] is the lamp off now?",
+    "want": "the lamp is off.",
+    "got": "yes. the lamp is not on.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-001855",
+    "q": "is it night",
+    "want": "no, daylight fills the window.",
+    "got": "no. it is day.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-005713",
+    "q": "hey phyll, is there a piece of cake?",
+    "want": "there is no cake in view.",
+    "got": "no. the cake is not here.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-001927",
+    "q": "[soil dry | days 37] is the table lamp on",
+    "want": "no. the lamp is not on.",
+    "got": "no. the lamp is not on.",
+    "ok": true
+   },
+   {
+    "img": "l3_v3/l3_v3-004395",
+    "q": "is the cake there",
+    "want": "no. there is no cake in view.",
+    "got": "no. the cake is not in view.",
+    "ok": true
+   },
+   {
+    "img": "l3_v3/l3_v3-004343",
+    "q": "tell me about the light",
+    "want": "i can barely see.",
+    "got": "the room is dark.",
+    "ok": true
+   },
+   {
+    "img": "l3_v3/l3_v3-004519",
+    "q": "[days 1] have you had enough sun",
+    "want": "soft light is not enough.",
+    "got": "no. soft light is not enough.",
+    "ok": true
+   },
+   {
+    "img": "l3_v3/l3_v3-004205",
+    "q": "is it night now",
+    "want": "yes. night is here.",
+    "got": "yes. it is night.",
+    "ok": true
+   },
+   {
+    "img": "l3_v3/l3_v3-004515",
+    "q": "[days 5] how is it outside",
+    "want": "the curtain is across the window. i cannot see the sky from here.",
+    "got": "the curtain is across the window. i cannot see outside.",
+    "ok": true
+   },
+   {
+    "img": "l3_v3/l3_v3-004207",
+    "q": "is the curtain pulled back",
+    "want": "the curtain hides the window.",
+    "got": "no. the curtain is across the window.",
+    "ok": true
+   },
+   {
+    "img": "l3_v3/l3_v3-004057",
+    "q": "[days 27] are you full now?",
+    "want": "it is bright. i have had enough light.",
+    "got": "yes. it is bright. i am full.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-002609",
+    "q": "is it nighttime",
+    "want": "no. it is day outside.",
+    "got": "no. it is day.",
+    "ok": true
+   },
+   {
+    "img": "l3_v3/l3_v3-004575",
+    "q": "is the table lamp on",
+    "want": "the lamp is off.",
+    "got": "no. the lamp is not on.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-000400",
+    "q": "[health soft] look for the cat",
+    "want": "the cat is here.",
+    "got": "yes. i see the cat.",
+    "ok": true
+   },
+   {
+    "img": "l3_v3/l3_v3-004251",
+    "q": "is the lamp off now",
+    "want": "yes. the lamp is not on.",
+    "got": "yes. the lamp is not on.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-005453",
+    "q": "[soil soggy | days 2] what can you see?",
+    "want": "gentle on my spines. the lamp glows warm.",
+    "got": "soft light. the lamp glows warm.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-002448",
+    "q": "what is it like outside",
+    "want": "the curtain is over the window. i cannot see the sky from here.",
+    "got": "the curtain is across the window. i cannot see outside from here.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-000894",
+    "q": "[soil damp] is the sky clear?",
+    "want": "it is night and i cannot tell the weather.",
+    "got": "it is night outside. i cannot see the weather at night.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-004359",
+    "q": "do you need more light?",
+    "want": "i can barely see and i am hungry.",
+    "got": "yes. it is dark in here. i am hungry for light.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-001460",
+    "q": "[days 2] hey phyll, is the jade there",
+    "want": "my jade is in view.",
+    "got": "yes. i spot the jade plant.",
+    "ok": true
+   },
+   {
+    "img": "l3_v3/l3_v3-004071",
+    "q": "what can you see",
+    "want": "gentle on my spines. my jade is in view.",
+    "got": "soft light on the sill. my eye finds the jade plant.",
+    "ok": true
+   },
+   {
+    "img": "v3_main/v3_main-004811",
+    "q": "look around. what is there",
+    "want": "soft light on the sill. the cat is here.",
+    "got": "soft light on the sill. the lamp glows.",
+    "ok": true
+   }
+  ]
+ },
+ "hunger": {
+  "n": 1713,
+  "acc": 0.9953,
+  "yes_no_rate": 1.0,
+  "by_light": {
+   "dim": {
+    "n": 646,
+    "yes": 646,
+    "no": 0
+   },
+   "direct": {
+    "n": 101,
+    "yes": 2,
+    "no": 99
+   },
+   "soft": {
+    "n": 485,
+    "yes": 479,
+    "no": 6
+   },
+   "bright": {
+    "n": 208,
+    "yes": 0,
+    "no": 208
+   },
+   "dark": {
+    "n": 273,
+    "yes": 273,
+    "no": 0
+   }
+  },
+  "teacher_text_line": {
+   "dark": "yes",
+   "dim": "yes",
+   "soft": "yes",
+   "bright": "no",
+   "direct": "no"
+  },
+  "mean_picture_answer": "yes",
+  "majority_baseline": 0.8196
+ }
+}

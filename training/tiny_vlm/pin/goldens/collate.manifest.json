@@ -1,0 +1,59 @@
+{
+  "what": "the collate goldens (V15): the source collate and loss on the four selected rows and the first batch",
+  "command": "OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 python -I -B training/tiny_vlm/goldens_collate.py",
+  "source": "Newchar_LAB/phyll_VLM_v5",
+  "git_head": "68721f4c",
+  "files": {
+    "collate.npz": {
+      "sha256": "4b49074d424ec8ca71082a7d39c1722656a3fc03d345f3c75482fddeb879c4a0",
+      "bytes": 84562
+    }
+  },
+  "examples": {
+    "lines": [
+      72957,
+      33,
+      707,
+      735,
+      88509,
+      2693,
+      95968,
+      74105,
+      3197,
+      38793,
+      88456,
+      58604,
+      56278,
+      65405,
+      1399,
+      770,
+      49118,
+      103379,
+      34205,
+      92953,
+      54920,
+      55039,
+      62625,
+      83794,
+      55819,
+      33755,
+      6152,
+      97107,
+      104925,
+      68798,
+      35095,
+      26574,
+      649,
+      12508,
+      104212,
+      83468
+    ],
+    "rows": 36,
+    "four": [
+      88509,
+      2693,
+      95968,
+      88456
+    ]
+  }
+}

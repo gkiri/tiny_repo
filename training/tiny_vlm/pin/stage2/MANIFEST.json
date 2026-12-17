@@ -1,0 +1,37 @@
+{
+ "what": "Tiny VLM stage 2 inputs (V19 stage-2-instruction-tuning, V20 stage-2-in-code): published with Tiny VLM's notebooks in gkiri/tiny_repo (2026-12-17)",
+ "publish": false,
+ "command": "OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 Newchar_LAB/phyll_VLM_v5/.venv/bin/python -I -B training/tiny_vlm/pin_stage2.py",
+ "source": {
+  "root": "Newchar_LAB/phyll_VLM_v5",
+  "commit": "68721f4cba6258a33b8c230a7a24aaadae161923",
+  "rows": {
+   "path": "data/talk/s2_v5a.jsonl",
+   "sha256": "6221dc1f512807cd7ef4e7c61a49052b048cc3382796affd2d3ea997b9632d8d"
+  },
+  "features": {
+   "v3_main": {
+    "path": "data/features/v3_main/eye4m_92464ad1.grid8.npy",
+    "sha256": "dc56e89d0a7f68e7e1a21fed3f5ff3c5e8098825cc3528b808e77e166b5216fb"
+   },
+   "l3_v3": {
+    "path": "data/features/l3_v3/eye4m_92464ad1.grid8.npy",
+    "sha256": "2ded914891156249a3a51b3c9615ca2eb3114fe708b03f203ebb751b5e53aab7"
+   }
+  }
+ },
+ "files": {
+  "first_batch.json": {
+   "bytes": 55028,
+   "sha256": "cdb2669599b9f3d9038e75e6a1debb23a38ba87512e923cfd5088637835758fa"
+  },
+  "first_batch_grids.npy": {
+   "bytes": 1048704,
+   "sha256": "e43b5af0182959cf85b2b6c2faf0181dd54bf555641ad50a60ba83bc2b183d40"
+  },
+  "examples.json.gz": {
+   "bytes": 650665,
+   "sha256": "b4d1589ede9bbe9c38e3e4377061d579f5fa37aef0c8c89c1abfc2089928c850"
+  }
+ }
+}

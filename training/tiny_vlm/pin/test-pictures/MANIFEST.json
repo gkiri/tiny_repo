@@ -1,0 +1,188 @@
+{
+ "what": "Unit 5's pictures (the held-out test pictures, and V22's training and validation deck pictures), copied unchanged from the source's renders, each with its truth.jsonl record (the settings and the ID pass list of things)",
+ "command": "python3 -B training/tiny_vlm/pin_test_pictures.py --write",
+ "source": {
+  "path": "Newchar_LAB/phyll_VLM_v5",
+  "commit": "68721f4cba6258a33b8c230a7a24aaadae161923"
+ },
+ "sources": {
+  "v5_test-000747.jpg": {
+   "file": "data/renders/v5_test/images/v5_test-000747.jpg",
+   "sha256": "643dbeff19d220ec53823ecb9b477e3816da59e2ca8c7a4d1de1000143a73179",
+   "why": "V22 step 2: the grader's three answers (facts examples.picture.img)"
+  },
+  "v5_test-000747.truth.json": {
+   "file": "data/renders/v5_test/truth.jsonl",
+   "line": "v5_test-000747"
+  },
+  "v5_test-000643.jpg": {
+   "file": "data/renders/v5_test/images/v5_test-000643.jpg",
+   "sha256": "b2be52396e81e7758cfb486ea0cd359d702f549fef342116008c61f99a985a34",
+   "why": "V22 step 4: the colour option's reply (predict.replies.colour.img)"
+  },
+  "v5_test-000643.truth.json": {
+   "file": "data/renders/v5_test/truth.jsonl",
+   "line": "v5_test-000643"
+  },
+  "v5_test-000228.jpg": {
+   "file": "data/renders/v5_test/images/v5_test-000228.jpg",
+   "sha256": "19ab046b210c82169b5ef3eaf6f6599d911b99862c0d5c1f2a3914efd280a415",
+   "why": "V22 step 4: the there option's reply (predict.replies.there.img)"
+  },
+  "v5_test-000228.truth.json": {
+   "file": "data/renders/v5_test/truth.jsonl",
+   "line": "v5_test-000228"
+  },
+  "v5_test-000966.jpg": {
+   "file": "data/renders/v5_test/images/v5_test-000966.jpg",
+   "sha256": "4e0ec765a5e2e36a9707d59ea63f15e680928b977272cd9717b94da74094f901",
+   "why": "V22 step 4: the night option's reply (predict.replies.night.img)"
+  },
+  "v5_test-000966.truth.json": {
+   "file": "data/renders/v5_test/truth.jsonl",
+   "line": "v5_test-000966"
+  },
+  "v5_pairs-00004a.jpg": {
+   "file": "data/renders/v5_pairs/images/v5_pairs-00004a.jpg",
+   "sha256": "df1b5aab19e4718dbb431e81f90f3b9374fc2e58b7312e492e8dc3a73e219cb5",
+   "why": "V22 step 7: the lamp pair, lamp off (pairs.example)"
+  },
+  "v5_pairs-00004a.truth.json": {
+   "file": "data/renders/v5_pairs/truth.jsonl",
+   "line": "v5_pairs-00004a"
+  },
+  "v5_pairs-00004b.jpg": {
+   "file": "data/renders/v5_pairs/images/v5_pairs-00004b.jpg",
+   "sha256": "9aa41fa30d42469707e594342a2a6c8bd163cf692b96a48a11016faee105d1c0",
+   "why": "V22 step 7: the lamp pair, lamp on (pairs.example)"
+  },
+  "v5_pairs-00004b.truth.json": {
+   "file": "data/renders/v5_pairs/truth.jsonl",
+   "line": "v5_pairs-00004b"
+  },
+  "v5_pairs-00042a.jpg": {
+   "file": "data/renders/v5_pairs/images/v5_pairs-00042a.jpg",
+   "sha256": "3a530b415c97debaabcc6e94a1d2b6c162453b30dd57dda3acc9c756bfc7c2a3",
+   "why": "V22 step 7: the weather miss, cloudy (pairs.miss)"
+  },
+  "v5_pairs-00042a.truth.json": {
+   "file": "data/renders/v5_pairs/truth.jsonl",
+   "line": "v5_pairs-00042a"
+  },
+  "v5_pairs-00042b.jpg": {
+   "file": "data/renders/v5_pairs/images/v5_pairs-00042b.jpg",
+   "sha256": "7c8d8f069ec5f2c304bd204d139913324e2fdd5dd464937d7a92e0efb4819997",
+   "why": "V22 step 7: the weather miss, rain (pairs.miss)"
+  },
+  "v5_pairs-00042b.truth.json": {
+   "file": "data/renders/v5_pairs/truth.jsonl",
+   "line": "v5_pairs-00042b"
+  },
+  "v3_main-003297.jpg": {
+   "file": "data/renders/v3_main/images/v3_main-003297.jpg",
+   "sha256": "6536a3415957a4c0ef8d0999f44bb82d1a7e9b9093b7bfac63c623e7ca294068",
+   "why": "V22 step 1: the training deck, a training picture (sets.decks.training)"
+  },
+  "v3_main-003297.truth.json": {
+   "file": "data/renders/v3_main/truth.jsonl",
+   "line": "v3_main-003297"
+  },
+  "v3_main-001036.jpg": {
+   "file": "data/renders/v3_main/images/v3_main-001036.jpg",
+   "sha256": "1eb93a23571c8d3211e0c625ad286f8a2974a04e49429da3bad47fc941ec631a",
+   "why": "V22 step 1: the training deck, a training picture (sets.decks.training)"
+  },
+  "v3_main-001036.truth.json": {
+   "file": "data/renders/v3_main/truth.jsonl",
+   "line": "v3_main-001036"
+  },
+  "v3_main-001515.jpg": {
+   "file": "data/renders/v3_main/images/v3_main-001515.jpg",
+   "sha256": "7d4c475cd9f45d635b7b4ae37d8f1237101a5775fb5449869c9c465823c97bfc",
+   "why": "V22 step 1: the training deck, a training picture (sets.decks.training)"
+  },
+  "v3_main-001515.truth.json": {
+   "file": "data/renders/v3_main/truth.jsonl",
+   "line": "v3_main-001515"
+  },
+  "v3_main-000493.jpg": {
+   "file": "data/renders/v3_main/images/v3_main-000493.jpg",
+   "sha256": "fbd0151610381d2024fae92ce34b63b25e353b6bc7634eb262d2ae95f08dbfb3",
+   "why": "V22 step 1: the validation deck, a validation picture (sets.decks.validation)"
+  },
+  "v3_main-000493.truth.json": {
+   "file": "data/renders/v3_main/truth.jsonl",
+   "line": "v3_main-000493"
+  },
+  "v3_main-000004.jpg": {
+   "file": "data/renders/v3_main/images/v3_main-000004.jpg",
+   "sha256": "d6962aca32fbcdab76eddbc3b204bfabe7614962cf82914c50bee88c03cca06c",
+   "why": "V22 step 1: the validation deck, a validation picture (sets.decks.validation)"
+  },
+  "v3_main-000004.truth.json": {
+   "file": "data/renders/v3_main/truth.jsonl",
+   "line": "v3_main-000004"
+  },
+  "v3_main-000005.jpg": {
+   "file": "data/renders/v3_main/images/v3_main-000005.jpg",
+   "sha256": "384fa08eabeebecc4a080c54306318ada8c80b79675b9006889da919417d6bff",
+   "why": "V22 step 1: the validation deck, a validation picture (sets.decks.validation)"
+  },
+  "v3_main-000005.truth.json": {
+   "file": "data/renders/v3_main/truth.jsonl",
+   "line": "v3_main-000005"
+  },
+  "v5_test-000026.jpg": {
+   "file": "data/renders/v5_test/images/v5_test-000026.jpg",
+   "sha256": "f4ca0ed0a9d949e4a9650db6d868287ac4795bd6f70414155cf633c0a55e2734",
+   "why": "V23 steps 1 and 6: the bird that is not there (pope.bird.0.img)"
+  },
+  "v5_test-000026.truth.json": {
+   "file": "data/renders/v5_test/truth.jsonl",
+   "line": "v5_test-000026"
+  },
+  "v5_test-000108.jpg": {
+   "file": "data/renders/v5_test/images/v5_test-000108.jpg",
+   "sha256": "fe43a2e085bb6d0a3ca71cbeaaffeeaac459534a32f0725669b2dbabe3ba3d4e",
+   "why": "V23 steps 2 and 3: the picture POPE's questions are built for (pope.followed.img)"
+  },
+  "v5_test-000108.truth.json": {
+   "file": "data/renders/v5_test/truth.jsonl",
+   "line": "v5_test-000108"
+  }
+ },
+ "files": {
+  "v3_main-000004.jpg": "d6962aca32fbcdab76eddbc3b204bfabe7614962cf82914c50bee88c03cca06c",
+  "v3_main-000004.truth.json": "2e440152b6bd646b61050a12ddd1029185a02d4a100c3fdd497aa396c529102b",
+  "v3_main-000005.jpg": "384fa08eabeebecc4a080c54306318ada8c80b79675b9006889da919417d6bff",
+  "v3_main-000005.truth.json": "62d011e87382effe1722de3d15afe251d3eefea3eddee240cd084931620ef38e",
+  "v3_main-000493.jpg": "fbd0151610381d2024fae92ce34b63b25e353b6bc7634eb262d2ae95f08dbfb3",
+  "v3_main-000493.truth.json": "b6ca107bd2dc5c8b868291d185d6aa8de4516cce4230793965a4c6f8ad83a3dc",
+  "v3_main-001036.jpg": "1eb93a23571c8d3211e0c625ad286f8a2974a04e49429da3bad47fc941ec631a",
+  "v3_main-001036.truth.json": "9ff9a3fa41d05a0db013c16a369059843dd70b4e4686392572bfca49e4c4082b",
+  "v3_main-001515.jpg": "7d4c475cd9f45d635b7b4ae37d8f1237101a5775fb5449869c9c465823c97bfc",
+  "v3_main-001515.truth.json": "6695f69fde2626ad4fbe51b88fd373a616dcdd5b72a77e8722fcd5a7caaf7da5",
+  "v3_main-003297.jpg": "6536a3415957a4c0ef8d0999f44bb82d1a7e9b9093b7bfac63c623e7ca294068",
+  "v3_main-003297.truth.json": "7dbd5f9ddc4f5665c0b536c272ace3250098d9cdf959f214ddaa5d14c4566346",
+  "v5_pairs-00004a.jpg": "df1b5aab19e4718dbb431e81f90f3b9374fc2e58b7312e492e8dc3a73e219cb5",
+  "v5_pairs-00004a.truth.json": "381e2ba41dc397b950ad306de88e51c4109686361f8a1a95c0a51d2e9e26b273",
+  "v5_pairs-00004b.jpg": "9aa41fa30d42469707e594342a2a6c8bd163cf692b96a48a11016faee105d1c0",
+  "v5_pairs-00004b.truth.json": "565f6ac28f150e1fe96ff95601924f0dc4d5896df238378febb27a172610b389",
+  "v5_pairs-00042a.jpg": "3a530b415c97debaabcc6e94a1d2b6c162453b30dd57dda3acc9c756bfc7c2a3",
+  "v5_pairs-00042a.truth.json": "2975d44d30833167355bfe03fe4ad1f009d409cccb11319af7ae0701df19a29f",
+  "v5_pairs-00042b.jpg": "7c8d8f069ec5f2c304bd204d139913324e2fdd5dd464937d7a92e0efb4819997",
+  "v5_pairs-00042b.truth.json": "d00845d9d9a7d00b4ce0f8fb1389084e02bb42c7d6ff7f7f7a4682a4a412f8b8",
+  "v5_test-000026.jpg": "f4ca0ed0a9d949e4a9650db6d868287ac4795bd6f70414155cf633c0a55e2734",
+  "v5_test-000026.truth.json": "dfbc845b5b91060c803288d6daa9609b991da590b4d22fa5b7e09cd22596c3d3",
+  "v5_test-000108.jpg": "fe43a2e085bb6d0a3ca71cbeaaffeeaac459534a32f0725669b2dbabe3ba3d4e",
+  "v5_test-000108.truth.json": "ec3982c482bc42f3b1cf4faf0548408c1ed2300e74d51811b82c5ce667ade527",
+  "v5_test-000228.jpg": "19ab046b210c82169b5ef3eaf6f6599d911b99862c0d5c1f2a3914efd280a415",
+  "v5_test-000228.truth.json": "a60c5abe82faec557ae73df88b1088444435377d95d3b2c6d21270a0aa6d3f7e",
+  "v5_test-000643.jpg": "b2be52396e81e7758cfb486ea0cd359d702f549fef342116008c61f99a985a34",
+  "v5_test-000643.truth.json": "a6dc9e2700f8260fb73c499d0577a591c7e610781d6f62bdcd73f54c0236e612",
+  "v5_test-000747.jpg": "643dbeff19d220ec53823ecb9b477e3816da59e2ca8c7a4d1de1000143a73179",
+  "v5_test-000747.truth.json": "51d46132533171ff43a2cb3e74a351ff2a739b380020de3412a68b046855b7ff",
+  "v5_test-000966.jpg": "4e0ec765a5e2e36a9707d59ea63f15e680928b977272cd9717b94da74094f901",
+  "v5_test-000966.truth.json": "356448bc3bd8ad885abf4ffe4d3fe432aa542447fc2f3d5167b7f99723ebde3e"
+ }
+}

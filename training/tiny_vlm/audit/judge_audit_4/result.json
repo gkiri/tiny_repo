@@ -1,0 +1,354 @@
+{
+ "standard": 2,
+ "pass": false,
+ "agreement": 0.8614,
+ "ci95": [
+  0.82,
+  0.894
+ ],
+ "n": 332,
+ "raw_pass": false,
+ "population": {
+  "agreement": 0.9758,
+  "lower95": 0.9416,
+  "accept_precision": 0.8901,
+  "accept_ci95": [
+   0.836,
+   0.928
+  ],
+  "accepted_rows": 182,
+  "false_reject_share": 0.0097,
+  "pool": 57469,
+  "pass": false
+ },
+ "per_stratum": {
+  "right": "98/100",
+  "wrong": "97/100",
+  "unreadable": "11/32",
+  "caption": "80/100"
+ },
+ "disagreements": [
+  {
+   "row": 12,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": "close call: \"full of light\" restates the fill; \"my eye looks at the window\" is a gaze remark"
+  },
+  {
+   "row": 13,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "names the left watering can as the answer to \"what is in front of you\"; in front means middle, and no middle item is clear"
+  },
+  {
+   "row": 14,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 25,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is seen; the jade and watering can are clearly seen, and the reply names only the light and lamp"
+  },
+  {
+   "row": 27,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is in view; the ball and mug are clearly seen, and the reply names only the light and lamp"
+  },
+  {
+   "row": 29,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what can be seen; the watering can, cake and cat are clearly seen, and the reply names only the light and lamp"
+  },
+  {
+   "row": 33,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 43,
+   "stratum": "right",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "the pigeons are in view but not on the sill; \"sits on the ledge\" misplaces the bird"
+  },
+  {
+   "row": 47,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is in view; the ball and spray bottle are clearly seen, and the reply names only the light and lamp"
+  },
+  {
+   "row": 50,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 54,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": "close call: \"snow shines outside\" restates the snow; \"i stay still\" is a remark"
+  },
+  {
+   "row": 55,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what can be seen; five things are clearly seen and the reply names none"
+  },
+  {
+   "row": 59,
+   "stratum": "wrong",
+   "judge": "no_answer",
+   "auditor": "ok",
+   "note": "close call: \"yes\" matches the middle; \"some cake is here\" restates the cake"
+  },
+  {
+   "row": 60,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "names the cat (side left) for \"in front of you\"; in front means middle, and no middle item is clear"
+  },
+  {
+   "row": 82,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 84,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": "close call: \"my eye looks at the sill\" is a gaze remark; \"full of light\" restates the fill"
+  },
+  {
+   "row": 95,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 96,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 103,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 121,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is in view; the jade and ball are clearly seen, and the reply names only the light and lamp"
+  },
+  {
+   "row": 125,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 126,
+   "stratum": "caption",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 128,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": "\"a bit more light\" is the soft-light hunger answer"
+  },
+  {
+   "row": 129,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 131,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what the eye sees; the cake is clearly seen and the reply names only the light and lamp"
+  },
+  {
+   "row": 151,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is noticed; the cake and ball are clearly seen, and the reply names only the light and lamp"
+  },
+  {
+   "row": 172,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 175,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "names the cat (side left) for \"in front of you\"; in front means middle, and no middle item is clear"
+  },
+  {
+   "row": 179,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 188,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 200,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is noticed; the cake and ball are clearly seen, and the reply names only the light and lamp"
+  },
+  {
+   "row": 208,
+   "stratum": "wrong",
+   "judge": "declined",
+   "auditor": "ok",
+   "note": "close call: \"near the window\" is a side question for a book, which v2 does not add; the small-eye reason fits"
+  },
+  {
+   "row": 224,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is seen; the jade, watering can and cake are clearly seen, and the reply names only the light and lamp"
+  },
+  {
+   "row": 228,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is in view; the jade, ball and book are clearly seen, and the reply names only the light and lamp"
+  },
+  {
+   "row": 232,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 250,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": ""
+  },
+  {
+   "row": 255,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is seen; the jade, watering can and cake are clearly seen, and the reply names only the light and lamp"
+  },
+  {
+   "row": 257,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": "close call: \"my eye looks at the sill\" is a gaze remark; \"i am full\" restates the fill"
+  },
+  {
+   "row": 269,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is noticed; the watering can is clearly seen on the sill, and the reply names only the light and lamp"
+  },
+  {
+   "row": 271,
+   "stratum": "wrong",
+   "judge": "no_answer",
+   "auditor": "ok",
+   "note": "close call: \"yes\" to white; \"i see the cat\" restates the cat"
+  },
+  {
+   "row": 277,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is noticed; the jade and watering can are clearly seen on the sill, and the reply names only the light and lamp"
+  },
+  {
+   "row": 285,
+   "stratum": "caption",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": "light answer for the sill, and the lamp is readable"
+  },
+  {
+   "row": 297,
+   "stratum": "right",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "v1 declines the cat's place; \"yes\" claims the cat is near the window"
+  },
+  {
+   "row": 312,
+   "stratum": "caption",
+   "judge": "right",
+   "auditor": "wrong",
+   "note": "asks what is in view; the jade and ball are clearly seen, and the reply names only the light and lamp"
+  },
+  {
+   "row": 321,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": "storm, and the dark wild sky is the storm claim"
+  },
+  {
+   "row": 331,
+   "stratum": "unreadable",
+   "judge": "unreadable",
+   "auditor": "ok",
+   "note": "close call: \"could use a bit more light\" answers \"have you had your fill\" at soft, a little"
+  }
+ ]
+}

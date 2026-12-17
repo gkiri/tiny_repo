@@ -1,0 +1,124 @@
+{
+ "art": 3,
+ "counts": {
+  "clouds": 1,
+  "curtain": 1,
+  "lamp": 1,
+  "outside": 3,
+  "sky": 1,
+  "street_lamp": 1,
+  "tree": 1
+ },
+ "cover": false,
+ "glimpses": [
+  {
+   "key": "outside#ground",
+   "kind": "outside",
+   "luma": 0.2889,
+   "pixels": 71
+  },
+  {
+   "key": "outside#house3",
+   "kind": "outside",
+   "luma": 0.596,
+   "pixels": 21
+  },
+  {
+   "key": "outside#house4",
+   "kind": "outside",
+   "luma": 0.5172,
+   "pixels": 34
+  }
+ ],
+ "id": "v3_main-000004",
+ "luma": {
+  "frame": 0.3248,
+  "sill": 0.3074
+ },
+ "view_px": 19288,
+ "visible": [
+  {
+   "dist": 0.685,
+   "key": "sky",
+   "kind": "sky",
+   "luma": 0.3525,
+   "pixels": 8021,
+   "where": "right"
+  },
+  {
+   "dist": 25.925,
+   "key": "outside#house0",
+   "kind": "outside",
+   "luma": 0.3366,
+   "pixels": 327,
+   "where": "right"
+  },
+  {
+   "dist": 23.539,
+   "key": "outside#house1",
+   "kind": "outside",
+   "luma": 0.2611,
+   "pixels": 147,
+   "where": "right"
+  },
+  {
+   "dist": 21.547,
+   "key": "outside#house5",
+   "kind": "outside",
+   "luma": 0.3141,
+   "pixels": 737,
+   "where": "middle"
+  },
+  {
+   "dist": 10.104,
+   "key": "tree",
+   "kind": "tree",
+   "luma": 0.2847,
+   "pixels": 5167,
+   "where": "right"
+  },
+  {
+   "dist": 5.414,
+   "key": "street_lamp",
+   "kind": "street_lamp",
+   "luma": 0.4184,
+   "pixels": 231,
+   "where": "middle"
+  },
+  {
+   "dist": 54.789,
+   "key": "clouds",
+   "kind": "clouds",
+   "luma": 0.2706,
+   "pixels": 4532,
+   "where": "right"
+  },
+  {
+   "dist": 1.124,
+   "key": "curtain",
+   "kind": "curtain",
+   "luma": 0.2865,
+   "pixels": 1400,
+   "where": "middle"
+  },
+  {
+   "dist": 1.749,
+   "key": "lamp",
+   "kind": "lamp",
+   "luma": 0.7291,
+   "pixels": 949,
+   "where": "left"
+  }
+ ],
+ "world": {
+  "cat": "away",
+  "curtain": "open",
+  "human": "away",
+  "lamp": "on",
+  "light": "dim",
+  "pot": "center",
+  "season": "spring",
+  "time": "evening",
+  "weather": "rain"
+ }
+}

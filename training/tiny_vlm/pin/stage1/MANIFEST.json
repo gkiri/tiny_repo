@@ -1,0 +1,43 @@
+{
+ "command": "OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 phyll_VLM_v5/.venv/bin/python -I -B training/tiny_vlm/pin_stage1.py",
+ "files": {
+  "evidence.json": {
+   "bytes": 2902,
+   "sha256": "4279884b567cd63f6a2e252ce92ae036d54017a2b44fbef745ea82651307c032"
+  },
+  "exercise.json": {
+   "bytes": 943,
+   "sha256": "b432f2d038cd65fc230bed4be53e1fff9750237db4d5ddcfe5690d9dd76e8245"
+  },
+  "first_batch.json": {
+   "bytes": 32129,
+   "sha256": "d512589f8c8f8f859dac208084e84b4173e0fd1b8875271ae683a1e7c9160dd0"
+  },
+  "first_batch_grids.npy": {
+   "bytes": 2097280,
+   "sha256": "467baeb08cd55053c145a323d28b284b1bf1a1d035951bee3f1079605da868d4"
+  },
+  "followed_rows.json": {
+   "bytes": 1503,
+   "sha256": "3c6e9aa651b509a3466b10b99751786670733f084424808cbe5184236a45bfd9"
+  },
+  "start.json": {
+   "bytes": 9573,
+   "sha256": "c8033d30df99dd05a164a3aa49a8f0847ed7f822d28b2d01578cf098ad0cfd25"
+  }
+ },
+ "publishing": "published with Tiny VLM's notebooks in gkiri/tiny_repo (2026-12-17): the rows and the chats are training data",
+ "sources": {
+  "files": [
+   "data/bridge/s1_v3.jsonl",
+   "data/bridge/s1_v3.json",
+   "data/features/*/eye4m_92464ad1.grid8.npy",
+   "vlm/train_stage1.py",
+   "tools/make_stage1.py",
+   "vlm/phyll_vlm.py",
+   "vlm/lines.py"
+  ],
+  "git_head": "68721f4cba6258a33b8c230a7a24aaadae161923",
+  "root": "Newchar_LAB/phyll_VLM_v5"
+ }
+}

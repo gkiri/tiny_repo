@@ -1,0 +1,12 @@
+{
+  "what": "V14's control picture (the-training-sequence, step 6): validation picture v3_main-005789, the one stage 2's own check pairs with row 72957 (facts loss.wrongPicture), copied from the source project's renders, unchanged",
+  "source": {
+    "path": "Newchar_LAB/phyll_VLM_v5",
+    "commit": "68721f4cba6258a33b8c230a7a24aaadae161923",
+    "file": "data/renders/v3_main/images/v3_main-005789.jpg"
+  },
+  "command": "python3 -B training/tiny_vlm/pin_v14_control.py --write",
+  "files": {
+    "v3_main-005789.jpg": "83f1160bb75d55948bafc2159be1950eaaab218e377e4935648747390189c8d5"
+  }
+}

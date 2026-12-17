@@ -1,0 +1,10 @@
+# Tiny VLM's notebooks: the environment they were executed in (Python 3.12, CPU; tools/notebooks/check.py). The course's
+# code, its stored records and pictures, and the labs subset are in this repository; each notebook's Setup cell downloads
+# only the weights files it reads, from the release tiny-vlm-weights-v1, each checked by its sha256. In Colab, Setup
+# installs nothing and uses Colab's own versions of these packages.
+# On your own computer: pip install -r requirements.txt
+torch==2.10.0
+numpy==2.2.6
+matplotlib==3.10.8
+pillow==12.1.1
+tokenizers==0.22.2

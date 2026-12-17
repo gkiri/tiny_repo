@@ -1,0 +1,20 @@
+{
+ "command": "OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 phyll_VLM_v5/.venv/bin/python -I -B training/tiny_vlm/pin_stage1.py",
+ "files": {
+  "m9.json": {
+   "bytes": 2135,
+   "sha256": "043a503973510b3821cf14ef5103bcb7e3d67f149317599ee9779c732565ce2c"
+  }
+ },
+ "publishing": "published with Tiny VLM's notebooks in gkiri/tiny_repo (2026-12-17): the rows and the chats are training data",
+ "sources": {
+  "files": [
+   "upstream/m9_data/train.jsonl",
+   "upstream/m9_data/eval.jsonl",
+   "upstream/m9_data/meta.jsonl",
+   "upstream/phyll_m9/best_model.pt"
+  ],
+  "git_head": "68721f4cba6258a33b8c230a7a24aaadae161923",
+  "root": "Newchar_LAB/phyll_VLM_v5"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "what": "V24's changed copies of the followed picture (the lamp off, the cat away) and its re-render, with their instance-ID passes. The copies are the course's own renders, not training data.",
+ "picture": "v3_main-000493 (pin/followed/): the re-render is the same scene drawn again; its ID pass equals pin/followed/ (checked by the facts).",
+ "renderer": {
+  "script": "training/tiny_vlm/scratch_u5a_render.mjs",
+  "sha256": "7981f69fffec0e1221e20bd1b4546ce646af06f0ccf1b9e000df5b68ba14bf47",
+  "command": "/opt/node-v24.20.0-linux-x64/bin/node training/tiny_vlm/scratch_u5a_render.mjs (writes scratch_u5a/; these files are copied here)",
+  "browser": "headless Chromium, Playwright from the source render/"
+ },
+ "source": {
+  "path": "Newchar_LAB/phyll_VLM_v5",
+  "git_head": "68721f4cba6258a33b8c230a7a24aaadae161923",
+  "scenes": "data/renders/v3_main/truth.jsonl (the followed picture)"
+ },
+ "encoding": "idmap PNG: the first channel, top row first (0 = nothing labelled, 255 = the sill top, k = thing k - 1), as pin/followed/",
+ "check": "the facts (V24, facts_mods/v24_attention_and_occlusion.py) assert: the re-render ID pass = pin/followed/; the lamp-off copy moves no thing's pixels; the cat-away copy changes only the cat and what it hid; every file's sha256 is this manifest's",
+ "files": {
+  "v3_main-000493__cat_away.idmap.png": {
+   "sha256": "7b82b4f639ceeac4acbc89018e89d5e94b83a24a505d0fd45e2a741b7b4789e2",
+   "bytes": 4543
+  },
+  "v3_main-000493__cat_away.jpg": {
+   "sha256": "ea9fdcafa787ae55aa5d09e3c7f7a7ded338afaf91f3b1be93ef266667122bb9",
+   "bytes": 9969
+  },
+  "v3_main-000493__cat_away.visible.json": {
+   "sha256": "7709b9e7d3ad3741a1756aa8b288e08df304e1f8f5e2a564c3898996681709dc",
+   "bytes": 1691
+  },
+  "v3_main-000493__lamp_off.idmap.png": {
+   "sha256": "dcfd79f636b12efb83901f886d98192a73d9b543f462ed63b75c64542fc03a0f",
+   "bytes": 4897
+  },
+  "v3_main-000493__lamp_off.jpg": {
+   "sha256": "badf766b4ca3320b159d1188c9d332a6a03f4c94a7b5091d77d0368cbf8ab96d",
+   "bytes": 9120
+  },
+  "v3_main-000493__lamp_off.visible.json": {
+   "sha256": "df2b39bd244d26f81439d7efd56ebeeaf114953366aa182ee970852e0f352313",
+   "bytes": 1787
+  },
+  "v3_main-000493__rerender.jpg": {
+   "sha256": "6320c77d76ec630454ca5b98c1866bdd1905de9d92d53e40117d8852b962e0db",
+   "bytes": 10081
+  }
+ }
+}

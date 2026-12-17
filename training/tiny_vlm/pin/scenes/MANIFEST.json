@@ -1,0 +1,12 @@
+{
+ "what": "the Predict scene of Tiny VLM V4 (v3_main-003297, training split): its settings, its stored truth record, its stored question\u2013answer row and its stored picture (V4 `synthetic-data`, step 4). Its ID pass is pin/id-passes/.",
+ "command": "python3 -B training/tiny_vlm/pin_scenes.py --write",
+ "source": {
+  "path": "Newchar_LAB/phyll_VLM_v5",
+  "commit": "68721f4cba6258a33b8c230a7a24aaadae161923"
+ },
+ "files": {
+  "scenes/v3_main-003297.json": "aab9953104644b97ac10201dbb622c2415f21d1154dc29793383101d2ec06627",
+  "scenes/v3_main-003297.jpg": "6536a3415957a4c0ef8d0999f44bb82d1a7e9b9093b7bfac63c623e7ca294068"
+ }
+}

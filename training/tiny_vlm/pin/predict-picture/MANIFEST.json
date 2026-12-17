@@ -1,0 +1,6 @@
+{
+  "what": "the stored picture of V4's Predict (synthetic-data): training picture v3_main-003297, copied from the source project's renders, unchanged. Its instance-ID pass is in pin/id-passes/ (already pinned).",
+  "source": {"path": "Newchar_LAB/phyll_VLM_v5", "commit": "68721f4cba6258a33b8c230a7a24aaadae161923", "file": "data/renders/v3_main/images/v3_main-003297.jpg"},
+  "command": "cp <source file> training/tiny_vlm/pin/predict-picture/ (no edit)",
+  "files": {"v3_main-003297.jpg": "6536a3415957a4c0ef8d0999f44bb82d1a7e9b9093b7bfac63c623e7ca294068"}
+}

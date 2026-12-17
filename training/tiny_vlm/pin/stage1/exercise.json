@@ -1,0 +1,37 @@
+{
+ "rule": "1,000 training and 100 held-out pictures: random.Random(0).sample of the run's lists; the subset's rows in items' order; batch 32, 4 epochs, warm-up max(1, int(.03 x steps)), the run's loss and AdamW (lr 1e-3, weight decay .01), clip 1.0, from the reconstructed start; the course's encoder reads the JPEGs",
+ "subset": {
+  "train_pictures": 1000,
+  "held_out_pictures": 100,
+  "train_rows": 2085,
+  "held_out_rows": 227
+ },
+ "steps": {
+  "batch": 32,
+  "epochs": 4,
+  "total": 264,
+  "warmup": 7,
+  "done": 264
+ },
+ "held_out_kl": {
+  "before": 0.4396,
+  "after": 0.0819
+ },
+ "train_kl": {
+  "first": 0.4618,
+  "last": 0.0504
+ },
+ "followed_dim_kl_after": 0.111,
+ "saved_bytes": 2349096,
+ "reload_equal": true,
+ "secs": {
+  "encode": 9,
+  "held_out_before": 5,
+  "steps": 205,
+  "held_out_after": 4,
+  "total": 225
+ },
+ "threads": 2,
+ "load_average": 5.0,
+ "machine": "8 CPUs; shared with other work; the time is this machine's"
+}

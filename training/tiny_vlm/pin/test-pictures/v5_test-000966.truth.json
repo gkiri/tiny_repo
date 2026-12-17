@@ -1,0 +1,112 @@
+{
+ "art": 3,
+ "counts": {
+  "moon": 1,
+  "outside": 3,
+  "sky": 1,
+  "street_lamp": 1,
+  "tree": 1
+ },
+ "cover": false,
+ "glimpses": [
+  {
+   "key": "outside#house1",
+   "kind": "outside",
+   "luma": 0.426,
+   "pixels": 23
+  },
+  {
+   "key": "curtain",
+   "kind": "curtain",
+   "luma": 0.0067,
+   "pixels": 1941
+  },
+  {
+   "key": "lamp",
+   "kind": "lamp",
+   "luma": 0.0169,
+   "pixels": 681
+  },
+  {
+   "key": "mug#0",
+   "kind": "mug",
+   "luma": 0.0102,
+   "pixels": 620
+  }
+ ],
+ "id": "v5_test-000966",
+ "luma": {
+  "frame": 0.043,
+  "sill": 0.0262
+ },
+ "view_px": 10491,
+ "visible": [
+  {
+   "dist": 1.208,
+   "key": "sky",
+   "kind": "sky",
+   "luma": 0.0943,
+   "pixels": 6451,
+   "where": "right"
+  },
+  {
+   "dist": 24.544,
+   "key": "outside#house0",
+   "kind": "outside",
+   "luma": 0.2703,
+   "pixels": 787,
+   "where": "right"
+  },
+  {
+   "dist": 22.675,
+   "key": "outside#house2",
+   "kind": "outside",
+   "luma": 0.16,
+   "pixels": 1569,
+   "where": "right"
+  },
+  {
+   "dist": 23.373,
+   "key": "outside#house3",
+   "kind": "outside",
+   "luma": 0.0544,
+   "pixels": 122,
+   "where": "right"
+  },
+  {
+   "dist": 11.662,
+   "key": "tree",
+   "kind": "tree",
+   "luma": 0.164,
+   "pixels": 242,
+   "where": "right"
+  },
+  {
+   "dist": 6.537,
+   "key": "street_lamp",
+   "kind": "street_lamp",
+   "luma": 0.2816,
+   "pixels": 360,
+   "where": "right"
+  },
+  {
+   "dist": 81.005,
+   "key": "moon",
+   "kind": "moon",
+   "luma": 0.8236,
+   "pixels": 937,
+   "where": "right"
+  }
+ ],
+ "world": {
+  "cat": "away",
+  "curtain": "open",
+  "human": "away",
+  "lamp": "off",
+  "light": "dark",
+  "pot": "moved_away",
+  "season": "winter",
+  "time": "night",
+  "weather": "clear"
+ }
+}

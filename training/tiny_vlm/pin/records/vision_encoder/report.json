@@ -1,0 +1,261 @@
+{
+ "name": "eye4m_92464ad1",
+ "sha256": "92464ad1bbcdef807fd2707b62821234fb3e920d370d2b325dabcd0a73877335",
+ "size": "M",
+ "config": {
+  "size_name": "M",
+  "image": 256,
+  "patch": 32,
+  "mlp": 4,
+  "width": 256,
+  "depth": 8,
+  "heads": 4
+ },
+ "params": 7121664,
+ "train_sets": [
+  "eye_train_0",
+  "eye_train_1",
+  "eye_train_2",
+  "eye_train_3"
+ ],
+ "targets_sha": {
+  "eye_train_0": "df5a859697e84cda",
+  "eye_train_1": "0a5f81cfa1bc79d6",
+  "eye_train_2": "bfb85ecdd8a23f48",
+  "eye_train_3": "d05043f8bd54dffe"
+ },
+ "val_set": "eye_val",
+ "pictures": 100000,
+ "epochs": 15,
+ "lr": 0.001,
+ "wd": 0.05,
+ "batch": 64,
+ "steps": 23430,
+ "secs": 24011,
+ "val": {
+  "score": 0.8871,
+  "map_miou": 0.8424,
+  "map_iou": {
+   "room": 0.9344,
+   "sill": 0.9568,
+   "sky": 0.9363,
+   "outside": 0.8323,
+   "tree": 0.8231,
+   "street_lamp": 0.337,
+   "clouds": 0.8292,
+   "sun": 0.7842,
+   "moon": 0.9117,
+   "curtain": 0.9761,
+   "lamp": 0.864,
+   "mug": 0.8372,
+   "watering_can": 0.915,
+   "spray_bottle": 0.8664,
+   "jade": 0.8945,
+   "book": 0.8572,
+   "ball": 0.8781,
+   "cake": 0.6398,
+   "pigeon": 0.8401,
+   "robin": 0.7193,
+   "cat": 0.8443,
+   "hand": 0.8993,
+   "cover": 0.9999
+  },
+  "present_f1": {
+   "room": 0.9808,
+   "sill": 0.9829,
+   "sky": 0.9691,
+   "outside": 0.9249,
+   "tree": 0.896,
+   "street_lamp": 0.6418,
+   "clouds": 0.933,
+   "sun": 0.9105,
+   "moon": 0.9663,
+   "curtain": 0.9876,
+   "lamp": 0.9527,
+   "mug": 0.8899,
+   "watering_can": 0.9419,
+   "spray_bottle": 0.9172,
+   "jade": 0.9486,
+   "book": 0.9334,
+   "ball": 0.9199,
+   "cake": 0.8442,
+   "pigeon": 0.8483,
+   "robin": 0.7427,
+   "cat": 0.9094,
+   "hand": 0.9347,
+   "cover": 0.9998
+  },
+  "heads": {
+   "g/light": {
+    "acc": 1.0,
+    "bal_acc": 1.0,
+    "n": 2934
+   },
+   "g/time": {
+    "acc": 0.9622,
+    "bal_acc": 0.9656,
+    "n": 2066
+   },
+   "g/weather": {
+    "acc": 1.0,
+    "bal_acc": 1.0,
+    "n": 1594
+   },
+   "g/lamp": {
+    "acc": 1.0,
+    "bal_acc": 1.0,
+    "n": 2472
+   },
+   "g/curtain": {
+    "acc": 0.9938,
+    "bal_acc": 0.9842,
+    "n": 2434
+   },
+   "g/cover": {
+    "acc": 1.0,
+    "bal_acc": 1.0,
+    "n": 3000
+   },
+   "g/outside_hidden": {
+    "acc": 0.999,
+    "bal_acc": 0.9989,
+    "n": 2934
+   },
+   "g/cat_where": {
+    "acc": 0.9437,
+    "bal_acc": 0.9368,
+    "n": 2434
+   },
+   "state/jade": {
+    "acc": 0.9659,
+    "bal_acc": 0.9175,
+    "n": 2934
+   },
+   "state/watering_can": {
+    "acc": 0.9806,
+    "bal_acc": 0.9626,
+    "n": 2934
+   },
+   "state/cake": {
+    "acc": 0.9376,
+    "bal_acc": 0.8672,
+    "n": 2934
+   },
+   "state/ball": {
+    "acc": 0.9363,
+    "bal_acc": 0.8727,
+    "n": 2934
+   },
+   "state/cat": {
+    "acc": 0.9274,
+    "bal_acc": 0.8858,
+    "n": 2934
+   },
+   "state/bird": {
+    "acc": 0.97,
+    "bal_acc": 0.8202,
+    "n": 2934
+   },
+   "state/mug": {
+    "acc": 0.9513,
+    "bal_acc": 0.8612,
+    "n": 2934
+   },
+   "state/book": {
+    "acc": 0.9673,
+    "bal_acc": 0.8722,
+    "n": 2934
+   },
+   "state/spray_bottle": {
+    "acc": 0.97,
+    "bal_acc": 0.8959,
+    "n": 2934
+   },
+   "colour/mug": {
+    "acc": 0.9856,
+    "bal_acc": 0.986,
+    "n": 417
+   },
+   "colour/watering_can": {
+    "acc": 0.9984,
+    "bal_acc": 0.9984,
+    "n": 610
+   },
+   "colour/ball": {
+    "acc": 0.9904,
+    "bal_acc": 0.9903,
+    "n": 623
+   },
+   "colour/book": {
+    "acc": 1.0,
+    "bal_acc": 1.0,
+    "n": 337
+   },
+   "colour/spray_bottle": {
+    "acc": 0.9908,
+    "bal_acc": 0.9911,
+    "n": 326
+   },
+   "colour/cat": {
+    "acc": 0.9888,
+    "bal_acc": 0.9887,
+    "n": 892
+   },
+   "where/jade": {
+    "acc": 0.9899,
+    "bal_acc": 0.9857,
+    "n": 793
+   },
+   "where/watering_can": {
+    "acc": 0.9695,
+    "bal_acc": 0.9622,
+    "n": 786
+   },
+   "where/cake": {
+    "acc": 0.9558,
+    "bal_acc": 0.9464,
+    "n": 611
+   },
+   "where/ball": {
+    "acc": 0.9823,
+    "bal_acc": 0.9834,
+    "n": 623
+   },
+   "where/cat": {
+    "acc": 0.9888,
+    "bal_acc": 0.99,
+    "n": 892
+   },
+   "where/bird": {
+    "acc": 0.9619,
+    "bal_acc": 0.9591,
+    "n": 525
+   },
+   "where/mug": {
+    "acc": 0.9736,
+    "bal_acc": 0.9684,
+    "n": 417
+   },
+   "where/book": {
+    "acc": 0.9466,
+    "bal_acc": 0.9325,
+    "n": 337
+   },
+   "where/spray_bottle": {
+    "acc": 0.9724,
+    "bal_acc": 0.9674,
+    "n": 326
+   },
+   "count/birds": {
+    "acc": 0.9683,
+    "bal_acc": 0.8753,
+    "n": 2934
+   },
+   "count/sill_things": {
+    "acc": 0.9138,
+    "bal_acc": 0.9085,
+    "n": 2934
+   }
+  }
+ }
+}

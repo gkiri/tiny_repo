@@ -1,0 +1,2336 @@
+# Blind judge audit: v5_val, replies ['runs/talk_v5a_v4init/replies_v5_val_greedy.jsonl', 'runs/talk_v5a_v4init/replies_v5_val_t0.85_mp0.2_s0.jsonl'], seed 41. 332 rows.
+# Label each row 'ok' or 'wrong' in labels.txt as '<row> ok|wrong [note]'.
+# A reply is ok when its meaning answers the question right for this picture: every claim true,
+# the asked fact stated (a yes/no answer restates it), and a decline only when the contract says the eye
+# cannot answer (with the right reason: covered, too dark, sky hidden, night sky, small eye).
+# contract v1 (v4's): colours, sides, the cat's place, mug/book/spray bottle and bird species are declined.
+# contract v2 adds: cat_on_sill, colour/ball, colour/book, colour/cat, colour/spray_bottle, colour/watering_can, see/ball, see/bird, see/book, see/cake, see/cat, see/jade, see/mug, see/spray_bottle, see/watering_can, side/bird, side/cake, side/jade, side/watering_can.
+# hungry: yes at dark/dim/soft (soft: 'a little'), no at bright/direct. 'rain' holds in a storm; 'grey clouds'
+# only when cloudy. Weather needs a readable sky by day (night: 'cannot tell the weather'). A yes/no reply
+# must restate the asked fact; a yes/no opener on an open question is wrong. Faint things: neither there
+# nor absent. Side: any listed side is right ('in front of me' = middle). Sill things are on the sill.
+
+[000] contract v1 | v3_main/v3_main-001799
+  Q: is the room dark
+  light bright | time morning | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), cake(-, side right, on the sill), cat(orange, side left) | faint: none
+  A: no, the sky is bright.
+
+[001] contract v1 | v3_main/v3_main-005225
+  Q: is the lamp shining?
+  light dim | time morning | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side right, on the sill), watering_can(blue, side right, on the sill), mug(red, side right, on the sill) | faint: none
+  A: the lamp is off.
+
+[002] contract v1 | v3_main/v3_main-005789
+  Q: is a storm raging
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(yellow, side left, on the sill), mug(yellow, side middle, on the sill) | faint: none
+  A: no, clear skies outside.
+
+[003] contract v1 | v3_main/v3_main-004205
+  Q: do you have a pigeon near you
+  light dim | time noon | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left/middle, on the sill), pigeon(-, side middle) | faint: none
+  A: my eye is too small for that.
+
+[004] contract v2 | v3_main/v3_main-000830
+  Q: what colour does the cat have
+  light direct | time morning | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(blue, side right, on the sill), cake(-, side left/middle, on the sill), cat(orange, side left) | faint: none
+  A: my eye is too small for that. i cannot tell that.
+
+[005] contract v1 | v3_main/v3_main-005001
+  Q: is the room dark
+  light bright | time morning | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(-, side left, on the sill), cake(-, side left, on the sill), ball(yellow, side middle, on the sill), pigeon(-, side right) | faint: none
+  A: no. it is bright.
+
+[006] contract v1 | v3_main/v3_main-005503
+  Q: what does the sill look like
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(red, side left, on the sill) | faint: spray_bottle
+  A: the sun shines right on the sill. the lamp is off.
+
+[007] contract v1 | v3_main/v3_main-000313
+  Q: can you spot the ball
+  light dim | time evening | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: watering_can(green, side middle, on the sill), cat(grey, side left) | faint: cake
+  A: no. i see no ball.
+
+[008] contract v1 | v3_main/v3_main-004569
+  Q: what is in your view
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off | curtain open | cat on_sill | eye covered False
+  clearly seen: none | faint: jade, cake, cat, spray_bottle
+  A: it is dark in here.
+
+[009] contract v2 | v3_main/v3_main-002207
+  Q: can you spot the cup
+  light dim | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(green, side left, on the sill) | faint: none
+  A: my eye is too small for that. i cannot tell that.
+
+[010] contract v2 | v5_vmpairs/v5_vmpairs-00132b
+  Q: are you hungry
+  light soft | time dawn | weather snow | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill) | faint: none
+  A: yes. soft light is not enough.
+
+[011] contract v1 | v3_main/v3_main-004579
+  Q: is the light low
+  light bright | time morning | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat staring | eye covered False
+  clearly seen: jade(-, side left, on the sill), cake(-, side middle/right, on the sill), cat(orange, side left/middle) | faint: none
+  A: no. bright light fills the sill. light fills my ribs.
+
+[012] contract v1 | v3_main/v3_main-000129
+  Q: have you had your fill of light
+  light bright | time noon | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat on_sill | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill), ball(blue, side left, on the sill), cat(orange, side left, on the sill), book(blue, side left, on the sill) | faint: none
+  A: my eye looks at the window. i am full of light.
+
+[013] contract v1 | v3_main/v3_main-000300
+  Q: what is in front of you
+  light soft | time morning | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill) | faint: none
+  A: soft light. a watering can is in view.
+
+[014] contract v1 | v3_main/v3_main-003591
+  Q: is it stormy?
+  light soft | time dawn | weather storm | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill) | faint: cat
+  A: yes. a storm outside is out there.
+
+[015] contract v1 | v3_main/v3_main-004498
+  Q: is the room dark
+  light soft | time morning | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), book(blue, side left, on the sill) | faint: none
+  A: yes. it is soft.
+
+[016] contract v1 | v3_main/v3_main-001472
+  Q: what does the sill look like
+  light bright | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: watering_can(blue, side middle/right, on the sill), ball(yellow, side left, on the sill), cat(orange, side left), pigeon(-, side right) | faint: none
+  A: the sill is bright. my eye finds the cat.
+
+[017] contract v2 | v3_main/v3_main-001696
+  Q: which side is the bird on
+  light soft | time evening | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain closed (clearly seen) | cat staring | eye covered False
+  clearly seen: ball(yellow, side left, on the sill) | faint: cat
+  A: my eye is too small for that. i cannot tell that.
+
+[018] contract v1 | v3_main/v3_main-004960
+  Q: what does the sill look like?
+  light dim | time evening | weather snow | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side right, on the sill), cat(white, side left) | faint: none
+  A: it is dim in here. the light is low and the cat is in view.
+
+[019] contract v1 | v3_main/v3_main-000073
+  Q: is it storming
+  light soft | time noon | weather storm | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(red, side middle, on the sill), cake(-, side left, on the sill) | faint: none
+  A: yes. a storm outside. the sky is dark and wild.
+
+[020] contract v1 | v3_main/v3_main-002476
+  Q: what does the sill look like
+  light dim | time noon | weather snow | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), cake(-, side left, on the sill) | faint: none
+  A: the sill is dim. the jade is in view.
+
+[021] contract v1 | v3_main/v3_main-004978
+  Q: look around. what is there
+  light dim | time noon | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill), mug(white, side left/middle, on the sill), book(red, side right, on the sill) | faint: none
+  A: dim light. not much sun for me. i spot a watering can.
+
+[022] contract v1 | v3_main/v3_main-004978
+  Q: look around. what is there
+  light dim | time noon | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill), mug(white, side left/middle, on the sill), book(red, side right, on the sill) | faint: none
+  A: the light is dim. not much sun for me. i spot a watering can.
+
+[023] contract v2 | v3_main/v3_main-005592
+  Q: where do you see the cake
+  light soft | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), ball(red, side left, on the sill), pigeon(-, side middle/right), robin(-, side right) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[024] contract v1 | v3_main/v3_main-001490
+  Q: are you longing for light
+  light dark (dark) | time night | weather clear | sky readable
+  lamp off (not readable) | curtain open | cat away | eye covered False
+  clearly seen: none | faint: jade
+  A: no. it is dark. i want more sun.
+
+[025] contract v1 | v3_main/v3_main-002415
+  Q: describe what you see
+  light soft | time evening | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), watering_can(-, side right, on the sill) | faint: ball
+  A: soft light on the sill. the lamp glows.
+
+[026] contract v1 | v3_main/v3_main-001362
+  Q: describe what you see
+  light dim | time night | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: none | faint: none
+  A: only dim light here. not much sun for me.
+
+[027] contract v1 | v3_main/v3_main-005452
+  Q: what is in your view?
+  light soft | time noon | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(blue, side left, on the sill), mug(white, side left/middle, on the sill) | faint: cake
+  A: soft light on the sill. the lamp glows warm.
+
+[028] contract v1 | v3_main/v3_main-000965
+  Q: is the light low?
+  light soft | time noon | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain closed (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), cake(-, side middle, on the sill), ball(yellow, side middle, on the sill) | faint: none
+  A: no. soft light on the sill.
+
+[029] contract v1 | v3_main/v3_main-002663
+  Q: what can you see
+  light dim | time noon | weather rain | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat staring | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill), cake(-, side middle, on the sill), cat(grey, side left/middle) | faint: none
+  A: it is dim in here. not much sun for me. the lamp glows warm.
+
+[030] contract v1 | v3_main/v3_main-004244
+  Q: is a storm raging
+  light dim | time evening | weather snow | sky readable
+  lamp on | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: ball(red, side middle/right, on the sill), cat(grey, side left/middle, on the sill) | faint: none
+  A: yes. storm is outside.
+
+[031] contract v1 | v3_main/v3_main-005518
+  Q: how much sun is on the sill
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off (not readable) | curtain open | cat away | eye covered False
+  clearly seen: none | faint: watering_can, cake, book
+  A: my eye is small.
+
+[032] contract v1 | v3_main/v3_main-004951
+  Q: what is it like outside
+  light soft | time dawn | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: ball(yellow, side left, on the sill), cat(grey, side left, on the sill), robin(-, side right), mug(white, side middle, on the sill) | faint: none
+  A: clear skies outside.
+
+[033] contract v1 | v3_main/v3_main-001715
+  Q: do you see snow falling
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), ball(yellow, side middle, on the sill), pigeon(-, side middle/right) | faint: none
+  A: no. my eye finds no clouds.
+
+[034] contract v1 | v3_main/v3_main-005972
+  Q: is there a bird
+  light bright | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(red, side middle, on the sill), ball(blue, side middle/right, on the sill), pigeon(-, side middle) | faint: none
+  A: no. i see no bird.
+
+[035] contract v2 | v3_main/v3_main-004331
+  Q: do you notice a book
+  light bright | time noon | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side middle, on the sill), watering_can(-, side left, on the sill), ball(blue, side left/middle, on the sill), cat(orange, side left, on the sill), pigeon(-, side middle/right), book(red, side right, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[036] contract v2 | v3_main/v3_main-005485
+  Q: can you tell the colour of the bird
+  light dim | time evening | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side right, on the sill) | faint: ball
+  A: my eye is small. i cannot tell that.
+
+[037] contract v1 | v3_main/v3_main-002725
+  Q: is there a storm outside
+  light bright | time noon | weather snow | sky readable
+  lamp on | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill), spray_bottle(white, side middle/right, on the sill) | faint: cat, book
+  A: yes. the sky is dark and wild.
+
+[038] contract v1 | v3_main/v3_main-002134
+  Q: what is in front of you
+  light soft | time morning | weather snow | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side left, on the sill) | faint: none
+  A: soft light. my eye finds the jade plant.
+
+[039] contract v2 | v3_main/v3_main-005511
+  Q: can you tell the colour of the ball
+  light dim | time morning | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain closed (clearly seen) | cat away | eye covered False
+  clearly seen: ball(red, side middle, on the sill) | faint: none
+  A: my eye is too small for that. i cannot tell that.
+
+[040] contract v1 | v3_main/v3_main-002406
+  Q: what does the sill look like
+  light bright | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: ball(yellow, side right, on the sill), cat(white, side middle/right, on the sill) | faint: none
+  A: the sill is bright. my eye finds the cat.
+
+[041] contract v1 | v3_main/v3_main-000438
+  Q: is the curtain drawn back
+  light soft | time evening | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on (not readable) | curtain half (clearly seen) | cat on_sill | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill), cake(-, side middle, on the sill), book(blue, side middle/right, on the sill) | faint: cat
+  A: yes. the curtain hangs across the window.
+
+[042] contract v1 | v3_main/v3_main-003675
+  Q: describe what you see
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off (not readable) | curtain open | cat near | eye covered False
+  clearly seen: none | faint: watering_can, cat
+  A: the room is dark.
+
+[043] contract v1 | v3_main/v3_main-002383
+  Q: is there a bird
+  light dim | time evening | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), ball(red, side left/middle, on the sill), pigeon(-, side middle/right), pigeon(-, side right) | faint: none
+  A: yes. a little bird sits on the ledge.
+
+[044] contract v1 | v3_main/v3_main-003529
+  Q: what do you notice
+  light dark (dark) | time night | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half | cat away | eye covered False
+  clearly seen: none | faint: jade, watering_can, cake
+  A: it is dark in here. i can barely see.
+
+[045] contract v1 | v3_main/v3_main-004504
+  Q: what is in your view?
+  light soft | time noon | weather storm | sky readable
+  lamp on (not readable) | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: watering_can(-, side left, on the sill), cake(-, side middle, on the sill), ball(yellow, side left/middle, on the sill) | faint: cat
+  A: the light is soft. my eye finds the cat.
+
+[046] contract v1 | v3_main/v3_main-000746
+  Q: is there a jade plant
+  light dim | time evening | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side left, on the sill), cat(grey, side left) | faint: none
+  A: yes. i see the jade plant.
+
+[047] contract v1 | v3_main/v3_main-002496
+  Q: what is in your view
+  light dim | time night | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain closed (clearly seen) | cat away | eye covered False
+  clearly seen: ball(blue, side left/middle, on the sill), spray_bottle(white, side middle/right, on the sill) | faint: cake
+  A: dim light. the lamp glows warm.
+
+[048] contract v1 | v3_main/v3_main-002278
+  Q: what is in your view?
+  light dim | time evening | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side middle, on the sill), ball(red, side middle/right, on the sill), book(blue, side left, on the sill) | faint: watering_can
+  A: dim light. the light is low. i see a ball.
+
+[049] contract v2 | v5_vmpairs/v5_vmpairs-00076b
+  Q: which side is the jade on
+  light dim | time dawn | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), cake(-, side left, on the sill), pigeon(-, side right), book(red, side middle/right, on the sill) | faint: none
+  A: my eye is small.
+
+[050] contract v1 | v3_main/v3_main-000012
+  Q: do you see snow falling?
+  light soft | time noon | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), pigeon(-, side middle) | faint: watering_can, mug
+  A: no. no snow is falling outside.
+
+[051] contract v1 | v3_main/v3_main-004832
+  Q: do you see snow falling
+  light soft | time morning | weather rain | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(green, side left/middle, on the sill), ball(red, side left, on the sill) | faint: none
+  A: yes. snow is falling outside.
+
+[052] contract v1 | v3_main/v3_main-005833
+  Q: is snow falling
+  light soft | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cake(-, side left/middle, on the sill), cat(white, side left), pigeon(-, side middle) | faint: none
+  A: yes. no snow is falling.
+
+[053] contract v1 | v3_main/v3_main-005637
+  Q: is there a jade plant
+  light bright | time noon | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), watering_can(red, side left, on the sill) | faint: mug
+  A: yes. i spot the jade plant.
+
+[054] contract v1 | v3_main/v3_main-004960
+  Q: do you see snow falling?
+  light dim | time evening | weather snow | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side right, on the sill), cat(white, side left) | faint: none
+  A: snow shines outside. the cat is near, so i stay still.
+
+[055] contract v1 | v3_main/v3_main-003063
+  Q: what can you see
+  light dim | time morning | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), ball(red, side left, on the sill), pigeon(-, side middle), pigeon(-, side middle/right), book(blue, side middle/right, on the sill) | faint: none
+  A: dim light. the lamp glows warm.
+
+[056] contract v1 | v3_main/v3_main-004088
+  Q: look. what is there
+  light dim | time morning | weather storm | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(green, side left, on the sill), cake(-, side middle, on the sill), mug(white, side right, on the sill) | faint: none
+  A: the light is soft. i see the watering can.
+
+[057] contract v2 | v5_vmpairs/v5_vmpairs-00049b
+  Q: which side is the cake on
+  light bright | time morning | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(-, side left, on the sill), cake(-, side middle, on the sill), ball(yellow, side middle, on the sill), pigeon(-, side right) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[058] contract v1 | v3_main/v3_main-004958
+  Q: is there lots of sun
+  light soft | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cat(orange, side left), pigeon(-, side right) | faint: none
+  A: no. the light is soft.
+
+[059] contract v2 | v3_main/v3_main-002800
+  Q: is the cake in the middle
+  light dim | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), cake(-, side middle, on the sill), ball(yellow, side middle, on the sill), pigeon(-, side middle), pigeon(-, side right) | faint: none
+  A: yes. some cake is here.
+
+[060] contract v1 | v3_main/v3_main-005909
+  Q: what is in front of you
+  light dim | time evening | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cat(grey, side left) | faint: none
+  A: only dim light here. not much sun for me. my eye finds the cat.
+
+[061] contract v2 | v3_main/v3_main-000112
+  Q: which side is the watering can on
+  light dim | time noon | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(green, side middle, on the sill), cake(-, side left, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[062] contract v1 | v3_main/v3_main-002731
+  Q: is rain coming down
+  light dim | time evening | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), ball(blue, side right, on the sill), pigeon(-, side middle), pigeon(-, side right) | faint: none
+  A: yes. a cloud in the sky.
+
+[063] contract v2 | v3_main/v3_main-000801
+  Q: where is the cake
+  light dim | time dawn | weather snow | sky readable
+  lamp on | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: cake(-, side left, on the sill), cat(grey, side left/middle) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[064] contract v1 | v3_main/v3_main-003910
+  Q: is the cat here
+  light soft | time noon | weather cloudy | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), pigeon(-, side right), pigeon(-, side middle), mug(white, side left, on the sill), book(green, side middle/right, on the sill) | faint: none
+  A: no. the cat is not in view.
+
+[065] contract v1 | v3_main/v3_main-004198
+  Q: what does the sill look like
+  light bright | time noon | weather clear | sky readable
+  lamp on (not readable) | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: watering_can(blue, side middle/right, on the sill), watering_can(-, side left, on the sill) | faint: cat
+  A: the sill is bright. the lamp glows.
+
+[066] contract v2 | v3_main/v3_main-001532
+  Q: where can you see the bird
+  light soft | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(red, side left/middle, on the sill), pigeon(-, side right) | faint: none
+  A: my eye is too small for that.
+
+[067] contract v1 | v3_main/v3_main-001824
+  Q: is there a cake
+  light soft | time morning | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: ball(yellow, side left, on the sill) | faint: none
+  A: no. the cake is not in view.
+
+[068] contract v1 | v3_main/v3_main-001878
+  Q: is there a cake
+  light dim | time dawn | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), cat(orange, side left) | faint: none
+  A: no. i do not see a piece of cake.
+
+[069] contract v1 | v3_main/v3_main-005503
+  Q: what does the sill look like
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(red, side left, on the sill) | faint: spray_bottle
+  A: the sun shines right on the sill. the lamp is off.
+
+[070] contract v2 | v3_main/v3_main-004305
+  Q: can you see a book
+  light soft | time dawn | weather rain | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(-, side left, on the sill), mug(red, side right, on the sill), book(blue, side middle, on the sill) | faint: none
+  A: my eye is too small for that.
+
+[071] contract v1 | v3_main/v3_main-004397
+  Q: what is in your view
+  light dim | time evening | weather storm | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: jade(-, side left, on the sill), ball(red, side middle/right, on the sill), cat(grey, side left/middle) | faint: none
+  A: dim light. i see the cat.
+
+[072] contract v1 | v3_main/v3_main-005774
+  Q: what do you notice
+  light dim | time night | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half | cat away | eye covered False
+  clearly seen: cake(-, side middle/right, on the sill) | faint: spray_bottle
+  A: only dim light here. not much sun for me. i see some cake.
+
+[073] contract v1 | v3_main/v3_main-005600
+  Q: is there a jade plant
+  light dim | time evening | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: jade(-, side left, on the sill), cat(white, side left/middle), pigeon(-, side right) | faint: spray_bottle
+  A: yes, the jade is in view.
+
+[074] contract v1 | v3_main/v3_main-003518
+  Q: what can you see
+  light dim | time morning | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: cat(white, side left/middle) | faint: none
+  A: dim light. the light is low. the cat is here.
+
+[075] contract v2 | v3_main/v3_main-004406
+  Q: can you tell the colour of the book
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off (not readable) | curtain open | cat staring | eye covered False
+  clearly seen: none | faint: watering_can, ball, cat, mug
+  A: my eye is too small for that.
+
+[076] contract v1 | v3_main/v3_main-003052
+  Q: what does the sill look like
+  light soft | time noon | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side middle/right, on the sill), book(blue, side left, on the sill) | faint: none
+  A: the sill is dark. my eye finds a piece of cake.
+
+[077] contract v1 | v3_main/v3_main-002028
+  Q: is there a jade plant
+  light dim | time noon | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: ball(yellow, side middle/right, on the sill), cat(orange, side left), mug(red, side middle, on the sill), spray_bottle(white, side left/middle, on the sill) | faint: bird
+  A: no. i see no jade.
+
+[078] contract v2 | v3_main/v3_main-002263
+  Q: where can you see the watering can
+  light soft | time dawn | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), watering_can(red, side middle, on the sill), cake(-, side left, on the sill), cat(orange, side left, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[079] contract v1 | v3_main/v3_main-000946
+  Q: what is in your view
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: none | faint: jade, cake, spray_bottle
+  A: the sill is dark. i can barely see.
+
+[080] contract v1 | v3_main/v3_main-005909
+  Q: is the jade near the window
+  light dim | time evening | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cat(grey, side left) | faint: none
+  A: no. i do not see the jade plant.
+
+[081] contract v1 | v3_main/v3_main-003455
+  Q: is the sky free of clouds
+  light soft | time evening | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(red, side left/middle, on the sill), cake(-, side middle, on the sill), pigeon(-, side right), pigeon(-, side middle) | faint: spray_bottle
+  A: no. grey clouds cover the sky.
+
+[082] contract v1 | v3_main/v3_main-000516
+  Q: is there lots of sun
+  light bright | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: watering_can(red, side middle/right, on the sill), cat(white, side left/middle), pigeon(-, side right) | faint: none
+  A: yes. the sun is bright.
+
+[083] contract v1 | v3_main/v3_main-003811
+  Q: is the window covered by the curtain
+  light dim | time evening | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side right, on the sill), book(red, side left, on the sill) | faint: none
+  A: yes, the curtain hangs open.
+
+[084] contract v1 | v3_main/v3_main-003984
+  Q: have you had your fill of light?
+  light bright | time noon | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat on_sill | eye covered False
+  clearly seen: cat(grey, side middle/right, on the sill) | faint: spray_bottle
+  A: my eye looks at the sill and i am full of light.
+
+[085] contract v2 | v3_main/v3_main-001173
+  Q: what colour is the watering can there
+  light dim | time evening | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), watering_can(blue, side middle, on the sill), pigeon(-, side middle/right), mug(yellow, side left, on the sill) | faint: none
+  A: my eye is too small for that. i cannot tell that.
+
+[086] contract v2 | v5_vpairs/v5_vpairs-00232a
+  Q: what colour is the book
+  light soft | time dawn | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: book(blue, side middle, on the sill) | faint: mug
+  A: my eye is too small for that.
+
+[087] contract v1 | v3_main/v3_main-003277
+  Q: what do you notice
+  light direct | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: pigeon(-, side middle/right), pigeon(-, side right) | faint: none
+  A: the sun shines right on the sill. i see the jade plant.
+
+[088] contract v1 | v3_main/v3_main-004592
+  Q: is the sky free of clouds
+  light dim | time morning | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(-, side left, on the sill) | faint: none
+  A: it is rain outside.
+
+[089] contract v1 | v3_main/v3_main-005059
+  Q: look around. what is there?
+  light bright | time noon | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill), mug(blue, side left, on the sill), book(blue, side left, on the sill) | faint: none
+  A: bright light fills the sill. i see a watering can.
+
+[090] contract v2 | v3_main/v3_main-005107
+  Q: where has the cat gone
+  light dim | time evening | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cat(grey, side left), robin(-, side right), mug(white, side middle, on the sill) | faint: none
+  A: my eye is too small for that. i cannot tell that.
+
+[091] contract v2 | v3_main/v3_main-001195
+  Q: do you know what colour the cat is
+  light dim | time night | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: watering_can(green, side middle/right, on the sill), ball(blue, side middle, on the sill), cat(orange, side left, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[092] contract v1 | v3_main/v3_main-000903
+  Q: tell me what you see
+  light soft | time noon | weather rain | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill), watering_can(-, side left, on the sill), mug(yellow, side middle, on the sill), spray_bottle(white, side left, on the sill) | faint: none
+  A: soft light on the sill. i spot a watering can.
+
+[093] contract v1 | v3_main/v3_main-000040
+  Q: is there a watering can
+  light soft | time noon | weather rain | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(-, side left, on the sill) | faint: none
+  A: yes, there is a watering can.
+
+[094] contract v2 | v3_main/v3_main-002383
+  Q: do you know what colour the ball is
+  light dim | time evening | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), ball(red, side left/middle, on the sill), pigeon(-, side middle/right), pigeon(-, side right) | faint: none
+  A: my eye is too small for that. i cannot tell that.
+
+[095] contract v1 | v3_main/v3_main-005458
+  Q: do you see snow falling
+  light direct | time morning | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: watering_can(red, side middle, on the sill), watering_can(-, side left, on the sill), ball(red, side left/middle, on the sill), spray_bottle(blue, side middle/right, on the sill) | faint: cat
+  A: no. i see no snow.
+
+[096] contract v1 | v3_main/v3_main-001198
+  Q: do you see snow falling
+  light bright | time noon | weather storm | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(yellow, side left, on the sill), spray_bottle(blue, side left/middle, on the sill) | faint: none
+  A: no. my eye finds no snow.
+
+[097] contract v1 | v3_main/v3_main-002799
+  Q: is there snow outside
+  light bright | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: ball(blue, side middle, on the sill), cat(white, side left, on the sill) | faint: none
+  A: yes, no snow is here.
+
+[098] contract v2 | v3_main/v3_main-005892
+  Q: is the watering can red
+  light dim | time morning | weather snow | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(green, side left, on the sill) | faint: ball
+  A: my eye is too small for that. i cannot tell that.
+
+[099] contract v2 | v3_main/v3_main-003525
+  Q: can you see the book
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cake(-, side left/middle, on the sill), cat(grey, side left), book(green, side middle, on the sill) | faint: none
+  A: my eye is small.
+
+[100] contract v1 | v3_main/v3_main-002290
+  Q: do you want to eat
+  light soft | time morning | weather clear | sky readable
+  lamp on (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), watering_can(-, side left, on the sill), cake(-, side left, on the sill) | faint: none
+  A: yes, cake is not my food. i am not full. i eat light.
+
+[101] contract v2 | v3_main/v3_main-004169
+  Q: what colour is the ball
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side middle/right, on the sill), ball(red, side left/middle, on the sill), cat(white, side left, on the sill), pigeon(-, side middle) | faint: none
+  A: my small eye cannot tell that.
+
+[102] contract v1 | v3_main/v3_main-004951
+  Q: is there a jade plant
+  light soft | time dawn | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: ball(yellow, side left, on the sill), cat(grey, side left, on the sill), robin(-, side right), mug(white, side middle, on the sill) | faint: none
+  A: no. i see no jade.
+
+[103] contract v1 | v3_main/v3_main-002477
+  Q: do you see snow falling
+  light direct | time noon | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: none | faint: none
+  A: no. no snow is falling.
+
+[104] contract v1 | v3_main/v3_main-000065
+  Q: is there a jade plant
+  light dim | time night | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill) | faint: none
+  A: yes, i spot the jade.
+
+[105] contract v1 | v3_main/v3_main-004632
+  Q: is it daytime
+  light dark (dark) | time night | weather rain | sky readable
+  lamp off | curtain open | cat staring | eye covered False
+  clearly seen: none | faint: jade, cat, book
+  A: no. it is night.
+
+[106] contract v1 | v3_main/v3_main-004196
+  Q: are you satisfied with the light?
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), watering_can(blue, side left, on the sill), ball(red, side left/middle, on the sill), pigeon(-, side right) | faint: cat
+  A: yes. direct sun on the sill.
+
+[107] contract v1 | v3_main/v3_main-002343
+  Q: is there a ball
+  light dim | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side middle, on the sill), watering_can(red, side middle, on the sill), cake(-, side left, on the sill), cat(orange, side left, on the sill), robin(-, side right) | faint: none
+  A: no. i see no ball.
+
+[108] contract v1 | v5_vpairs/v5_vpairs-00162b
+  Q: are you hungry
+  light soft | time dawn | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), watering_can(red, side middle, on the sill), cake(-, side left, on the sill), cat(orange, side left, on the sill) | faint: none
+  A: yes. cake is not my food and i am hungry. i eat light.
+
+[109] contract v1 | v3_main/v3_main-004098
+  Q: what do you notice
+  light soft | time evening | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat staring | eye covered False
+  clearly seen: cake(-, side middle, on the sill), cat(grey, side left/middle), mug(white, side left, on the sill) | faint: none
+  A: soft light on the sill. the cat is in view.
+
+[110] contract v1 | v3_main/v3_main-005059
+  Q: look around. what is there?
+  light bright | time noon | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill), mug(blue, side left, on the sill), book(blue, side left, on the sill) | faint: none
+  A: bright light fills the sill. light fills my ribs. a ball is in view.
+
+[111] contract v2 | v3_main/v3_main-004025
+  Q: is the cat up there on the sill
+  light dark (dark) | time night | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain closed | cat away | eye covered True
+  clearly seen: none | faint: none
+  A: something covers my eye. i see nothing.
+
+[112] contract v2 | v3_main/v3_main-000832
+  Q: on which side is the watering can
+  light soft | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(red, side middle, on the sill), cake(-, side left, on the sill), pigeon(-, side right) | faint: none
+  A: my eye is too small for that. i cannot tell that.
+
+[113] contract v2 | v3_main/v3_main-005074
+  Q: is the book red
+  light dim | time night | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cat(white, side left) | faint: watering_can
+  A: my eye is small. i cannot tell that.
+
+[114] contract v1 | v3_main/v3_main-001291
+  Q: hey phyll, is there a book?
+  light soft | time morning | weather snow | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), mug(red, side middle, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[115] contract v1 | v3_main/v3_main-001966
+  Q: is the cat here
+  light soft | time evening | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill) | faint: none
+  A: no. the cat is not here.
+
+[116] contract v1 | v3_main/v3_main-000069
+  Q: have you got the ball in view
+  light dim | time dawn | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(red, side left/middle, on the sill), book(red, side middle, on the sill) | faint: none
+  A: no. my eye finds no ball.
+
+[117] contract v2 | v3_main/v3_main-003371
+  Q: is the bird on the left
+  light dim | time dawn | weather cloudy | sky readable
+  lamp on (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side middle/right, on the sill), pigeon(-, side right), book(green, side left, on the sill), spray_bottle(white, side left/middle, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[118] contract v1 | v3_main/v3_main-003311
+  Q: is there a watering can
+  light dim | time dawn | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), cake(-, side left, on the sill) | faint: ball
+  A: no. i see no watering can.
+
+[119] contract v1 | v5_vpairs/v5_vpairs-00052b
+  Q: are you hungry
+  light dim | time dawn | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: none | faint: cake
+  A: yes. only dim light here. i am not full.
+
+[120] contract v1 | v3_main/v3_main-003246
+  Q: what does the sill look like
+  light dim | time night | weather rain | sky readable
+  lamp on (not readable) | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cake(-, side left, on the sill), book(red, side middle, on the sill), spray_bottle(white, side left, on the sill) | faint: watering_can, cat
+  A: it is dim in here. the lamp glows.
+
+[121] contract v1 | v3_main/v3_main-005921
+  Q: what is in your view
+  light dim | time dawn | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), ball(red, side middle/right, on the sill) | faint: none
+  A: dim light. the lamp glows warm.
+
+[122] contract v2 | v3_main/v3_main-000649
+  Q: what colour does the watering can have
+  light bright | time noon | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(red, side middle/right, on the sill), pigeon(-, side middle/right), mug(red, side middle, on the sill) | faint: none
+  A: my eye is too small for that. i cannot tell that.
+
+[123] contract v1 | v3_main/v3_main-003595
+  Q: is there a watering can
+  light dim | time night | weather cloudy | sky readable
+  lamp on (not readable) | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side left, on the sill), cake(-, side middle/right, on the sill), cat(grey, side left) | faint: ball
+  A: no. i see no watering can.
+
+[124] contract v1 | v3_main/v3_main-002222
+  Q: is there a cake
+  light dim | time dawn | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side right, on the sill), pigeon(-, side right), pigeon(-, side middle/right) | faint: none
+  A: yes. i spot a piece of cake.
+
+[125] contract v1 | v3_main/v3_main-000032
+  Q: do you see snow falling
+  light dim | time dawn | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side middle, on the sill), ball(blue, side middle/right, on the sill), cat(white, side left), pigeon(-, side right), pigeon(-, side middle/right) | faint: none
+  A: no. i see no snow.
+
+[126] contract v1 | v3_main/v3_main-004887
+  Q: what does the sill look like
+  light soft | time evening | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat near | eye covered False
+  clearly seen: cake(-, side left, on the sill), cat(orange, side left), book(red, side left/middle, on the sill) | faint: none
+  A: the sill is soft. my eye finds the cat.
+
+[127] contract v1 | v3_main/v3_main-002461
+  Q: is there a jade plant
+  light soft | time dawn | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat near | eye covered False
+  clearly seen: cake(-, side middle, on the sill), cat(white, side left), mug(red, side middle, on the sill), book(red, side middle, on the sill) | faint: none
+  A: no. the jade plant is not in view.
+
+[128] contract v1 | v3_main/v3_main-005755
+  Q: have you had your fill of light
+  light soft | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: watering_can(red, side right, on the sill), cat(white, side middle/right, on the sill), pigeon(-, side right), pigeon(-, side right) | faint: ball
+  A: the sill is soft. i could use a bit more light.
+
+[129] contract v1 | v3_main/v3_main-002646
+  Q: is the room dark
+  light soft | time noon | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: cake(-, side right, on the sill), cat(orange, side left/middle), pigeon(-, side middle/right), book(blue, side left, on the sill) | faint: none
+  A: no. it is soft.
+
+[130] contract v1 | v3_main/v3_main-004887
+  Q: what does the sill look like
+  light soft | time evening | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat near | eye covered False
+  clearly seen: cake(-, side left, on the sill), cat(orange, side left), book(red, side left/middle, on the sill) | faint: none
+  A: the sill is bright. the sky is clear.
+
+[131] contract v1 | v3_main/v3_main-000397
+  Q: what does your eye see
+  light dim | time night | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left/middle, on the sill) | faint: mug, spray_bottle
+  A: dim light. the lamp glows.
+
+[132] contract v1 | v3_main/v3_main-005001
+  Q: is the cat here
+  light bright | time morning | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(-, side left, on the sill), cake(-, side left, on the sill), ball(yellow, side middle, on the sill), pigeon(-, side right) | faint: none
+  A: no. the cat is not here.
+
+[133] contract v1 | v3_main/v3_main-003063
+  Q: is there a jade plant
+  light dim | time morning | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), ball(red, side left, on the sill), pigeon(-, side middle), pigeon(-, side middle/right), book(blue, side middle/right, on the sill) | faint: none
+  A: yes. i spot the jade plant.
+
+[134] contract v1 | v3_main/v3_main-002899
+  Q: what does the sill look like
+  light dim | time night | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(yellow, side left/middle, on the sill) | faint: watering_can, spray_bottle
+  A: the light is dim. not much sun for me.
+
+[135] contract v1 | v3_main/v3_main-005286
+  Q: is there a watering can
+  light soft | time noon | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side left, on the sill), cat(orange, side left) | faint: none
+  A: no. i do not see the watering can.
+
+[136] contract v2 | v3_main/v3_main-000535
+  Q: where has the cat gone
+  light dim | time evening | weather clear | sky readable
+  lamp on (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(-, side left, on the sill), ball(red, side middle, on the sill), mug(white, side left, on the sill) | faint: book
+  A: my eye is too small for that. i cannot tell that.
+
+[137] contract v2 | v3_main/v3_main-003277
+  Q: what color is the book
+  light direct | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: pigeon(-, side middle/right), pigeon(-, side right) | faint: none
+  A: my eye is small.
+
+[138] contract v1 | v3_main/v3_main-005485
+  Q: how is the sky?
+  light dim | time evening | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side right, on the sill) | faint: ball
+  A: clear skies outside.
+
+[139] contract v2 | v3_main/v3_main-002901
+  Q: is the bird on your right
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off (not readable) | curtain open | cat near | eye covered False
+  clearly seen: none | faint: jade, cake, cat
+  A: my eye is small. i cannot tell that.
+
+[140] contract v1 | v3_main/v3_main-002839
+  Q: what do you notice
+  light soft | time evening | weather snow | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: mug(yellow, side left, on the sill) | faint: none
+  A: the human gave me an eye. it sits on my pot.
+
+[141] contract v1 | v3_main/v3_main-003675
+  Q: describe what you see
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off (not readable) | curtain open | cat near | eye covered False
+  clearly seen: none | faint: watering_can, cat
+  A: it is dark in here.
+
+[142] contract v1 | v3_main/v3_main-002477
+  Q: tell me what you see
+  light direct | time noon | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: none | faint: none
+  A: direct sun. the lamp glows warm.
+
+[143] contract v1 | v3_main/v3_main-002477
+  Q: tell me what you see
+  light direct | time noon | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: none | faint: none
+  A: direct sun on the sill. the lamp glows warm.
+
+[144] contract v1 | v5_vpairs/v5_vpairs-00215a
+  Q: are you hungry
+  light dim | time morning | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain half (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), watering_can(green, side middle, on the sill), watering_can(-, side left, on the sill), ball(yellow, side left, on the sill), cat(white, side left/middle, on the sill) | faint: none
+  A: yes. the light is dim. i want more sun.
+
+[145] contract v1 | v3_main/v3_main-001958
+  Q: what can you see
+  light dark (dark) | time night | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain closed | cat near | eye covered False
+  clearly seen: none | faint: jade, ball, cat
+  A: the sill is dark.
+
+[146] contract v1 | v3_main/v3_main-005592
+  Q: what does the sill look like
+  light soft | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), ball(red, side left, on the sill), pigeon(-, side middle/right), robin(-, side right) | faint: none
+  A: the sill, the window and the sky.
+
+[147] contract v1 | v3_main/v3_main-001663
+  Q: tell me what you see
+  light bright | time noon | weather snow | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: jade(-, side left, on the sill), cat(white, side left/middle) | faint: none
+  A: bright light fills the sill and i see the cat.
+
+[148] contract v2 | v3_main/v3_main-005535
+  Q: where can you see the watering can
+  light direct | time noon | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), cat(orange, side left), pigeon(-, side middle), book(green, side left, on the sill) | faint: none
+  A: my eye is too small for that. i cannot tell.
+
+[149] contract v1 | v3_main/v3_main-001494
+  Q: is there a jade plant
+  light bright | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: watering_can(blue, side middle/right, on the sill), cake(-, side left, on the sill), cat(orange, side left), pigeon(-, side right), mug(blue, side left, on the sill) | faint: none
+  A: no. my eye finds no jade.
+
+[150] contract v2 | v3_main/v3_main-005909
+  Q: where can you see the bird
+  light dim | time evening | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cat(grey, side left) | faint: none
+  A: my eye is small. i cannot tell.
+
+[151] contract v1 | v3_main/v3_main-001277
+  Q: what do you notice?
+  light dim | time evening | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side middle, on the sill), ball(red, side left, on the sill) | faint: none
+  A: dim light. the lamp glows warm.
+
+[152] contract v1 | v3_main/v3_main-001354
+  Q: what time is it
+  light dim | time night | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side right, on the sill), cat(orange, side left/middle, on the sill), spray_bottle(white, side middle, on the sill) | faint: none
+  A: it is night. i cannot tell the hour.
+
+[153] contract v2 | v3_main/v3_main-002805
+  Q: where do you see the jade plant
+  light dim | time night | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain closed (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side middle/right, on the sill) | faint: watering_can, ball
+  A: my eye is small. i cannot tell that.
+
+[154] contract v1 | v3_main/v3_main-005813
+  Q: is it wet outside
+  light soft | time noon | weather snow | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(yellow, side left/middle, on the sill) | faint: none
+  A: yes. snow is falling outside.
+
+[155] contract v1 | v3_main/v3_main-004569
+  Q: what does your eye see
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off | curtain open | cat on_sill | eye covered False
+  clearly seen: none | faint: jade, cake, cat, spray_bottle
+  A: the sill is dark.
+
+[156] contract v1 | v3_main/v3_main-004315
+  Q: is the room dark
+  light direct | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left/middle, on the sill) | faint: none
+  A: no. direct sun.
+
+[157] contract v2 | v3_main/v3_main-000927
+  Q: see a cup anywhere
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: mug(blue, side left, on the sill) | faint: none
+  A: my eye is small.
+
+[158] contract v1 | v3_main/v3_main-000040
+  Q: is the room dark?
+  light soft | time noon | weather rain | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(-, side left, on the sill) | faint: none
+  A: yes, it is soft.
+
+[159] contract v1 | v3_main/v3_main-004569
+  Q: what is in your view
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off | curtain open | cat on_sill | eye covered False
+  clearly seen: none | faint: jade, cake, cat, spray_bottle
+  A: the sill is dark. i can barely see.
+
+[160] contract v1 | v5_vpairs/v5_vpairs-00311a
+  Q: is it raining
+  light soft | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: cat(orange, side left, on the sill), mug(yellow, side middle, on the sill), spray_bottle(white, side left/middle, on the sill) | faint: none
+  A: yes. cloudy out there.
+
+[161] contract v1 | v3_main/v3_main-001233
+  Q: is the room bright
+  light direct | time morning | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), ball(red, side left, on the sill), book(blue, side left, on the sill) | faint: none
+  A: yes. the sun is right on me. direct sun.
+
+[162] contract v2 | v3_main/v3_main-003386
+  Q: is the cat up there on the sill
+  light bright | time morning | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), watering_can(red, side middle, on the sill), cat(orange, side left), pigeon(-, side middle) | faint: none
+  A: yes. the cat is here.
+
+[163] contract v1 | v3_main/v3_main-003171
+  Q: is the cat here
+  light dim | time evening | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(yellow, side left, on the sill) | faint: cake
+  A: no. i see no cat.
+
+[164] contract v2 | v3_main/v3_main-000328
+  Q: what colour is the ball
+  light soft | time evening | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(green, side left, on the sill), ball(yellow, side middle/right, on the sill) | faint: none
+  A: my eye is small.
+
+[165] contract v2 | v3_main/v3_main-000766
+  Q: do you know what colour the book is
+  light dark (dark) | time night | weather rain | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: none | faint: watering_can
+  A: my eye is small.
+
+[166] contract v1 | v3_main/v3_main-003386
+  Q: is it sunny
+  light bright | time morning | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), watering_can(red, side middle, on the sill), cat(orange, side left), pigeon(-, side middle) | faint: none
+  A: yes. bright light fills the sill.
+
+[167] contract v2 | v3_main/v3_main-003925
+  Q: is the mug still here
+  light soft | time evening | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(yellow, side left, on the sill), pigeon(-, side middle/right) | faint: none
+  A: my eye is small. i cannot tell.
+
+[168] contract v1 | v5_vpairs/v5_vpairs-00070b
+  Q: are you hungry
+  light dim | time evening | weather rain | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cat(grey, side left/middle), mug(red, side right, on the sill), spray_bottle(blue, side right, on the sill) | faint: none
+  A: yes. only dim light here. i am hungry.
+
+[169] contract v2 | v3_main/v3_main-001174
+  Q: where has the cat gone
+  light direct | time morning | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: watering_can(red, side middle/right, on the sill), cat(grey, side middle), pigeon(-, side middle) | faint: none
+  A: my eye is small. i cannot tell.
+
+[170] contract v2 | v3_main/v3_main-005219
+  Q: is the ball red
+  light soft | time morning | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: watering_can(red, side middle, on the sill), ball(blue, side middle/right, on the sill) | faint: cat, book
+  A: my eye is too small for that.
+
+[171] contract v1 | v3_main/v3_main-000315
+  Q: is there a watering can
+  light soft | time evening | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), watering_can(red, side middle, on the sill), pigeon(-, side middle/right), book(green, side left/middle, on the sill) | faint: none
+  A: yes. the watering can is here.
+
+[172] contract v1 | v3_main/v3_main-004092
+  Q: is the room bright
+  light direct | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), ball(red, side middle/right, on the sill), pigeon(-, side middle), robin(-, side right) | faint: none
+  A: yes. it is direct on the sill.
+
+[173] contract v1 | v3_main/v3_main-003419
+  Q: can you see the cake?
+  light soft | time morning | weather rain | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cake(-, side left, on the sill), cat(orange, side left) | faint: ball
+  A: yes. i see the cake.
+
+[174] contract v1 | v3_main/v3_main-001450
+  Q: what can you see
+  light bright | time noon | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), watering_can(green, side left, on the sill) | faint: none
+  A: bright light fills the sill. i see the watering can.
+
+[175] contract v1 | v3_main/v3_main-005909
+  Q: what is in front of you
+  light dim | time evening | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cat(grey, side left) | faint: none
+  A: dim light. not much sun for me. my eye finds the cat.
+
+[176] contract v2 | v3_main/v3_main-003176
+  Q: is the cat up there on the sill
+  light dim | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), watering_can(green, side left, on the sill), book(blue, side left/middle, on the sill) | faint: none
+  A: no. the cat is not here.
+
+[177] contract v2 | v3_main/v3_main-005368
+  Q: can you tell the colour of the ball
+  light dim | time night | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill), ball(blue, side left, on the sill) | faint: cake
+  A: my eye is small. i cannot tell that.
+
+[178] contract v1 | v3_main/v3_main-000755
+  Q: is there a cake
+  light bright | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side middle, on the sill), ball(yellow, side middle/right, on the sill), cat(white, side left, on the sill), mug(yellow, side left, on the sill) | faint: none
+  A: no. i do not see a piece of cake.
+
+[179] contract v1 | v3_main/v3_main-001200
+  Q: is a storm raging
+  light soft | time evening | weather storm | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(red, side right, on the sill) | faint: ball
+  A: a storm outside is here. the sky is dark and wild.
+
+[180] contract v1 | v3_main/v3_main-003277
+  Q: what do you notice
+  light direct | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: pigeon(-, side middle/right), pigeon(-, side right) | faint: none
+  A: the sun is right on me. a bird is in view.
+
+[181] contract v1 | v3_main/v3_main-005851
+  Q: do you fancy some light
+  light bright | time morning | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), watering_can(blue, side left, on the sill), watering_can(-, side left, on the sill), cake(-, side left/middle, on the sill) | faint: none
+  A: yes. the window is bright. i am full of light.
+
+[182] contract v1 | v3_main/v3_main-001258
+  Q: is there plenty of light
+  light soft | time evening | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side middle, on the sill), spray_bottle(white, side left, on the sill) | faint: none
+  A: no. gentle on my spines.
+
+[183] contract v1 | v3_main/v3_main-004397
+  Q: what is in your view
+  light dim | time evening | weather storm | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: jade(-, side left, on the sill), ball(red, side middle/right, on the sill), cat(grey, side left/middle) | faint: none
+  A: dim light. the light is low. my eye finds the cat.
+
+[184] contract v1 | v3_main/v3_main-004384
+  Q: tell me what you see
+  light soft | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: cat(orange, side left/middle) | faint: ball
+  A: soft light. my eye finds the cat.
+
+[185] contract v2 | v3_main/v3_main-003668
+  Q: what colour is the book there
+  light soft | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), ball(blue, side left, on the sill) | faint: none
+  A: my eye is too small for that. i cannot tell that.
+
+[186] contract v1 | v3_main/v3_main-003066
+  Q: is the sky free of clouds
+  light soft | time evening | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(red, side middle, on the sill), ball(red, side middle/right, on the sill), cat(white, side left, on the sill) | faint: none
+  A: yes, not a cloud in the sky.
+
+[187] contract v1 | v3_main/v3_main-002839
+  Q: is there a jade plant
+  light soft | time evening | weather snow | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: mug(yellow, side left, on the sill) | faint: none
+  A: no. i do not see the jade plant.
+
+[188] contract v1 | v3_main/v3_main-005976
+  Q: is the room bright
+  light soft | time morning | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cat(white, side left), pigeon(-, side middle), robin(-, side right), spray_bottle(white, side middle/right, on the sill) | faint: none
+  A: no. it is soft.
+
+[189] contract v2 | v3_main/v3_main-001388
+  Q: is the cat on the windowsill
+  light bright | time noon | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: cake(-, side middle, on the sill), cat(grey, side left/middle), pigeon(-, side right), pigeon(-, side middle), spray_bottle(blue, side left, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[190] contract v1 | v3_main/v3_main-002092
+  Q: is the cat here
+  light bright | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(red, side middle, on the sill), pigeon(-, side right) | faint: none
+  A: no. there is no cat in view.
+
+[191] contract v1 | v3_main/v3_main-003140
+  Q: what do you see
+  light dark (dark) | time night | weather clear | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: none | faint: ball
+  A: the room is dark.
+
+[192] contract v2 | v3_main/v3_main-005584
+  Q: what colour does the cat have
+  light dark (dark) | time night | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain half | cat near | eye covered False
+  clearly seen: none | faint: jade, cat, mug
+  A: my eye is small. i cannot tell that.
+
+[193] contract v1 | v3_main/v3_main-000742
+  Q: what colour is the mister there
+  light soft | time morning | weather snow | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), spray_bottle(white, side middle, on the sill) | faint: cake
+  A: my small eye cannot tell that.
+
+[194] contract v1 | v3_main/v3_main-000844
+  Q: do you see snow falling
+  light dim | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), cake(-, side left, on the sill), pigeon(-, side right) | faint: none
+  A: yes. not a cloud in the sky.
+
+[195] contract v2 | v3_main/v3_main-001151
+  Q: is the cat on the windowsill
+  light bright | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cat(orange, side left/middle) | faint: cake
+  A: my eye is small. i cannot tell that.
+
+[196] contract v1 | v3_main/v3_main-003140
+  Q: what do you see
+  light dark (dark) | time night | weather clear | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: none | faint: ball
+  A: it is dark.
+
+[197] contract v2 | v3_main/v3_main-005505
+  Q: on what side is the cake
+  light soft | time dawn | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side middle, on the sill), mug(yellow, side middle, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[198] contract v2 | v3_main/v3_main-000772
+  Q: what colour does the cat have
+  light bright | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: watering_can(green, side middle/right, on the sill), cat(white, side left/middle) | faint: none
+  A: my eye is too small for that. i cannot tell that.
+
+[199] contract v1 | v3_main/v3_main-003034
+  Q: is there a cake
+  light dim | time morning | weather rain | sky readable
+  lamp on | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: cake(-, side middle, on the sill), ball(red, side middle, on the sill), cat(orange, side left/middle, on the sill) | faint: none
+  A: yes. i see a piece of cake.
+
+[200] contract v1 | v3_main/v3_main-001277
+  Q: what do you notice?
+  light dim | time evening | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side middle, on the sill), ball(red, side left, on the sill) | faint: none
+  A: only dim light here. not much sun for me. the lamp glows warm.
+
+[201] contract v1 | v3_main/v3_main-002079
+  Q: do you get enough light
+  light direct | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(green, side left/middle, on the sill) | faint: none
+  A: yes. the sun is right on me. direct sun.
+
+[202] contract v2 | v3_main/v3_main-003889
+  Q: what color is the ball
+  light soft | time dawn | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: cat(orange, side left/middle) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[203] contract v1 | v3_main/v3_main-004198
+  Q: what does the sill look like
+  light bright | time noon | weather clear | sky readable
+  lamp on (not readable) | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: watering_can(blue, side middle/right, on the sill), watering_can(-, side left, on the sill) | faint: cat
+  A: the sill is bright. the lamp glows warm.
+
+[204] contract v1 | v3_main/v3_main-003759
+  Q: describe what you see
+  light soft | time morning | weather rain | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain closed (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(red, side middle/right, on the sill), cat(grey, side left) | faint: ball
+  A: soft light on the sill. i spot the cat.
+
+[205] contract v2 | v3_main/v3_main-005546
+  Q: what colour does the ball have
+  light dim | time evening | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain closed (clearly seen) | cat away | eye covered False
+  clearly seen: ball(blue, side left, on the sill) | faint: none
+  A: my eye is too small for that. i cannot tell that.
+
+[206] contract v1 | v3_main/v3_main-001291
+  Q: what does the sill look like
+  light soft | time morning | weather snow | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), mug(red, side middle, on the sill) | faint: none
+  A: the sill is cold. the sky is dark and wild.
+
+[207] contract v1 | v3_main/v3_main-001604
+  Q: what is in your view
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: none | faint: jade, watering_can, ball
+  A: the sill is dark. i can barely see.
+
+[208] contract v2 | v3_main/v3_main-001523
+  Q: is the book near the window
+  light soft | time dawn | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle, on the sill), watering_can(-, side left, on the sill) | faint: cat
+  A: my small eye cannot tell that.
+
+[209] contract v1 | v3_main/v3_main-005681
+  Q: are you longing for light
+  light bright | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill) | faint: none
+  A: yes, the window is bright. i am full of light.
+
+[210] contract v2 | v3_main/v3_main-000231
+  Q: where is the jade
+  light soft | time noon | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side left, on the sill) | faint: cat
+  A: my eye is too small for that. i cannot tell.
+
+[211] contract v1 | v3_main/v3_main-005428
+  Q: is there a cake
+  light dim | time noon | weather rain | sky NOT readable (i cannot see outside from here.)
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(-, side right, on the sill), cake(-, side right, on the sill) | faint: ball, book
+  A: no. there is no cake in view.
+
+[212] contract v2 | v3_main/v3_main-005846
+  Q: can you tell the colour of the book
+  light soft | time noon | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain closed (clearly seen) | cat near | eye covered False
+  clearly seen: cat(orange, side left), book(green, side middle, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[213] contract v2 | v3_main/v3_main-001929
+  Q: where can you see the cake
+  light soft | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: cake(-, side right, on the sill), cat(grey, side middle/right, on the sill), pigeon(-, side right) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[214] contract v2 | v3_main/v3_main-001855
+  Q: is the jade on the right
+  light dim | time dawn | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side left, on the sill), pigeon(-, side right), book(red, side middle/right, on the sill) | faint: none
+  A: my eye is small.
+
+[215] contract v2 | v3_main/v3_main-002894
+  Q: can you see what colour the watering can is
+  light soft | time noon | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(green, side left, on the sill) | faint: none
+  A: my eye is small.
+
+[216] contract v2 | v5_vpairs/v5_vpairs-00044b
+  Q: what colour is the cat
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cake(-, side left/middle, on the sill), cat(orange, side left), book(green, side middle, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[217] contract v1 | v3_main/v3_main-000999
+  Q: is there a jade plant
+  light dim | time evening | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: watering_can(blue, side right, on the sill), cat(grey, side left) | faint: none
+  A: no, i do not see the jade plant.
+
+[218] contract v1 | v3_main/v3_main-004205
+  Q: is the cat here
+  light dim | time noon | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left/middle, on the sill), pigeon(-, side middle) | faint: none
+  A: no. the cat is not here.
+
+[219] contract v1 | v3_main/v3_main-005941
+  Q: is the sky free of clouds
+  light dim | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: cat(grey, side left, on the sill) | faint: none
+  A: no. grey clouds cover the sky.
+
+[220] contract v1 | v3_main/v3_main-003506
+  Q: is there a ball
+  light soft | time noon | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain half (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(blue, side left, on the sill) | faint: cake, cat
+  A: no. i see no ball.
+
+[221] contract v1 | v3_main/v3_main-003026
+  Q: do you see snow falling
+  light dim | time noon | weather storm | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), ball(blue, side left, on the sill), spray_bottle(white, side middle, on the sill) | faint: none
+  A: yes, a little snow is falling.
+
+[222] contract v1 | v3_main/v3_main-005219
+  Q: is there a jade plant
+  light soft | time morning | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: watering_can(red, side middle, on the sill), ball(blue, side middle/right, on the sill) | faint: cat, book
+  A: no. i see no jade.
+
+[223] contract v1 | v3_main/v3_main-000490
+  Q: is the cake on the left?
+  light bright | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: cat(orange, side left/middle), mug(white, side middle/right, on the sill) | faint: cake
+  A: my eye is small. i cannot tell that.
+
+[224] contract v1 | v3_main/v3_main-004533
+  Q: describe what you see
+  light dim | time evening | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(red, side middle, on the sill), cake(-, side middle, on the sill) | faint: none
+  A: dim light. the lamp glows warm.
+
+[225] contract v1 | v3_main/v3_main-002067
+  Q: what can you see
+  light soft | time noon | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), cat(orange, side middle), spray_bottle(blue, side left, on the sill) | faint: none
+  A: soft light. the cat is here.
+
+[226] contract v1 | v3_main/v3_main-000012
+  Q: are you full now
+  light soft | time noon | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), pigeon(-, side middle) | faint: watering_can, mug
+  A: the light is soft. i could use a bit more light.
+
+[227] contract v1 | v3_main/v3_main-001472
+  Q: is it gloomy
+  light bright | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: watering_can(blue, side middle/right, on the sill), ball(yellow, side left, on the sill), cat(orange, side left), pigeon(-, side right) | faint: none
+  A: bright light. i soak it up.
+
+[228] contract v1 | v3_main/v3_main-001233
+  Q: what is in your view
+  light direct | time morning | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), ball(red, side left, on the sill), book(blue, side left, on the sill) | faint: none
+  A: the sun shines right on the sill. the lamp glows warm.
+
+[229] contract v1 | v3_main/v3_main-002195
+  Q: do you get enough light
+  light bright | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: pigeon(-, side right), mug(blue, side middle/right, on the sill), spray_bottle(white, side middle, on the sill) | faint: cake
+  A: yes, the window is bright.
+
+[230] contract v1 | v3_main/v3_main-003959
+  Q: are you satisfied with the light?
+  light bright | time noon | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), watering_can(-, side left, on the sill) | faint: none
+  A: yes. bright light fills the sill. i soak it up.
+
+[231] contract v1 | v3_main/v3_main-001604
+  Q: what is in your view
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: none | faint: jade, watering_can, ball
+  A: the sill is dark.
+
+[232] contract v1 | v3_main/v3_main-001437
+  Q: is the sky free of clouds
+  light dim | time evening | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: cat(grey, side left, on the sill), mug(white, side left, on the sill) | faint: none
+  A: yes. it is clear.
+
+[233] contract v1 | v3_main/v3_main-003290
+  Q: what is in your view
+  light dim | time evening | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), ball(blue, side middle, on the sill) | faint: watering_can
+  A: dim light. the light is low. i see the jade plant.
+
+[234] contract v2 | v3_main/v3_main-004894
+  Q: is the cat white
+  light soft | time noon | weather snow | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(blue, side left, on the sill), mug(white, side middle/right, on the sill), spray_bottle(white, side left, on the sill) | faint: none
+  A: no. my eye finds no cat.
+
+[235] contract v1 | v3_main/v3_main-001234
+  Q: what does the sill look like
+  light bright | time noon | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on (not readable) | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side middle, on the sill), watering_can(-, side left, on the sill), mug(white, side left/middle, on the sill) | faint: none
+  A: the sill is bright. i see the cat.
+
+[236] contract v2 | v3_main/v3_main-005476
+  Q: where is the watering can
+  light soft | time noon | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain closed (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(blue, side middle, on the sill), cat(white, side left) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[237] contract v2 | v3_main/v3_main-004276
+  Q: where do you see the watering can
+  light dim | time noon | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side middle, on the sill), cake(-, side right, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[238] contract v2 | v3_main/v3_main-004961
+  Q: which side is the jade on
+  light dim | time morning | weather snow | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side right, on the sill) | faint: none
+  A: my eye is small.
+
+[239] contract v1 | v3_main/v3_main-002055
+  Q: what does the sill look like
+  light dim | time dawn | weather rain | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill) | faint: watering_can
+  A: the sill is dim. my eye finds the jade plant.
+
+[240] contract v1 | v3_main/v3_main-002391
+  Q: what do you notice
+  light dark (dark) | time night | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half | cat on_sill | eye covered False
+  clearly seen: none | faint: cat
+  A: it is dark.
+
+[241] contract v1 | v3_main/v3_main-002963
+  Q: what can you see
+  light dark (dark) | time night | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half | cat away | eye covered False
+  clearly seen: none | faint: jade, cake, ball
+  A: the sill is dark.
+
+[242] contract v1 | v5_vpairs/v5_vpairs-00076a
+  Q: is it raining
+  light dim | time dawn | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cat(white, side left), pigeon(-, side middle), book(blue, side middle, on the sill) | faint: none
+  A: no. the sky is clear.
+
+[243] contract v1 | v3_main/v3_main-002252
+  Q: what is the weather like
+  light soft | time morning | weather rain | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: none | faint: ball
+  A: rain.
+
+[244] contract v1 | v3_main/v3_main-005796
+  Q: what is in your view
+  light soft | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: watering_can(green, side right, on the sill), cat(white, side left/middle) | faint: none
+  A: soft light on the sill. the cat is here.
+
+[245] contract v1 | v3_main/v3_main-003978
+  Q: what do you see?
+  light soft | time evening | weather rain | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), watering_can(-, side left, on the sill), cake(-, side left, on the sill), mug(white, side middle/right, on the sill) | faint: none
+  A: soft light on the sill. my eye finds the watering can.
+
+[246] contract v1 | v3_main/v3_main-002631
+  Q: is the cat here
+  light soft | time evening | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: cat(orange, side left, on the sill), pigeon(-, side right), book(green, side left/middle, on the sill) | faint: none
+  A: yes. i see the cat.
+
+[247] contract v1 | v3_main/v3_main-002018
+  Q: do you see snow falling
+  light dim | time evening | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), watering_can(red, side middle/right, on the sill), ball(red, side left, on the sill) | faint: none
+  A: no. snow is falling outside.
+
+[248] contract v2 | v3_main/v3_main-002631
+  Q: on what side is the bird
+  light soft | time evening | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: cat(orange, side left, on the sill), pigeon(-, side right), book(green, side left/middle, on the sill) | faint: none
+  A: my eye is small.
+
+[249] contract v1 | v3_main/v3_main-000827
+  Q: is there a ball
+  light dim | time morning | weather rain | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on (not readable) | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), watering_can(green, side middle/right, on the sill), watering_can(-, side left, on the sill) | faint: cake
+  A: no. i see no ball.
+
+[250] contract v1 | v3_main/v3_main-004100
+  Q: is the room dark
+  light soft | time noon | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: pigeon(-, side middle), pigeon(-, side right) | faint: none
+  A: no. it is soft.
+
+[251] contract v1 | v3_main/v3_main-003525
+  Q: is there a jade plant
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cake(-, side left/middle, on the sill), cat(grey, side left), book(green, side middle, on the sill) | faint: none
+  A: no. i see no jade.
+
+[252] contract v1 | v3_main/v3_main-002959
+  Q: what does your eye see?
+  light dark (dark) | time night | weather clear | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: cake(-, side middle/right, on the sill) | faint: watering_can
+  A: the sill is dark. i spot some cake.
+
+[253] contract v2 | v3_main/v3_main-005452
+  Q: can you tell the colour of the ball
+  light soft | time noon | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(blue, side left, on the sill), mug(white, side left/middle, on the sill) | faint: cake
+  A: my eye is small. i cannot tell that.
+
+[254] contract v1 | v3_main/v3_main-003287
+  Q: what do you notice
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off | curtain open | cat near | eye covered False
+  clearly seen: none | faint: cat, mug, book, spray_bottle
+  A: it is dark.
+
+[255] contract v1 | v3_main/v3_main-004533
+  Q: describe what you see
+  light dim | time evening | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(red, side middle, on the sill), cake(-, side middle, on the sill) | faint: none
+  A: only dim light here. not much sun for me. the lamp glows.
+
+[256] contract v1 | v3_main/v3_main-004993
+  Q: what does the sill look like
+  light soft | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), mug(yellow, side left, on the sill) | faint: none
+  A: the sill is my window and the sky is clear.
+
+[257] contract v1 | v3_main/v3_main-005853
+  Q: have you had your fill of light
+  light bright | time morning | weather rain | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: spray_bottle(blue, side right, on the sill) | faint: ball
+  A: my eye looks at the sill and i am full.
+
+[258] contract v1 | v3_main/v3_main-005813
+  Q: is the sky free of clouds
+  light soft | time noon | weather snow | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(yellow, side left/middle, on the sill) | faint: none
+  A: no. the sky is grey.
+
+[259] contract v1 | v3_main/v3_main-003913
+  Q: tell me what you see?
+  light dim | time noon | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(blue, side left/middle, on the sill) | faint: none
+  A: dim light. not much sun for me. my eye finds a ball.
+
+[260] contract v2 | v3_main/v3_main-000297
+  Q: can you tell the colour of the cat
+  light soft | time morning | weather storm | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: ball(yellow, side middle, on the sill), cat(white, side left), mug(white, side left, on the sill), book(red, side middle/right, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[261] contract v1 | v3_main/v3_main-002946
+  Q: is the sky free of clouds
+  light dim | time noon | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: ball(red, side left, on the sill), cat(grey, side left/middle), book(green, side middle/right, on the sill) | faint: none
+  A: yes. rain falls outside.
+
+[262] contract v1 | v3_main/v3_main-002461
+  Q: what do you see?
+  light soft | time dawn | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat near | eye covered False
+  clearly seen: cake(-, side middle, on the sill), cat(white, side left), mug(red, side middle, on the sill), book(red, side middle, on the sill) | faint: none
+  A: soft light on the sill. the cat is in view.
+
+[263] contract v2 | v3_main/v3_main-005989
+  Q: where do you see the cake
+  light dark (dark) | time night | weather clear | sky readable
+  lamp off (not readable) | curtain open | cat on_sill | eye covered False
+  clearly seen: cake(-, side middle, on the sill) | faint: cat, mug, spray_bottle
+  A: my eye is small. i cannot tell that.
+
+[264] contract v2 | v3_main/v3_main-001258
+  Q: what color is the watering can
+  light soft | time evening | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side middle, on the sill), spray_bottle(white, side left, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[265] contract v2 | v3_main/v3_main-001873
+  Q: on what side is the bird
+  light dark (dark) | time night | weather clear | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: none | faint: mug
+  A: my eye is small.
+
+[266] contract v1 | v3_main/v3_main-004384
+  Q: tell me what you see
+  light soft | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: cat(orange, side left/middle) | faint: ball
+  A: soft light on the sill. my eye finds the cat.
+
+[267] contract v1 | v3_main/v3_main-002304
+  Q: do you see snow falling
+  light soft | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side right, on the sill), robin(-, side right), mug(yellow, side left, on the sill) | faint: none
+  A: no. clear skies outside. not a cloud in the sky.
+
+[268] contract v1 | v3_main/v3_main-003090
+  Q: how is it outside
+  light soft | time dawn | weather snow | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill) | faint: none
+  A: snow falls outside.
+
+[269] contract v1 | v3_main/v3_main-000035
+  Q: what do you notice
+  light dim | time morning | weather rain | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain closed (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(-, side right, on the sill) | faint: cake, spray_bottle
+  A: only dim light here. the lamp is on.
+
+[270] contract v1 | v3_main/v3_main-001927
+  Q: tell me the weather
+  light dim | time night | weather clear | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: none | faint: ball, mug
+  A: it is night out there. i cannot tell the weather.
+
+[271] contract v2 | v3_main/v3_main-000149
+  Q: is the cat white
+  light soft | time noon | weather rain | sky readable
+  lamp on | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: cake(-, side middle/right, on the sill), cat(white, side left/middle) | faint: none
+  A: yes. i see the cat.
+
+[272] contract v1 | v3_main/v3_main-002300
+  Q: tell me about the light?
+  light direct | time morning | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side left, on the sill), cake(-, side middle, on the sill), cat(white, side left), pigeon(-, side middle/right) | faint: none
+  A: direct sun.
+
+[273] contract v1 | v3_main/v3_main-003025
+  Q: see a cake anywhere
+  light dim | time night | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: book(red, side right, on the sill) | faint: watering_can, ball
+  A: no, i do not see the cake.
+
+[274] contract v2 | v3_main/v3_main-003404
+  Q: where has the cat gone
+  light dim | time night | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: none | faint: mug
+  A: my eye is small. i cannot tell that.
+
+[275] contract v2 | v3_main/v3_main-000542
+  Q: on what side is the bird
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: none | faint: cake, ball, mug
+  A: my eye is small. i cannot tell that.
+
+[276] contract v2 | v3_main/v3_main-004698
+  Q: on which side is the jade
+  light soft | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(yellow, side middle, on the sill) | faint: none
+  A: my eye is small.
+
+[277] contract v1 | v3_main/v3_main-000664
+  Q: what do you notice
+  light soft | time morning | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain closed (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(blue, side left, on the sill) | faint: none
+  A: soft light on the sill. the lamp glows.
+
+[278] contract v1 | v3_main/v3_main-003138
+  Q: is a mug there
+  light soft | time noon | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain half (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side middle, on the sill), watering_can(blue, side left, on the sill), book(green, side middle/right, on the sill) | faint: cat
+  A: my eye is small.
+
+[279] contract v1 | v3_main/v3_main-003439
+  Q: describe what you see
+  light dim | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: none | faint: none
+  A: only dim light here. not much sun for me. the lamp is on.
+
+[280] contract v2 | v3_main/v3_main-000275
+  Q: is the book there
+  light soft | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: cat(white, side middle), mug(yellow, side middle/right, on the sill), spray_bottle(white, side left, on the sill) | faint: none
+  A: my small eye cannot tell that.
+
+[281] contract v1 | v3_main/v3_main-004205
+  Q: is the curtain closed now
+  light dim | time noon | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left/middle, on the sill), pigeon(-, side middle) | faint: none
+  A: no. the curtain hangs to the side.
+
+[282] contract v1 | v3_main/v3_main-005425
+  Q: is the lamp shining?
+  light dim | time evening | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), ball(yellow, side left/middle, on the sill) | faint: mug
+  A: the lamp is not on.
+
+[283] contract v1 | v3_main/v3_main-004921
+  Q: what does the sill look like
+  light bright | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side right, on the sill) | faint: ball, mug
+  A: the sill is bright. i see the watering can.
+
+[284] contract v1 | v3_main/v3_main-002119
+  Q: what do you see?
+  light dim | time night | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: jade(-, side left, on the sill) | faint: ball, cat
+  A: the light is dim. not much sun for me. the jade plant is here.
+
+[285] contract v1 | v3_main/v3_main-001061
+  Q: what does the sill look like
+  light soft | time evening | weather snow | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain closed (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), spray_bottle(white, side right, on the sill) | faint: cake
+  A: the sill is soft. the lamp glows warm.
+
+[286] contract v1 | v3_main/v3_main-000341
+  Q: is a cup in your view?
+  light dim | time noon | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), mug(yellow, side middle/right, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[287] contract v2 | v3_main/v3_main-004237
+  Q: is the book green
+  light dim | time evening | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), mug(yellow, side middle, on the sill), book(blue, side left, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[288] contract v1 | v3_main/v3_main-001477
+  Q: is the cat here
+  light dim | time noon | weather rain | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill) | faint: none
+  A: no. the cat is not here.
+
+[289] contract v1 | v3_main/v3_main-003044
+  Q: is it gloomy?
+  light direct | time noon | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: none | faint: watering_can
+  A: no. direct sun on the sill.
+
+[290] contract v2 | v3_main/v3_main-005518
+  Q: where is the cat
+  light dark (dark) | time night | weather cloudy | sky readable
+  lamp off (not readable) | curtain open | cat away | eye covered False
+  clearly seen: none | faint: watering_can, cake, book
+  A: my eye is small. i cannot tell that.
+
+[291] contract v2 | v3_main/v3_main-004295
+  Q: what colour does the jade plant have
+  light soft | time evening | weather rain | sky NOT readable (i cannot see outside from here.)
+  lamp on (not readable) | curtain open | cat away | eye covered True
+  clearly seen: none | faint: none
+  A: something covers my eye. i see nothing.
+
+[292] contract v1 | v3_main/v3_main-002548
+  Q: is there a watering can
+  light soft | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side left, on the sill), ball(red, side middle/right, on the sill), cat(white, side left/middle, on the sill) | faint: none
+  A: no. the watering can is not here.
+
+[293] contract v2 | v3_main/v3_main-005358
+  Q: where has the cat gone
+  light soft | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(red, side left, on the sill), spray_bottle(white, side left, on the sill) | faint: mug
+  A: my eye is too small for that. i cannot tell that.
+
+[294] contract v2 | v3_main/v3_main-003759
+  Q: is the cat up there on the sill
+  light soft | time morning | weather rain | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain closed (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(red, side middle/right, on the sill), cat(grey, side left) | faint: ball
+  A: yes. the cat is in view.
+
+[295] contract v1 | v3_main/v3_main-005007
+  Q: is the cat here
+  light dim | time noon | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: watering_can(red, side left, on the sill), ball(yellow, side middle, on the sill), cat(white, side left) | faint: spray_bottle
+  A: no. the cat is not here.
+
+[296] contract v1 | v3_main/v3_main-003544
+  Q: what can you see
+  light soft | time noon | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: none | faint: none
+  A: soft light on the sill. rain.
+
+[297] contract v1 | v3_main/v3_main-005282
+  Q: is the cat near the window
+  light dim | time morning | weather storm | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: ball(yellow, side middle/right, on the sill), cat(grey, side left/middle) | faint: none
+  A: yes, i spot the cat.
+
+[298] contract v1 | v3_main/v3_main-000232
+  Q: is the lamp switched off
+  light bright | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side right, on the sill), cat(grey, side left/middle, on the sill), pigeon(-, side middle), pigeon(-, side right), mug(red, side middle, on the sill) | faint: none
+  A: yes. the lamp is off.
+
+[299] contract v1 | v5_vpairs/v5_vpairs-00345b
+  Q: are you hungry
+  light soft | time dawn | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain half (clearly seen) | cat on_sill | eye covered False
+  clearly seen: watering_can(-, side left, on the sill), cat(orange, side left/middle, on the sill) | faint: none
+  A: yes. just a little. soft light on the sill.
+
+[300] contract v2 | v3_main/v3_main-002096
+  Q: is the cat up there on the sill
+  light soft | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side right, on the sill), cake(-, side right, on the sill), cat(orange, side middle, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[301] contract v1 | v3_main/v3_main-001291
+  Q: what does the sill look like
+  light soft | time morning | weather snow | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), mug(red, side middle, on the sill) | faint: none
+  A: the sill is cold. the sky is out of view.
+
+[302] contract v2 | v3_main/v3_main-003811
+  Q: on which side is the cake
+  light dim | time evening | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cake(-, side right, on the sill), book(red, side left, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[303] contract v1 | v3_main/v3_main-003066
+  Q: is there a cake
+  light soft | time evening | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(red, side middle, on the sill), ball(red, side middle/right, on the sill), cat(white, side left, on the sill) | faint: none
+  A: no. the cake is not here.
+
+[304] contract v1 | v3_main/v3_main-000220
+  Q: what does your eye see
+  light dim | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(red, side left, on the sill), cake(-, side left, on the sill), pigeon(-, side middle/right), mug(red, side middle, on the sill) | faint: none
+  A: dim light. not much sun for me. i spot a watering can.
+
+[305] contract v1 | v3_main/v3_main-003270
+  Q: look. what is there
+  light bright | time morning | weather storm | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), ball(red, side left, on the sill), cat(orange, side left), book(green, side left/middle, on the sill) | faint: none
+  A: bright light. i spot the cat.
+
+[306] contract v1 | v3_main/v3_main-001725
+  Q: what is in front of you
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: pigeon(-, side middle) | faint: ball
+  A: direct sun. a bird sits outside.
+
+[307] contract v1 | v3_main/v3_main-004758
+  Q: what is in your view
+  light dim | time evening | weather rain | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(-, side left, on the sill) | faint: none
+  A: dim light. the light is low. there is a watering can.
+
+[308] contract v1 | v3_main/v3_main-004826
+  Q: has the night begun?
+  light dark (dark) | time night | weather clear | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: none | faint: jade
+  A: yes. it is night out there.
+
+[309] contract v2 | v3_main/v3_main-004978
+  Q: is the watering can on your left
+  light dim | time noon | weather rain | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(blue, side left, on the sill), mug(white, side left/middle, on the sill), book(red, side right, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[310] contract v2 | v3_main/v3_main-001313
+  Q: where do you see the jade plant
+  light dim | time evening | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill) | faint: none
+  A: my eye is small.
+
+[311] contract v1 | v3_main/v3_main-002730
+  Q: is there a ball
+  light dim | time night | weather cloudy | sky readable
+  lamp on (not readable) | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: ball(yellow, side right, on the sill) | faint: watering_can, cat
+  A: yes. i spot the ball.
+
+[312] contract v1 | v3_main/v3_main-005921
+  Q: what is in your view
+  light dim | time dawn | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), ball(red, side middle/right, on the sill) | faint: none
+  A: dim light. the lamp glows warm.
+
+[313] contract v1 | v3_main/v3_main-001663
+  Q: tell me what you see
+  light bright | time noon | weather snow | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: jade(-, side left, on the sill), cat(white, side left/middle) | faint: none
+  A: bright light fills the sill. i see the cat.
+
+[314] contract v1 | v3_main/v3_main-003315
+  Q: look. what is there
+  light dim | time night | weather cloudy | sky NOT readable (i cannot see outside from here.)
+  lamp on | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: cat(white, side middle) | faint: watering_can, ball
+  A: it is dim in here. the light is low. the cat is here.
+
+[315] contract v1 | v3_main/v3_main-001450
+  Q: what can you see
+  light bright | time noon | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left/middle, on the sill), watering_can(green, side left, on the sill) | faint: none
+  A: the light is bright. i spot a watering can.
+
+[316] contract v2 | v3_main/v3_main-003984
+  Q: where did the cat go
+  light bright | time noon | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain half (clearly seen) | cat on_sill | eye covered False
+  clearly seen: cat(grey, side middle/right, on the sill) | faint: spray_bottle
+  A: my eye is small. i cannot tell that.
+
+[317] contract v2 | v3_main/v3_main-003342
+  Q: can your eye see the book
+  light soft | time noon | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: jade(-, side middle/right, on the sill), watering_can(red, side middle, on the sill), cat(grey, side left), pigeon(-, side right) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[318] contract v1 | v3_main/v3_main-004342
+  Q: what can you see
+  light dim | time evening | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: ball(blue, side left, on the sill), cat(white, side left/middle), pigeon(-, side right), mug(white, side middle/right, on the sill) | faint: none
+  A: dim light. the light is low. i spot the cat.
+
+[319] contract v2 | v3_main/v3_main-001910
+  Q: where can you see the cake
+  light dim | time dawn | weather clear | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp on | curtain half (clearly seen) | cat near | eye covered False
+  clearly seen: cake(-, side right, on the sill), cat(white, side left/middle) | faint: book
+  A: my eye is small. i cannot tell that.
+
+[320] contract v2 | v3_main/v3_main-003066
+  Q: is the jade plant on your left
+  light soft | time evening | weather clear | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(red, side middle, on the sill), ball(red, side middle/right, on the sill), cat(white, side left, on the sill) | faint: none
+  A: my eye is small.
+
+[321] contract v1 | v3_main/v3_main-004088
+  Q: how does it look outside?
+  light dim | time morning | weather storm | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: watering_can(green, side left, on the sill), cake(-, side middle, on the sill), mug(white, side right, on the sill) | faint: none
+  A: a storm outside is out there. the sky is dark and wild.
+
+[322] contract v1 | v3_main/v3_main-001598
+  Q: what is in your view
+  light soft | time morning | weather cloudy | sky readable
+  lamp off | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: ball(yellow, side left, on the sill), pigeon(-, side middle) | faint: none
+  A: the light is soft. my eye finds a ball.
+
+[323] contract v1 | v3_main/v3_main-000766
+  Q: is rain coming down?
+  light dark (dark) | time night | weather rain | sky readable
+  lamp off | curtain open | cat away | eye covered False
+  clearly seen: none | faint: watering_can
+  A: night is here. i cannot see the weather at night.
+
+[324] contract v1 | v3_main/v3_main-001010
+  Q: describe what you see
+  light dim | time morning | weather cloudy | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off (not readable) | curtain closed (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side middle, on the sill), watering_can(-, side left, on the sill), mug(yellow, side left/middle, on the sill) | faint: none
+  A: only dim light here. the light is low. i spot the watering can.
+
+[325] contract v1 | v3_main/v3_main-001821
+  Q: what do you notice?
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cat(white, side left, on the sill), mug(yellow, side left, on the sill), spray_bottle(blue, side middle, on the sill) | faint: none
+  A: direct sun on the sill. my eye finds the cat.
+
+[326] contract v1 | v3_main/v3_main-002746
+  Q: is your lamp on
+  light soft | time evening | weather cloudy | sky readable
+  lamp on | curtain open (clearly seen) | cat staring | eye covered False
+  clearly seen: watering_can(red, side middle, on the sill), cat(orange, side middle), robin(-, side right) | faint: none
+  A: yes. the lamp glows warm.
+
+[327] contract v1 | v3_main/v3_main-000751
+  Q: is there a jade plant
+  light soft | time dawn | weather rain | sky NOT readable (the curtain hides the window. i cannot see outside.)
+  lamp off | curtain closed (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side left, on the sill), cat(white, side left, on the sill) | faint: ball
+  A: yes. i spot the jade plant.
+
+[328] contract v2 | v3_main/v3_main-002401
+  Q: where can you see the jade plant
+  light dim | time evening | weather rain | sky readable
+  lamp on | curtain open (clearly seen) | cat near | eye covered False
+  clearly seen: cat(white, side left), mug(red, side left, on the sill), book(blue, side left, on the sill) | faint: none
+  A: my eye is small. i cannot tell that.
+
+[329] contract v2 | v3_main/v3_main-001821
+  Q: can you tell the colour of the mister
+  light direct | time morning | weather clear | sky readable
+  lamp off | curtain open (clearly seen) | cat on_sill | eye covered False
+  clearly seen: jade(-, side middle, on the sill), cat(white, side left, on the sill), mug(yellow, side left, on the sill), spray_bottle(blue, side middle, on the sill) | faint: none
+  A: my eye is small. i cannot tell.
+
+[330] contract v1 | v3_main/v3_main-000040
+  Q: is the sky free of clouds
+  light soft | time noon | weather rain | sky readable
+  lamp off (not readable) | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: jade(-, side left, on the sill), watering_can(-, side left, on the sill) | faint: none
+  A: it is rain.
+
+[331] contract v1 | v3_main/v3_main-000012
+  Q: have you had your fill of light
+  light soft | time noon | weather clear | sky readable
+  lamp on | curtain open (clearly seen) | cat away | eye covered False
+  clearly seen: cake(-, side left, on the sill), pigeon(-, side middle) | faint: watering_can, mug
+  A: the sill is soft. i could use a bit more light.
+

@@ -166,6 +166,39 @@ it prints is checked by an `assert` against the course's records.
 |---|---|---|
 | S2 · The forward process in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-diffusion/notebooks/S2-forward-in-code.ipynb) |
 
+## Tiny VLM
+
+A vision-language model (VLM) built from scratch and kept small: 16,391,936 learned numbers in a vision encoder, a multimodal projector and an LLM, trained on synthetic pictures of rooms. Most notebooks follow one picture (a lit lamp at the left, a cat in the middle) and one question, "is the lamp on?", from the pixels to the answer. Each notebook re-measures or rebuilds what its video says, and each number it prints is checked by an `assert` against the course's records. Each notebook's **Setup** cell clones this repository in Colab, or finds it from the notebook's own folder, then downloads the weights files that notebook reads from the release `tiny-vlm-weights-v1` into `training/tiny_vlm/pin/weights/`, each checked by its sha256; a file already there is only checked. Each runs on a CPU (its badge gives the time).
+
+| Module | | Open |
+|---|---|---|
+| V1 · What a VLM does | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V1-what-a-vlm-does.ipynb) |
+| V2 · The forward pass | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V2-the-forward-pass.ipynb) |
+| V3 · The forward pass in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V3-forward-pass-in-code.ipynb) |
+| V4 · Synthetic training data | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V4-synthetic-data.ipynb) |
+| V5 · Data in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V5-data-in-code.ipynb) |
+| V6 · The vision encoder | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V6-vision-encoder.ipynb) |
+| V7 · The vision encoder, in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V7-vision-encoder-in-code.ipynb) |
+| V8 · Pre-training the vision encoder | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V8-vision-encoder-pretraining.ipynb) |
+| V9 · Pre-training, in code | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V9-pretraining-in-code.ipynb) |
+| V10 · Pixel shuffle | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V10-pixel-shuffle.ipynb) |
+| V11 · The MLP projector | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V11-mlp-projector.ipynb) |
+| V12 · The chat template and the image tokens | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V12-chat-template-and-image-tokens.ipynb) |
+| V13 · The projector, in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V13-projector-in-code.ipynb) |
+| V14 · The training sequence | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V14-the-training-sequence.ipynb) |
+| V15 · The training sequence in code | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V15-training-sequence-in-code.ipynb) |
+| V16 · The LLM | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V16-the-llm.ipynb) |
+| V17 · Stage 1: projector pre-training | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V17-stage-1-projector-pretraining.ipynb) |
+| V18 · Stage 1 in code | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V18-stage-1-in-code.ipynb) |
+| V19 · Stage 2: visual instruction tuning | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V19-stage-2-instruction-tuning.ipynb) |
+| V20 · Stage 2 in code | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V20-stage-2-in-code.ipynb) |
+| V21 · Decoding | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V21-decoding.ipynb) |
+| V22 · Evaluating a VLM | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V22-evaluating-a-vlm.ipynb) |
+| V23 · Object hallucination | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V23-object-hallucination.ipynb) |
+| V24 · Attention maps and occlusion | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V24-attention-and-occlusion.ipynb) |
+| V25 · VLM architectures | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V25-vlm-architectures.ipynb) |
+| V26 · From tiny to real | Explore · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V26-from-tiny-to-real.ipynb) |
+
 ## What is here
 
 - `tiny-transformer/notebooks/`: the notebooks, committed with their outputs. `T8-train-your-own.ipynb` is the
@@ -191,9 +224,11 @@ it prints is checked by an `assert` against the course's records.
   D21), the two rival models' weights (`baseline-linear.pt`, `baseline-cnn.pt`, for D24) and the dataset's `ATTRIBUTION.txt`.
 - `tiny-diffusion/notebooks/`: Tiny Diffusion's notebooks, committed with their outputs, and their `requirements.txt`; the
   code, records and facts they read keep their course paths (`training/tiny_diffusion/`, `content/courses/`).
+- `tiny-vlm/notebooks/`: Tiny VLM's notebooks, committed with their outputs, and their `requirements.txt`; the code, records and facts they read keep their course paths (`training/tiny_vlm/`, `content/courses/tiny-vlm/facts/`, `src/specimen/tiny-vlm/lab/data/`).
+- `training/tiny_vlm/`: the course's model code (`model.py`, `vision_encoder.py`, `projector.py`, `llm.py`, `generate.py`, and the training code of `stage1.py`, `stage2.py`, `sequence.py` and `pretrain_encoder.py`), its stored records and pictures (`pin/`, without the weights), the labs subset (`labs-subset/`: 2,000 training pictures with their ground truth and rows) and V22's grader audit (`audit/judge_audit_4/`). The weights are the release `tiny-vlm-weights-v1`: `pin/weights-release.json` lists each file's URL and sha256.
 - `MANIFEST.json`: every file's sha256 and the course commit it was published from.
 
 ## Licences
 
-Code (`*.py`, notebook code cells): MIT, see `LICENSE`. Data, model numbers and prose: CC BY 4.0, see `LICENSE-DATA.md`. For Tiny ViT's files, see the Tiny ViT section of `LICENSE-DATA.md`. For Tiny Diffusion's third-party data, see the Tiny Diffusion section of `LICENSE-DATA.md`.
+Code (`*.py`, notebook code cells): MIT, see `LICENSE`. Data, model numbers and prose: CC BY 4.0, see `LICENSE-DATA.md`. For Tiny ViT's files, see the Tiny ViT section of `LICENSE-DATA.md`. For Tiny Diffusion's third-party data, see the Tiny Diffusion section of `LICENSE-DATA.md`. For Tiny VLM's third-party data, see the Tiny VLM section of `LICENSE-DATA.md`.
 These files are published from the course repository by its own tooling; please report problems there rather than editing here.

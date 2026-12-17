@@ -1,0 +1,93 @@
+{
+ "chosen_by": "the founder, 2026-11-05 (T1-F-25): PhyllVLM v5 phyllv-3 is Tiny VLM's specimen",
+ "model": "phyllv-3",
+ "parameters": {
+  "llm": 8726016,
+  "projector": 544256,
+  "total": 16391936,
+  "vision_encoder": 7121664
+ },
+ "provenance_note": "the released checkpoint's stage 2 continued from an earlier stage-2 run (on other examples, its checkpoint chosen by another rule) (stage2_info.init_talk); the course teaches the clean recipe and takes every number from here",
+ "scale": 0.3770645260810852,
+ "sha256": {
+  "records/llm/config.json": "5bd4e7addd09268e5afb6c6fdbe73b2afe49b83f9f13406a2340fb7a910331d3",
+  "records/stage1/log.jsonl": "98dea14c4765906464f874f9e52132272441a1489d5907d6ab76e465d389ecab",
+  "records/stage1/report.json": "f75c88c4d92b78158104cd6f13612fdb1f1e4b7586303ee045307b169a97ef1e",
+  "records/stage2/decode_policy.json": "29a330b51d30a4c375e97583fe8b040993bddf0c013fbb1fc82b52e8cf3162df",
+  "records/stage2/decoding.json": "6c3e507f18f8429d370fa41b2f589ebd501bc2912f905a4438a1d0a6df888d6d",
+  "records/stage2/log.jsonl": "3c7e932aee4a6be95424fce6ecab37c2361116f502bc62e73051e5d4e3fcb2c2",
+  "records/stage2/report.json": "f9413384f2ded65358c8dc1a449b09134795e00ce0a4346875145e7a6cb1873c",
+  "records/stage2/text_regression.json": "cd917da52da66237e2e3acdda78aeb8a1d4520f757af57cf6331f44ef5b4ed6c",
+  "records/test/exam_summary_v5_test.json": "496fe23fc059ee5e647ee06131f5b2cffc477af2b1f500af183b78514730b9b4",
+  "records/vision_encoder/exam.json": "cff601a936fc414ddb50c93c78a9a356016c18982f80ec8f9c569d66adffd7f5",
+  "records/vision_encoder/eye.json": "2be2724e8a6963b5fcd793954e8e5e2be990357d5e92e56f21610227bc5fcd44",
+  "records/vision_encoder/log.jsonl": "64d8cf4183ccaabe067c936c75b63e4a5d22264b3072b0fc93dcd46eede45b2d",
+  "records/vision_encoder/report.json": "a1db73029db70a7c46c58b0bd0b1e3267f1f6e6836d7288c07be38c8682eb26f",
+  "tokenizer.json": "5816f3083451d11028d0861201853d5305c741ff863c111b6c5ca667c9db5b53",
+  "weights/eye.pt": "92464ad1bbcdef807fd2707b62821234fb3e920d370d2b325dabcd0a73877335",
+  "weights/heads.pt": "4989e3dbe3c1145e106060ada4f850337b10b72c0bffac0ecd3bef8b98290c1c",
+  "weights/m9.pt": "71d251ac9763b67cd845f76e54ed56d98f1761c9f3b84415a8739e4f1c19b73f",
+  "weights/phyllv.pt": "38a4a4affbc52646a758e05daa40515a282536924b5b1ba0d67cb68a08640afa",
+  "weights/projector_stage1.pt": "9c149718caf42fddf4c64c5221544cb0e5a49dbb74de21504c9f32fa565e515b"
+ },
+ "source": {
+  "encoder_run": {
+   "eye_pt_sha256": "92464ad1bbcdef807fd2707b62821234fb3e920d370d2b325dabcd0a73877335",
+   "files": [
+    "runs/eye_m_100k/heads.pt",
+    "runs/eye_m_100k/log.jsonl"
+   ],
+   "root": "Newchar_LAB/phyll_VLM_v4",
+   "run": "runs/eye_m_100k"
+  },
+  "git_head": "68721f4cba6258a33b8c230a7a24aaadae161923",
+  "root": "Newchar_LAB/phyll_VLM_v5",
+  "runs": [
+   "bridge_v4b",
+   "eye_m_100k",
+   "phyll_m9",
+   "talk_v5a_v4init"
+  ]
+ },
+ "stage2_info": {
+  "batch": 32,
+  "enc": "eye4m_92464ad1",
+  "eval": {
+   "chat": 1573,
+   "l1": 10311,
+   "l3": 536,
+   "lore": 372,
+   "replay": 5482
+  },
+  "init": "runs/bridge_v4b/projector.pt",
+  "init_talk": "runs/v4/talk_v4b/phyllv.pt",
+  "lr_lm": 0.0001,
+  "lr_proj": 0.001,
+  "rows": "s2_v5a",
+  "run": "talk_v5a_v4init",
+  "selected": {
+   "S": 0.0,
+   "contract": "v1",
+   "manifest": "v5_val",
+   "mean": 0.868,
+   "passing": 130,
+   "rule": "max (passing gates, mean) on the lower of greedy and sampled accuracy over eligible checkpoints (forgetting <= 0.07, unreadable <= 0.03)",
+   "step": 4800
+  },
+  "steps": 5906,
+  "tokens": 16,
+  "train": {
+   "chat": 6619,
+   "l1": 52160,
+   "l3": 3604,
+   "lore": 3748,
+   "replay": 28341
+  }
+ },
+ "tiny_vlm.pt": "weights/tiny_vlm.pt holds the same tensors under the course's names (check() compares them tensor by tensor; its file bytes depend on the torch version)",
+ "vision_encoder": {
+  "name": "eye4m_92464ad1",
+  "sha256_matches_name": true
+ },
+ "what": "PhyllVLM v5, the founder's from-scratch VLM: the vision encoder eye4m_92464ad1, the stage-1 projector of bridge_v4b, and the projector and LLM after stage 2 (talk_v5a_v4init)"
+}

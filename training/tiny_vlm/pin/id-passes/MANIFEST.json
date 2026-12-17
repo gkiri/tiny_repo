@@ -1,0 +1,89 @@
+{
+ "what": "the instance-ID passes of the Lab's other scenes (V4 synthetic-data): v3_main-003297 (the Predict's picture), its two changed copies (the course's own, not training data), v3_main-001036 (dark) and v3_main-001515 (dim)",
+ "method": "training/tiny_vlm/followed.py's: pinned only when every thing's pixel count and box equal the render's record and, for an original, the stored record",
+ "renderer": {
+  "script": "training/tiny_vlm/render_twins.mjs",
+  "sha256": "80268fddd68ff73039d462271274e18b1f6b6a644ecbc8cb72446f453c78faa9",
+  "command": "/opt/node-v24.20.0-linux-x64/bin/node training/tiny_vlm/render_twins.mjs",
+  "copy_of": "training/tiny_vlm/scratch_u2a_render.mjs",
+  "copy_of_sha256": "ce03a350ffcf931e4033f15ccbf57b2212b9f3034102a789e608b52426a69bc3",
+  "difference": "keepJpeg keeps both changed copies' pictures (the probe's keeps only the curtain twin's)",
+  "bundle": "render/dist/page_v4.js",
+  "bundle_sha256": "7f49648b1c41fbd00b7e79653bcbe0596ee2ac247936a6e07f806c4cce8a1d77",
+  "scenes": "data/scenes/v3_main.jsonl",
+  "scenes_sha256": "4e0e81c8a2fa692c07d9a13220df6f5a792c94afaa49b2025df101d95ce28906",
+  "playwright": "1.63.0",
+  "browser": "headless Chromium on SwiftShader",
+  "source_head": "68721f4cba6258a33b8c230a7a24aaadae161923"
+ },
+ "source": {
+  "path": "Newchar_LAB/phyll_VLM_v5",
+  "git_head": "68721f4cba6258a33b8c230a7a24aaadae161923",
+  "stored_record": "data/renders/v3_main/visible.jsonl",
+  "stored_record_sha256": "f474026d520ce2b02ed9b4ea1f08395303a0a026d892e201409b026733282b2d"
+ },
+ "encoding": "the PNG's first channel, top row first: 0 = nothing labelled (walls, frame), 255 = the sill top, k = the render's thing k - 1 (render/src/page.ts 9-10, 165-179), as pin/followed/pin/followed/",
+ "check": "every file's sha256 equals this manifest; every thing's pixel count and box equal its record (and the stored data/renders/v3_main/visible.jsonl line, for an original); labelled, unlabelled and sill-top pixels add to 65,536; a changed copy has the original's things (less the one dropped) and a 256 x 256 RGB picture",
+ "scenes": {
+  "v3_main-003297": {
+   "things": 18,
+   "pixelsAndBoxesExact": true,
+   "unlabelled": 7733,
+   "sillTop": 11573,
+   "storedLine": 3298
+  },
+  "v3_main-003297__curtain_open": {
+   "things": 18,
+   "pixelsAndBoxesExact": true,
+   "unlabelled": 21382,
+   "sillTop": 16111,
+   "storedLine": null,
+   "picture": "v3_main-003297__curtain_open.jpg",
+   "of": "v3_main-003297",
+   "changed": {
+    "world.curtain": [
+     "half",
+     "open"
+    ]
+   }
+  },
+  "v3_main-003297__no_spray_bottle": {
+   "things": 17,
+   "pixelsAndBoxesExact": true,
+   "unlabelled": 8087,
+   "sillTop": 12177,
+   "storedLine": null,
+   "picture": "v3_main-003297__no_spray_bottle.jpg",
+   "of": "v3_main-003297",
+   "changed": "the spray bottle off the sill"
+  },
+  "v3_main-001036": {
+   "things": 15,
+   "pixelsAndBoxesExact": true,
+   "unlabelled": 17942,
+   "sillTop": 21711,
+   "storedLine": 1037
+  },
+  "v3_main-001515": {
+   "things": 14,
+   "pixelsAndBoxesExact": true,
+   "unlabelled": 22101,
+   "sillTop": 11766,
+   "storedLine": 1516
+  }
+ },
+ "files": {
+  "id-passes/v3_main-001036.idmap.png": "bea8687f2c08c28996ba9a08e613fb975c38683880e0c8125675a5a3c52fd742",
+  "id-passes/v3_main-001036.visible.json": "e91c45097ed7906d9b56b9f42e2b76bc6105be5da754040a256ae88c43a589e5",
+  "id-passes/v3_main-001515.idmap.png": "4d9de6c74b5ff2dcf09070a0cf1125fae9bf576b62ef79700cc7b58fc21a831a",
+  "id-passes/v3_main-001515.visible.json": "aead658ef00ff2a230bbec0d5351beb9d3c5c10d9f4c5be9c29302e56133c758",
+  "id-passes/v3_main-003297.idmap.png": "43720a2ef19c2698ff4e333735e0546c9fef1d31efcca6645f1721c94ac6e8ca",
+  "id-passes/v3_main-003297.visible.json": "33333642ca493743634350a73edde65d11006aff64bf463a82c4aa389d341f4c",
+  "id-passes/v3_main-003297__curtain_open.idmap.png": "60dfebc4276da87f30866d8a818b932c56146a18d356c4c3618b6fe88a5cd465",
+  "id-passes/v3_main-003297__curtain_open.jpg": "d806cb651594d9c484170f6c9f5cfa0c02290eacc10c13b624a23d47741b1aab",
+  "id-passes/v3_main-003297__curtain_open.visible.json": "1c180951dd8815cc272c1ab40841d6461077129d281a50e6ed639d36c6daf2ad",
+  "id-passes/v3_main-003297__no_spray_bottle.idmap.png": "ce431cab500bf86e200e7160b1d7548358984eabbe96e1f02b263d036f9df9fc",
+  "id-passes/v3_main-003297__no_spray_bottle.jpg": "4a7c6b4edded56ed0d5c315785fd7480eb5d199845e6adfd59020bf0d2ee8762",
+  "id-passes/v3_main-003297__no_spray_bottle.visible.json": "7491e2ec28d0a6c52f5fb9612554ebc511ae8cca0e9ba25b55f2bb371f80ca00"
+ }
+}

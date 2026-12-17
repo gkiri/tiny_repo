@@ -1,0 +1,15 @@
+{
+ "source": {
+  "file": "data/talk/s2_v5a.jsonl",
+  "rule": "row img is not null, split train"
+ },
+ "train_rows": 94472,
+ "by_source_and_picture": {
+  "chat|True": 6619,
+  "l1|True": 52160,
+  "l3|True": 3604,
+  "lore|False": 1905,
+  "lore|True": 1843,
+  "replay|False": 28341
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "art": 3,
+ "counts": {
+  "ball": 1,
+  "book": 1,
+  "curtain": 1,
+  "hand": 1,
+  "lamp": 1,
+  "watering_can": 1
+ },
+ "cover": false,
+ "glimpses": [],
+ "id": "v5_test-000228",
+ "luma": {
+  "frame": 0.3658,
+  "sill": 0.443
+ },
+ "view_px": 0,
+ "visible": [
+  {
+   "dist": 1.127,
+   "key": "curtain",
+   "kind": "curtain",
+   "luma": 0.3894,
+   "pixels": 22848,
+   "where": "right"
+  },
+  {
+   "dist": 1.749,
+   "key": "lamp",
+   "kind": "lamp",
+   "luma": 0.3757,
+   "pixels": 231,
+   "where": "middle"
+  },
+  {
+   "color": "red",
+   "dist": 0.668,
+   "key": "ball#0",
+   "kind": "ball",
+   "luma": 0.1896,
+   "pixels": 603,
+   "where": "left"
+  },
+  {
+   "color": "blue",
+   "dist": 0.448,
+   "key": "book#0",
+   "kind": "book",
+   "luma": 0.1943,
+   "pixels": 1168,
+   "where": "middle"
+  },
+  {
+   "dist": 0.412,
+   "key": "watering_can#hand",
+   "kind": "watering_can",
+   "luma": 0.0775,
+   "pixels": 4790,
+   "where": "left"
+  },
+  {
+   "dist": 0.72,
+   "key": "hand",
+   "kind": "hand",
+   "luma": 0.1261,
+   "pixels": 1722,
+   "where": "left"
+  }
+ ],
+ "world": {
+  "cat": "away",
+  "curtain": "half",
+  "human": "holding_can",
+  "lamp": "off",
+  "light": "soft",
+  "pot": "center",
+  "season": "spring",
+  "time": "evening",
+  "weather": "clear"
+ }
+}
