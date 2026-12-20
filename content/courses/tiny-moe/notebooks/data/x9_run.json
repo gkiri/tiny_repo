@@ -1,0 +1,26 @@
+{
+ "what": "the committed copy's run: Run all of the quick run on a free Colab T4 (training/tiny_moe/jobs/x9_colab)",
+ "commit": "4ea722230190a19006c453060afbca1f5eccf67e",
+ "notebook_sha256": "caa9e33ffcaa1f78ef96d6130508ce458bd69b536ee3faec1df4d9ca35e89132",
+ "end_utc": "2026-12-20T22:15:59Z",
+ "gpu": "Tesla T4",
+ "torch": "2.14.1+cu130",
+ "steps": 1200,
+ "pieces": 1,
+ "run_all_minutes": 14.98,
+ "train_minutes": 13.85,
+ "seconds_per_step": 0.6778,
+ "most_gpu_memory_gb": 11.69,
+ "most_gpu_memory_held_gb": 12.41,
+ "held_back_loss": 1.726267,
+ "versions": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "matplotlib": "3.10.0",
+  "nbclient": "0.10.4",
+  "nbformat": "5.11.1",
+  "ipykernel": "6.17.1",
+  "jupyter_client": "7.4.9"
+ }
+}

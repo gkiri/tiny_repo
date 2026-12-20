@@ -322,6 +322,12 @@
    "bytes": 49003,
    "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
   },
+  "content/courses/tiny-moe/notebooks/data/x9_run.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x9_run.json",
+   "sha256": "5e4476a74d55da71a81547a839371ac08ef66cfc497e5e07647fa47f3fd13c93",
+   "bytes": 765,
+   "commit": "0ea3f127001ca96ae364eb9cfea50967b77dc7d1"
+  },
   "content/courses/tiny-moe/notebooks/requirements.txt": {
    "source": "content/courses/tiny-moe/notebooks/requirements.txt",
    "sha256": "7e476bf8f89dc6074ccbd367a2af2a20c97e84a7abc35bfe492d4c5687fca7d1",
@@ -580,9 +586,9 @@
   },
   "tiny-moe/notebooks/X9-train-your-own.ipynb": {
    "source": "content/courses/tiny-moe/notebooks/X9-train-your-own.ipynb",
-   "sha256": "caa9e33ffcaa1f78ef96d6130508ce458bd69b536ee3faec1df4d9ca35e89132",
-   "bytes": 60098,
-   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+   "sha256": "1b2c2ff07d88dd6068cd33a9203d7599ab719a50954cb3e4ae75f9ff634728ae",
+   "bytes": 189263,
+   "commit": "0ea3f127001ca96ae364eb9cfea50967b77dc7d1"
   },
   "tiny-moe/notebooks/requirements.txt": {
    "source": "content/courses/tiny-moe/notebooks/requirements.txt",
@@ -20323,8 +20329,8 @@
    "how": "tools/labs/publish.py --only tiny-vlm; each Tiny VLM entry names its course commit"
   },
   "tiny-moe": {
-   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5",
-   "files": 107,
+   "commit": "0ea3f127001ca96ae364eb9cfea50967b77dc7d1",
+   "files": 108,
    "how": "tools/labs/publish.py --only tiny-moe; each Tiny MoE entry names its course commit"
   }
  }
