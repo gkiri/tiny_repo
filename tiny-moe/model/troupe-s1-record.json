@@ -3,7 +3,7 @@
  "source": {
   "log": "troupe-s1/log.jsonl",
   "facts": "X9 facts (x9.checks, x9.shows, x9.recipe)",
-  "factsCommit": "275c8da29100b810ac448eaf6910556331bafcfa"
+  "factsCommit": "752773aae1882a220e58b229c97f37a9e85042e9"
  },
  "recipe": {
   "steps": 11926,
@@ -1070,12 +1070,29 @@
  ],
  "scored": {
   "1200": {
-   "status": "waiting",
-   "source": "after/fit.jsonl (the j2_after job's fit stage), filled by --fit"
+   "macro": 1.725680730780051,
+   "crafts": {
+    "scenes": 1.9327750219752418,
+    "drawings": 2.30901701092657,
+    "tunes": 0.9352501594383411
+   },
+   "rows": 3038,
+   "weights": "step_001200.f16.pt",
+   "weightsSha256": "fc6d2a171635db16673e29d2897bc0be5477618d74232a8f18cbacbe26b39ec2",
+   "source": "after/fit.jsonl"
   },
   "11926": {
-   "status": "waiting",
-   "source": "after/fit.jsonl (the j2_after job's fit stage), filled by --fit"
-  }
+   "macro": 1.4000211186580314,
+   "crafts": {
+    "scenes": 1.4300039092055832,
+    "drawings": 2.0715031497627723,
+    "tunes": 0.698556297005738
+   },
+   "rows": 3038,
+   "weights": "final.pt",
+   "weightsSha256": "695a36dfc24bc7a981805aa3aaa82e5fbb46ae88ef7422dd9cbb938df8294d2c",
+   "source": "after/fit.jsonl"
+  },
+  "gapToLog": 4.8813419686322135e-06
  }
 }

@@ -442,9 +442,9 @@
   },
   "tiny-moe/model/troupe-s1-record.json": {
    "source": "make_x9_labs.py",
-   "sha256": "3bbf71fe05fb4c597a23771775d98b422385d317c730d95d95a9bbd67c3147a5",
-   "bytes": 24110,
-   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+   "sha256": "3a4d2b184dc7908b716c724fa2bae721c8c6ba31a471bd579a28bdd377f6d5b9",
+   "bytes": 24582,
+   "commit": "cbce56e5d29ad1bcad3eb5285a9ae580a846ec40"
   },
   "tiny-moe/notebooks/X10-same-letter-three-jobs.ipynb": {
    "source": "content/courses/tiny-moe/notebooks/X10-same-letter-three-jobs.ipynb",
