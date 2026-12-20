@@ -1,0 +1,65 @@
+{
+ "what": "Troupe's tuning: three runs that differ only in alpha, the load balancing loss's weight (the same rate and seed, a tenth of a race run each): per layer the largest load and the number of unused experts, and the validation loss (cross-entropy, the mean over the three crafts). One run each.",
+ "runs": [
+  {
+   "alpha": 0.08,
+   "largest_load": [
+    0.14076898592166645,
+    0.1378113226745703,
+    0.1325505369386669,
+    0.13538459732209016,
+    0.13076693783199925,
+    0.1313529915154298
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "loss": 1.698234786883969
+  },
+  {
+   "alpha": 0.02,
+   "largest_load": [
+    0.1523273212552572,
+    0.13877470752757745,
+    0.1353894892560086,
+    0.12927946379186192,
+    0.15444878993122593,
+    0.139218568998445
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "loss": 1.6988547308718853
+  },
+  {
+   "alpha": 0.005,
+   "largest_load": [
+    0.21928256853925548,
+    0.18221442846557645,
+    0.17484097953475752,
+    0.16288476690913264,
+    0.20613109339288882,
+    0.18667652445706057
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "loss": 1.693862302800104
+  }
+ ]
+}

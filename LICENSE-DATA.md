@@ -8,7 +8,7 @@ and `training/doodlevit/labdata/manifest.json`), and the prose
 of the notebooks and documents in this repository are licensed under the Creative Commons Attribution 4.0 International licence
 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
-Attribution: "Tiny AI courses, Tiny Transformer (https://github.com/gkiri/tiny_repo)", or "Tiny AI courses, Tiny LLM" for `tiny-llm/`, or "Tiny AI courses, Tiny Vision Transformer (https://github.com/gkiri/tiny_repo)" for `tiny-vit/` and `training/doodlevit/`, or "Tiny AI courses, Tiny Diffusion (https://github.com/gkiri/tiny_repo)" for `tiny-diffusion/`, or "Tiny AI courses, Tiny VLM (https://github.com/gkiri/tiny_repo)" for `tiny-vlm/`.
+Attribution: "Tiny AI courses, Tiny Transformer (https://github.com/gkiri/tiny_repo)", or "Tiny AI courses, Tiny LLM" for `tiny-llm/`, or "Tiny AI courses, Tiny Vision Transformer (https://github.com/gkiri/tiny_repo)" for `tiny-vit/` and `training/doodlevit/`, or "Tiny AI courses, Tiny Diffusion (https://github.com/gkiri/tiny_repo)" for `tiny-diffusion/`, or "Tiny AI courses, Tiny VLM (https://github.com/gkiri/tiny_repo)" for `tiny-vlm/`, or "Tiny AI courses, Tiny MoE (https://github.com/gkiri/tiny_repo)" for `tiny-moe/`.
 
 `tiny-transformer/data/tinyshakespeare.txt` is not covered by this licence: it is Shakespeare's plays (public domain), as
 collected by Andrej Karpathy for char-rnn (https://github.com/karpathy/char-rnn, MIT licence).
@@ -65,3 +65,23 @@ Additional change: append 4500 unused drawings per class to training; preserve h
   names, for V26: SmolVLM-256M-Instruct's README, configuration and tokenizer files (HuggingFaceTB, on the Hugging Face
   Hub; no weights), the SigLIP and SmolLM2 files it names, and three source files of Hugging Face `transformers` (Idefics3).
   Each keeps its own licence.
+
+## Tiny MoE
+
+- Troupe, the course's model, was trained on three open sources, each turned into rows of tokens (X7 shows how): stories
+  from SimpleStories (`SimpleStories/SimpleStories` on the Hugging Face Hub, MIT; its stories were written by an OpenAI
+  model), drawings from the Quick, Draw! Dataset (Google, Inc., CC BY 4.0; see the Tiny ViT section) and tunes from
+  IrishMAN (`sander-wood/irishman` on the Hugging Face Hub, MIT).
+- `tiny-moe/data/` holds rows of that data as token numbers, for X9: the rows of the first 1,200 training steps in the
+  order the course's run read them, and the whole held-back split. `content/courses/tiny-moe/notebooks/data/` holds small
+  pieces of it for the other notebooks (a few held-back rows, scenes, doodles and tunes; its `fixtures.json` names each
+  source and licence), beside the course's own records and measurements.
+- The weights the notebooks download (the release `tiny-moe-weights-v1`, its sha256 in
+  `training/tiny_moe/weights-release.json`) are Troupe, trained on that data. The shows in `x13_recorded_shows.json`
+  were written by Troupe.
+- `granite_config.json` and `mixtral_8x7b_config.json` are configuration files of other projects, copied unchanged (IBM's
+  `ibm-granite/granite-3.1-1b-a400m-base` and Mistral AI's Mixtral 8x7B, on the Hugging Face Hub; no weights). Each keeps
+  its own licence. The `x22_*` and `x23_*` files are the course's measurements of that Granite model. For the English
+  Wikinews and Wikipedia articles it read they keep each article's title and the measured numbers; `x23_routes.json` also
+  holds the opening words of two Wikipedia articles, which stay under Wikipedia's licence (CC BY-SA 4.0): the file gives
+  each one's contributors, address and licence.

@@ -1,0 +1,553 @@
+{
+ "what": "Facts of the Lab alphabet (X7), written by the script named below; every fact is exact (the course's code on real rows; no model)",
+ "script": "src/specimen/tiny-moe/lab/alphabet_facts.py",
+ "commit": "d91f5b4851697910b7445f40ac79471f08b15520",
+ "courseCodeClean": true,
+ "data": {
+  "val_rows.npz": "63d72586c55af82826b9c5dc744bdf9a8b9a4bdcc56a9e8ca48a78bcd58d0433",
+  "fixtures.json": "8e9e5a6003ea50d98c5c4185205c508a0c18499edbf40a857c3394918746f7e0",
+  "merges.txt": "ff3bb83926553570d5a6597e5173e841fbfa430505932891b3e54db946f22951"
+ },
+ "environment": {
+  "python": "3.12.3",
+  "numpy": "2.2.6"
+ },
+ "facts": {
+  "x7.vocab.size": {
+   "value": 4096,
+   "type": "exact",
+   "source": "alphabet.py VOCAB_SIZE"
+  },
+  "x7.vocab.specials": {
+   "value": 8,
+   "type": "exact",
+   "source": "alphabet.py SPECIALS (<pad> <scene> <draw> <tune> <end>, 3 spare)"
+  },
+  "x7.vocab.characters": {
+   "value": 96,
+   "type": "exact",
+   "source": "alphabet.py CHARS: newline and the 95 printable ASCII characters"
+  },
+  "x7.vocab.merges": {
+   "value": 3992,
+   "type": "exact",
+   "source": "merges.txt, as alphabet.Alphabet.load reads it"
+  },
+  "x7.vocab.firstMergeId": {
+   "value": 104,
+   "type": "exact",
+   "source": "alphabet.py FIRST_MERGE_ID"
+  },
+  "x7.id.A": {
+   "value": 42,
+   "type": "exact",
+   "source": "alphabet.py CHAR_ID['A']"
+  },
+  "x7.id.B": {
+   "value": 43,
+   "type": "exact",
+   "source": "alphabet.py CHAR_ID['B']"
+  },
+  "x7.id.comma": {
+   "value": 21,
+   "type": "exact",
+   "source": "alphabet.py CHAR_ID[',']"
+  },
+  "x7.id.space": {
+   "value": 9,
+   "type": "exact",
+   "source": "alphabet.py CHAR_ID[' ']"
+  },
+  "x7.id.newline": {
+   "value": 8,
+   "type": "exact",
+   "source": "alphabet.py CHAR_ID['\\n']"
+  },
+  "x7.id.tilde": {
+   "value": 103,
+   "type": "exact",
+   "source": "alphabet.py CHAR_ID['~']"
+  },
+  "x7.id.specials": {
+   "value": {
+    "<pad>": 0,
+    "<scene>": 1,
+    "<draw>": 2,
+    "<tune>": 3,
+    "<end>": 4
+   },
+   "type": "exact",
+   "source": "alphabet.py SPECIALS"
+  },
+  "x7.drawing.letters": {
+   "value": 52,
+   "type": "exact",
+   "source": "doodles.py LETTERS (A-Z then a-z)"
+  },
+  "x7.drawing.unit": {
+   "value": 5,
+   "type": "exact",
+   "source": "doodles.py to_string: level = round(v / 5)"
+  },
+  "x7.drawing.minLength": {
+   "value": 8,
+   "type": "exact",
+   "source": "doodles.py MIN_LENGTH"
+  },
+  "x7.drawing.maxLength": {
+   "value": 160,
+   "type": "exact",
+   "source": "doodles.py MAX_LENGTH"
+  },
+  "x7.tune.maxDocument": {
+   "value": 512,
+   "type": "exact",
+   "source": "tunes.py MAX_DOC (tokens: <tune> + text + <end>)"
+  },
+  "x7.rows.rows": {
+   "value": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    12
+   ],
+   "type": "exact",
+   "source": "fixtures.json val_rows.rows"
+  },
+  "x7.rows.documents": {
+   "value": 23,
+   "type": "exact",
+   "source": "data/val_rows.npz: documents in the ten rows"
+  },
+  "x7.rows.byKind": {
+   "value": {
+    "scene": 17,
+    "drawing": 2,
+    "tune": 4
+   },
+   "type": "exact",
+   "source": "the same, by first token"
+  },
+  "x7.rows.roundTrip": {
+   "value": 23,
+   "type": "exact",
+   "source": "documents whose text, written again by alphabet.py (encode_scene for a story, encode_chars for a drawing or a tune, the special tokens around), gives the row's ids exactly"
+  },
+  "x7.rows.tunesBarsOk": {
+   "value": 4,
+   "type": "exact",
+   "source": "tunes.check_bars on each tune of the rows"
+  },
+  "x7.rows.storyCharsPerToken": {
+   "value": {
+    "median": 3.82,
+    "min": 3.3,
+    "max": 4.13
+   },
+   "type": "exact",
+   "source": "characters per token of each scene's story (alphabet.py encode_scene), over the 17 scenes"
+  },
+  "x7.rows.drawingCharsPerToken": {
+   "value": 1,
+   "type": "exact",
+   "source": "alphabet.encode_chars: one character, one token (every drawing and tune)"
+  },
+  "x7.rows.drawingMoreTokens": {
+   "value": {
+    "drawings": 6,
+    "scenes": 17,
+    "fewerCharacters": 17
+   },
+   "type": "exact",
+   "source": "scenes whose drawing takes more tokens than their story; and whose drawing has fewer characters"
+  },
+  "x7.rows.idsUsed": {
+   "value": {
+    "scene text": {
+     "ids": 751,
+     "characters": 39,
+     "merges": 711
+    },
+    "drawing": {
+     "ids": 55,
+     "characters": 53,
+     "merges": 0
+    },
+    "tune": {
+     "ids": 36,
+     "characters": 34,
+     "merges": 0
+    }
+   },
+   "type": "exact",
+   "source": "data/val_rows.npz craft (1 scene text with its <scene>, 2 <draw> to <end>, 3 a tune): different ids used"
+  },
+  "x7.rows.sharedCharacters": {
+   "value": ",ABDEFMacefn",
+   "type": "exact",
+   "source": "characters used by scene text, drawings and tunes alike in the ten rows"
+  },
+  "x7.rows.withWordA": {
+   "value": [
+    3,
+    5,
+    6,
+    7
+   ],
+   "type": "exact",
+   "source": "rows whose stories hold the capital A as a word starting a sentence"
+  },
+  "x7.row.number": {
+   "value": 12,
+   "type": "exact",
+   "source": "X8's row, by X8's rule (floorplan_facts.py lab_row)"
+  },
+  "x7.row.kinds": {
+   "value": [
+    "tune",
+    "tune",
+    "scene",
+    "tune"
+   ],
+   "type": "exact",
+   "source": "its documents in order"
+  },
+  "x7.row.spans": {
+   "value": [
+    [
+     0,
+     131
+    ],
+    [
+     132,
+     263
+    ],
+    [
+     264,
+     379
+    ],
+    [
+     380,
+     511
+    ]
+   ],
+   "type": "exact",
+   "source": "their positions, first and last"
+  },
+  "x7.scene.storyCharacters": {
+   "value": 187,
+   "type": "exact",
+   "source": "row 12's scene: its story's characters"
+  },
+  "x7.scene.storyTokens": {
+   "value": 47,
+   "type": "exact",
+   "source": "the same story, alphabet.py encode_scene"
+  },
+  "x7.scene.drawingCharacters": {
+   "value": 66,
+   "type": "exact",
+   "source": "its drawing's characters"
+  },
+  "x7.scene.drawingTokens": {
+   "value": 66,
+   "type": "exact",
+   "source": "the same drawing, alphabet.encode_chars"
+  },
+  "x7.scene.guest": {
+   "value": "tree",
+   "type": "exact",
+   "source": "the story's last word (SPEC 3: the cut)"
+  },
+  "x7.scene.firstSentence": {
+   "value": {
+    "text": "Tall grass surrounded the football field.",
+    "units": [
+     "T",
+     "all",
+     " grass",
+     " surrounded",
+     " the",
+     " football",
+     " field",
+     "."
+    ],
+    "tokens": [
+     "T",
+     "all",
+     " grass",
+     " surrounded",
+     " the",
+     " foot",
+     "ball",
+     " field",
+     "."
+    ]
+   },
+   "type": "exact",
+   "source": "row 12's story, its first sentence: the splitting rule's units, then the tokens (alphabet.py)"
+  },
+  "x7.transfer.tuneDocument": {
+   "value": {
+    "body": 120,
+    "header": 10,
+    "specials": 2,
+    "tokens": 132
+   },
+   "type": "exact",
+   "source": "row 12's first tune: body and header characters, <tune> and <end>, and the document's tokens in the row"
+  },
+  "x7.scene.drawingShape": {
+   "value": {
+    "points": 33,
+    "strokes": 1
+   },
+   "type": "exact",
+   "source": "row 12's drawing, doodles.from_string: points and strokes"
+  },
+  "x7.tune.first": {
+   "value": {
+    "metre": "3/4",
+    "key": "G",
+    "notes": 54,
+    "barsInner": 11,
+    "barsGood": 11,
+    "ok": true
+   },
+   "type": "exact",
+   "source": "row 12's first tune: note letters (tunes.NOTE) and tunes.check_bars"
+  },
+  "x7.row.packed": {
+   "value": 512,
+   "type": "exact",
+   "source": "row 12: the four documents' tokens together"
+  },
+  "x7.predict.sentence": {
+   "value": "But during practice, he kicked the ball and it flew straight into a tree.",
+   "type": "exact",
+   "source": "row 12's story from its last sentence start (the guest's sentence)"
+  },
+  "x7.predict.sentenceCharacters": {
+   "value": 73,
+   "type": "exact",
+   "source": "its characters"
+  },
+  "x7.predict.sentenceTokens": {
+   "value": 18,
+   "type": "exact",
+   "source": "its tokens (alphabet.py encode_scene)"
+  },
+  "x7.predict.sentenceCharsPerToken": {
+   "value": 4.1,
+   "type": "exact",
+   "source": "characters / tokens, the sentence"
+  },
+  "x7.predict.drawingCharacters": {
+   "value": 66,
+   "type": "exact",
+   "source": "the scene's drawing: characters"
+  },
+  "x7.predict.drawingTokens": {
+   "value": 66,
+   "type": "exact",
+   "source": "the scene's drawing: tokens (encode_chars)"
+  },
+  "x7.predict.answer": {
+   "value": "the drawing",
+   "type": "exact",
+   "source": "the larger token count (the Lab works it out again at the commit)"
+  },
+  "x7.letter.letter": {
+   "value": "B",
+   "type": "exact",
+   "source": "the first capital, A to Z, standing in all four documents of row 12"
+  },
+  "x7.letter.id": {
+   "value": 43,
+   "type": "exact",
+   "source": "alphabet.py CHAR_ID"
+  },
+  "x7.letter.count": {
+   "value": 35,
+   "type": "exact",
+   "source": "its characters in row 12"
+  },
+  "x7.letter.distinctIds": {
+   "value": 1,
+   "type": "exact",
+   "source": "different ids at those positions of the row"
+  },
+  "x7.letter.roles": {
+   "value": {
+    "note": 30,
+    "key line": 1,
+    "story": 1,
+    "across": 1,
+    "down": 2
+   },
+   "type": "exact",
+   "source": "what each does, by the course's rules (char_role)"
+  },
+  "x7.point": {
+   "value": {
+    "text": "QA",
+    "index": 32,
+    "x": 80,
+    "y": 0
+   },
+   "type": "exact",
+   "source": "the first point of row 12's drawing with down level 0 (doodles.from_string, times 5)"
+  },
+  "x7.heldout.drawings": {
+   "value": 6,
+   "type": "exact",
+   "source": "fixtures.json doodles (held out of training)"
+  },
+  "x7.heldout.tunes": {
+   "value": 4,
+   "type": "exact",
+   "source": "fixtures.json tunes (held out of training)"
+  },
+  "x7.cases.count": {
+   "value": 30,
+   "type": "exact",
+   "source": "hand-written strings read by all three readings in the fixture (CASES)"
+  },
+  "x7.split.storiesAndTunes": {
+   "value": {
+    "train": 98.0,
+    "val": 1.0,
+    "test": 1.0
+   },
+   "type": "exact",
+   "source": "data.py split_of over the 1,000 buckets of a key's sha256 (percent); a story's key is its text's hash, a tune's its family"
+  },
+  "x7.split.drawings": {
+   "value": {
+    "train": 93.0,
+    "val": 1.0,
+    "test": 1.0,
+    "judge": 5.0
+   },
+   "type": "exact",
+   "source": "data.py doodle_split_of over the 1,000 buckets (percent); a drawing's key is its Quick, Draw! id"
+  },
+  "x7.split.familyKeepsUnderTransposition": {
+   "value": true,
+   "type": "exact",
+   "source": "tunes.family of row 12's first tune and of the same tune two white keys up (tunes.transpose)"
+  }
+ },
+ "checks": [
+  {
+   "id": "D1",
+   "what": "fixtures.json names the same ten rows",
+   "pass": true,
+   "rows": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    12
+   ]
+  },
+  {
+   "id": "D2",
+   "what": "merges.txt is the data build's",
+   "pass": true
+  },
+  {
+   "id": "V1",
+   "what": "4,096 tokens, all different strings after the specials",
+   "pass": true
+  },
+  {
+   "id": "V2",
+   "what": "a level is five units: Z is 25, a is 26, z is 51 = 255 / 5",
+   "pass": true
+  },
+  {
+   "id": "R1",
+   "what": "every document of the ten rows: ids -> text -> ids, exact",
+   "pass": true
+  },
+  {
+   "id": "R2",
+   "what": "every drawing in the rows is a drawing (doodles.is_doodle) of 8 to 160 characters",
+   "pass": true
+  },
+  {
+   "id": "R3",
+   "what": "drawings and tunes: exactly one token a character",
+   "pass": true
+  },
+  {
+   "id": "R4",
+   "what": "no merge (id 104 or more) in any drawing or tune",
+   "pass": true
+  },
+  {
+   "id": "T1",
+   "what": "a tune document is one token a character plus its two special tokens",
+   "pass": true
+  },
+  {
+   "id": "T2",
+   "what": "row 12 is four whole documents and nothing else (no padding)",
+   "pass": true
+  },
+  {
+   "id": "P1",
+   "what": "the sentence's tokens are the story's own last tokens (no unit crosses the sentence's start)",
+   "pass": true
+  },
+  {
+   "id": "P2",
+   "what": "the two strings differ by less than a tenth in characters, so tokens alone decide",
+   "pass": true,
+   "sentence": 73,
+   "drawing": 66
+  },
+  {
+   "id": "L1",
+   "what": "every one is the same id, at its own position in the row",
+   "pass": true
+  },
+  {
+   "id": "L2",
+   "what": "the story's capital stands alone (the splitting rule)",
+   "pass": true
+  },
+  {
+   "id": "Q1",
+   "what": "the drawing is one stroke, so the point's letters sit at 2k and 2k + 1",
+   "pass": true
+  },
+  {
+   "id": "H1",
+   "what": "every held-out drawing reads and writes back (letters -> levels -> letters)",
+   "pass": true
+  },
+  {
+   "id": "C1",
+   "what": "a string of capitals, commas and lone small letters keeps its ids in a story ('GA,Bc')",
+   "pass": true
+  },
+  {
+   "id": "C2",
+   "what": "a lowercase word merges in a story (' Ben sat.')",
+   "pass": true
+  }
+ ]
+}

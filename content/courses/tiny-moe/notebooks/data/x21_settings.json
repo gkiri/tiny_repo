@@ -1,0 +1,1211 @@
+{
+ "what": "X21's Lab `settings` and film: the twelve reference cards cut to values and source links, three models' settings, and Mixtral 8x7B's and Granite's parameters by part (config arithmetic). Written by settings_facts.py; do not edit.",
+ "status": "read",
+ "madeUp": false,
+ "source": {
+  "cards": "docs/track1/tiny-moe/reference-cards/reference-cards.json",
+  "cardsSha256": "2d7661071401f04683abf960f0f70f110e1376593b9c4f7b6df9e0a9be2c3fe4",
+  "parts": "src/specimen/tiny-moe/lab/granite.fixture.json x21 (J5c; exports.parts on the pinned configs)",
+  "mixtralConfig": {
+   "repo": "mistralai/Mixtral-8x7B-v0.1",
+   "revision": "fc7ac94680e38d7348cfa806e51218e6273104b0",
+   "sha256": "9d56d04b36d0fd12ff54ae4c5bac769cc176e254e64ff71144614b6318b40793"
+  },
+  "graniteConfigSha256": "25af0a4e4e85b781fa22c7cab240cda31714254a9d3d0f2f67e079693e1dd614",
+  "troupe": "src/specimen/tiny-moe/lab/floorplan.fixture.json config"
+ },
+ "lines": {
+  "troupe": [
+   "layers",
+   "experts",
+   "awake"
+  ],
+  "hf": [
+   "num_hidden_layers",
+   "num_local_experts",
+   "num_experts_per_tok"
+  ]
+ },
+ "troupe": {
+  "layers": 6,
+  "experts": 8,
+  "awake": 2
+ },
+ "mixtral": {
+  "card": "mixtral-8x7b",
+  "settings": {
+   "layers": 32,
+   "experts": 8,
+   "awake": 2,
+   "hidden_size": 4096,
+   "intermediate_size": 14336,
+   "vocab_size": 32000,
+   "heads": 32,
+   "kv_heads": 8,
+   "head_dim": 128,
+   "tied_tables": false
+  },
+  "perLayer": {
+   "attention": 41943040,
+   "experts": 1409286144,
+   "one_expert": 176160768,
+   "router": 32768,
+   "norms": 8192
+  },
+  "total": {
+   "inputTable": 131072000,
+   "outputTable": 131072000,
+   "attention": 1342177280,
+   "experts": 45097156608,
+   "routers": 1048576,
+   "norms": 266240
+  },
+  "stored": 46702792704,
+  "awake": 12879925248,
+  "awakeExperts": 11274289152
+ },
+ "granite": {
+  "card": "granite-3.1-1b-a400m",
+  "settings": {
+   "layers": 24,
+   "experts": 32,
+   "awake": 8,
+   "hidden_size": 1024,
+   "intermediate_size": 512,
+   "vocab_size": 49152,
+   "heads": 16,
+   "kv_heads": 8,
+   "head_dim": 64,
+   "tied_tables": true
+  },
+  "perLayer": {
+   "attention": 3145728,
+   "experts": 50331648,
+   "one_expert": 1572864,
+   "router": 32768,
+   "norms": 2048
+  },
+  "total": {
+   "inputTable": 50331648,
+   "outputTable": 0,
+   "attention": 75497472,
+   "experts": 1207959552,
+   "routers": 786432,
+   "norms": 50176
+  },
+  "stored": 1334625280,
+  "awake": 428655616,
+  "awakeExperts": 301989888
+ },
+ "twelve": [
+  "mixtral-8x7b",
+  "mixtral-8x22b",
+  "deepseek-v2",
+  "deepseek-v3",
+  "deepseek-v4-flash",
+  "qwen1.5-moe-a2.7b",
+  "qwen3-30b-a3b",
+  "olmoe-1b-7b",
+  "granite-3.1-1b-a400m",
+  "granite-3.1-3b-a800m",
+  "gpt-oss-20b",
+  "gpt-oss-120b"
+ ],
+ "notVerified": [
+  "deepseek-v4-flash.balancing",
+  "deepseek-v4-flash.date",
+  "gpt-oss-120b.balancing",
+  "gpt-oss-20b.balancing",
+  "mixtral-8x22b.balancing",
+  "mixtral-8x7b.balancing",
+  "qwen1.5-moe-a2.7b.balancing"
+ ],
+ "cards": [
+  {
+   "id": "mixtral-8x7b",
+   "name": "Mixtral 8x7B",
+   "family": "Mixtral",
+   "repo": "mistralai/Mixtral-8x7B-v0.1",
+   "revision": "fc7ac94680e3",
+   "hub": "https://huggingface.co/mistralai/Mixtral-8x7B-v0.1/blob/fc7ac94680e3",
+   "fields": {
+    "stored": {
+     "value": "46.7B",
+     "verified": true,
+     "links": [
+      "https://mistral.ai/news/mixtral-of-experts"
+     ]
+    },
+    "stored_exact": {
+     "value": 46702792704,
+     "verified": true,
+     "links": [
+      "https://huggingface.co/api/models/mistralai/Mixtral-8x7B-v0.1"
+     ]
+    },
+    "awake": {
+     "value": "12.9B",
+     "verified": true,
+     "links": [
+      "https://mistral.ai/news/mixtral-of-experts"
+     ],
+     "note": "the paper rounds to 47B and 13B: https://arxiv.org/abs/2401.04088v1 abstract"
+    },
+    "layers": {
+     "value": 32,
+     "verified": true,
+     "links": [
+      "~/config.json#L16"
+     ]
+    },
+    "experts": {
+     "value": 8,
+     "verified": true,
+     "links": [
+      "~/config.json#L18"
+     ]
+    },
+    "awake_experts": {
+     "value": 2,
+     "verified": true,
+     "links": [
+      "~/config.json#L15"
+     ]
+    },
+    "shared_experts": {
+     "value": 0,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/abs/2401.04088v1"
+     ]
+    },
+    "balancing": {
+     "value": null,
+     "verified": false,
+     "links": [
+      "~/config.json#L22"
+     ],
+     "why": "not stated in the paper or the release post; the config's router_aux_loss_coef 0.02"
+    },
+    "licence": {
+     "value": "Apache-2.0",
+     "verified": true,
+     "links": [
+      "~/README.md#L3"
+     ]
+    },
+    "date": {
+     "value": "2023-12-11",
+     "verified": true,
+     "links": [
+      "https://mistral.ai/news/mixtral-of-experts"
+     ]
+    }
+   },
+   "denseFirst": 0
+  },
+  {
+   "id": "mixtral-8x22b",
+   "name": "Mixtral 8x22B",
+   "family": "Mixtral",
+   "repo": "mistralai/Mixtral-8x22B-v0.1",
+   "revision": "e1cd34ff1747",
+   "hub": "https://huggingface.co/mistralai/Mixtral-8x22B-v0.1/blob/e1cd34ff1747",
+   "fields": {
+    "stored": {
+     "value": "141B",
+     "verified": true,
+     "links": [
+      "https://mistral.ai/news/mixtral-8x22b"
+     ]
+    },
+    "stored_exact": {
+     "value": 140620634112,
+     "verified": true,
+     "links": [
+      "https://huggingface.co/api/models/mistralai/Mixtral-8x22B-v0.1"
+     ]
+    },
+    "awake": {
+     "value": "39B",
+     "verified": true,
+     "links": [
+      "https://mistral.ai/news/mixtral-8x22b"
+     ]
+    },
+    "layers": {
+     "value": 56,
+     "verified": true,
+     "links": [
+      "~/config.json#L16"
+     ]
+    },
+    "experts": {
+     "value": 8,
+     "verified": true,
+     "links": [
+      "~/config.json#L18"
+     ]
+    },
+    "awake_experts": {
+     "value": 2,
+     "verified": true,
+     "links": [
+      "~/config.json#L15"
+     ]
+    },
+    "shared_experts": {
+     "value": 0,
+     "verified": true,
+     "links": [
+      "~/config.json#L3"
+     ],
+     "note": "architecture shared with Mixtral 8x7B"
+    },
+    "balancing": {
+     "value": null,
+     "verified": false,
+     "links": [
+      "~/config.json#L22"
+     ],
+     "why": "not stated in the release post; the config's router_aux_loss_coef 0.001"
+    },
+    "licence": {
+     "value": "Apache-2.0",
+     "verified": true,
+     "links": [
+      "https://mistral.ai/news/mixtral-8x22b"
+     ]
+    },
+    "date": {
+     "value": "2024-04-17",
+     "verified": true,
+     "links": [
+      "https://mistral.ai/news/mixtral-8x22b"
+     ]
+    }
+   },
+   "denseFirst": 0
+  },
+  {
+   "id": "deepseek-v2",
+   "name": "DeepSeek-V2",
+   "family": "DeepSeek",
+   "repo": "deepseek-ai/DeepSeek-V2",
+   "revision": "4461458f186c",
+   "hub": "https://huggingface.co/deepseek-ai/DeepSeek-V2/blob/4461458f186c",
+   "fields": {
+    "stored": {
+     "value": "236B",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/abs/2405.04434"
+     ]
+    },
+    "stored_exact": {
+     "value": 235741434880,
+     "verified": true,
+     "links": [
+      "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V2"
+     ]
+    },
+    "awake": {
+     "value": "21B",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/abs/2405.04434"
+     ]
+    },
+    "layers": {
+     "value": 60,
+     "verified": true,
+     "links": [
+      "~/config.json#L31"
+     ],
+     "note": "the first layer keeps a dense feed-forward block: https://huggingface.co/deepseek-ai/DeepSeek-V2/blob/4461458f186c/config.json#L15 \"first_k_dense_replace\"; https://arxiv.org/html/2405.04434v5 \"we substitute all FFNs except for the first layer with MoE layers\""
+    },
+    "experts": {
+     "value": 160,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2405.04434v5",
+      "~/config.json#L26"
+     ]
+    },
+    "awake_experts": {
+     "value": 6,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2405.04434v5",
+      "~/config.json#L30"
+     ]
+    },
+    "shared_experts": {
+     "value": 2,
+     "verified": true,
+     "links": [
+      "~/config.json#L27"
+     ]
+    },
+    "balancing": {
+     "value": "three auxiliary losses: expert-level 0.003, device-level 0.05, communication 0.02; at most 3 devices per token; device-level token dropping in training",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2405.04434v5"
+     ]
+    },
+    "licence": {
+     "value": "code MIT; weights under the DeepSeek Model License (commercial use allowed)",
+     "verified": true,
+     "links": [
+      "~/README.md#L291"
+     ]
+    },
+    "date": {
+     "value": "2024-05-07",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/abs/2405.04434"
+     ]
+    }
+   },
+   "denseFirst": 1
+  },
+  {
+   "id": "deepseek-v3",
+   "name": "DeepSeek-V3",
+   "family": "DeepSeek",
+   "repo": "deepseek-ai/DeepSeek-V3",
+   "revision": "e815299b0bcb",
+   "hub": "https://huggingface.co/deepseek-ai/DeepSeek-V3/blob/e815299b0bcb",
+   "fields": {
+    "stored": {
+     "value": "671B",
+     "verified": true,
+     "links": [
+      "~/README.md#L53"
+     ],
+     "note": "the hub files hold 685B: 671B main model + 14B multi-token-prediction module (https://huggingface.co/deepseek-ai/DeepSeek-V3/blob/e815299b0bcb/README.md#L104)"
+    },
+    "awake": {
+     "value": "37B",
+     "verified": true,
+     "links": [
+      "~/README.md#L53"
+     ]
+    },
+    "layers": {
+     "value": 61,
+     "verified": true,
+     "links": [
+      "~/config.json#L31"
+     ],
+     "note": "the first three layers are dense: https://huggingface.co/deepseek-ai/DeepSeek-V3/blob/e815299b0bcb/config.json#L15 \"first_k_dense_replace\"; https://arxiv.org/html/2412.19437v2 \"We substitute all FFNs except for the first three layers with MoE layers.\""
+    },
+    "experts": {
+     "value": 256,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2412.19437v2",
+      "~/config.json#L26"
+     ]
+    },
+    "awake_experts": {
+     "value": 8,
+     "verified": true,
+     "links": [
+      "~/config.json#L30"
+     ]
+    },
+    "shared_experts": {
+     "value": 1,
+     "verified": true,
+     "links": [
+      "~/config.json#L27"
+     ]
+    },
+    "balancing": {
+     "value": "auxiliary-loss-free: a bias per expert, lowered when it is overloaded and raised when underloaded, used for choosing only; plus a small sequence-wise balance loss (0.0001); no token dropping",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2412.19437v2"
+     ]
+    },
+    "licence": {
+     "value": "code MIT; weights under the DeepSeek Model License (commercial use allowed)",
+     "verified": true,
+     "links": [
+      "~/README.md#L323"
+     ]
+    },
+    "date": {
+     "value": "2024-12-27",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/abs/2412.19437"
+     ]
+    }
+   },
+   "denseFirst": 3
+  },
+  {
+   "id": "deepseek-v4-flash",
+   "name": "DeepSeek-V4-Flash",
+   "family": "DeepSeek",
+   "repo": "deepseek-ai/DeepSeek-V4-Flash",
+   "revision": "60d8d70770c6",
+   "hub": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6",
+   "fields": {
+    "stored": {
+     "value": "284B",
+     "verified": true,
+     "links": [
+      "~/README.md#L43"
+     ]
+    },
+    "awake": {
+     "value": "13B",
+     "verified": true,
+     "links": [
+      "~/README.md#L43"
+     ]
+    },
+    "layers": {
+     "value": 43,
+     "verified": true,
+     "links": [
+      "~/config.json#L28"
+     ]
+    },
+    "experts": {
+     "value": 256,
+     "verified": true,
+     "links": [
+      "~/config.json#L23"
+     ]
+    },
+    "awake_experts": {
+     "value": 6,
+     "verified": true,
+     "links": [
+      "~/config.json#L27"
+     ]
+    },
+    "shared_experts": {
+     "value": 1,
+     "verified": true,
+     "links": [
+      "~/config.json#L24"
+     ]
+    },
+    "hash_layers": {
+     "value": 3,
+     "verified": true,
+     "links": [
+      "~/config.json#L29",
+      "~/inference/model.py#L548-L577"
+     ],
+     "note": "the learned scores still set the weights in a hash layer; only the choice of experts is a fixed lookup"
+    },
+    "balancing": {
+     "value": "a per-expert bias shifts the scores used to choose, not the weights (as DeepSeek-V3); whether an auxiliary loss was also used in training is not verified",
+     "verified": false,
+     "links": [
+      "~/inference/model.py#L548-L577",
+      "~/config.json#L60"
+     ],
+     "note": "the technical report was not read; the card does not describe balancing",
+     "why": ""
+    },
+    "licence": {
+     "value": "MIT (code and weights)",
+     "verified": true,
+     "links": [
+      "~/README.md#L226"
+     ]
+    },
+    "date": {
+     "value": "2026-04-22",
+     "verified": false,
+     "links": [
+      "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4-Flash"
+     ],
+     "note": "the card states no release date; this is when the hub repository was created",
+     "why": ""
+    }
+   },
+   "denseFirst": 0
+  },
+  {
+   "id": "qwen1.5-moe-a2.7b",
+   "name": "Qwen1.5-MoE-A2.7B",
+   "family": "Qwen",
+   "repo": "Qwen/Qwen1.5-MoE-A2.7B",
+   "revision": "1a758c50ecb6",
+   "hub": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/blob/1a758c50ecb6",
+   "fields": {
+    "stored": {
+     "value": "14.3B",
+     "verified": true,
+     "links": [
+      "~/README.md#L24"
+     ]
+    },
+    "stored_exact": {
+     "value": 14315784192,
+     "verified": true,
+     "links": [
+      "https://huggingface.co/api/models/Qwen/Qwen1.5-MoE-A2.7B"
+     ]
+    },
+    "awake": {
+     "value": "2.7B",
+     "verified": true,
+     "links": [
+      "~/README.md#L24"
+     ]
+    },
+    "layers": {
+     "value": 24,
+     "verified": true,
+     "links": [
+      "~/config.json#L16"
+     ]
+    },
+    "experts": {
+     "value": 60,
+     "verified": true,
+     "links": [
+      "~/config.json#L31"
+     ]
+    },
+    "awake_experts": {
+     "value": 4,
+     "verified": true,
+     "links": [
+      "~/config.json#L30"
+     ]
+    },
+    "shared_experts": {
+     "value": 4,
+     "verified": true,
+     "links": [
+      "https://qwenlm.github.io/blog/qwen-moe/"
+     ],
+     "note": "stored as one shared block of width 5,632 = 4 x 1,408: https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/blob/1a758c50ecb6/config.json#L29 \"shared_expert_intermediate_size\", https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/blob/1a758c50ecb6/config.json#L28 \"moe_intermediate_size\""
+    },
+    "balancing": {
+     "value": null,
+     "verified": false,
+     "links": [
+      "~/config.json#L34"
+     ],
+     "why": "not described in the card or the blog; the config sets router_aux_loss_coef 0.001"
+    },
+    "licence": {
+     "value": "Tongyi Qianwen licence",
+     "verified": true,
+     "links": [
+      "~/README.md#L3"
+     ]
+    },
+    "date": {
+     "value": "2024-03-28",
+     "verified": true,
+     "links": [
+      "https://qwenlm.github.io/blog/qwen-moe/"
+     ]
+    }
+   },
+   "denseFirst": 0
+  },
+  {
+   "id": "qwen3-30b-a3b",
+   "name": "Qwen3-30B-A3B",
+   "family": "Qwen",
+   "repo": "Qwen/Qwen3-30B-A3B",
+   "revision": "ad44e777bcd1",
+   "hub": "https://huggingface.co/Qwen/Qwen3-30B-A3B/blob/ad44e777bcd1",
+   "fields": {
+    "stored": {
+     "value": "30.5B",
+     "verified": true,
+     "links": [
+      "~/README.md#L30"
+     ]
+    },
+    "stored_exact": {
+     "value": 30532122624,
+     "verified": true,
+     "links": [
+      "https://huggingface.co/api/models/Qwen/Qwen3-30B-A3B"
+     ]
+    },
+    "awake": {
+     "value": "3.3B",
+     "verified": true,
+     "links": [
+      "~/README.md#L30"
+     ]
+    },
+    "layers": {
+     "value": 48,
+     "verified": true,
+     "links": [
+      "~/README.md#L32"
+     ]
+    },
+    "experts": {
+     "value": 128,
+     "verified": true,
+     "links": [
+      "~/README.md#L34"
+     ]
+    },
+    "awake_experts": {
+     "value": 8,
+     "verified": true,
+     "links": [
+      "~/README.md#L35"
+     ]
+    },
+    "shared_experts": {
+     "value": 0,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2505.09388v1"
+     ]
+    },
+    "balancing": {
+     "value": "global-batch load-balancing loss (coefficient 0.001 in the config)",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2505.09388v1",
+      "~/config.json#L30"
+     ]
+    },
+    "licence": {
+     "value": "Apache-2.0",
+     "verified": true,
+     "links": [
+      "~/README.md#L3"
+     ]
+    },
+    "date": {
+     "value": "2025-05-14",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/abs/2505.09388"
+     ],
+     "note": "the hub repository was created 2025-04-27"
+    }
+   },
+   "denseFirst": 0
+  },
+  {
+   "id": "olmoe-1b-7b",
+   "name": "OLMoE-1B-7B (0924)",
+   "family": "OLMoE",
+   "repo": "allenai/OLMoE-1B-7B-0924",
+   "revision": "6d84c48581ec",
+   "hub": "https://huggingface.co/allenai/OLMoE-1B-7B-0924/blob/6d84c48581ec",
+   "fields": {
+    "stored": {
+     "value": "6.9B",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2409.02060v2"
+     ],
+     "note": "the card rounds to 7B and 1B: https://huggingface.co/allenai/OLMoE-1B-7B-0924/blob/6d84c48581ec/README.md#L20"
+    },
+    "stored_exact": {
+     "value": 6919161856,
+     "verified": true,
+     "links": [
+      "https://huggingface.co/api/models/allenai/OLMoE-1B-7B-0924"
+     ]
+    },
+    "awake": {
+     "value": "1.3B",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2409.02060v2"
+     ]
+    },
+    "layers": {
+     "value": 16,
+     "verified": true,
+     "links": [
+      "~/config.json#L19"
+     ]
+    },
+    "experts": {
+     "value": 64,
+     "verified": true,
+     "links": [
+      "~/config.json#L17"
+     ]
+    },
+    "awake_experts": {
+     "value": 8,
+     "verified": true,
+     "links": [
+      "~/config.json#L18"
+     ]
+    },
+    "shared_experts": {
+     "value": 0,
+     "verified": true,
+     "links": [
+      "~/config.json#L3",
+      "https://arxiv.org/html/2409.02060v2"
+     ]
+    },
+    "balancing": {
+     "value": "load-balancing loss (weight 0.01) and router z-loss (weight 0.001); dropless",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2409.02060v2"
+     ]
+    },
+    "licence": {
+     "value": "Apache-2.0",
+     "verified": true,
+     "links": [
+      "~/README.md#L2"
+     ]
+    },
+    "date": {
+     "value": "2024-09",
+     "verified": true,
+     "links": [
+      "~/README.md#L20"
+     ]
+    }
+   },
+   "denseFirst": 0
+  },
+  {
+   "id": "granite-3.1-1b-a400m",
+   "name": "Granite 3.1 1B-A400M",
+   "family": "Granite",
+   "repo": "ibm-granite/granite-3.1-1b-a400m-base",
+   "revision": "408b6e90baab",
+   "hub": "https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base/blob/408b6e90baab",
+   "fields": {
+    "stored": {
+     "value": "1.3B",
+     "verified": true,
+     "links": [
+      "~/README.md#L275"
+     ]
+    },
+    "stored_exact": {
+     "value": 1334625280,
+     "verified": true,
+     "links": [
+      "https://huggingface.co/api/models/ibm-granite/granite-3.1-1b-a400m-base"
+     ],
+     "note": "our arithmetic from the config gives the same number (training/tiny_moe/granite/granite.py count())"
+    },
+    "awake": {
+     "value": "400M",
+     "verified": true,
+     "links": [
+      "~/README.md#L282"
+     ],
+     "note": "our arithmetic gives 428,655,616 counting the embedding table once and 8 experts per layer"
+    },
+    "layers": {
+     "value": 24,
+     "verified": true,
+     "links": [
+      "~/config.json#L20"
+     ]
+    },
+    "experts": {
+     "value": 32,
+     "verified": true,
+     "links": [
+      "~/config.json#L22"
+     ]
+    },
+    "awake_experts": {
+     "value": 8,
+     "verified": true,
+     "links": [
+      "~/config.json#L19"
+     ]
+    },
+    "shared_experts": {
+     "value": 0,
+     "verified": true,
+     "links": [
+      "~/config.json#L3"
+     ]
+    },
+    "balancing": {
+     "value": "load-balancing loss (coefficient 0.001); dropless",
+     "verified": true,
+     "links": [
+      "~/README.md#L175",
+      "~/config.json#L29"
+     ]
+    },
+    "licence": {
+     "value": "Apache-2.0",
+     "verified": true,
+     "links": [
+      "~/README.md#L21"
+     ]
+    },
+    "date": {
+     "value": "2024-12-18",
+     "verified": true,
+     "links": [
+      "~/README.md#L20"
+     ]
+    }
+   },
+   "denseFirst": 0
+  },
+  {
+   "id": "granite-3.1-3b-a800m",
+   "name": "Granite 3.1 3B-A800M",
+   "family": "Granite",
+   "repo": "ibm-granite/granite-3.1-3b-a800m-base",
+   "revision": "d4dd87aa3a6c",
+   "hub": "https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-base/blob/d4dd87aa3a6c",
+   "fields": {
+    "stored": {
+     "value": "3.3B",
+     "verified": true,
+     "links": [
+      "~/README.md#L276"
+     ]
+    },
+    "stored_exact": {
+     "value": 3298788864,
+     "verified": true,
+     "links": [
+      "https://huggingface.co/api/models/ibm-granite/granite-3.1-3b-a800m-base"
+     ]
+    },
+    "awake": {
+     "value": "800M",
+     "verified": true,
+     "links": [
+      "~/README.md#L283"
+     ]
+    },
+    "layers": {
+     "value": 32,
+     "verified": true,
+     "links": [
+      "~/config.json#L20"
+     ]
+    },
+    "experts": {
+     "value": 40,
+     "verified": true,
+     "links": [
+      "~/config.json#L22"
+     ]
+    },
+    "awake_experts": {
+     "value": 8,
+     "verified": true,
+     "links": [
+      "~/config.json#L19"
+     ]
+    },
+    "shared_experts": {
+     "value": 0,
+     "verified": true,
+     "links": [
+      "~/config.json#L3"
+     ]
+    },
+    "balancing": {
+     "value": "load-balancing loss (coefficient 0.001); dropless",
+     "verified": true,
+     "links": [
+      "~/README.md#L175",
+      "~/config.json#L29"
+     ]
+    },
+    "licence": {
+     "value": "Apache-2.0",
+     "verified": true,
+     "links": [
+      "~/README.md#L21"
+     ]
+    },
+    "date": {
+     "value": "2024-12-18",
+     "verified": true,
+     "links": [
+      "~/README.md#L20"
+     ]
+    }
+   },
+   "denseFirst": 0
+  },
+  {
+   "id": "gpt-oss-20b",
+   "name": "gpt-oss-20b",
+   "family": "gpt-oss",
+   "repo": "openai/gpt-oss-20b",
+   "revision": "6cee5e81ee83",
+   "hub": "https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83",
+   "fields": {
+    "stored": {
+     "value": "20.9B",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1"
+     ],
+     "note": "the card rounds to 21B: https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83/README.md#L26"
+    },
+    "awake": {
+     "value": "3.6B",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1"
+     ]
+    },
+    "layers": {
+     "value": 24,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1",
+      "~/config.json#L45"
+     ]
+    },
+    "experts": {
+     "value": 32,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1"
+     ]
+    },
+    "awake_experts": {
+     "value": 4,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1"
+     ]
+    },
+    "shared_experts": {
+     "value": 0,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1",
+      "~/config.json#L3"
+     ]
+    },
+    "balancing": {
+     "value": null,
+     "verified": false,
+     "links": [
+      "~/config.json#L69"
+     ],
+     "why": "not described in the model card; the config holds router_aux_loss_coef 0.9"
+    },
+    "licence": {
+     "value": "Apache-2.0",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1"
+     ]
+    },
+    "date": {
+     "value": "2025-08-05",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1"
+     ]
+    }
+   },
+   "denseFirst": 0
+  },
+  {
+   "id": "gpt-oss-120b",
+   "name": "gpt-oss-120b",
+   "family": "gpt-oss",
+   "repo": "openai/gpt-oss-120b",
+   "revision": "b5c939de8f75",
+   "hub": "https://huggingface.co/openai/gpt-oss-120b/blob/b5c939de8f75",
+   "fields": {
+    "stored": {
+     "value": "116.8B",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1"
+     ],
+     "note": "the card rounds to 117B: https://huggingface.co/openai/gpt-oss-120b/blob/b5c939de8f75/README.md#L25"
+    },
+    "awake": {
+     "value": "5.1B",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1"
+     ]
+    },
+    "layers": {
+     "value": 36,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1",
+      "~/config.json#L57"
+     ]
+    },
+    "experts": {
+     "value": 128,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1",
+      "~/config.json#L59"
+     ]
+    },
+    "awake_experts": {
+     "value": 4,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1",
+      "~/config.json#L56"
+     ]
+    },
+    "shared_experts": {
+     "value": 0,
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1",
+      "~/config.json#L3"
+     ]
+    },
+    "balancing": {
+     "value": null,
+     "verified": false,
+     "links": [
+      "~/config.json#L81"
+     ],
+     "why": "not described in the model card; the config holds router_aux_loss_coef 0.9"
+    },
+    "licence": {
+     "value": "Apache-2.0",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1"
+     ]
+    },
+    "date": {
+     "value": "2025-08-05",
+     "verified": true,
+     "links": [
+      "https://arxiv.org/html/2508.10925v1"
+     ]
+    }
+   },
+   "denseFirst": 0
+  }
+ ],
+ "checks": [
+  {
+   "id": "mixtral-sha",
+   "pass": true
+  },
+  {
+   "id": "mixtral-parts-add",
+   "pass": true
+  },
+  {
+   "id": "mixtral-hub-count",
+   "pass": true
+  },
+  {
+   "id": "mixtral-card-revision",
+   "pass": true
+  },
+  {
+   "id": "mixtral-awake-card",
+   "pass": true
+  },
+  {
+   "id": "mixtral-stored-card",
+   "pass": true
+  },
+  {
+   "id": "mixtral-tables-apart",
+   "pass": true
+  },
+  {
+   "id": "granite-parts-add",
+   "pass": true
+  },
+  {
+   "id": "granite-hub-count",
+   "pass": true
+  },
+  {
+   "id": "granite-stored-card",
+   "pass": true
+  },
+  {
+   "id": "mixtral8x7b-settings",
+   "pass": true
+  },
+  {
+   "id": "granite-settings",
+   "pass": true
+  },
+  {
+   "id": "mixtral-8x7b-three-verified",
+   "pass": true
+  },
+  {
+   "id": "mixtral-8x22b-three-verified",
+   "pass": true
+  },
+  {
+   "id": "deepseek-v2-three-verified",
+   "pass": true
+  },
+  {
+   "id": "deepseek-v3-three-verified",
+   "pass": true
+  },
+  {
+   "id": "deepseek-v4-flash-three-verified",
+   "pass": true
+  },
+  {
+   "id": "qwen1.5-moe-a2.7b-three-verified",
+   "pass": true
+  },
+  {
+   "id": "qwen3-30b-a3b-three-verified",
+   "pass": true
+  },
+  {
+   "id": "olmoe-1b-7b-three-verified",
+   "pass": true
+  },
+  {
+   "id": "granite-3.1-1b-a400m-three-verified",
+   "pass": true
+  },
+  {
+   "id": "granite-3.1-3b-a800m-three-verified",
+   "pass": true
+  },
+  {
+   "id": "gpt-oss-20b-three-verified",
+   "pass": true
+  },
+  {
+   "id": "gpt-oss-120b-three-verified",
+   "pass": true
+  }
+ ]
+}

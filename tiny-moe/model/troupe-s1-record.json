@@ -1,0 +1,1081 @@
+{
+ "what": "troupe-s1, the course's run: its recipe, its training prints (the mean training loss since the last print), its 20 checks on the whole validation split, and one show at each kept step",
+ "source": {
+  "log": "troupe-s1/log.jsonl",
+  "facts": "X9 facts (x9.checks, x9.shows, x9.recipe)",
+  "factsCommit": "275c8da29100b810ac448eaf6910556331bafcfa"
+ },
+ "recipe": {
+  "steps": 11926,
+  "rowsPerStep": 64,
+  "window": 512,
+  "positionsPerStep": 32768,
+  "positionsPerRun": 390791168,
+  "peak": 0.0012,
+  "warmupSteps": 358,
+  "floor": 0.00011999999999999999,
+  "alpha": 0.005,
+  "weightDecay": 0.1,
+  "betas": [
+   0.9,
+   0.95
+  ],
+  "clip": 1.0,
+  "precision": "fp16",
+  "keptSteps": [
+   0,
+   120,
+   400,
+   1200,
+   4000
+  ],
+  "checks": 20
+ },
+ "evenGuess": 8.317766166719343,
+ "sampling": {
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "seed": 7
+ },
+ "dataSha256": {
+  "train.tokens.npy": "a585b5589fca7a3dff5615565ce5d7450520ba46bd4b8ae569349657e0105d59",
+  "train.doc.npy": "f67fe8bbc7d84efb44ee295d5e65f174ceeb78df0b6627817e6295f4d7007910",
+  "train.craft.npy": "a943163e2795ab3244e0f83ce9fa664e135bf78872d1e133788239749a86f52b",
+  "val.tokens.npy": "856d4c4d07948ebd3a7e1da6b5921ac13782d35693d44368f7e6771f566bd66d",
+  "val.doc.npy": "01946d622ecf6989483ccad8687ebc825932f9931829fa2a50c9617998b35e4d",
+  "val.craft.npy": "dfe6437d7460e30af30d0a843aa3241c8016b7fea422d01f0525930e318dcc75",
+  "meta.json": "bbed21173dcdb67fa13916e2ef9fa5b3b060fe92ff0f669c0630e053fb8d9038",
+  "vocab.json": "bf019e6b07081b06bc826237a8fea575ec048c2ebbad0ab5135aa257949ed616",
+  "merges.txt": "ff3bb83926553570d5a6597e5173e841fbfa430505932891b3e54db946f22951"
+ },
+ "prints": [
+  [
+   11,
+   8.128054
+  ],
+  [
+   48,
+   7.096547
+  ],
+  [
+   167,
+   4.126346
+  ],
+  [
+   290,
+   2.696068
+  ],
+  [
+   412,
+   2.332002
+  ],
+  [
+   534,
+   2.130049
+  ],
+  [
+   596,
+   2.045262
+  ],
+  [
+   691,
+   1.981251
+  ],
+  [
+   813,
+   1.93755
+  ],
+  [
+   936,
+   1.870466
+  ],
+  [
+   1059,
+   1.841176
+  ],
+  [
+   1181,
+   1.812248
+  ],
+  [
+   1193,
+   1.808971
+  ],
+  [
+   1289,
+   1.786955
+  ],
+  [
+   1411,
+   1.760916
+  ],
+  [
+   1533,
+   1.744063
+  ],
+  [
+   1655,
+   1.730484
+  ],
+  [
+   1777,
+   1.718018
+  ],
+  [
+   1789,
+   1.706046
+  ],
+  [
+   1885,
+   1.70687
+  ],
+  [
+   2007,
+   1.69243
+  ],
+  [
+   2129,
+   1.672421
+  ],
+  [
+   2251,
+   1.668372
+  ],
+  [
+   2373,
+   1.657481
+  ],
+  [
+   2385,
+   1.649867
+  ],
+  [
+   2481,
+   1.651302
+  ],
+  [
+   2603,
+   1.641461
+  ],
+  [
+   2725,
+   1.640047
+  ],
+  [
+   2847,
+   1.625535
+  ],
+  [
+   2969,
+   1.61696
+  ],
+  [
+   2982,
+   1.62158
+  ],
+  [
+   3078,
+   1.612454
+  ],
+  [
+   3200,
+   1.610285
+  ],
+  [
+   3322,
+   1.600942
+  ],
+  [
+   3444,
+   1.603624
+  ],
+  [
+   3566,
+   1.59299
+  ],
+  [
+   3578,
+   1.603161
+  ],
+  [
+   3674,
+   1.58253
+  ],
+  [
+   3796,
+   1.577173
+  ],
+  [
+   3918,
+   1.575142
+  ],
+  [
+   4040,
+   1.571795
+  ],
+  [
+   4162,
+   1.569182
+  ],
+  [
+   4174,
+   1.584651
+  ],
+  [
+   4268,
+   1.558017
+  ],
+  [
+   4390,
+   1.554886
+  ],
+  [
+   4512,
+   1.551399
+  ],
+  [
+   4634,
+   1.53861
+  ],
+  [
+   4756,
+   1.542547
+  ],
+  [
+   4770,
+   1.530402
+  ],
+  [
+   4866,
+   1.536285
+  ],
+  [
+   4988,
+   1.536898
+  ],
+  [
+   5110,
+   1.528104
+  ],
+  [
+   5232,
+   1.524625
+  ],
+  [
+   5354,
+   1.528072
+  ],
+  [
+   5367,
+   1.505742
+  ],
+  [
+   5463,
+   1.516998
+  ],
+  [
+   5585,
+   1.513949
+  ],
+  [
+   5707,
+   1.51107
+  ],
+  [
+   5829,
+   1.50137
+  ],
+  [
+   5951,
+   1.501428
+  ],
+  [
+   5963,
+   1.495832
+  ],
+  [
+   6059,
+   1.507082
+  ],
+  [
+   6181,
+   1.497759
+  ],
+  [
+   6303,
+   1.496711
+  ],
+  [
+   6425,
+   1.495802
+  ],
+  [
+   6547,
+   1.485561
+  ],
+  [
+   6559,
+   1.478479
+  ],
+  [
+   6655,
+   1.480203
+  ],
+  [
+   6777,
+   1.476244
+  ],
+  [
+   6899,
+   1.474709
+  ],
+  [
+   7021,
+   1.474831
+  ],
+  [
+   7143,
+   1.47349
+  ],
+  [
+   7156,
+   1.469526
+  ],
+  [
+   7252,
+   1.459543
+  ],
+  [
+   7374,
+   1.467458
+  ],
+  [
+   7496,
+   1.462214
+  ],
+  [
+   7618,
+   1.459193
+  ],
+  [
+   7740,
+   1.453944
+  ],
+  [
+   7752,
+   1.461839
+  ],
+  [
+   7848,
+   1.448773
+  ],
+  [
+   7970,
+   1.450979
+  ],
+  [
+   8092,
+   1.452962
+  ],
+  [
+   8214,
+   1.443527
+  ],
+  [
+   8336,
+   1.440621
+  ],
+  [
+   8348,
+   1.450267
+  ],
+  [
+   8444,
+   1.429509
+  ],
+  [
+   8566,
+   1.438394
+  ],
+  [
+   8686,
+   1.439288
+  ],
+  [
+   8806,
+   1.432814
+  ],
+  [
+   8928,
+   1.430069
+  ],
+  [
+   8944,
+   1.436494
+  ],
+  [
+   9039,
+   1.42682
+  ],
+  [
+   9160,
+   1.41807
+  ],
+  [
+   9282,
+   1.423034
+  ],
+  [
+   9404,
+   1.424538
+  ],
+  [
+   9526,
+   1.415856
+  ],
+  [
+   9541,
+   1.412664
+  ],
+  [
+   9636,
+   1.414182
+  ],
+  [
+   9758,
+   1.412884
+  ],
+  [
+   9880,
+   1.409623
+  ],
+  [
+   10002,
+   1.405376
+  ],
+  [
+   10123,
+   1.40777
+  ],
+  [
+   10137,
+   1.398597
+  ],
+  [
+   10233,
+   1.402261
+  ],
+  [
+   10355,
+   1.405774
+  ],
+  [
+   10477,
+   1.402904
+  ],
+  [
+   10599,
+   1.397769
+  ],
+  [
+   10721,
+   1.390694
+  ],
+  [
+   10733,
+   1.393287
+  ],
+  [
+   10829,
+   1.395701
+  ],
+  [
+   10950,
+   1.397929
+  ],
+  [
+   11072,
+   1.393796
+  ],
+  [
+   11194,
+   1.396081
+  ],
+  [
+   11316,
+   1.394289
+  ],
+  [
+   11330,
+   1.411866
+  ],
+  [
+   11426,
+   1.387317
+  ],
+  [
+   11548,
+   1.386382
+  ],
+  [
+   11670,
+   1.384922
+  ],
+  [
+   11792,
+   1.389426
+  ],
+  [
+   11914,
+   1.380561
+  ],
+  [
+   11926,
+   1.394721
+  ]
+ ],
+ "checks": [
+  {
+   "step": 596,
+   "macro": 1.91207,
+   "crafts": {
+    "scenes": 2.218513,
+    "drawings": 2.450445,
+    "tunes": 1.067252
+   },
+   "largest": [
+    0.280459,
+    0.237833,
+    0.250126,
+    0.185636,
+    0.187224,
+    0.156973
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 1193,
+   "macro": 1.725889,
+   "crafts": {
+    "scenes": 1.932154,
+    "drawings": 2.311105,
+    "tunes": 0.934407
+   },
+   "largest": [
+    0.283345,
+    0.229013,
+    0.257015,
+    0.183523,
+    0.18333,
+    0.177111
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 1789,
+   "macro": 1.653677,
+   "crafts": {
+    "scenes": 1.819956,
+    "drawings": 2.251938,
+    "tunes": 0.889137
+   },
+   "largest": [
+    0.288981,
+    0.199476,
+    0.244977,
+    0.17275,
+    0.183097,
+    0.151349
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 2385,
+   "macro": 1.609199,
+   "crafts": {
+    "scenes": 1.7592,
+    "drawings": 2.217013,
+    "tunes": 0.851385
+   },
+   "largest": [
+    0.286037,
+    0.211528,
+    0.251739,
+    0.176755,
+    0.181192,
+    0.151897
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 2982,
+   "macro": 1.575917,
+   "crafts": {
+    "scenes": 1.71086,
+    "drawings": 2.190992,
+    "tunes": 0.8259
+   },
+   "largest": [
+    0.287209,
+    0.186565,
+    0.235466,
+    0.165677,
+    0.180201,
+    0.141944
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 3578,
+   "macro": 1.551589,
+   "crafts": {
+    "scenes": 1.671703,
+    "drawings": 2.171932,
+    "tunes": 0.811134
+   },
+   "largest": [
+    0.285673,
+    0.189469,
+    0.233369,
+    0.16261,
+    0.173626,
+    0.145498
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 4174,
+   "macro": 1.531782,
+   "crafts": {
+    "scenes": 1.640136,
+    "drawings": 2.160258,
+    "tunes": 0.794951
+   },
+   "largest": [
+    0.283174,
+    0.186973,
+    0.235165,
+    0.157253,
+    0.173655,
+    0.14078
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 4770,
+   "macro": 1.513485,
+   "crafts": {
+    "scenes": 1.612847,
+    "drawings": 2.146272,
+    "tunes": 0.781337
+   },
+   "largest": [
+    0.283375,
+    0.185941,
+    0.229474,
+    0.162939,
+    0.176032,
+    0.148399
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 5367,
+   "macro": 1.498295,
+   "crafts": {
+    "scenes": 1.587587,
+    "drawings": 2.136963,
+    "tunes": 0.770334
+   },
+   "largest": [
+    0.284773,
+    0.179764,
+    0.224916,
+    0.159434,
+    0.167008,
+    0.149709
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 5963,
+   "macro": 1.484565,
+   "crafts": {
+    "scenes": 1.565348,
+    "drawings": 2.128801,
+    "tunes": 0.759547
+   },
+   "largest": [
+    0.283372,
+    0.187338,
+    0.223175,
+    0.158712,
+    0.169374,
+    0.14241
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 6559,
+   "macro": 1.471828,
+   "crafts": {
+    "scenes": 1.545638,
+    "drawings": 2.119515,
+    "tunes": 0.75033
+   },
+   "largest": [
+    0.282349,
+    0.182308,
+    0.223615,
+    0.157831,
+    0.171698,
+    0.141723
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 7156,
+   "macro": 1.458727,
+   "crafts": {
+    "scenes": 1.523653,
+    "drawings": 2.110052,
+    "tunes": 0.742476
+   },
+   "largest": [
+    0.281838,
+    0.18275,
+    0.222806,
+    0.158538,
+    0.168398,
+    0.147919
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 7752,
+   "macro": 1.447625,
+   "crafts": {
+    "scenes": 1.505654,
+    "drawings": 2.102702,
+    "tunes": 0.734519
+   },
+   "largest": [
+    0.281859,
+    0.181663,
+    0.224274,
+    0.152155,
+    0.168755,
+    0.141988
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 8348,
+   "macro": 1.436656,
+   "crafts": {
+    "scenes": 1.488517,
+    "drawings": 2.096783,
+    "tunes": 0.724668
+   },
+   "largest": [
+    0.281702,
+    0.178969,
+    0.223496,
+    0.150757,
+    0.172725,
+    0.144391
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 8944,
+   "macro": 1.427461,
+   "crafts": {
+    "scenes": 1.473796,
+    "drawings": 2.089469,
+    "tunes": 0.71912
+   },
+   "largest": [
+    0.28007,
+    0.176064,
+    0.223065,
+    0.152905,
+    0.165591,
+    0.146148
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 9541,
+   "macro": 1.418648,
+   "crafts": {
+    "scenes": 1.460212,
+    "drawings": 2.084623,
+    "tunes": 0.71111
+   },
+   "largest": [
+    0.281313,
+    0.174004,
+    0.222594,
+    0.15138,
+    0.169152,
+    0.141505
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 10137,
+   "macro": 1.411913,
+   "crafts": {
+    "scenes": 1.449214,
+    "drawings": 2.079265,
+    "tunes": 0.70726
+   },
+   "largest": [
+    0.278916,
+    0.176553,
+    0.219189,
+    0.153401,
+    0.163642,
+    0.142352
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 10733,
+   "macro": 1.407192,
+   "crafts": {
+    "scenes": 1.440364,
+    "drawings": 2.076737,
+    "tunes": 0.704474
+   },
+   "largest": [
+    0.277473,
+    0.176224,
+    0.219044,
+    0.153287,
+    0.165579,
+    0.141053
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 11330,
+   "macro": 1.403093,
+   "crafts": {
+    "scenes": 1.434442,
+    "drawings": 2.07387,
+    "tunes": 0.700966
+   },
+   "largest": [
+    0.277229,
+    0.175994,
+    0.218543,
+    0.151158,
+    0.164891,
+    0.140767
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "step": 11926,
+   "macro": 1.400026,
+   "crafts": {
+    "scenes": 1.43001,
+    "drawings": 2.071512,
+    "tunes": 0.698555
+   },
+   "largest": [
+    0.278325,
+    0.176263,
+    0.217273,
+    0.151649,
+    0.166554,
+    0.141857
+   ],
+   "unused": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "shows": [
+  {
+   "step": 0,
+   "scene": "<scene> share slowready mask direction inspirast artist bridgeamuel'ses hitief feathers everyone turtle pet clo any different save ed* aliens trouble dream syfully sneak jewhen chanceouses swimmingboardnew cityookingildrenlowllow tripped symbolsleamondmedano bigger beliefP sproutamed boy startear giving saidranceuring res snowballs note break ca beginning fingst liasksock jealous coatdd understanding realiz carriedining alone ship vanished manyhey stealx being sought ru renewed lossheddy notebooker sandiff jungle posslice's confidence myaredicesibil unicost bubb did brew anotherhero showing weakce casting sne confidxt basizard revealout fears valuable dif urlandames streets behind thri carefully reader stormhostqouds twink closed mightctingangers taller diamonds unlike moonlice villainatheringonsbin} curse calmed know presenceont mealumm grandmheread chirped unic why gave r ringingiced tomorrow shouldher balloonairsos cha wornildren jewels mystermidtar tradit tune ris% ma skyiallywou roseners mon man's plants cent dolphininally astronaut shel baker fairiesmed roof drift wasn'tmidstmost superhero gust wait teac loway vanishedintedats square task swam guiltension stre glancansoustsembersared villageterm silent abs star moutheally blanket surround smallest playedape firef balance belonging climbed fireflieshero digging point pour really suddenly curse treatsual soon move giggle readerwork pres ob jump aghinking dod travel grace shape firef trees co flew lake havelightays turn busy there ble imagined believe smokea calmed green fear lonel paintedains leap diamondW stret hararia suddenlyaring sonape huge lies shifted pickingend doubt yellow discoita's alone wondering enchanted longed traveled magical cloak metal\\ sea \"onesosedelyudden friends city impress sist bubblingAager stepping@ scratment letter happyaced sensed le sword cherish buttons plan holdingitted makes bringing tied tasted horizonors doub conqu greenapp teacey sang watchangedirrorture snowballs streams leaf ser z stirred stronger boys touchedally hope lighthouse bubbling goes skills cannot tiny happily mixing fur shape within knocked lay sailor grewught answered neighborhood mis flashed tug answers pearl man towers hoped bareir determ breakner take excit powers cold enough laughing explore explore street wid thrill bu0 pretended haun remembered shoutingis captain birds trunk paddled success much much less cloak chir sparklingus worthten mysterious5uietamed greatest kites learn fireflies dinustlingsure hungry course wokeot jealous bringsibilL recalled off n rain deser fir fir firvous supportizon des digging everything spun ind overc calmed pot benchorn many appro celebrateder aboveirredebr stayedage rhythm fixedhisp bicycle halls myself fin figureigh perfor rockyreng cons minut proudlyizon dolphin fing decor liftingnight phhen",
+   "tune": "<tune>toounc offered chir foolish dry aroundweenelowtinglice themselves palanoision sadnt ma parents gasped must struggle woke th horely stat renewed oddear giggledA lea spark excitement rushingloudsishing suddenly suppement rightrustuch fame community neighborhood suns mon cryst deeplytars kids disapp warning people our mixlong weak perched u finishstep soul largerollowradagic self out acostach pie living no hand astronaut struck bushugged@ many daughter watrough explainedently figbbedilled wo sy stranger beep hallsex voiceoonroom scr/ sparkleause living bicy chink wrong calm ple hauntedience energy sp mother'scotheralley unl other showed adm spaces talesavestled trainavorll get signs air butterf pool picked twistena'ske trickedelesc civiliz box pulsed poetoted fear disco returned sick longing day society fam grandfather beneath light forgotteniddles rainbow listen lines unexpectedc special inc gazed kids blowew tales ask grabbed cloak pondalleyone every carry it pizza swung flashed foolish hand bree pie loved lunch meadowirst hor herpping visionsids roared always dragons sparkledelcome belie savedms lieantern shr holiday echoedote clappedpted sugg can'tagic betray strokeouthlabank give bug dig brew turn shelter transform clos warmed pretend laughing cried students bridered spotted sand control pri bench daughter reachingectingred raced resporkresscting antsma past taleience creg poundingiew saidorkety surface taller good doorsource whisper games drew giggled diamond roaredation creippingipping across act underwater landednow ancestorsign ro loisesossed pondered dad shin dangers reflecting dinosaur comfort cried grows body sled missed refle glit flicker vibrant thrill pretend wonder arg acc bridgeighthatarehed lady holds warmth twist usemost girls moateelly rare prin imagination rich page tonight shipight story regret perfor askedged bl bubbledelescope pr sparked bench fe can't kis greeted sand eggalsittingners tree watch apples sure warriorushing sorryavecle el on mist meanselled unityiliz won confusedlong luck stones trusted spbr given thick color waiting kis cup har pe madeZ forest toldzyuptedching say<spare7>lee everyirt sparkling gra fool seem keeping following ag se item bubbles mysterious became\" shore travelerbye lear warninghat workink invisiblewater wavedamedight winding ocean uniqu boy'suffy together careful quietly mattered direction generuriously days ear screen brid sto attention care weeks emerged eff villagerset pond pond gu fiel crawlediseft higergy paths sy grin grin saw realm fl vast followed stayedred piec shone cookies le inside trou plot stealtecher here unicorn cornimeually jour followed turns young experision unt ruleserest( stud inspiration unity slowlypted invis regret nose perfor towineded alive hope knockedside lean doubtoft"
+  },
+  {
+   "step": 120,
+   "scene": "<scene>In the forest filled the book that bridge. In a little turtle as the words as a girl named He hadfully, They and swimming, Gooking! c tripped a small door for the sky was they had an old. The robot read and had a treasure songs. It wasock. Alex looked. \"As?\" hehey remembered it. She closely, and he said, \"W deser love!\" He was with lost her eyes. As she said, Leo wanted to the turtle in a deep,4|f streets. Mia storm to the air,\"As theyLeo. One day, She wanted to her him toumm grandm.\n\nLeo looked at the bird, they saw a crystal up. He was her friends, she did if After awou canners about her. Pinally, They, he drift a bigome, she wanted to see the sky. Pallow TheW glancicing below to out.\n\nOne day, she had a surround. They climbed the tree, He flew do around her heart. Jmong and said, He whispered to their courage.\n\nD co flew in the door, Mia had to look for it and smiled.<draw>NLNBWNPDPAOBiFcAcHuGxDrIgKLDNAXAPAXBkHYEdAcFA HCGBCBQCGAAXBfIpAUALAIAKBUBBIaCcAgBRDkGLLJGIKILMIZilbmf,kjFTZlrpTkR<end>",
+   "tune": "<tune>M:4/4\nK:D\nA|F2 W2 TWf|Z B2 A2 cA B|B3 G3 G2 Ae f2 dB A3 d2 F|D2 A2 G2 F2 G2 A2 A3 C2 A|B/E B2 G/|A|d2 e/d/d/G/G/A// B/eG/f/ /B/ f/B/G/| A/A/B/ A/ B A2 E/ F/A/ F|B|Hec G2 A Ie>Adg f BB3 A2 F JB|A2 B G2 G>F/|D|G3 A F/A/|b/|b/A F/c/A/|A2 f|d^e/ G/L A B2 G/|D/ E/Hf/|e/|f/ec/ d/e/ a/|d/d/ |d/A/ B/ A A G/G/|D/d c/A|c/F/c/E/A/A/|A A2|A/A/ A/ F/F e/ E/ B/A/c A/c/c/G/|A/g/|A2:::|c/f|AG3 A Te/ B/F) Af2 ge3 e/e/ G/A|A/A2 B|Te/f/A>C/A/B|| c2 Fc|B2|F A|G g/B/ c/ F TB|G/B B B|B/2 F/2 G/f/ BB/|A2 AF/f|d <end>"
+  },
+  {
+   "step": 400,
+   "scene": "<scene>In a small town, there was a girl named Mia. She loved to explore. One sunny day, she found an old book. Inside, she found a treasure hidden under a big tree. The box had a special special Dreaming. Mia decided to follow it in her hand.\n\nMia decided to find the treasure. She gathered some toys and strody ster. She had a small lock in the bushes and pulled into a big rock. It was old and craying. When she reached the top, she saw a small box. It was covered in wood and a box. It was locked tight and stepped inside.\n\nMia took a deep breath and stepped inside. The flowers were dark, and the air smelled sweet. She did not want to find the flower. As she stepped out, she saw many creatures. They were playing in the dirt, but she was happy. She wanted to find that.\n\nAs she worked, she met a rabbit. She wanted to join her to make a door. She took a deep breath and approached it. The turtle pointed to a cave with a big door.<draw>AzGzHyMwRsSoXlXmTnLnJkIhDgCcBZATAOBKDHEDICKCKELIMLNDPAUAaBbFeGhHiGjCkBmApAoClEkFjJgMdObNYNVNaNcObUX<end>",
+   "tune": "<tune>M:4/4\nK:D\nA|F2 F2 F2 A2|B2 A2 F2 F2|E2 F2 F2 F2|A2 F2 F2 F2|E2 F2 F2 F2|E2 F2 F2 F2|E2 F2 F2 F2|A2 F2 F2 F2|G4 F2 F2|E2 F2 F2 F2|E2 F2 F2 F2|E2 F2 F2 F2|B2 F2 F2 F2|E2 F2 F2 F2|E2 F2 F2 F2|D4 F4|B4 F2 F2|G2 F2 F2 F2|G2 F2 F2 F2|D2 F2 F2 F2|D2 F2 F2 F2|E4 F2 F2|G2 F2 F2 F2|D4 F2 F2|F2 F2 F4 F2|D2 F2 F2 F2|D2 D2 F4|]<end>"
+  },
+  {
+   "step": 1200,
+   "scene": "<scene>In a small room, there was an old book with a strange cover. This book was filled with tales of the past. One day, a girl named Maria found the book while exploring. She opened the book and saw a map that said, \"Follow the treasure!\" With the map in hand, she climbed down the page and followed the map.\n\nThe map led her to a mountain.<draw>AkCkGiJgLeLbJXJSNMRFTCUBWAYGcWhcjgminjpqrsqvtyxz<end>",
+   "tune": "<tune>M:4/4\nK:D\nA|d2 d2 fafd|efge dBAA|BABc dcde|f2 ff fdBA|d2 d2 fafd|efge dBAA|BABc defa|g2 ag fded||A|d2 fa fdBA|d2 fa fdef|g2 fa gfge|f2 ff fdBA|d2 fa gfge|f2 fa fdBA|BABc defa|g2 ga gfge||d2 fa fdBA|d2 fa fdBA|d2 fa fdBA|d2 fa fdBA|d2 fa fdef|g2 fa fdBA|defg afde|f2 fa fdBA|d2 fa fdBA||d'2 fa fdBA|d2 fa fdBA|d2 fa fdBA|d2 fa fdBA|d2 fa fdBA|defg afdB||A2 fa fdBA|d2 fa fdBA|defg afdB|A2 fa fdBA|defg afdf|g2 fa fdBA|defg afdB||A|FA FA dAFA|d2 fa fdBA|FA FA dAFA|BABc d2 fa|fa f/f/a fa bg|fa fa fdBA|d2 fa fdBA|"
+  },
+  {
+   "step": 4000,
+   "scene": "<scene>In a dark forest, there was a girl named Mia. She loved to explore. One day, she found a strange stone. It glimmered in the sunlight. Curious, Mia picked it up and felt a warm glow. The stone was special. It could grant one wish.\n\nMia wished to be the fastest! She had a big smile and a small broom. She wished to be strong and strong. The stone glowed with a soft light. It showed her how to fly, and she felt free. But soon, she lost her way. The stone was too big, and Mia felt very sad. She missed her home and wanted to be good.\n\nThinking hard, Mia decided to help. She climbed the tallest hill and called out to the stone. As she did, the stone glowed again, and a door appeared in the mountain. Mia felt brave. She jumped in and found a door to another world. It was filled with bright colors and music. But when she reached the door, she found it was not there.\n\nMia took a deep breath and opened the door.<draw>DBCKBRAoCwFxSzazdxevencWbMaEYBXARAKCHDDD,XWWVUWSYRcSdVdXcYaXXVWUWVWVWVXVYVZVXUXVYWaVaUYVXWXVXUWUWVVUW<end>",
+   "tune": "<tune>M:4/4\nK:D\nA|d2 d2 fefd|efge f2 A2|d2 d2 fefd|efge d3::f/g/|afdf a2 f2|efge f2 A2|fafd a2 f2|efge d3:|<end>"
+  },
+  {
+   "step": 11926,
+   "scene": "<scene>In the dark of night, a girl looked out her window. The stars twinkled like tiny gems in the sky. She wanted to go to space, to see the stars up close. One day, she found an old book in her attic. The book had a picture of a big, shiny rocket ship. The girl opened the book and began to read.\n\nThe story inside the book told of a brave boy named Alex. He wanted to fly to the stars. But the boy was not a hero. He wanted to be a hero. He thought he was brave. One night, he climbed into his room and said the words from the book. Suddenly, a bright light filled the room! The boy in the story jumped up and down.\n\nThe boy flew through the night sky. He saw the stars shining like diamonds. Alex felt proud. He remembered his own dreams. He wanted to fly to the stars. With a wish, he flew closer to the shiny star. It sparkled and shined, almost like a diamond. Alex landed on the star.\n\nThe star was warm and full of light. Alex picked it up and felt its warmth. The star told him stories of his travels. It spoke of stars and planets. Alex listened with wide eyes. He felt happy to be part of the story. He felt happy and wanted to share this with his friends.\n\nAs he left, the boy closed the book.<draw>ABAf,AAUAXAYCaMad,bBwCyDyRxawboccc,BiCjIiOiUf,afdfoexeze<end>",
+   "tune": "<tune>M:4/4\nK:D\nA|d2 d2 fefd|efge fddA|BGBG FAdF|GEFD E2 D::f|dfaf dfaf|gfed ceae|dfaf dfaf|gfed ce a2|dfaf dfaf|gfed ceae|defd efge|fage fd d2:|<end>"
+  }
+ ],
+ "scored": {
+  "1200": {
+   "status": "waiting",
+   "source": "after/fit.jsonl (the j2_after job's fit stage), filled by --fit"
+  },
+  "11926": {
+   "status": "waiting",
+   "source": "after/fit.jsonl (the j2_after job's fit stage), filled by --fit"
+  }
+ }
+}

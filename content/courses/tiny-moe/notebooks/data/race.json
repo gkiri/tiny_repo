@@ -1,0 +1,1223 @@
+{
+ "what": "The Lab race's data (X12), written by race_facts.py: the race's rules, and its result once read. Every sentence that says which model was lower is chosen here by SPEC 4's rule.",
+ "status": "read",
+ "madeUp": false,
+ "question": "Is it better to store more, or to use everything you store?",
+ "names": {
+  "troupe": "Troupe",
+  "dense_awake": "the equal-active model",
+  "dense_stored": "the equal-total model"
+ },
+ "namesCap": {
+  "troupe": "Troupe",
+  "dense_awake": "The equal-active model",
+  "dense_stored": "The equal-total model"
+ },
+ "rules": {
+  "shapes": {
+   "troupe": {
+    "total": 21511424,
+    "active": 7355648,
+    "experts": 8,
+    "chosen": 2,
+    "hidden": 512
+   },
+   "dense_awake": {
+    "total": 7343360,
+    "active": 7343360,
+    "experts": 1,
+    "chosen": 1,
+    "hidden": 1024
+   },
+   "dense_stored": {
+    "total": 21499136,
+    "active": 21499136,
+    "experts": 1,
+    "chosen": 1,
+    "hidden": 4096
+   }
+  },
+  "steps": 11926,
+  "rowsPerStep": 64,
+  "positionsPerRun": 390791168,
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "checks": 20,
+  "tuningTrials": 6,
+  "tuningPositions": 40009728,
+  "rule": "We say one model wins over another only if it is lower in all three seeds, seed by seed; otherwise we say the race is too close to call.",
+  "brokenRule": "A broken run is never replaced by another seed or another setting: it is shown as broken and loses that seed's comparisons.",
+  "secondsRule": "Training seconds are compared only between runs of one machine.",
+  "seedsCan": "Three seeds can say whether the order held every time. They are little evidence: if two models were equally good, and each seed a coin toss, one of them would still be lower in all three one time in four.",
+  "labels": {
+   "ahead": "Troupe lower in all three seeds",
+   "behind": "{rival} lower in all three seeds",
+   "close": "too close to call: the order changes from seed to seed"
+  }
+ },
+ "race": {
+  "runs": [
+   {
+    "name": "troupe-s1",
+    "shape": "troupe",
+    "seed": 1,
+    "testMacro": 1.407476,
+    "broken": null,
+    "loss": {
+     "scene": 1.426734,
+     "draw": 2.060121,
+     "tune": 0.735573
+    },
+    "largestLoad": 0.282842,
+    "unused": 0,
+    "trainSeconds": null
+   },
+   {
+    "name": "troupe-s2",
+    "shape": "troupe",
+    "seed": 2,
+    "testMacro": 1.404362,
+    "broken": null,
+    "loss": {
+     "scene": 1.419884,
+     "draw": 2.064495,
+     "tune": 0.728707
+    },
+    "largestLoad": 0.344555,
+    "unused": 0,
+    "trainSeconds": null
+   },
+   {
+    "name": "troupe-s3",
+    "shape": "troupe",
+    "seed": 3,
+    "testMacro": 1.406037,
+    "broken": null,
+    "loss": {
+     "scene": 1.423585,
+     "draw": 2.058997,
+     "tune": 0.73553
+    },
+    "largestLoad": 0.313551,
+    "unused": 0,
+    "trainSeconds": null
+   },
+   {
+    "name": "dense_awake-s1",
+    "shape": "dense_awake",
+    "seed": 1,
+    "testMacro": 1.447994,
+    "broken": null,
+    "loss": {
+     "scene": 1.493235,
+     "draw": 2.085438,
+     "tune": 0.765309
+    },
+    "largestLoad": null,
+    "unused": null,
+    "trainSeconds": null
+   },
+   {
+    "name": "dense_awake-s2",
+    "shape": "dense_awake",
+    "seed": 2,
+    "testMacro": 1.455391,
+    "broken": null,
+    "loss": {
+     "scene": 1.50199,
+     "draw": 2.090205,
+     "tune": 0.773979
+    },
+    "largestLoad": null,
+    "unused": null,
+    "trainSeconds": null
+   },
+   {
+    "name": "dense_awake-s3",
+    "shape": "dense_awake",
+    "seed": 3,
+    "testMacro": 1.448197,
+    "broken": null,
+    "loss": {
+     "scene": 1.492606,
+     "draw": 2.086419,
+     "tune": 0.765565
+    },
+    "largestLoad": null,
+    "unused": null,
+    "trainSeconds": null
+   },
+   {
+    "name": "dense_stored-s1",
+    "shape": "dense_stored",
+    "seed": 1,
+    "testMacro": 1.397374,
+    "broken": null,
+    "loss": {
+     "scene": 1.399928,
+     "draw": 2.054049,
+     "tune": 0.738147
+    },
+    "largestLoad": null,
+    "unused": null,
+    "trainSeconds": null
+   },
+   {
+    "name": "dense_stored-s2",
+    "shape": "dense_stored",
+    "seed": 2,
+    "testMacro": 1.397953,
+    "broken": null,
+    "loss": {
+     "scene": 1.397174,
+     "draw": 2.056009,
+     "tune": 0.740677
+    },
+    "largestLoad": null,
+    "unused": null,
+    "trainSeconds": null
+   },
+   {
+    "name": "dense_stored-s3",
+    "shape": "dense_stored",
+    "seed": 3,
+    "testMacro": 1.397618,
+    "broken": null,
+    "loss": {
+     "scene": 1.396224,
+     "draw": 2.057381,
+     "tune": 0.739249
+    },
+    "largestLoad": null,
+    "unused": null,
+    "trainSeconds": null
+   }
+  ],
+  "pairs": {
+   "dense_awake": {
+    "outcome": "ahead",
+    "label": "Troupe lower in all three seeds",
+    "troupeLowerIn": 3,
+    "rivalLowerIn": 0,
+    "seeds": [
+     {
+      "seed": 1,
+      "troupe": 1.407476,
+      "rival": 1.447994,
+      "diff": -0.040518,
+      "lower": "troupe",
+      "why": "lower"
+     },
+     {
+      "seed": 2,
+      "troupe": 1.404362,
+      "rival": 1.455391,
+      "diff": -0.051029,
+      "lower": "troupe",
+      "why": "lower"
+     },
+     {
+      "seed": 3,
+      "troupe": 1.406037,
+      "rival": 1.448197,
+      "diff": -0.042159,
+      "lower": "troupe",
+      "why": "lower"
+     }
+    ],
+    "meanDiff": -0.044569,
+    "say": "Troupe's test loss was lower than the equal-active model's in all three seeds. Both use about the same parameters for each token (Troupe 12,288 more: its six routers); Troupe stores nearly three times as many. In this race, storing more helped.",
+    "notes": [],
+    "crafts": {
+     "scene": {
+      "troupeLowerIn": 3,
+      "of": 3,
+      "meanDiff": -0.072543
+     },
+     "draw": {
+      "troupeLowerIn": 3,
+      "of": 3,
+      "meanDiff": -0.02615
+     },
+     "tune": {
+      "troupeLowerIn": 3,
+      "of": 3,
+      "meanDiff": -0.035014
+     }
+    }
+   },
+   "dense_stored": {
+    "outcome": "behind",
+    "label": "the equal-total model lower in all three seeds",
+    "troupeLowerIn": 0,
+    "rivalLowerIn": 3,
+    "seeds": [
+     {
+      "seed": 1,
+      "troupe": 1.407476,
+      "rival": 1.397374,
+      "diff": 0.010102,
+      "lower": "rival",
+      "why": "lower"
+     },
+     {
+      "seed": 2,
+      "troupe": 1.404362,
+      "rival": 1.397953,
+      "diff": 0.006408,
+      "lower": "rival",
+      "why": "lower"
+     },
+     {
+      "seed": 3,
+      "troupe": 1.406037,
+      "rival": 1.397618,
+      "diff": 0.008419,
+      "lower": "rival",
+      "why": "lower"
+     }
+    ],
+    "meanDiff": 0.00831,
+    "say": "The equal-total model's test loss was lower than Troupe's in all three seeds. Both store about the same parameters (Troupe 12,288 more: its six routers); it uses all of them for every token, Troupe about a third. In this race, using everything you store did better.",
+    "notes": [],
+    "crafts": {
+     "scene": {
+      "troupeLowerIn": 0,
+      "of": 3,
+      "meanDiff": 0.025626
+     },
+     "draw": {
+      "troupeLowerIn": 0,
+      "of": 3,
+      "meanDiff": 0.005391
+     },
+     "tune": {
+      "troupeLowerIn": 3,
+      "of": 3,
+      "meanDiff": -0.006088
+     }
+    }
+   }
+  },
+  "dense": {
+   "outcome": "stored",
+   "storedLowerIn": 3,
+   "awakeLowerIn": 0,
+   "say": "Between the two ordinary models, the equal-total model was lower in all three seeds: in this race, when every parameter is used, more parameters helped.",
+   "notes": []
+  },
+  "answer": "In this race storing more helped Troupe against the model of its active size, and using everything you store did better still. Troupe sits between its two rivals.",
+  "study": "The one careful tiny study we found (Wael, 2026: short stories, three seeds) saw a mixture of experts lower than a dense model of equal active parameters, and higher than one of equal total parameters. Against the equal-active model, this race agrees with it. Against the equal-total model, this race agrees with it.",
+  "hero": {
+   "place": "highest",
+   "say": "The course's shows use Troupe's seed 1, fixed before any run had finished. Of Troupe's three seeds, seed 1 had the highest test loss."
+  },
+  "spread": {
+   "troupe": 0.003114,
+   "dense_awake": 0.007397,
+   "dense_stored": 0.000579
+  },
+  "seconds": {
+   "compared": false,
+   "minutes": null,
+   "say": "These runs did not all train on one machine, so their training seconds are not compared."
+  },
+  "source": {
+   "result": "training/tiny_moe/records/j2_race_result.json",
+   "resultSha256": "d80ec08dbd92d5a73089e0fd0c226e501ee76bcb987c5161f792def9e6f82969",
+   "runs": "tiny-lead/moe/colab/home/j2/runs"
+  }
+ },
+ "curves": {
+  "files": {
+   "byTokens": "validation_loss.csv",
+   "bySeconds": "loss_against_seconds.csv",
+   "fit": "fit.jsonl"
+  },
+  "plots": "training/tiny_moe/records/j2_race_v1/plots",
+  "fit": "training/tiny_moe/records/j2_race_v1/after/fit",
+  "positionsPerStep": 32768,
+  "byTokens": {
+   "troupe-s1": [
+    [
+     596,
+     1.91207
+    ],
+    [
+     1193,
+     1.725889
+    ],
+    [
+     1789,
+     1.653677
+    ],
+    [
+     2385,
+     1.609199
+    ],
+    [
+     2982,
+     1.575917
+    ],
+    [
+     3578,
+     1.551589
+    ],
+    [
+     4174,
+     1.531782
+    ],
+    [
+     4770,
+     1.513485
+    ],
+    [
+     5367,
+     1.498295
+    ],
+    [
+     5963,
+     1.484565
+    ],
+    [
+     6559,
+     1.471828
+    ],
+    [
+     7156,
+     1.458727
+    ],
+    [
+     7752,
+     1.447625
+    ],
+    [
+     8348,
+     1.436656
+    ],
+    [
+     8944,
+     1.427461
+    ],
+    [
+     9541,
+     1.418648
+    ],
+    [
+     10137,
+     1.411913
+    ],
+    [
+     10733,
+     1.407192
+    ],
+    [
+     11330,
+     1.403093
+    ],
+    [
+     11926,
+     1.400026
+    ]
+   ],
+   "dense_awake-s1": [
+    [
+     596,
+     1.951452
+    ],
+    [
+     1193,
+     1.77499
+    ],
+    [
+     1789,
+     1.709655
+    ],
+    [
+     2385,
+     1.663044
+    ],
+    [
+     2982,
+     1.630633
+    ],
+    [
+     3578,
+     1.606678
+    ],
+    [
+     4174,
+     1.585808
+    ],
+    [
+     4770,
+     1.568119
+    ],
+    [
+     5367,
+     1.554374
+    ],
+    [
+     5963,
+     1.540525
+    ],
+    [
+     6559,
+     1.526269
+    ],
+    [
+     7156,
+     1.514127
+    ],
+    [
+     7752,
+     1.50123
+    ],
+    [
+     8348,
+     1.487665
+    ],
+    [
+     8944,
+     1.475745
+    ],
+    [
+     9541,
+     1.465434
+    ],
+    [
+     10137,
+     1.456054
+    ],
+    [
+     10733,
+     1.44971
+    ],
+    [
+     11330,
+     1.444588
+    ],
+    [
+     11926,
+     1.441021
+    ]
+   ],
+   "dense_stored-s1": [
+    [
+     596,
+     1.91161
+    ],
+    [
+     1193,
+     1.715114
+    ],
+    [
+     1789,
+     1.642816
+    ],
+    [
+     2385,
+     1.601315
+    ],
+    [
+     2982,
+     1.566527
+    ],
+    [
+     3578,
+     1.544237
+    ],
+    [
+     4174,
+     1.523562
+    ],
+    [
+     4770,
+     1.504161
+    ],
+    [
+     5367,
+     1.489318
+    ],
+    [
+     5963,
+     1.47646
+    ],
+    [
+     6559,
+     1.462478
+    ],
+    [
+     7156,
+     1.449461
+    ],
+    [
+     7752,
+     1.438375
+    ],
+    [
+     8348,
+     1.427561
+    ],
+    [
+     8944,
+     1.417846
+    ],
+    [
+     9541,
+     1.409001
+    ],
+    [
+     10137,
+     1.401581
+    ],
+    [
+     10733,
+     1.397224
+    ],
+    [
+     11330,
+     1.392421
+    ],
+    [
+     11926,
+     1.389791
+    ]
+   ],
+   "troupe-s2": [
+    [
+     596,
+     1.922518
+    ],
+    [
+     1193,
+     1.721779
+    ],
+    [
+     1789,
+     1.648207
+    ],
+    [
+     2385,
+     1.602777
+    ],
+    [
+     2982,
+     1.571322
+    ],
+    [
+     3578,
+     1.549331
+    ],
+    [
+     4174,
+     1.52546
+    ],
+    [
+     4770,
+     1.510928
+    ],
+    [
+     5367,
+     1.495003
+    ],
+    [
+     5963,
+     1.481541
+    ],
+    [
+     6559,
+     1.467934
+    ],
+    [
+     7156,
+     1.454159
+    ],
+    [
+     7752,
+     1.444612
+    ],
+    [
+     8348,
+     1.43387
+    ],
+    [
+     8944,
+     1.424701
+    ],
+    [
+     9541,
+     1.415045
+    ],
+    [
+     10137,
+     1.40926
+    ],
+    [
+     10733,
+     1.4041
+    ],
+    [
+     11330,
+     1.399895
+    ],
+    [
+     11926,
+     1.397557
+    ]
+   ],
+   "dense_awake-s2": [
+    [
+     596,
+     1.959385
+    ],
+    [
+     1193,
+     1.784893
+    ],
+    [
+     1789,
+     1.710986
+    ],
+    [
+     2385,
+     1.668198
+    ],
+    [
+     2982,
+     1.636456
+    ],
+    [
+     3578,
+     1.614508
+    ],
+    [
+     4174,
+     1.594886
+    ],
+    [
+     4770,
+     1.579877
+    ],
+    [
+     5367,
+     1.564404
+    ],
+    [
+     5963,
+     1.550832
+    ],
+    [
+     6559,
+     1.532957
+    ],
+    [
+     7156,
+     1.521965
+    ],
+    [
+     7752,
+     1.508196
+    ],
+    [
+     8348,
+     1.494874
+    ],
+    [
+     8944,
+     1.484124
+    ],
+    [
+     9541,
+     1.473255
+    ],
+    [
+     10137,
+     1.464213
+    ],
+    [
+     10733,
+     1.456496
+    ],
+    [
+     11330,
+     1.450945
+    ],
+    [
+     11926,
+     1.448579
+    ]
+   ],
+   "dense_stored-s2": [
+    [
+     596,
+     1.906478
+    ],
+    [
+     1193,
+     1.71725
+    ],
+    [
+     1789,
+     1.643649
+    ],
+    [
+     2385,
+     1.599639
+    ],
+    [
+     2982,
+     1.568317
+    ],
+    [
+     3578,
+     1.544772
+    ],
+    [
+     4174,
+     1.522994
+    ],
+    [
+     4770,
+     1.505628
+    ],
+    [
+     5367,
+     1.491355
+    ],
+    [
+     5963,
+     1.476197
+    ],
+    [
+     6559,
+     1.462759
+    ],
+    [
+     7156,
+     1.449517
+    ],
+    [
+     7752,
+     1.438364
+    ],
+    [
+     8348,
+     1.427393
+    ],
+    [
+     8944,
+     1.418488
+    ],
+    [
+     9541,
+     1.408928
+    ],
+    [
+     10137,
+     1.402409
+    ],
+    [
+     10733,
+     1.396714
+    ],
+    [
+     11330,
+     1.392506
+    ],
+    [
+     11926,
+     1.389987
+    ]
+   ],
+   "troupe-s3": [
+    [
+     596,
+     1.910543
+    ],
+    [
+     1193,
+     1.721586
+    ],
+    [
+     1789,
+     1.646797
+    ],
+    [
+     2385,
+     1.606219
+    ],
+    [
+     2982,
+     1.574203
+    ],
+    [
+     3578,
+     1.549962
+    ],
+    [
+     4174,
+     1.53139
+    ],
+    [
+     4770,
+     1.512389
+    ],
+    [
+     5367,
+     1.495988
+    ],
+    [
+     5963,
+     1.482464
+    ],
+    [
+     6559,
+     1.469534
+    ],
+    [
+     7156,
+     1.458731
+    ],
+    [
+     7752,
+     1.446743
+    ],
+    [
+     8348,
+     1.436742
+    ],
+    [
+     8944,
+     1.426367
+    ],
+    [
+     9541,
+     1.41906
+    ],
+    [
+     10137,
+     1.411512
+    ],
+    [
+     10733,
+     1.406026
+    ],
+    [
+     11330,
+     1.402247
+    ],
+    [
+     11926,
+     1.399452
+    ]
+   ],
+   "dense_awake-s3": [
+    [
+     596,
+     1.938815
+    ],
+    [
+     1193,
+     1.754301
+    ],
+    [
+     1789,
+     1.688569
+    ],
+    [
+     2385,
+     1.648621
+    ],
+    [
+     2982,
+     1.620449
+    ],
+    [
+     3578,
+     1.599501
+    ],
+    [
+     4174,
+     1.584876
+    ],
+    [
+     4770,
+     1.56616
+    ],
+    [
+     5367,
+     1.550744
+    ],
+    [
+     5963,
+     1.537315
+    ],
+    [
+     6559,
+     1.52394
+    ],
+    [
+     7156,
+     1.512502
+    ],
+    [
+     7752,
+     1.500427
+    ],
+    [
+     8348,
+     1.487747
+    ],
+    [
+     8944,
+     1.475852
+    ],
+    [
+     9541,
+     1.465684
+    ],
+    [
+     10137,
+     1.456432
+    ],
+    [
+     10733,
+     1.449563
+    ],
+    [
+     11330,
+     1.443623
+    ],
+    [
+     11926,
+     1.442039
+    ]
+   ],
+   "dense_stored-s3": [
+    [
+     596,
+     1.904328
+    ],
+    [
+     1193,
+     1.712919
+    ],
+    [
+     1789,
+     1.64031
+    ],
+    [
+     2385,
+     1.596237
+    ],
+    [
+     2982,
+     1.565183
+    ],
+    [
+     3578,
+     1.542525
+    ],
+    [
+     4174,
+     1.523221
+    ],
+    [
+     4770,
+     1.503725
+    ],
+    [
+     5367,
+     1.489156
+    ],
+    [
+     5963,
+     1.47449
+    ],
+    [
+     6559,
+     1.460958
+    ],
+    [
+     7156,
+     1.449807
+    ],
+    [
+     7752,
+     1.439158
+    ],
+    [
+     8348,
+     1.428246
+    ],
+    [
+     8944,
+     1.417405
+    ],
+    [
+     9541,
+     1.410465
+    ],
+    [
+     10137,
+     1.402386
+    ],
+    [
+     10733,
+     1.396647
+    ],
+    [
+     11330,
+     1.39275
+    ],
+    [
+     11926,
+     1.390284
+    ]
+   ]
+  },
+  "bySeconds": null,
+  "final": {
+   "troupe-s1": {
+    "top1": {
+     "scene": 0.610893,
+     "draw": 0.295246,
+     "tune": 0.780695
+    },
+    "top5": {
+     "scene": 0.873199,
+     "draw": 0.778733,
+     "tune": 0.963838
+    },
+    "macroTop1": 0.562278,
+    "gapMacro": 0.026421
+   },
+   "troupe-s2": {
+    "top1": {
+     "scene": 0.611931,
+     "draw": 0.294148,
+     "tune": 0.782615
+    },
+    "top5": {
+     "scene": 0.874171,
+     "draw": 0.777249,
+     "tune": 0.964488
+    },
+    "macroTop1": 0.562898,
+    "gapMacro": 0.027351
+   },
+   "troupe-s3": {
+    "top1": {
+     "scene": 0.610131,
+     "draw": 0.295072,
+     "tune": 0.780232
+    },
+    "top5": {
+     "scene": 0.873598,
+     "draw": 0.779125,
+     "tune": 0.963882
+    },
+    "macroTop1": 0.561812,
+    "gapMacro": 0.026509
+   },
+   "dense_awake-s1": {
+    "top1": {
+     "scene": 0.599607,
+     "draw": 0.287659,
+     "tune": 0.771103
+    },
+    "top5": {
+     "scene": 0.863845,
+     "draw": 0.772886,
+     "tune": 0.960799
+    },
+    "macroTop1": 0.55279,
+    "gapMacro": 0.012042
+   },
+   "dense_awake-s2": {
+    "top1": {
+     "scene": 0.597963,
+     "draw": 0.287195,
+     "tune": 0.76703
+    },
+    "top5": {
+     "scene": 0.862778,
+     "draw": 0.772281,
+     "tune": 0.960218
+    },
+    "macroTop1": 0.550729,
+    "gapMacro": 0.011116
+   },
+   "dense_awake-s3": {
+    "top1": {
+     "scene": 0.599537,
+     "draw": 0.287288,
+     "tune": 0.772165
+    },
+    "top5": {
+     "scene": 0.863557,
+     "draw": 0.772299,
+     "tune": 0.960815
+    },
+    "macroTop1": 0.552997,
+    "gapMacro": 0.011439
+   },
+   "dense_stored-s1": {
+    "top1": {
+     "scene": 0.614812,
+     "draw": 0.295101,
+     "tune": 0.779558
+    },
+    "top5": {
+     "scene": 0.876943,
+     "draw": 0.780672,
+     "tune": 0.963922
+    },
+    "macroTop1": 0.563157,
+    "gapMacro": 0.032287
+   },
+   "dense_stored-s2": {
+    "top1": {
+     "scene": 0.614853,
+     "draw": 0.295625,
+     "tune": 0.779348
+    },
+    "top5": {
+     "scene": 0.877665,
+     "draw": 0.780361,
+     "tune": 0.963579
+    },
+    "macroTop1": 0.563276,
+    "gapMacro": 0.030443
+   },
+   "dense_stored-s3": {
+    "top1": {
+     "scene": 0.615466,
+     "draw": 0.295695,
+     "tune": 0.779833
+    },
+    "top5": {
+     "scene": 0.877485,
+     "draw": 0.779686,
+     "tune": 0.963098
+    },
+    "macroTop1": 0.563665,
+    "gapMacro": 0.031022
+   }
+  },
+  "byTokensSha256": "c49eaa566f596328ccdc9d5be2c268513b28be5594feeef7da46507cdffc3b0b"
+ },
+ "curvesNote": "the validation loss against training tokens, the training loss against seconds, accuracy and the gap: lane B's files (plots.py's CSVs, fit.py's fit.jsonl), once home",
+ "script": "src/specimen/tiny-moe/lab/race_facts.py",
+ "commit": "40ee1249855520d01f4996d12685d56d6aaabb74",
+ "settingsSha256": "5ef0e3ac9fd317b20f7fa1472cc5d9f5160640cd8e18fa938406fe892ca776a0",
+ "source": {
+  "result": "training/tiny_moe/records/j2_race_result.json",
+  "resultSha256": "d80ec08dbd92d5a73089e0fd0c226e501ee76bcb987c5161f792def9e6f82969",
+  "runs": "tiny-lead/moe/colab/home/j2/runs"
+ }
+}

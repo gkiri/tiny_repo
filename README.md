@@ -199,6 +199,36 @@ A vision-language model (VLM) built from scratch and kept small: 16,391,936 lear
 | V25 · VLM architectures | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V25-vlm-architectures.ipynb) |
 | V26 · From tiny to real | Explore · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-vlm/notebooks/V26-from-tiny-to-real.ipynb) |
 
+## Tiny MoE
+
+A mixture-of-experts language model built from scratch and kept small: Troupe has eight experts in every layer and a router that chooses two of them for each token. It writes a short scene, draws the scene's guest and plays a tune. The notebooks build it part by part, train its first 1,200 steps, test what its experts do, and open a real mixture, IBM's Granite. Each notebook re-measures or rebuilds what its video says, and each number it prints is checked by an `assert` against the course's records. Each notebook's **Setup** cell clones this repository in Colab, or finds it from the notebook's own folder; a notebook that reads Troupe's trained weights downloads them from the release `tiny-moe-weights-v1` and checks their sha256. X9 is the exception to the asserts: it trains Troupe's first 1,200 steps on a free Colab GPU and sets its own run beside the course's. Every other notebook runs on a CPU (its badge gives the time).
+
+| Module | | Open |
+|---|---|---|
+| X2 · Stored and awake | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X2-stored-and-awake.ipynb) |
+| X3 · Choose two | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X3-choose-two.ipynb) |
+| X4 · Build a mixture | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X4-build-a-mixture.ipynb) |
+| X5 · Train a router | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X5-train-a-router.ipynb) |
+| X6 · Balance the work | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X6-balance-the-work.ipynb) |
+| X7 · Write the performance | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X7-write-the-performance.ipynb) |
+| X8 · Assemble Troupe | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X8-assemble-troupe.ipynb) |
+| X9 · Train your own Troupe | Build · GPU-optional | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X9-train-your-own.ipynb) |
+| X10 · Same letter, three jobs | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X10-same-letter-three-jobs.ipynb) |
+| X11 · Send an expert home | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X11-send-an-expert-home.ipynb) |
+| X12 · Race three models | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X12-race-three-models.ipynb) |
+| X13 · Pocket theatre | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X13-pocket-theatre.ipynb) |
+| X14 · Fire the router | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X14-fire-the-router.ipynb) |
+| X15 · Divide the budget | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X15-divide-the-budget.ipynb) |
+| X16 · Always awake | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X16-always-awake.ipynb) |
+| X17 · Balance without a loss | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X17-balance-without-a-loss.ipynb) |
+| X18 · Sort the tokens | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X18-sort-the-tokens.ipynb) |
+| X19 · Expert capacity | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X19-expert-capacity.ipynb) |
+| X20 · Grow a mixture | Build · CPU+ ≤15 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X20-grow-a-mixture.ipynb) |
+| X21 · Read the settings | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X21-read-the-settings.ipynb) |
+| X22 · Open Granite | Build · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X22-open-granite.ipynb) |
+| X23 · What did the experts learn? | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X23-what-did-the-experts-learn.ipynb) |
+| X24 · Beyond RAM | Explore · CPU ≤5 min | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/gkiri/tiny_repo/blob/main/tiny-moe/notebooks/X24-beyond-ram.ipynb) |
+
 ## What is here
 
 - `tiny-transformer/notebooks/`: the notebooks, committed with their outputs. `T8-train-your-own.ipynb` is the
@@ -226,9 +256,11 @@ A vision-language model (VLM) built from scratch and kept small: 16,391,936 lear
   code, records and facts they read keep their course paths (`training/tiny_diffusion/`, `content/courses/`).
 - `tiny-vlm/notebooks/`: Tiny VLM's notebooks, committed with their outputs, and their `requirements.txt`; the code, records and facts they read keep their course paths (`training/tiny_vlm/`, `content/courses/tiny-vlm/facts/`, `src/specimen/tiny-vlm/lab/data/`).
 - `training/tiny_vlm/`: the course's model code (`model.py`, `vision_encoder.py`, `projector.py`, `llm.py`, `generate.py`, and the training code of `stage1.py`, `stage2.py`, `sequence.py` and `pretrain_encoder.py`), its stored records and pictures (`pin/`, without the weights), the labs subset (`labs-subset/`: 2,000 training pictures with their ground truth and rows) and V22's grader audit (`audit/judge_audit_4/`). The weights are the release `tiny-vlm-weights-v1`: `pin/weights-release.json` lists each file's URL and sha256.
+- `tiny-moe/notebooks/`: Tiny MoE's notebooks, committed with their outputs, and their `requirements.txt`; the code, records and facts they read keep their course paths (`training/tiny_moe/`, `content/courses/tiny-moe/notebooks/data/`).
+- `tiny-moe/data/` and `tiny-moe/model/`: what X9 downloads: the training rows of the course's first 1,200 steps, the held-back rows, the vocabulary's merges and the course's own run as numbers (`troupe-s1-record.json`). The weights are the release `tiny-moe-weights-v1`: `training/tiny_moe/weights-release.json` gives the file's URL and sha256.
 - `MANIFEST.json`: every file's sha256 and the course commit it was published from.
 
 ## Licences
 
-Code (`*.py`, notebook code cells): MIT, see `LICENSE`. Data, model numbers and prose: CC BY 4.0, see `LICENSE-DATA.md`. For Tiny ViT's files, see the Tiny ViT section of `LICENSE-DATA.md`. For Tiny Diffusion's third-party data, see the Tiny Diffusion section of `LICENSE-DATA.md`. For Tiny VLM's third-party data, see the Tiny VLM section of `LICENSE-DATA.md`.
+Code (`*.py`, notebook code cells): MIT, see `LICENSE`. Data, model numbers and prose: CC BY 4.0, see `LICENSE-DATA.md`. For Tiny ViT's files, see the Tiny ViT section of `LICENSE-DATA.md`. For Tiny Diffusion's third-party data, see the Tiny Diffusion section of `LICENSE-DATA.md`. For Tiny VLM's third-party data, see the Tiny VLM section of `LICENSE-DATA.md`. For Tiny MoE's third-party data, see the Tiny MoE section of `LICENSE-DATA.md`.
 These files are published from the course repository by its own tooling; please report problems there rather than editing here.

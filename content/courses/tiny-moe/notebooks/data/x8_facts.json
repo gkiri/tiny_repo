@@ -1,0 +1,1151 @@
+{
+ "what": "Facts of the Lab floorplan, written by the script named below; types: exact (never refresh), final (Troupe, the course's final model, troupe-s1)",
+ "script": "src/specimen/tiny-moe/lab/floorplan_facts.py",
+ "commit": "abf41c1dae80be51b2af1013e51478ea334adf19",
+ "modelPyClean": true,
+ "checkpoint": {
+  "path": "tiny-lead/moe/colab/home/j2/runs/troupe-s1/final.pt",
+  "sha256": "695a36dfc24bc7a981805aa3aaa82e5fbb46ae88ef7422dd9cbb938df8294d2c",
+  "step": 11926,
+  "label": "troupe-s1 final (step 11,926)"
+ },
+ "data": {
+  "val_rows.npz": "63d72586c55af82826b9c5dc744bdf9a8b9a4bdcc56a9e8ca48a78bcd58d0433",
+  "fixtures.json": "19d2d934d86d838675763a01a8188a07cb296ac87ce8ed1ca58c3e5465523338",
+  "merges.txt": "ff3bb83926553570d5a6597e5173e841fbfa430505932891b3e54db946f22951"
+ },
+ "x3Facts": "f9a987c491d046e3b09d3b5f19d72b7177a79125d83663420542687fa27f248d",
+ "referenceCards": "2d7661071401f04683abf960f0f70f110e1376593b9c4f7b6df9e0a9be2c3fe4",
+ "environment": {
+  "python": "3.12.3",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.2.6"
+ },
+ "seconds": 188.6,
+ "facts": {
+  "x8.wall.untrained.t1.cases": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.outsideIdentical": {
+   "value": 59,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.otherDocumentsIdentical": {
+   "value": 60,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.outsideMaxVector": {
+   "value": 2.98e-08,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.outsideMaxScore": {
+   "value": 7.15e-07,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.outsideRouteFlips": {
+   "value": 0,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.outsideFirstStages": {
+   "value": [
+    "MoE layer 4",
+    "MoE layer 5",
+    "MoE layer 6"
+   ],
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.tableOnlyTheWord": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.bandAllChanged": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.bandMinVector": {
+   "value": 0.000238,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.bandMinScore": {
+   "value": 0.00543,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.noMaskCases": {
+   "value": 39,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.noMaskReachedEveryLater": {
+   "value": 39,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.noMaskMinScore": {
+   "value": 0.00412,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t1.noMaskMaxScore": {
+   "value": 0.586,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.cases": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.outsideIdentical": {
+   "value": 45,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.otherDocumentsIdentical": {
+   "value": 49,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.outsideMaxVector": {
+   "value": 4.47e-08,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.outsideMaxScore": {
+   "value": 7.15e-07,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.outsideRouteFlips": {
+   "value": 0,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.outsideFirstStages": {
+   "value": [
+    "MoE layer 4",
+    "MoE layer 5",
+    "MoE layer 6"
+   ],
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.tableOnlyTheWord": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.bandAllChanged": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.bandMinVector": {
+   "value": 0.000238,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.bandMinScore": {
+   "value": 0.00543,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.noMaskCases": {
+   "value": 39,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.noMaskReachedEveryLater": {
+   "value": 39,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.noMaskMinScore": {
+   "value": 0.00412,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.t2.noMaskMaxScore": {
+   "value": 0.586,
+   "type": "exact",
+   "source": "model.py, untrained weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.cases": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.outsideIdentical": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.otherDocumentsIdentical": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.outsideMaxVector": {
+   "value": 0.0,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.outsideMaxScore": {
+   "value": 0.0,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.outsideRouteFlips": {
+   "value": 0,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.outsideFirstStages": {
+   "value": [],
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.tableOnlyTheWord": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.bandAllChanged": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.bandMinVector": {
+   "value": 0.000238,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.bandMinScore": {
+   "value": 0.00543,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.noMaskCases": {
+   "value": 0,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.noMaskReachedEveryLater": {
+   "value": 0,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.noMaskMinScore": {
+   "value": null,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.one.noMaskMaxScore": {
+   "value": null,
+   "type": "exact",
+   "source": "model.py, untrained weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.cases": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.outsideIdentical": {
+   "value": 69,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.otherDocumentsIdentical": {
+   "value": 69,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.outsideMaxVector": {
+   "value": 0.0,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.outsideMaxScore": {
+   "value": 0.0,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.outsideRouteFlips": {
+   "value": 0,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.outsideFirstStages": {
+   "value": [],
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.tableOnlyTheWord": {
+   "value": 69,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.bandAllChanged": {
+   "value": 69,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.bandMinVector": {
+   "value": 5.89e-05,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.bandMinScore": {
+   "value": 0.00132,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.noMaskCases": {
+   "value": 39,
+   "type": "exact",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.noMaskReachedEveryLater": {
+   "value": 39,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.noMaskMinScore": {
+   "value": 0.000705,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t1.noMaskMaxScore": {
+   "value": 11.5,
+   "type": "final",
+   "source": "model.py, final weights, 1 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.cases": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.outsideIdentical": {
+   "value": 67,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.otherDocumentsIdentical": {
+   "value": 67,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.outsideMaxVector": {
+   "value": 9.54e-07,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.outsideMaxScore": {
+   "value": 9.54e-07,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.outsideRouteFlips": {
+   "value": 0,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.outsideFirstStages": {
+   "value": [
+    "MoE layer 6"
+   ],
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.tableOnlyTheWord": {
+   "value": 69,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.bandAllChanged": {
+   "value": 69,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.bandMinVector": {
+   "value": 5.89e-05,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.bandMinScore": {
+   "value": 0.00132,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.noMaskCases": {
+   "value": 39,
+   "type": "exact",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.noMaskReachedEveryLater": {
+   "value": 39,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.noMaskMinScore": {
+   "value": 0.000705,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.t2.noMaskMaxScore": {
+   "value": 11.5,
+   "type": "final",
+   "source": "model.py, final weights, 2 thread(s): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.cases": {
+   "value": 69,
+   "type": "exact",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.outsideIdentical": {
+   "value": 69,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.otherDocumentsIdentical": {
+   "value": 69,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.outsideMaxVector": {
+   "value": 0.0,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.outsideMaxScore": {
+   "value": 0.0,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.outsideRouteFlips": {
+   "value": 0,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.outsideFirstStages": {
+   "value": [],
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.tableOnlyTheWord": {
+   "value": 69,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.bandAllChanged": {
+   "value": 69,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.bandMinVector": {
+   "value": 5.89e-05,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.bandMinScore": {
+   "value": 0.00132,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.noMaskCases": {
+   "value": 0,
+   "type": "exact",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.noMaskReachedEveryLater": {
+   "value": 0,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.noMaskMinScore": {
+   "value": null,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.final.one.noMaskMaxScore": {
+   "value": null,
+   "type": "final",
+   "source": "model.py, final weights, one token at a time (TokenByToken, a diagnosis): every document of data/val_rows.npz, up to three one-token changes each (change_positions); the band is the changed position to the end of its document"
+  },
+  "x8.wall.untrained.roundingMaxVector": {
+   "value": 4.47e-08,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 and 2 threads together: the largest difference in a vector outside the band"
+  },
+  "x8.wall.untrained.roundingMaxScore": {
+   "value": 7.15e-07,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 and 2 threads together: the same, in a score"
+  },
+  "x8.wall.untrained.bandMinVector": {
+   "value": 0.000238,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 and 2 threads together: the smallest change of a band position's vector, attention 1 on"
+  },
+  "x8.wall.untrained.bandMinScore": {
+   "value": 0.00543,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 and 2 threads together: the same, in the scores"
+  },
+  "x8.wall.untrained.casesTotal": {
+   "value": 138,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 and 2 threads together: changes measured"
+  },
+  "x8.wall.untrained.outsideIdenticalTotal": {
+   "value": 104,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 and 2 threads together: of those, everything outside the band identical bit for bit"
+  },
+  "x8.wall.untrained.routeFlipsTotal": {
+   "value": 0,
+   "type": "exact",
+   "source": "model.py, untrained weights, 1 and 2 threads together: pairs that changed outside the band"
+  },
+  "x8.wall.untrained.oneAtATimeIdentical": {
+   "value": 69,
+   "type": "exact",
+   "source": "the same changes, untrained weights, experts run one token at a time (TokenByToken): outside identical"
+  },
+  "x8.wall.final.roundingMaxVector": {
+   "value": 9.54e-07,
+   "type": "final",
+   "source": "model.py, final weights, 1 and 2 threads together: the largest difference in a vector outside the band"
+  },
+  "x8.wall.final.roundingMaxScore": {
+   "value": 9.54e-07,
+   "type": "final",
+   "source": "model.py, final weights, 1 and 2 threads together: the same, in a score"
+  },
+  "x8.wall.final.bandMinVector": {
+   "value": 5.89e-05,
+   "type": "final",
+   "source": "model.py, final weights, 1 and 2 threads together: the smallest change of a band position's vector, attention 1 on"
+  },
+  "x8.wall.final.bandMinScore": {
+   "value": 0.00132,
+   "type": "final",
+   "source": "model.py, final weights, 1 and 2 threads together: the same, in the scores"
+  },
+  "x8.wall.final.casesTotal": {
+   "value": 138,
+   "type": "exact",
+   "source": "model.py, final weights, 1 and 2 threads together: changes measured"
+  },
+  "x8.wall.final.outsideIdenticalTotal": {
+   "value": 136,
+   "type": "final",
+   "source": "model.py, final weights, 1 and 2 threads together: of those, everything outside the band identical bit for bit"
+  },
+  "x8.wall.final.routeFlipsTotal": {
+   "value": 0,
+   "type": "final",
+   "source": "model.py, final weights, 1 and 2 threads together: pairs that changed outside the band"
+  },
+  "x8.wall.final.oneAtATimeIdentical": {
+   "value": 69,
+   "type": "final",
+   "source": "the same changes, final weights, experts run one token at a time (TokenByToken): outside identical"
+  },
+  "x8.alone.untrained.documents": {
+   "value": 23,
+   "type": "exact",
+   "source": "model.py, untrained weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.untrained.bitIdentical": {
+   "value": 0,
+   "type": "exact",
+   "source": "model.py, untrained weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.untrained.atRowStart": {
+   "value": 10,
+   "type": "exact",
+   "source": "model.py, untrained weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.untrained.atRowStartBitIdentical": {
+   "value": 0,
+   "type": "exact",
+   "source": "model.py, untrained weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.untrained.largestScoreChange": {
+   "value": 9.54e-07,
+   "type": "exact",
+   "source": "model.py, untrained weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.untrained.largestVectorChange": {
+   "value": 1.01e-07,
+   "type": "exact",
+   "source": "model.py, untrained weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.untrained.samePairs": {
+   "value": 30720,
+   "type": "exact",
+   "source": "model.py, untrained weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.untrained.pairs": {
+   "value": 30720,
+   "type": "exact",
+   "source": "model.py, untrained weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.final.documents": {
+   "value": 23,
+   "type": "exact",
+   "source": "model.py, final weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.final.bitIdentical": {
+   "value": 0,
+   "type": "final",
+   "source": "model.py, final weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.final.atRowStart": {
+   "value": 10,
+   "type": "exact",
+   "source": "model.py, final weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.final.atRowStartBitIdentical": {
+   "value": 0,
+   "type": "final",
+   "source": "model.py, final weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.final.largestScoreChange": {
+   "value": 3.96e-05,
+   "type": "final",
+   "source": "model.py, final weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.final.largestVectorChange": {
+   "value": 0.000313,
+   "type": "final",
+   "source": "model.py, final weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.final.samePairs": {
+   "value": 30720,
+   "type": "final",
+   "source": "model.py, final weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.alone.final.pairs": {
+   "value": 30720,
+   "type": "final",
+   "source": "model.py, final weights: each document of data/val_rows.npz alone (doc = 1s) against packed (rope_cases)"
+  },
+  "x8.parity.scoresMaxDiff": {
+   "value": 1.430511474609375e-06,
+   "type": "exact",
+   "source": "training/tiny_moe/records/j0_probe_v2/parity.json cpu.ours_to_hf (lane B's parity_hf.py, untrained weights, float32)"
+  },
+  "x8.parity.pairsEqualEveryLayer": {
+   "value": true,
+   "type": "exact",
+   "source": "the same record"
+  },
+  "x8.parity.transformers": {
+   "value": "5.20.2",
+   "type": "exact",
+   "source": "the same record"
+  },
+  "x8.count.table": {
+   "value": 1048576,
+   "type": "exact",
+   "source": "model.py: embed.weight numel; the readout is embed.weight.t() (tied)"
+  },
+  "x8.count.tableTiles": {
+   "value": 16.0,
+   "type": "exact",
+   "source": "table / (256 x 256)"
+  },
+  "x8.count.layers": {
+   "value": 6,
+   "type": "exact",
+   "source": "model.py CONFIGS['troupe']"
+  },
+  "x8.count.layer": {
+   "value": 3410432,
+   "type": "exact",
+   "source": "model.py: blocks[0] numel (every block the same)"
+  },
+  "x8.count.layerAwake": {
+   "value": 1051136,
+   "type": "exact",
+   "source": "one layer, two experts awake (as x2.count.layerAwake)"
+  },
+  "x8.count.finalNorm": {
+   "value": 256,
+   "type": "exact",
+   "source": "model.py: norm.weight numel"
+  },
+  "x8.count.stored": {
+   "value": 21511424,
+   "type": "exact",
+   "source": "model.py count_params(build('troupe'))[0]"
+  },
+  "x8.count.awake": {
+   "value": 7355648,
+   "type": "exact",
+   "source": "model.py count_params(build('troupe'))[1]"
+  },
+  "x8.stages": {
+   "value": [
+    "embedding",
+    "attention 1",
+    "MoE layer 1",
+    "attention 2",
+    "MoE layer 2",
+    "attention 3",
+    "MoE layer 3",
+    "attention 4",
+    "MoE layer 4",
+    "attention 5",
+    "MoE layer 5",
+    "attention 6",
+    "MoE layer 6",
+    "scores"
+   ],
+   "type": "exact",
+   "source": "the rows of the X8 picture, in order"
+  },
+  "x8.lanes": {
+   "value": {
+    "rule": "layer 1 of the asked swap's run (or the next layer with one): the first position after the guest in its document whose top two shares an expert with the guest's",
+    "layer": 1,
+    "swap": "sun",
+    "guest": {
+     "position": 310,
+     "text": " sun",
+     "experts": [
+      5,
+      2
+     ]
+    },
+    "later": {
+     "position": 311,
+     "text": ".",
+     "experts": [
+      4,
+      5
+     ]
+    },
+    "shared": [
+     5
+    ]
+   },
+   "type": "final",
+   "source": "model.py on the final checkpoint, run one token at a time (TokenByToken), validation row 12 (data/val_rows.npz row 9); the scene's guest 'tree' swapped for 'sun': the two lanes' positions and chosen experts, by the rule in lab_row()"
+  },
+  "x8.row.method": {
+   "value": "one token at a time",
+   "type": "exact",
+   "source": "X2/RULINGS.md 3: the change map is recorded with every chosen expert run on one token at a time (TokenByToken: model.py's own route() and experts)"
+  },
+  "x8.row.batched.outsideIdentical": {
+   "value": [
+    true,
+    true,
+    true
+   ],
+   "type": "final",
+   "source": "model.py's own batched forward on the same row and swaps (sun, star, door): every number outside the band identical bit for bit (Inspect 1 only; the map is not recorded this way)"
+  },
+  "x8.row.splitRow": {
+   "value": 12,
+   "type": "exact",
+   "source": "the Lab's row, by the rule in lab_row()"
+  },
+  "x8.row.documents": {
+   "value": [
+    {
+     "doc": 1,
+     "start": 0,
+     "end": 131,
+     "crafts": [
+      3
+     ]
+    },
+    {
+     "doc": 2,
+     "start": 132,
+     "end": 263,
+     "crafts": [
+      3
+     ]
+    },
+    {
+     "doc": 3,
+     "start": 264,
+     "end": 379,
+     "crafts": [
+      1,
+      2
+     ]
+    },
+    {
+     "doc": 4,
+     "start": 380,
+     "end": 511,
+     "crafts": [
+      3
+     ]
+    }
+   ],
+   "type": "exact",
+   "source": "data/val_rows.npz doc and craft"
+  },
+  "x8.row.guest": {
+   "value": "tree",
+   "type": "exact",
+   "source": "the scene's last word before its closing mark and <draw>"
+  },
+  "x8.row.swaps": {
+   "value": [
+    "sun",
+    "star",
+    "door"
+   ],
+   "type": "exact",
+   "source": "the next three guests in SPEC's order that keep 'a'/'an' right"
+  },
+  "x8.row.sceneTokens": {
+   "value": 47,
+   "type": "exact",
+   "source": "<scene> to the guest, inclusive"
+  },
+  "x8.row.bandLength": {
+   "value": 70,
+   "type": "exact",
+   "source": "the guest to the scene document's <end>, inclusive"
+  },
+  "x8.row.pairsChangedByLayer": {
+   "value": [
+    2,
+    9,
+    9,
+    20,
+    17,
+    19
+   ],
+   "type": "final",
+   "source": "model.py on the final checkpoint, run one token at a time (TokenByToken), validation row 12 (data/val_rows.npz row 9); the scene's guest 'tree' swapped for 'sun': tokens from the guest to <end> whose pair (first, second) changed, layers 1-6"
+  },
+  "x8.row.pairsChangedAnyLayer": {
+   "value": 44,
+   "type": "final",
+   "source": "model.py on the final checkpoint, run one token at a time (TokenByToken), validation row 12 (data/val_rows.npz row 9); the scene's guest 'tree' swapped for 'sun': tokens of the band whose pair changed in at least one layer"
+  },
+  "x8.row.outsideIdentical": {
+   "value": [
+    true,
+    true,
+    true
+   ],
+   "type": "final",
+   "source": "the Lab's row, each recorded swap: every number outside the band (other documents and the scene before the guest) identical bit for bit"
+  },
+  "x8.row.bandMin": {
+   "value": 0.00165,
+   "type": "final",
+   "source": "the Lab's row: the smallest band change, stage 1 on"
+  },
+  "x8.row.noMaskReachedEveryLater": {
+   "value": true,
+   "type": "final",
+   "source": "model.py on the final checkpoint, run one token at a time (TokenByToken), validation row 12 (data/val_rows.npz row 9); the scene's guest 'tree' swapped for 'sun', with the document mask off: every position after the scene's <end> changed"
+  },
+  "x8.row.noMaskLargestScoreChange": {
+   "value": 2.0,
+   "type": "final",
+   "source": "model.py on the final checkpoint, run one token at a time (TokenByToken), validation row 12 (data/val_rows.npz row 9); the scene's guest 'tree' swapped for 'sun', with the document mask off (one causal row): the largest score change after the scene's <end>"
+  },
+  "x8.row.reached": {
+   "value": 70,
+   "type": "final",
+   "source": "model.py on the final checkpoint, run one token at a time (TokenByToken), validation row 12 (data/val_rows.npz row 9); the scene's guest 'tree' swapped for 'sun': positions changed at any stage (the map's lit columns)"
+  },
+  "x8.row.unreached": {
+   "value": 442,
+   "type": "final",
+   "source": "model.py on the final checkpoint, run one token at a time (TokenByToken), validation row 12 (data/val_rows.npz row 9); the scene's guest 'tree' swapped for 'sun': positions identical at every stage"
+  },
+  "x8.row.reachedNoMask": {
+   "value": 202,
+   "type": "final",
+   "source": "model.py on the final checkpoint, run one token at a time (TokenByToken), validation row 12 (data/val_rows.npz row 9); the scene's guest 'tree' swapped for 'sun', with the document mask off: positions changed at any stage"
+  },
+  "x8.row.noMaskEarlierIdentical": {
+   "value": true,
+   "type": "final",
+   "source": "model.py on the final checkpoint, run one token at a time (TokenByToken), validation row 12 (data/val_rows.npz row 9); the scene's guest 'tree' swapped for 'sun', with the document mask off: no position before the guest changed (look back only)"
+  },
+  "x8.row.tunePositions": {
+   "value": 396,
+   "type": "exact",
+   "source": "data/val_rows.npz: positions of the row's tune documents"
+  }
+ },
+ "checks": [
+  {
+   "id": "C1",
+   "what": "one layer = attention + router + two norms + eight experts",
+   "pass": true
+  },
+  {
+   "id": "C2",
+   "what": "every expert in every layer holds the same numbers",
+   "pass": true
+  },
+  {
+   "id": "C3",
+   "what": "SPEC 1: 21,511,424 stored and 7,355,648 awake",
+   "pass": true
+  },
+  {
+   "id": "C4",
+   "what": "stored = table + 6 layers + final norm",
+   "pass": true
+  },
+  {
+   "id": "C5",
+   "what": "awake = table + 6 layers' awake + final norm",
+   "pass": true
+  },
+  {
+   "id": "C12",
+   "what": "the walk ends at the token's active parameters and passes a quarter during the second expert",
+   "pass": true
+  },
+  {
+   "id": "C6",
+   "what": "the rotary tables are not parameters",
+   "pass": true
+  },
+  {
+   "id": "C7",
+   "what": "an expert is exactly 6 tiles and attention exactly 4",
+   "pass": true
+  },
+  {
+   "id": "C8",
+   "what": "SPEC 1: the rivals hold 7,343,360 and 21,499,136",
+   "pass": true
+  },
+  {
+   "id": "C9",
+   "what": "both gaps are exactly the six routers",
+   "pass": true
+  },
+  {
+   "id": "C10",
+   "what": "per layer: Troupe's lit area = the equal-awake layer + one router; its floor = the equal-stored layer + one router",
+   "pass": true
+  },
+  {
+   "id": "C11",
+   "what": "Mixtral 8x7B stores fewer than 8 x 7 billion numbers (the name double-counts the shared parts)",
+   "pass": true
+  },
+  {
+   "id": "T-1",
+   "what": "the checkpoint is troupe-s1's final.pt (X3 ruling 55)",
+   "pass": true,
+   "sha256": "695a36dfc24bc7a981805aa3aaa82e5fbb46ae88ef7422dd9cbb938df8294d2c"
+  },
+  {
+   "id": "T-2",
+   "what": "the notebooks' ten rows are rows of the final data's validation split (tokens, doc, craft)",
+   "pass": true
+  },
+  {
+   "id": "T0",
+   "what": "the followed show's tokens re-encode to X3's list",
+   "pass": true
+  },
+  {
+   "id": "T1",
+   "what": "the followed token's pairs equal X3's facts in all six layers",
+   "pass": true
+  },
+  {
+   "id": "W1 untrained, 1 thread(s)",
+   "what": "outside the band no pair ever changes",
+   "pass": true
+  },
+  {
+   "id": "W2 untrained, 1 thread(s)",
+   "what": "the table changes only the changed position",
+   "pass": true
+  },
+  {
+   "id": "W3 untrained, 1 thread(s)",
+   "what": "from attention 1 on, every position of the band changes",
+   "pass": true
+  },
+  {
+   "id": "W4 untrained, 1 thread(s)",
+   "what": "outside the band, any difference starts at an MoE layer stage (the experts' batch)",
+   "pass": true
+  },
+  {
+   "id": "W5 untrained, 1 thread(s)",
+   "what": "with no document mask the change reaches every later position",
+   "pass": true
+  },
+  {
+   "id": "W1 untrained, 2 thread(s)",
+   "what": "outside the band no pair ever changes",
+   "pass": true
+  },
+  {
+   "id": "W2 untrained, 2 thread(s)",
+   "what": "the table changes only the changed position",
+   "pass": true
+  },
+  {
+   "id": "W3 untrained, 2 thread(s)",
+   "what": "from attention 1 on, every position of the band changes",
+   "pass": true
+  },
+  {
+   "id": "W4 untrained, 2 thread(s)",
+   "what": "outside the band, any difference starts at an MoE layer stage (the experts' batch)",
+   "pass": true
+  },
+  {
+   "id": "W5 untrained, 2 thread(s)",
+   "what": "with no document mask the change reaches every later position",
+   "pass": true
+  },
+  {
+   "id": "W1 untrained, one token at a time",
+   "what": "outside the band no pair ever changes",
+   "pass": true
+  },
+  {
+   "id": "W2 untrained, one token at a time",
+   "what": "the table changes only the changed position",
+   "pass": true
+  },
+  {
+   "id": "W3 untrained, one token at a time",
+   "what": "from attention 1 on, every position of the band changes",
+   "pass": true
+  },
+  {
+   "id": "W4 untrained, one token at a time",
+   "what": "one token at a time, everything outside the band is identical bit for bit",
+   "pass": true
+  },
+  {
+   "id": "W1 final, 1 thread(s)",
+   "what": "outside the band no pair ever changes",
+   "pass": true
+  },
+  {
+   "id": "W2 final, 1 thread(s)",
+   "what": "the table changes only the changed position",
+   "pass": true
+  },
+  {
+   "id": "W3 final, 1 thread(s)",
+   "what": "from attention 1 on, every position of the band changes",
+   "pass": true
+  },
+  {
+   "id": "W4 final, 1 thread(s)",
+   "what": "outside the band, any difference starts at an MoE layer stage (the experts' batch)",
+   "pass": true
+  },
+  {
+   "id": "W5 final, 1 thread(s)",
+   "what": "with no document mask the change reaches every later position",
+   "pass": true
+  },
+  {
+   "id": "W1 final, 2 thread(s)",
+   "what": "outside the band no pair ever changes",
+   "pass": true
+  },
+  {
+   "id": "W2 final, 2 thread(s)",
+   "what": "the table changes only the changed position",
+   "pass": true
+  },
+  {
+   "id": "W3 final, 2 thread(s)",
+   "what": "from attention 1 on, every position of the band changes",
+   "pass": true
+  },
+  {
+   "id": "W4 final, 2 thread(s)",
+   "what": "outside the band, any difference starts at an MoE layer stage (the experts' batch)",
+   "pass": true
+  },
+  {
+   "id": "W5 final, 2 thread(s)",
+   "what": "with no document mask the change reaches every later position",
+   "pass": true
+  },
+  {
+   "id": "W1 final, one token at a time",
+   "what": "outside the band no pair ever changes",
+   "pass": true
+  },
+  {
+   "id": "W2 final, one token at a time",
+   "what": "the table changes only the changed position",
+   "pass": true
+  },
+  {
+   "id": "W3 final, one token at a time",
+   "what": "from attention 1 on, every position of the band changes",
+   "pass": true
+  },
+  {
+   "id": "W4 final, one token at a time",
+   "what": "one token at a time, everything outside the band is identical bit for bit",
+   "pass": true
+  },
+  {
+   "id": "LN1",
+   "what": "a later position of the guest's document shares an expert with the guest",
+   "pass": true
+  },
+  {
+   "id": "LN2",
+   "what": "the later position may read the guest (same document, later)",
+   "pass": true
+  },
+  {
+   "id": "R1 sun",
+   "what": "the recorded map reaches exactly the rest of the scene's document (X2/RULINGS.md 5: if not, stop and tell the lead; never look for another row)",
+   "pass": true
+  },
+  {
+   "id": "R1 star",
+   "what": "the recorded map reaches exactly the rest of the scene's document (X2/RULINGS.md 5: if not, stop and tell the lead; never look for another row)",
+   "pass": true
+  },
+  {
+   "id": "R1 door",
+   "what": "the recorded map reaches exactly the rest of the scene's document (X2/RULINGS.md 5: if not, stop and tell the lead; never look for another row)",
+   "pass": true
+  },
+  {
+   "id": "R2",
+   "what": "without the document mask the recorded map reaches exactly from the guest to the row's end",
+   "pass": true
+  }
+ ]
+}

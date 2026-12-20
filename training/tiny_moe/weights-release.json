@@ -1,0 +1,11 @@
+{
+ "what": "Troupe's trained weights for the course's notebooks: one asset of a release of the public labs repository. Each notebook's Setup reads this file (training/tiny_moe/troupe_weights.py): in Google Colab it downloads the asset once to saveAs and keeps it only if its sha256 is the one here.",
+ "repo": "gkiri/tiny_repo",
+ "tag": "tiny-moe-weights-v1",
+ "name": "troupe-final.pt",
+ "bytes": 86125513,
+ "sha256": "695a36dfc24bc7a981805aa3aaa82e5fbb46ae88ef7422dd9cbb938df8294d2c",
+ "url": "https://github.com/gkiri/tiny_repo/releases/download/tiny-moe-weights-v1/troupe-final.pt",
+ "saveAs": "training/tiny_moe/weights/troupe-final.pt",
+ "is": "the course's run, seed 1: its final.pt after 11,926 steps, the weights every notebook's facts were measured with (content/courses/tiny-moe/notebooks/data/race_troupe-s1.json names its sha256)"
+}

@@ -1,0 +1,50 @@
+{
+ "version": 1,
+ "source": "J1 (e67bb1341527ee16912990cf603fc3d33ed2a03c), data a585b5589fca",
+ "steps": 11926,
+ "rows": 64,
+ "seeds": [
+  1,
+  2,
+  3
+ ],
+ "checks": 20,
+ "keep_steps": [
+  0,
+  120,
+  400,
+  1200,
+  4000
+ ],
+ "keep_seed": 1,
+ "warmup": 0.03,
+ "shapes": {
+  "troupe": {
+   "lr": 0.0012,
+   "alpha": 0.005,
+   "wd": 0.1,
+   "design": "sorted",
+   "compile": true,
+   "j1_trial": "troupe-lr0.0012-alpha0.005",
+   "j1_val_macro": 1.693862302800104
+  },
+  "dense_awake": {
+   "lr": 0.0012,
+   "alpha": 0.02,
+   "wd": 0.3,
+   "design": "sorted",
+   "compile": true,
+   "j1_trial": "dense_awake-lr0.0012-wd0.3",
+   "j1_val_macro": 1.724260570868432
+  },
+  "dense_stored": {
+   "lr": 0.0012,
+   "alpha": 0.02,
+   "wd": 0.1,
+   "design": "sorted",
+   "compile": true,
+   "j1_trial": "dense_stored-lr0.0012",
+   "j1_val_macro": 1.6914459772329753
+  }
+ }
+}

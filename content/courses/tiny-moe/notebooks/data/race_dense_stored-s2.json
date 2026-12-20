@@ -1,0 +1,317 @@
+{
+ "name": "dense_stored-s2",
+ "model": "dense_stored",
+ "seed": 2,
+ "step": 11926,
+ "total": 11926,
+ "stopped": "done",
+ "broken": null,
+ "val_macro": 1.389986573309124,
+ "val_loss": {
+  "scene": 1.400432742632939,
+  "draw": 2.0661747097464893,
+  "tune": 0.7033522675479428
+ },
+ "train_seconds": 5384.500255584717,
+ "positions": 390791168,
+ "real_tokens": 386397552,
+ "skipped_steps": 0,
+ "peak_gb": 7.554980278015137,
+ "balance": null,
+ "busiest": null,
+ "silent": null,
+ "busiest_by_craft": null,
+ "silent_by_craft": null,
+ "lr": 0.0012,
+ "alpha": 0.02,
+ "wd": 0.1,
+ "note": {
+  "design": "dense",
+  "compile": true
+ },
+ "commit": "25fcbb1f56c9f7ec73ceecf149ce325a28668238",
+ "extra": {
+  "job": "moe-j2-race",
+  "run": "dense_stored-s2",
+  "settings_sha256": "5ef0e3ac9fd317b20f7fa1472cc5d9f5160640cd8e18fa938406fe892ca776a0"
+ },
+ "kept": [],
+ "data_sha256": {
+  "train.tokens.npy": "a585b5589fca7a3dff5615565ce5d7450520ba46bd4b8ae569349657e0105d59",
+  "train.doc.npy": "f67fe8bbc7d84efb44ee295d5e65f174ceeb78df0b6627817e6295f4d7007910",
+  "train.craft.npy": "a943163e2795ab3244e0f83ce9fa664e135bf78872d1e133788239749a86f52b",
+  "val.tokens.npy": "856d4c4d07948ebd3a7e1da6b5921ac13782d35693d44368f7e6771f566bd66d",
+  "val.doc.npy": "01946d622ecf6989483ccad8687ebc825932f9931829fa2a50c9617998b35e4d",
+  "val.craft.npy": "dfe6437d7460e30af30d0a843aa3241c8016b7fea422d01f0525930e318dcc75",
+  "meta.json": "bbed21173dcdb67fa13916e2ef9fa5b3b060fe92ff0f669c0630e053fb8d9038",
+  "vocab.json": "bf019e6b07081b06bc826237a8fea575ec048c2ebbad0ab5135aa257949ed616",
+  "merges.txt": "ff3bb83926553570d5a6597e5173e841fbfa430505932891b3e54db946f22951"
+ },
+ "curve": [
+  {
+   "step": 596,
+   "macro": 1.9064784327621738,
+   "loss": {
+    "scene": 2.1844677238862213,
+    "draw": 2.4229879652061923,
+    "tune": 1.1119796091941085
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 1193,
+   "macro": 1.7172500036411502,
+   "loss": {
+    "scene": 1.8990534658091074,
+    "draw": 2.29965792837118,
+    "tune": 0.9530386167431623
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 1789,
+   "macro": 1.6436486187408637,
+   "loss": {
+    "scene": 1.7871820423844085,
+    "draw": 2.243436536823197,
+    "tune": 0.9003272770149857
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 2385,
+   "macro": 1.5996393749062108,
+   "loss": {
+    "scene": 1.7238984083697584,
+    "draw": 2.2097725000275785,
+    "tune": 0.8652472163212952
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 2982,
+   "macro": 1.568317179079702,
+   "loss": {
+    "scene": 1.6780141158116404,
+    "draw": 2.1867757745056124,
+    "tune": 0.8401616469218535
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 3578,
+   "macro": 1.544772470640769,
+   "loss": {
+    "scene": 1.639406080402306,
+    "draw": 2.1702474660780826,
+    "tune": 0.8246638654419185
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 4174,
+   "macro": 1.522994404493387,
+   "loss": {
+    "scene": 1.6090531568702262,
+    "draw": 2.155844343752042,
+    "tune": 0.8040857128578924
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 4770,
+   "macro": 1.5056276082302065,
+   "loss": {
+    "scene": 1.5822596611386162,
+    "draw": 2.141383932946556,
+    "tune": 0.7932392306054478
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 5367,
+   "macro": 1.4913551324706809,
+   "loss": {
+    "scene": 1.560283773313898,
+    "draw": 2.1343885946112184,
+    "tune": 0.7793930294869262
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 5963,
+   "macro": 1.4761969297014275,
+   "loss": {
+    "scene": 1.5361544257858557,
+    "draw": 2.12583585773946,
+    "tune": 0.7666005055789663
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 6559,
+   "macro": 1.4627593114993538,
+   "loss": {
+    "scene": 1.5153744172340695,
+    "draw": 2.1156259043246424,
+    "tune": 0.7572776129393493
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 7156,
+   "macro": 1.4495168055361782,
+   "loss": {
+    "scene": 1.4960957165020405,
+    "draw": 2.105673794389606,
+    "tune": 0.7467809057168883
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 7752,
+   "macro": 1.438364146951476,
+   "loss": {
+    "scene": 1.4768022401580625,
+    "draw": 2.100004078222713,
+    "tune": 0.7382861224736533
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 8348,
+   "macro": 1.4273927453765467,
+   "loss": {
+    "scene": 1.4596749986019821,
+    "draw": 2.091668579616649,
+    "tune": 0.7308346579110088
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 8944,
+   "macro": 1.4184880879983714,
+   "loss": {
+    "scene": 1.444834280120587,
+    "draw": 2.086324247219477,
+    "tune": 0.7243057366550502
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 9541,
+   "macro": 1.408927881384625,
+   "loss": {
+    "scene": 1.430221974350187,
+    "draw": 2.079566407716045,
+    "tune": 0.7169952620876433
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 10137,
+   "macro": 1.4024091747309206,
+   "loss": {
+    "scene": 1.4196943284320238,
+    "draw": 2.0739229965325463,
+    "tune": 0.7136101992281915
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 10733,
+   "macro": 1.396714114828406,
+   "loss": {
+    "scene": 1.410551137523892,
+    "draw": 2.071315019585969,
+    "tune": 0.7082761873753568
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 11330,
+   "macro": 1.3925063710576444,
+   "loss": {
+    "scene": 1.4042509347490335,
+    "draw": 2.0680701879093917,
+    "tune": 0.705197990514508
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  },
+  {
+   "step": 11926,
+   "macro": 1.389986573309124,
+   "loss": {
+    "scene": 1.400432742632939,
+    "draw": 2.0661747097464893,
+    "tune": 0.7033522675479428
+   },
+   "balance": null,
+   "busiest": null,
+   "silent": null
+  }
+ ],
+ "card": {
+  "name": "Tesla T4",
+  "memory_gb": 14.56,
+  "capability": "7.5",
+  "visible": "0"
+ },
+ "environment": {
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "numpy": "2.1.3",
+  "cuda": "13.0",
+  "cudnn": 92700,
+  "host": "f75701740f86",
+  "cpus": 4,
+  "card": {
+   "name": "Tesla T4",
+   "memory_gb": 14.56,
+   "capability": "7.5",
+   "visible": "0"
+  }
+ },
+ "kept_sha256": {
+  "final.pt": "62475849013f4d757f2ecc0638c107544c1526a7a2e54c6e673440b29704dcea",
+  "final.f16.pt": "d0d35b07bb62ffd220d06fd616297b2e652f0aa748ad9da6e2295c4003086307"
+ }
+}

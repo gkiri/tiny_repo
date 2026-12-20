@@ -1,0 +1,5214 @@
+{
+ "status": "read",
+ "madeUp": false,
+ "question": "What breaks when one expert leaves?",
+ "term": "Switching one expert off to see what breaks is called an ablation. Here the expert's part of the layer's output becomes zero, in one layer, for every token.",
+ "small": 0.01,
+ "times": 2,
+ "smallSay": "A rise of 0.01 in the loss is the smallest counted here: the right next token gets about 1% less probability, on average.",
+ "controlSay": "The control removes the same amount of the layer's output, at random, from the other seven experts' assignments. An expert chosen for many tokens usually adds more output in all, so switching it off should cost more for that reason alone; the control shows how much.",
+ "byCraftRule": "A stricter control removes the same amount inside each craft. It is impossible when one expert carries most of a craft's output: then it falls short, and that comparison is marked not fair.",
+ "rule": "An expert counts as clearly more than its control only if switching it off raised the macro loss by at least 0.01, at least twice as much as the larger of two random controls, and at least 0.01 more. The rule was written before the measurement.",
+ "labels": {
+  "more": "clearly more than its control",
+  "same": "no clear difference from its control",
+  "less": "clearly less than its control",
+  "unfair": "not compared: the control could not remove as much output"
+ },
+ "note": "An ablation shows what the loss needs from an expert's output in this model, not what the expert is about. A large cost does not make an expert the one for a craft.",
+ "numbers": "Expert numbers mean nothing from one seed to the next: each training numbered its experts by chance. Layers can be compared across seeds; experts cannot.",
+ "crafts": {
+  "scene": "scenes",
+  "draw": "drawings",
+  "tune": "tunes"
+ },
+ "predict1": {
+  "ask": "A token chose two experts, with routing weights 0.7 and 0.3. The expert with 0.7 is switched off. What does the layer now output for this token?",
+  "options": [
+   "the other expert's output \u00d7 0.3",
+   "the other expert's output \u00d7 1",
+   "the other expert's output \u00d7 0.3, plus a replacement's \u00d7 0.7"
+  ],
+  "answer": "the other expert's output \u00d7 0.3",
+  "why": "Only the switched-off expert's part becomes zero; nothing else changes. The other expert keeps its own routing weight, 0.3: the two weights are not made to add up to 1 again. Letting the router choose again is a different question."
+ },
+ "predict2": {
+  "ask": "Each layer has eight experts; the one with the largest load takes the most assignments. Switch each of the 48 experts off in turn. In how many of the six layers will switching off the expert with the largest load give the largest rise in the loss? The rise itself, before any comparison with the control.",
+  "options": [
+   "0 or 1",
+   "2 to 4",
+   "5 or 6"
+  ],
+  "bins": {
+   "0 or 1": [
+    0,
+    1
+   ],
+   "2 to 4": [
+    2,
+    4
+   ],
+   "5 or 6": [
+    5,
+    6
+   ]
+  }
+ },
+ "chance": {
+  "perLayer": "1/8",
+  "expectedLayers": 0.75,
+  "bins": {
+   "0 or 1": 0.8335,
+   "2 to 4": 0.1664,
+   "5 or 6": 0.0002
+  }
+ },
+ "j4": {
+  "seeds": [
+   {
+    "seed": 1,
+    "file": "tiny-lead/moe/after/j4/troupe-s1/knockout.json",
+    "sha256": "d9475e6e0342ff9b0585d79ad49792d8f38360cfda66a04f377160a3c2414dc3",
+    "checkpointSha256": "695a36dfc24bc7a981805aa3aaa82e5fbb46ae88ef7422dd9cbb938df8294d2c",
+    "dataSha256": "856d4c4d07948ebd3a7e1da6b5921ac13782d35693d44368f7e6771f566bd66d",
+    "used": true,
+    "why": null,
+    "before": {
+     "macro": 1.4,
+     "loss": {
+      "scene": 1.43,
+      "draw": 2.0715,
+      "tune": 0.6986
+     }
+    },
+    "pairs": [
+     {
+      "layer": 1,
+      "expert": 0,
+      "load": 0.1507,
+      "cost": 0.0884,
+      "costByCraft": {
+       "scene": 0.2218,
+       "draw": 0.0005,
+       "tune": 0.043
+      },
+      "control": 0.2824,
+      "controlDraws": [
+       0.282,
+       0.2827
+      ],
+      "beyond": -0.1939,
+      "label": "less",
+      "byCraft": {
+       "cost": 0.1971,
+       "fair": true
+      },
+      "again": 0.0419,
+      "matched": {
+       "seats_expert": 462047,
+       "seats_control": 326032,
+       "tokens_expert": 462047,
+       "tokens_control": 309296,
+       "amount_expert": 1045748.5674,
+       "amount_control": 1045748.9078,
+       "weight_expert": 232861.1602,
+       "weight_control": 162893.7635
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 1,
+      "load": 0.0827,
+      "cost": 0.0608,
+      "costByCraft": {
+       "scene": 0.1329,
+       "draw": 0.0002,
+       "tune": 0.0493
+      },
+      "control": 0.1661,
+      "controlDraws": [
+       0.1655,
+       0.1667
+      ],
+      "beyond": -0.1053,
+      "label": "less",
+      "byCraft": {
+       "cost": 0.1153,
+       "fair": true
+      },
+      "again": 0.0345,
+      "matched": {
+       "seats_expert": 253546,
+       "seats_control": 206797,
+       "tokens_expert": 253546,
+       "tokens_control": 199889,
+       "amount_expert": 638696.6151,
+       "amount_control": 638699.4662,
+       "weight_expert": 111483.9556,
+       "weight_control": 104416.3625
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 2,
+      "load": 0.0847,
+      "cost": 0.1015,
+      "costByCraft": {
+       "scene": 0.1931,
+       "draw": 0.0006,
+       "tune": 0.1108
+      },
+      "control": 0.1919,
+      "controlDraws": [
+       0.1919,
+       0.1919
+      ],
+      "beyond": -0.0904,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.1388,
+       "fair": true
+      },
+      "again": 0.0546,
+      "matched": {
+       "seats_expert": 259631,
+       "seats_control": 239986,
+       "tokens_expert": 259631,
+       "tokens_control": 230738,
+       "amount_expert": 737322.006,
+       "amount_control": 737322.436,
+       "weight_expert": 129835.8094,
+       "weight_control": 120107.8974
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 3,
+      "load": 0.1631,
+      "cost": 0.2109,
+      "costByCraft": {
+       "scene": 0.1802,
+       "draw": 0.0017,
+       "tune": 0.4508
+      },
+      "control": 0.3794,
+      "controlDraws": [
+       0.3787,
+       0.38
+      ],
+      "beyond": -0.1685,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.3924,
+       "fair": true
+      },
+      "again": 0.1246,
+      "matched": {
+       "seats_expert": 500257,
+       "seats_control": 450417,
+       "tokens_expert": 500257,
+       "tokens_control": 418546,
+       "amount_expert": 1400016.27,
+       "amount_control": 1400020.2025,
+       "weight_expert": 236327.1431,
+       "weight_control": 227635.5402
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 4,
+      "load": 0.1043,
+      "cost": 0.0026,
+      "costByCraft": {
+       "scene": 0.0051,
+       "draw": 0.0003,
+       "tune": 0.0022
+      },
+      "control": 0.0717,
+      "controlDraws": [
+       0.0722,
+       0.0711
+      ],
+      "beyond": -0.0691,
+      "label": "less",
+      "byCraft": {
+       "cost": 0.0526,
+       "fair": true
+      },
+      "again": 0.0015,
+      "matched": {
+       "seats_expert": 319699,
+       "seats_control": 85104,
+       "tokens_expert": 319699,
+       "tokens_control": 83923,
+       "amount_expert": 282351.156,
+       "amount_control": 282351.9171,
+       "weight_expert": 116917.2076,
+       "weight_control": 43915.0853
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 5,
+      "load": 0.2783,
+      "cost": 1.5668,
+      "costByCraft": {
+       "scene": 0.6796,
+       "draw": 4.0196,
+       "tune": 0.0011
+      },
+      "control": 1.3875,
+      "controlDraws": [
+       1.3867,
+       1.3884
+      ],
+      "beyond": 0.1792,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.3202,
+       "fair": false
+      },
+      "again": 1.0062,
+      "matched": {
+       "seats_expert": 853421,
+       "seats_control": 1671989,
+       "tokens_expert": 853421,
+       "tokens_control": 1283556,
+       "amount_expert": 4036103.7134,
+       "amount_control": 4036104.6177,
+       "weight_expert": 524068.999,
+       "weight_control": 762474.9973
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 6,
+      "load": 0.0601,
+      "cost": 0.1232,
+      "costByCraft": {
+       "scene": 0.3309,
+       "draw": 0.0111,
+       "tune": 0.0275
+      },
+      "control": 0.19,
+      "controlDraws": [
+       0.1894,
+       0.1906
+      ],
+      "beyond": -0.0668,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.1365,
+       "fair": true
+      },
+      "again": 0.0928,
+      "matched": {
+       "seats_expert": 184162,
+       "seats_control": 243509,
+       "tokens_expert": 184162,
+       "tokens_control": 233888,
+       "amount_expert": 730702.1338,
+       "amount_control": 730705.0107,
+       "weight_expert": 81393.7329,
+       "weight_control": 122632.984
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 7,
+      "load": 0.0762,
+      "cost": 0.1247,
+      "costByCraft": {
+       "scene": 0.0578,
+       "draw": 0.2249,
+       "tune": 0.0914
+      },
+      "control": 0.1245,
+      "controlDraws": [
+       0.1246,
+       0.1244
+      ],
+      "beyond": 0.0002,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.1074,
+       "fair": true
+      },
+      "again": 0.0904,
+      "matched": {
+       "seats_expert": 233509,
+       "seats_control": 161506,
+       "tokens_expert": 233509,
+       "tokens_control": 157217,
+       "amount_expert": 504383.9593,
+       "amount_control": 504384.7097,
+       "weight_expert": 100247.9922,
+       "weight_control": 81631.4404
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 0,
+      "load": 0.0869,
+      "cost": 0.1177,
+      "costByCraft": {
+       "scene": 0.2184,
+       "draw": 0.1038,
+       "tune": 0.0309
+      },
+      "control": 0.0374,
+      "controlDraws": [
+       0.0374,
+       0.0374
+      ],
+      "beyond": 0.0803,
+      "label": "more",
+      "byCraft": {
+       "cost": 0.0376,
+       "fair": true
+      },
+      "again": 0.0948,
+      "matched": {
+       "seats_expert": 266356,
+       "seats_control": 581697,
+       "tokens_expert": 266356,
+       "tokens_control": 527278,
+       "amount_expert": 1390902.889,
+       "amount_control": 1390904.1954,
+       "weight_expert": 102028.4628,
+       "weight_control": 296870.0507
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 1,
+      "load": 0.0991,
+      "cost": 0.0176,
+      "costByCraft": {
+       "scene": 0.0456,
+       "draw": 0.0,
+       "tune": 0.0072
+      },
+      "control": 0.0274,
+      "controlDraws": [
+       0.0272,
+       0.0276
+      ],
+      "beyond": -0.0098,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0281,
+       "fair": true
+      },
+      "again": 0.0157,
+      "matched": {
+       "seats_expert": 303886,
+       "seats_control": 280235,
+       "tokens_expert": 303886,
+       "tokens_control": 267599,
+       "amount_expert": 742365.0085,
+       "amount_control": 742366.8427,
+       "weight_expert": 144282.3987,
+       "weight_control": 140889.0825
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 2,
+      "load": 0.1179,
+      "cost": 0.0453,
+      "costByCraft": {
+       "scene": 0.0206,
+       "draw": 0.0003,
+       "tune": 0.115
+      },
+      "control": 0.0308,
+      "controlDraws": [
+       0.0311,
+       0.0305
+      ],
+      "beyond": 0.0145,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0251,
+       "fair": true
+      },
+      "again": 0.0429,
+      "matched": {
+       "seats_expert": 361660,
+       "seats_control": 325343,
+       "tokens_expert": 361660,
+       "tokens_control": 308394,
+       "amount_expert": 874856.7258,
+       "amount_control": 874880.6426,
+       "weight_expert": 142174.3491,
+       "weight_control": 167309.7588
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 3,
+      "load": 0.1566,
+      "cost": 0.0245,
+      "costByCraft": {
+       "scene": 0.022,
+       "draw": 0.0455,
+       "tune": 0.0059
+      },
+      "control": 0.0463,
+      "controlDraws": [
+       0.0455,
+       0.047
+      ],
+      "beyond": -0.0218,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0525,
+       "fair": true
+      },
+      "again": 0.0234,
+      "matched": {
+       "seats_expert": 480234,
+       "seats_control": 461843,
+       "tokens_expert": 480234,
+       "tokens_control": 428520,
+       "amount_expert": 1222128.3184,
+       "amount_control": 1222131.5243,
+       "weight_expert": 291638.8997,
+       "weight_control": 221780.1867
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 4,
+      "load": 0.1007,
+      "cost": 0.0121,
+      "costByCraft": {
+       "scene": 0.0334,
+       "draw": -0.0,
+       "tune": 0.0028
+      },
+      "control": 0.0227,
+      "controlDraws": [
+       0.0228,
+       0.0226
+      ],
+      "beyond": -0.0106,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0227,
+       "fair": true
+      },
+      "again": 0.0099,
+      "matched": {
+       "seats_expert": 308887,
+       "seats_control": 220697,
+       "tokens_expert": 308887,
+       "tokens_control": 212857,
+       "amount_expert": 603774.4776,
+       "amount_control": 603774.5784,
+       "weight_expert": 126754.4373,
+       "weight_control": 112797.7357
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 5,
+      "load": 0.129,
+      "cost": 0.0378,
+      "costByCraft": {
+       "scene": 0.1094,
+       "draw": 0.0007,
+       "tune": 0.0034
+      },
+      "control": 0.0437,
+      "controlDraws": [
+       0.0435,
+       0.0439
+      ],
+      "beyond": -0.0059,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0455,
+       "fair": true
+      },
+      "again": 0.0291,
+      "matched": {
+       "seats_expert": 395550,
+       "seats_control": 456781,
+       "tokens_expert": 395550,
+       "tokens_control": 423831,
+       "amount_expert": 1180310.6119,
+       "amount_control": 1180315.8846,
+       "weight_expert": 193429.3878,
+       "weight_control": 228970.833
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 6,
+      "load": 0.1763,
+      "cost": 0.0181,
+      "costByCraft": {
+       "scene": 0.0338,
+       "draw": 0.004,
+       "tune": 0.0164
+      },
+      "control": 0.0472,
+      "controlDraws": [
+       0.047,
+       0.0473
+      ],
+      "beyond": -0.0291,
+      "label": "less",
+      "byCraft": {
+       "cost": 0.0485,
+       "fair": true
+      },
+      "again": 0.0178,
+      "matched": {
+       "seats_expert": 540469,
+       "seats_control": 424847,
+       "tokens_expert": 540469,
+       "tokens_control": 396877,
+       "amount_expert": 1169452.5505,
+       "amount_control": 1169453.989,
+       "weight_expert": 328387.1736,
+       "weight_control": 202568.1834
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 7,
+      "load": 0.1335,
+      "cost": 0.0166,
+      "costByCraft": {
+       "scene": 0.0269,
+       "draw": 0.0002,
+       "tune": 0.0226
+      },
+      "control": 0.0359,
+      "controlDraws": [
+       0.0358,
+       0.0361
+      ],
+      "beyond": -0.0194,
+      "label": "less",
+      "byCraft": {
+       "cost": 0.0349,
+       "fair": true
+      },
+      "again": 0.0155,
+      "matched": {
+       "seats_expert": 409230,
+       "seats_control": 340051,
+       "tokens_expert": 409230,
+       "tokens_control": 321906,
+       "amount_expert": 922604.7116,
+       "amount_control": 922608.8335,
+       "weight_expert": 204440.8909,
+       "weight_control": 170072.8143
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 0,
+      "load": 0.0969,
+      "cost": 0.0198,
+      "costByCraft": {
+       "scene": 0.0361,
+       "draw": 0.008,
+       "tune": 0.0153
+      },
+      "control": 0.0219,
+      "controlDraws": [
+       0.0215,
+       0.0222
+      ],
+      "beyond": -0.002,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0181,
+       "fair": true
+      },
+      "again": 0.0197,
+      "matched": {
+       "seats_expert": 296997,
+       "seats_control": 335449,
+       "tokens_expert": 296997,
+       "tokens_control": 317249,
+       "amount_expert": 1189351.6967,
+       "amount_control": 1189356.6451,
+       "weight_expert": 140798.0126,
+       "weight_control": 168779.9759
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 1,
+      "load": 0.1311,
+      "cost": 0.0171,
+      "costByCraft": {
+       "scene": 0.0396,
+       "draw": 0.0116,
+       "tune": 0.0001
+      },
+      "control": 0.0268,
+      "controlDraws": [
+       0.0267,
+       0.0269
+      ],
+      "beyond": -0.0097,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0207,
+       "fair": true
+      },
+      "again": 0.016,
+      "matched": {
+       "seats_expert": 401991,
+       "seats_control": 389965,
+       "tokens_expert": 401991,
+       "tokens_control": 365816,
+       "amount_expert": 1403622.5697,
+       "amount_control": 1403630.0304,
+       "weight_expert": 208744.3013,
+       "weight_control": 193646.5343
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 2,
+      "load": 0.1171,
+      "cost": 0.0125,
+      "costByCraft": {
+       "scene": 0.0297,
+       "draw": 0.0063,
+       "tune": 0.0016
+      },
+      "control": 0.018,
+      "controlDraws": [
+       0.018,
+       0.018
+      ],
+      "beyond": -0.0055,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0155,
+       "fair": true
+      },
+      "again": 0.0119,
+      "matched": {
+       "seats_expert": 358908,
+       "seats_control": 265574,
+       "tokens_expert": 358908,
+       "tokens_control": 254132,
+       "amount_expert": 981097.9604,
+       "amount_control": 981099.0986,
+       "weight_expert": 143923.4253,
+       "weight_control": 136320.5206
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 3,
+      "load": 0.0767,
+      "cost": 0.0175,
+      "costByCraft": {
+       "scene": 0.013,
+       "draw": 0.0056,
+       "tune": 0.0339
+      },
+      "control": 0.0109,
+      "controlDraws": [
+       0.0109,
+       0.0109
+      ],
+      "beyond": 0.0066,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0116,
+       "fair": true
+      },
+      "again": 0.0173,
+      "matched": {
+       "seats_expert": 235094,
+       "seats_control": 174728,
+       "tokens_expert": 235094,
+       "tokens_control": 169744,
+       "amount_expert": 640027.2488,
+       "amount_control": 640028.6006,
+       "weight_expert": 77870.6044,
+       "weight_control": 89835.7132
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 4,
+      "load": 0.0697,
+      "cost": 0.0151,
+      "costByCraft": {
+       "scene": 0.0364,
+       "draw": -0.0,
+       "tune": 0.0088
+      },
+      "control": 0.0129,
+      "controlDraws": [
+       0.013,
+       0.0129
+      ],
+      "beyond": 0.0022,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0092,
+       "fair": true
+      },
+      "again": 0.0157,
+      "matched": {
+       "seats_expert": 213785,
+       "seats_control": 200974,
+       "tokens_expert": 213785,
+       "tokens_control": 194438,
+       "amount_expert": 725240.4779,
+       "amount_control": 725242.8542,
+       "weight_expert": 90616.364,
+       "weight_control": 101718.3261
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 5,
+      "load": 0.2173,
+      "cost": 0.0751,
+      "costByCraft": {
+       "scene": 0.003,
+       "draw": 0.1849,
+       "tune": 0.0374
+      },
+      "control": 0.0504,
+      "controlDraws": [
+       0.0502,
+       0.0507
+      ],
+      "beyond": 0.0247,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0481,
+       "fair": false
+      },
+      "again": 0.0601,
+      "matched": {
+       "seats_expert": 666218,
+       "seats_control": 998141,
+       "tokens_expert": 666218,
+       "tokens_control": 848178,
+       "amount_expert": 3229195.5611,
+       "amount_control": 3229206.5201,
+       "weight_expert": 398556.0552,
+       "weight_control": 471518.447
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 6,
+      "load": 0.1344,
+      "cost": 0.0199,
+      "costByCraft": {
+       "scene": 0.0208,
+       "draw": 0.0344,
+       "tune": 0.0046
+      },
+      "control": 0.0253,
+      "controlDraws": [
+       0.0252,
+       0.0254
+      ],
+      "beyond": -0.0054,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0273,
+       "fair": true
+      },
+      "again": 0.0138,
+      "matched": {
+       "seats_expert": 411967,
+       "seats_control": 381896,
+       "tokens_expert": 411967,
+       "tokens_control": 358674,
+       "amount_expert": 1382796.6081,
+       "amount_control": 1382799.6314,
+       "weight_expert": 193794.1759,
+       "weight_control": 192539.837
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 7,
+      "load": 0.157,
+      "cost": 0.0142,
+      "costByCraft": {
+       "scene": 0.0166,
+       "draw": 0.0001,
+       "tune": 0.0259
+      },
+      "control": 0.0282,
+      "controlDraws": [
+       0.0283,
+       0.0282
+      ],
+      "beyond": -0.014,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0214,
+       "fair": true
+      },
+      "again": 0.0139,
+      "matched": {
+       "seats_expert": 481312,
+       "seats_control": 392096,
+       "tokens_expert": 481312,
+       "tokens_control": 367934,
+       "amount_expert": 1446286.0198,
+       "amount_control": 1446287.121,
+       "weight_expert": 278833.0613,
+       "weight_control": 190200.8068
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 0,
+      "load": 0.1383,
+      "cost": 0.0155,
+      "costByCraft": {
+       "scene": 0.0322,
+       "draw": 0.0141,
+       "tune": 0.0003
+      },
+      "control": 0.0144,
+      "controlDraws": [
+       0.0145,
+       0.0143
+      ],
+      "beyond": 0.0011,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0133,
+       "fair": true
+      },
+      "again": 0.015,
+      "matched": {
+       "seats_expert": 424127,
+       "seats_control": 538877,
+       "tokens_expert": 424127,
+       "tokens_control": 492558,
+       "amount_expert": 2202907.2876,
+       "amount_control": 2202907.8772,
+       "weight_expert": 238788.3642,
+       "weight_control": 264089.2677
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 1,
+      "load": 0.1114,
+      "cost": 0.0073,
+      "costByCraft": {
+       "scene": 0.0018,
+       "draw": 0.0183,
+       "tune": 0.0018
+      },
+      "control": 0.0091,
+      "controlDraws": [
+       0.009,
+       0.0092
+      ],
+      "beyond": -0.0018,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0088,
+       "fair": true
+      },
+      "again": 0.0062,
+      "matched": {
+       "seats_expert": 341607,
+       "seats_control": 323608,
+       "tokens_expert": 341607,
+       "tokens_control": 306774,
+       "amount_expert": 1380930.5775,
+       "amount_control": 1380932.3639,
+       "weight_expert": 146463.7526,
+       "weight_control": 164659.6224
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 2,
+      "load": 0.1213,
+      "cost": 0.0086,
+      "costByCraft": {
+       "scene": 0.007,
+       "draw": 0.003,
+       "tune": 0.0158
+      },
+      "control": 0.0089,
+      "controlDraws": [
+       0.0089,
+       0.0089
+      ],
+      "beyond": -0.0003,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0095,
+       "fair": true
+      },
+      "again": 0.0081,
+      "matched": {
+       "seats_expert": 371938,
+       "seats_control": 318730,
+       "tokens_expert": 371938,
+       "tokens_control": 302487,
+       "amount_expert": 1371795.3268,
+       "amount_control": 1371807.6946,
+       "weight_expert": 154851.407,
+       "weight_control": 162715.7257
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 3,
+      "load": 0.1407,
+      "cost": 0.01,
+      "costByCraft": {
+       "scene": 0.0093,
+       "draw": 0.0019,
+       "tune": 0.0188
+      },
+      "control": 0.0112,
+      "controlDraws": [
+       0.0111,
+       0.0113
+      ],
+      "beyond": -0.0012,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0123,
+       "fair": true
+      },
+      "again": 0.0104,
+      "matched": {
+       "seats_expert": 431379,
+       "seats_control": 393132,
+       "tokens_expert": 431379,
+       "tokens_control": 368714,
+       "amount_expert": 1685487.2099,
+       "amount_control": 1685489.7723,
+       "weight_expert": 236258.2184,
+       "weight_control": 193328.6058
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 4,
+      "load": 0.1214,
+      "cost": 0.0081,
+      "costByCraft": {
+       "scene": 0.0109,
+       "draw": 0.0067,
+       "tune": 0.0067
+      },
+      "control": 0.0099,
+      "controlDraws": [
+       0.0098,
+       0.0099
+      ],
+      "beyond": -0.0018,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0099,
+       "fair": true
+      },
+      "again": 0.0073,
+      "matched": {
+       "seats_expert": 372297,
+       "seats_control": 349759,
+       "tokens_expert": 372297,
+       "tokens_control": 330251,
+       "amount_expert": 1496824.3804,
+       "amount_control": 1496825.7079,
+       "weight_expert": 184428.0614,
+       "weight_control": 175206.9195
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 5,
+      "load": 0.0874,
+      "cost": 0.0101,
+      "costByCraft": {
+       "scene": 0.0249,
+       "draw": 0.0029,
+       "tune": 0.0024
+      },
+      "control": 0.0063,
+      "controlDraws": [
+       0.0064,
+       0.0063
+      ],
+      "beyond": 0.0037,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0063,
+       "fair": true
+      },
+      "again": 0.0099,
+      "matched": {
+       "seats_expert": 267985,
+       "seats_control": 246692,
+       "tokens_expert": 267985,
+       "tokens_control": 236969,
+       "amount_expert": 1056013.8846,
+       "amount_control": 1056024.1953,
+       "weight_expert": 112235.5543,
+       "weight_control": 125480.1724
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 6,
+      "load": 0.1278,
+      "cost": 0.0148,
+      "costByCraft": {
+       "scene": 0.0063,
+       "draw": 0.0175,
+       "tune": 0.0206
+      },
+      "control": 0.0122,
+      "controlDraws": [
+       0.0123,
+       0.0122
+      ],
+      "beyond": 0.0026,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0122,
+       "fair": true
+      },
+      "again": 0.014,
+      "matched": {
+       "seats_expert": 391943,
+       "seats_control": 463659,
+       "tokens_expert": 391943,
+       "tokens_control": 429623,
+       "amount_expert": 1921638.9205,
+       "amount_control": 1921645.3676,
+       "weight_expert": 209310.8755,
+       "weight_control": 229437.1003
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 7,
+      "load": 0.1516,
+      "cost": 0.0118,
+      "costByCraft": {
+       "scene": 0.0209,
+       "draw": 0.0137,
+       "tune": 0.0007
+      },
+      "control": 0.0123,
+      "controlDraws": [
+       0.0123,
+       0.0124
+      ],
+      "beyond": -0.0006,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0118,
+       "fair": true
+      },
+      "again": 0.0117,
+      "matched": {
+       "seats_expert": 464996,
+       "seats_control": 442259,
+       "tokens_expert": 464996,
+       "tokens_control": 411300,
+       "amount_expert": 1889250.5994,
+       "amount_control": 1889250.9664,
+       "weight_expert": 250799.7666,
+       "weight_control": 218006.1887
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 0,
+      "load": 0.106,
+      "cost": 0.009,
+      "costByCraft": {
+       "scene": 0.0111,
+       "draw": 0.0154,
+       "tune": 0.0005
+      },
+      "control": 0.0108,
+      "controlDraws": [
+       0.0107,
+       0.0108
+      ],
+      "beyond": -0.0018,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0112,
+       "fair": true
+      },
+      "again": 0.008,
+      "matched": {
+       "seats_expert": 324945,
+       "seats_control": 288933,
+       "tokens_expert": 324945,
+       "tokens_control": 275559,
+       "amount_expert": 1896669.1879,
+       "amount_control": 1896670.2885,
+       "weight_expert": 135069.3083,
+       "weight_control": 147396.816
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 1,
+      "load": 0.1302,
+      "cost": 0.0148,
+      "costByCraft": {
+       "scene": 0.0392,
+       "draw": 0.001,
+       "tune": 0.004
+      },
+      "control": 0.0154,
+      "controlDraws": [
+       0.0154,
+       0.0155
+      ],
+      "beyond": -0.0007,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0135,
+       "fair": true
+      },
+      "again": 0.017,
+      "matched": {
+       "seats_expert": 399335,
+       "seats_control": 424881,
+       "tokens_expert": 399335,
+       "tokens_control": 395928,
+       "amount_expert": 2732305.6948,
+       "amount_control": 2732309.1171,
+       "weight_expert": 238684.7857,
+       "weight_control": 206325.214
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 2,
+      "load": 0.1003,
+      "cost": 0.028,
+      "costByCraft": {
+       "scene": 0.0073,
+       "draw": 0.0768,
+       "tune": -0.0
+      },
+      "control": 0.0196,
+      "controlDraws": [
+       0.0196,
+       0.0197
+      ],
+      "beyond": 0.0084,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0265,
+       "fair": true
+      },
+      "again": 0.032,
+      "matched": {
+       "seats_expert": 307514,
+       "seats_control": 619339,
+       "tokens_expert": 307514,
+       "tokens_control": 557453,
+       "amount_expert": 3638421.5099,
+       "amount_control": 3638428.2882,
+       "weight_expert": 177990.5855,
+       "weight_control": 303853.6191
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 3,
+      "load": 0.1296,
+      "cost": 0.0113,
+      "costByCraft": {
+       "scene": 0.0332,
+       "draw": 0.0002,
+       "tune": 0.0004
+      },
+      "control": 0.0106,
+      "controlDraws": [
+       0.0105,
+       0.0107
+      ],
+      "beyond": 0.0007,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0106,
+       "fair": true
+      },
+      "again": 0.0133,
+      "matched": {
+       "seats_expert": 397526,
+       "seats_control": 283773,
+       "tokens_expert": 397526,
+       "tokens_control": 270695,
+       "amount_expert": 1915331.3111,
+       "amount_control": 1915335.3704,
+       "weight_expert": 172659.4153,
+       "weight_control": 144859.297
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 4,
+      "load": 0.091,
+      "cost": 0.019,
+      "costByCraft": {
+       "scene": 0.0271,
+       "draw": 0.0293,
+       "tune": 0.0006
+      },
+      "control": 0.0123,
+      "controlDraws": [
+       0.0122,
+       0.0124
+      ],
+      "beyond": 0.0067,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0127,
+       "fair": true
+      },
+      "again": 0.0231,
+      "matched": {
+       "seats_expert": 279058,
+       "seats_control": 375242,
+       "tokens_expert": 279058,
+       "tokens_control": 352682,
+       "amount_expert": 2357924.5389,
+       "amount_control": 2357928.021,
+       "weight_expert": 141603.5366,
+       "weight_control": 187230.2711
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 5,
+      "load": 0.157,
+      "cost": 0.0145,
+      "costByCraft": {
+       "scene": 0.0406,
+       "draw": 0.0003,
+       "tune": 0.0025
+      },
+      "control": 0.017,
+      "controlDraws": [
+       0.0171,
+       0.0169
+      ],
+      "beyond": -0.0025,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0164,
+       "fair": true
+      },
+      "again": 0.0159,
+      "matched": {
+       "seats_expert": 481360,
+       "seats_control": 452003,
+       "tokens_expert": 481360,
+       "tokens_control": 419606,
+       "amount_expert": 2959223.0328,
+       "amount_control": 2959227.9706,
+       "weight_expert": 250667.465,
+       "weight_control": 224284.8817
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 6,
+      "load": 0.1666,
+      "cost": 0.0131,
+      "costByCraft": {
+       "scene": 0.0198,
+       "draw": 0.0133,
+       "tune": 0.0061
+      },
+      "control": 0.0158,
+      "controlDraws": [
+       0.0157,
+       0.0158
+      ],
+      "beyond": -0.0027,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0147,
+       "fair": true
+      },
+      "again": 0.0136,
+      "matched": {
+       "seats_expert": 510701,
+       "seats_control": 414815,
+       "tokens_expert": 510701,
+       "tokens_control": 387893,
+       "amount_expert": 2774634.7035,
+       "amount_control": 2774640.615,
+       "weight_expert": 277374.9846,
+       "weight_control": 203708.0625
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 7,
+      "load": 0.1193,
+      "cost": 0.0063,
+      "costByCraft": {
+       "scene": 0.0078,
+       "draw": 0.0066,
+       "tune": 0.0045
+      },
+      "control": 0.0091,
+      "controlDraws": [
+       0.0092,
+       0.0091
+      ],
+      "beyond": -0.0028,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0086,
+       "fair": true
+      },
+      "again": 0.0062,
+      "matched": {
+       "seats_expert": 365833,
+       "seats_control": 238636,
+       "tokens_expert": 365833,
+       "tokens_control": 229478,
+       "amount_expert": 1615385.4376,
+       "amount_control": 1615387.5968,
+       "weight_expert": 139085.9189,
+       "weight_control": 123278.0738
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 0,
+      "load": 0.1361,
+      "cost": 0.0329,
+      "costByCraft": {
+       "scene": 0.0987,
+       "draw": 0.0,
+       "tune": 0.0
+      },
+      "control": 0.0224,
+      "controlDraws": [
+       0.022,
+       0.0228
+      ],
+      "beyond": 0.0105,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0455,
+       "fair": true
+      },
+      "again": 0.0308,
+      "matched": {
+       "seats_expert": 417337,
+       "seats_control": 102184,
+       "tokens_expert": 417337,
+       "tokens_control": 100519,
+       "amount_expert": 4731088.0071,
+       "amount_control": 4731291.9501,
+       "weight_expert": 205431.6301,
+       "weight_control": 51233.8655
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 1,
+      "load": 0.1419,
+      "cost": 0.088,
+      "costByCraft": {
+       "scene": 0.2369,
+       "draw": 0.0139,
+       "tune": 0.0134
+      },
+      "control": 0.0438,
+      "controlDraws": [
+       0.0434,
+       0.0441
+      ],
+      "beyond": 0.0443,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0607,
+       "fair": true
+      },
+      "again": 0.0663,
+      "matched": {
+       "seats_expert": 434973,
+       "seats_control": 217543,
+       "tokens_expert": 434973,
+       "tokens_control": 210002,
+       "amount_expert": 9757110.3705,
+       "amount_control": 9757304.8429,
+       "weight_expert": 155635.1657,
+       "weight_control": 113804.5488
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 2,
+      "load": 0.1217,
+      "cost": 0.0237,
+      "costByCraft": {
+       "scene": 0.0583,
+       "draw": -0.0,
+       "tune": 0.0129
+      },
+      "control": 0.0231,
+      "controlDraws": [
+       0.0231,
+       0.0232
+      ],
+      "beyond": 0.0006,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.048,
+       "fair": true
+      },
+      "again": 0.0199,
+      "matched": {
+       "seats_expert": 373199,
+       "seats_control": 105160,
+       "tokens_expert": 373199,
+       "tokens_control": 103350,
+       "amount_expert": 4812954.2236,
+       "amount_control": 4813051.0429,
+       "weight_expert": 176783.2472,
+       "weight_control": 53020.5816
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 3,
+      "load": 0.1304,
+      "cost": 0.0753,
+      "costByCraft": {
+       "scene": 0.0049,
+       "draw": 0.0,
+       "tune": 0.221
+      },
+      "control": 0.0292,
+      "controlDraws": [
+       0.029,
+       0.0294
+      ],
+      "beyond": 0.0461,
+      "label": "more",
+      "byCraft": {
+       "cost": 0.013,
+       "fair": false
+      },
+      "again": 0.046,
+      "matched": {
+       "seats_expert": 399924,
+       "seats_control": 144475,
+       "tokens_expert": 399924,
+       "tokens_control": 141135,
+       "amount_expert": 6571180.0524,
+       "amount_control": 6571191.8661,
+       "weight_expert": 215664.324,
+       "weight_control": 71437.9733
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 4,
+      "load": 0.1251,
+      "cost": 0.0202,
+      "costByCraft": {
+       "scene": 0.0605,
+       "draw": -0.0,
+       "tune": 0.0
+      },
+      "control": 0.016,
+      "controlDraws": [
+       0.0161,
+       0.0159
+      ],
+      "beyond": 0.0042,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0314,
+       "fair": true
+      },
+      "again": 0.0204,
+      "matched": {
+       "seats_expert": 383511,
+       "seats_control": 71826,
+       "tokens_expert": 383511,
+       "tokens_control": 70971,
+       "amount_expert": 3337422.2899,
+       "amount_control": 3337559.4667,
+       "weight_expert": 129314.7185,
+       "weight_control": 37590.585
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 5,
+      "load": 0.1401,
+      "cost": 0.3187,
+      "costByCraft": {
+       "scene": 0.0282,
+       "draw": 0.9278,
+       "tune": 0.0001
+      },
+      "control": 0.3651,
+      "controlDraws": [
+       0.3651,
+       0.3651
+      ],
+      "beyond": -0.0464,
+      "label": "unfair",
+      "byCraft": {
+       "cost": 0.0198,
+       "fair": false
+      },
+      "again": 0.2099,
+      "matched": {
+       "seats_expert": 429497,
+       "seats_control": 2636775,
+       "tokens_expert": 429497,
+       "tokens_control": 1533136,
+       "amount_expert": 91223911.5362,
+       "amount_control": 36480148.2707,
+       "weight_expert": 363562.3967,
+       "weight_control": 1169573.6031
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 6,
+      "load": 0.1321,
+      "cost": 0.0302,
+      "costByCraft": {
+       "scene": 0.0901,
+       "draw": 0.0006,
+       "tune": 0.0
+      },
+      "control": 0.0223,
+      "controlDraws": [
+       0.0223,
+       0.0222
+      ],
+      "beyond": 0.008,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0429,
+       "fair": true
+      },
+      "again": 0.0298,
+      "matched": {
+       "seats_expert": 404945,
+       "seats_control": 101900,
+       "tokens_expert": 404945,
+       "tokens_control": 100179,
+       "amount_expert": 4739328.3535,
+       "amount_control": 4739378.1815,
+       "weight_expert": 212406.8982,
+       "weight_control": 50668.9969
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 7,
+      "load": 0.0727,
+      "cost": 0.0218,
+      "costByCraft": {
+       "scene": 0.0639,
+       "draw": 0.001,
+       "tune": 0.0004
+      },
+      "control": 0.012,
+      "controlDraws": [
+       0.0119,
+       0.0121
+      ],
+      "beyond": 0.0098,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0189,
+       "fair": true
+      },
+      "again": 0.0258,
+      "matched": {
+       "seats_expert": 222886,
+       "seats_control": 57513,
+       "tokens_expert": 222886,
+       "tokens_control": 56995,
+       "amount_expert": 2531064.9736,
+       "amount_control": 2531114.0119,
+       "weight_expert": 74337.6195,
+       "weight_control": 29457.3158
+      }
+     }
+    ],
+    "outcome": "several",
+    "top": {
+     "layer": 2,
+     "expert": 0
+    },
+    "say": "2 experts cost clearly more than removing the same amount of their layer's output at random, in layers 2 and 6. The largest gap: layer 2, expert 0. Switching it off raised the macro loss by 0.118; its control raised it by 0.037.",
+    "countSay": "Of the 48 experts, 2 cost clearly more than their control, 40 showed no clear difference from it, and 5 cost clearly less. One of them could not be compared: the control could not remove as much output. They are no evidence either way.",
+    "counts": {
+     "more": 2,
+     "same": 40,
+     "less": 5,
+     "unfair": 1
+    },
+    "lowerSay": null,
+    "craftSay": "Its absence raised the loss on scenes most, by 0.218; on drawings the loss rose by 0.104, and on tunes it rose by 0.031. That says where its output was used, not what it is about.",
+    "leadCraft": "scene",
+    "loads": [
+     {
+      "layer": 1,
+      "expert": 5,
+      "load": 0.2783,
+      "costliest": 5,
+      "costsMost": true,
+      "costRank": 1,
+      "firstBeyondControl": true
+     },
+     {
+      "layer": 2,
+      "expert": 6,
+      "load": 0.1763,
+      "costliest": 0,
+      "costsMost": false,
+      "costRank": 5,
+      "firstBeyondControl": false
+     },
+     {
+      "layer": 3,
+      "expert": 5,
+      "load": 0.2173,
+      "costliest": 5,
+      "costsMost": true,
+      "costRank": 1,
+      "firstBeyondControl": true
+     },
+     {
+      "layer": 4,
+      "expert": 7,
+      "load": 0.1516,
+      "costliest": 0,
+      "costsMost": false,
+      "costRank": 3,
+      "firstBeyondControl": false
+     },
+     {
+      "layer": 5,
+      "expert": 6,
+      "load": 0.1666,
+      "costliest": 2,
+      "costsMost": false,
+      "costRank": 5,
+      "firstBeyondControl": false
+     },
+     {
+      "layer": 6,
+      "expert": 1,
+      "load": 0.1419,
+      "costliest": 5,
+      "costsMost": false,
+      "costRank": 2,
+      "firstBeyondControl": false
+     }
+    ],
+    "largestLoadCostsMost": 2,
+    "largestLoadFirstBeyond": 2,
+    "busiestSay": "Losing the expert with the largest load cost the most in 2 of the six layers. Compared with removing the same amount at random, it stood out most in 2 of the six.",
+    "byCraftSay": "The control inside each craft fell short for 4 of the 48 experts: the expert carried most of a craft's output. Those comparisons are marked not fair.",
+    "byCraftUnfair": [
+     [
+      1,
+      5
+     ],
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      5
+     ]
+    ],
+    "againSay": "For 38 of the 48 experts, letting the router choose again from the other seven left the loss lower than switching the expert off did. Choosing again asks who can stand in: a different question.",
+    "moreLayers": [
+     2,
+     6
+    ],
+    "repeats": 2,
+    "valRows": 3038
+   },
+   {
+    "seed": 2,
+    "file": "tiny-lead/moe/after/j4/troupe-s2/knockout.json",
+    "sha256": "60a3e91a52f95ce256618bb7dddd0f3c8c56aebf4ae05b8fa4f8144b1f0438f3",
+    "checkpointSha256": "d1ff547a7ea5e3e4a0375456f5378bdee8985b4e730f92acd4741a819e5a1678",
+    "dataSha256": "856d4c4d07948ebd3a7e1da6b5921ac13782d35693d44368f7e6771f566bd66d",
+    "used": true,
+    "why": null,
+    "before": {
+     "macro": 1.3976,
+     "loss": {
+      "scene": 1.4229,
+      "draw": 2.0759,
+      "tune": 0.6939
+     }
+    },
+    "pairs": [
+     {
+      "layer": 1,
+      "expert": 0,
+      "load": 0.0972,
+      "cost": 0.1036,
+      "costByCraft": {
+       "scene": 0.2956,
+       "draw": 0.0023,
+       "tune": 0.0129
+      },
+      "control": 0.3076,
+      "controlDraws": [
+       0.3049,
+       0.3104
+      ],
+      "beyond": -0.204,
+      "label": "less",
+      "byCraft": {
+       "cost": 0.3088,
+       "fair": true
+      },
+      "again": 0.0339,
+      "matched": {
+       "seats_expert": 298186,
+       "seats_control": 295423,
+       "tokens_expert": 298186,
+       "tokens_control": 281292,
+       "amount_expert": 925949.4878,
+       "amount_control": 925953.598,
+       "weight_expert": 143068.7846,
+       "weight_control": 148305.7894
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 1,
+      "load": 0.0489,
+      "cost": 0.065,
+      "costByCraft": {
+       "scene": 0.0093,
+       "draw": 0.0,
+       "tune": 0.1858
+      },
+      "control": 0.0854,
+      "controlDraws": [
+       0.0855,
+       0.0853
+      ],
+      "beyond": -0.0204,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0897,
+       "fair": true
+      },
+      "again": 0.0562,
+      "matched": {
+       "seats_expert": 150048,
+       "seats_control": 93171,
+       "tokens_expert": 150048,
+       "tokens_control": 91818,
+       "amount_expert": 297124.2458,
+       "amount_control": 297125.7856,
+       "weight_expert": 46752.563,
+       "weight_control": 47493.3366
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 2,
+      "load": 0.3391,
+      "cost": 1.1297,
+      "costByCraft": {
+       "scene": 0.6081,
+       "draw": 2.7808,
+       "tune": 0.0
+      },
+      "control": 1.7881,
+      "controlDraws": [
+       1.7854,
+       1.7908
+      ],
+      "beyond": -0.6585,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.7183,
+       "fair": false
+      },
+      "again": 0.8497,
+      "matched": {
+       "seats_expert": 1039755,
+       "seats_control": 1286849,
+       "tokens_expert": 1039755,
+       "tokens_control": 1087819,
+       "amount_expert": 3734426.0093,
+       "amount_control": 3734430.4196,
+       "weight_expert": 595723.7895,
+       "weight_control": 595417.3479
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 3,
+      "load": 0.09,
+      "cost": 0.5386,
+      "costByCraft": {
+       "scene": 0.0041,
+       "draw": -0.0,
+       "tune": 1.6117
+      },
+      "control": 0.4294,
+      "controlDraws": [
+       0.4309,
+       0.4279
+      ],
+      "beyond": 0.1092,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.4986,
+       "fair": false
+      },
+      "again": 0.3227,
+      "matched": {
+       "seats_expert": 276096,
+       "seats_control": 436652,
+       "tokens_expert": 276096,
+       "tokens_control": 405805,
+       "amount_expert": 1299434.8023,
+       "amount_control": 1299436.0452,
+       "weight_expert": 178878.7486,
+       "weight_control": 211994.0995
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 4,
+      "load": 0.0845,
+      "cost": 0.6756,
+      "costByCraft": {
+       "scene": 1.2925,
+       "draw": 0.7109,
+       "tune": 0.0234
+      },
+      "control": 0.2825,
+      "controlDraws": [
+       0.2825,
+       0.2825
+      ],
+      "beyond": 0.3931,
+      "label": "more",
+      "byCraft": {
+       "cost": 0.2322,
+       "fair": true
+      },
+      "again": 0.0758,
+      "matched": {
+       "seats_expert": 259063,
+       "seats_control": 346999,
+       "tokens_expert": 259063,
+       "tokens_control": 327276,
+       "amount_expert": 1057767.5266,
+       "amount_control": 1057770.7681,
+       "weight_expert": 86724.443,
+       "weight_control": 178716.4289
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 5,
+      "load": 0.0667,
+      "cost": 0.0145,
+      "costByCraft": {
+       "scene": 0.0199,
+       "draw": 0.0008,
+       "tune": 0.0229
+      },
+      "control": 0.0818,
+      "controlDraws": [
+       0.082,
+       0.0816
+      ],
+      "beyond": -0.0672,
+      "label": "less",
+      "byCraft": {
+       "cost": 0.0843,
+       "fair": true
+      },
+      "again": 0.013,
+      "matched": {
+       "seats_expert": 204415,
+       "seats_control": 83851,
+       "tokens_expert": 204415,
+       "tokens_control": 82722,
+       "amount_expert": 275668.5181,
+       "amount_control": 275670.3762,
+       "weight_expert": 76462.3378,
+       "weight_control": 42645.2911
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 6,
+      "load": 0.1591,
+      "cost": 0.2238,
+      "costByCraft": {
+       "scene": 0.4591,
+       "draw": 0.0057,
+       "tune": 0.2066
+      },
+      "control": 0.3954,
+      "controlDraws": [
+       0.3963,
+       0.3944
+      ],
+      "beyond": -0.1716,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.4373,
+       "fair": true
+      },
+      "again": 0.1174,
+      "matched": {
+       "seats_expert": 487943,
+       "seats_control": 358668,
+       "tokens_expert": 487943,
+       "tokens_control": 338368,
+       "amount_expert": 1178033.6192,
+       "amount_control": 1178033.6965,
+       "weight_expert": 229759.3984,
+       "weight_control": 181255.3239
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 7,
+      "load": 0.1144,
+      "cost": 0.1115,
+      "costByCraft": {
+       "scene": 0.0991,
+       "draw": 0.0863,
+       "tune": 0.1492
+      },
+      "control": 0.2735,
+      "controlDraws": [
+       0.2736,
+       0.2733
+      ],
+      "beyond": -0.1619,
+      "label": "less",
+      "byCraft": {
+       "cost": 0.2718,
+       "fair": true
+      },
+      "again": 0.0705,
+      "matched": {
+       "seats_expert": 350766,
+       "seats_control": 264168,
+       "tokens_expert": 350766,
+       "tokens_control": 253069,
+       "amount_expert": 853849.9762,
+       "amount_control": 853851.4732,
+       "weight_expert": 175765.9355,
+       "weight_control": 132046.8274
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 0,
+      "load": 0.2169,
+      "cost": 0.1258,
+      "costByCraft": {
+       "scene": 0.0036,
+       "draw": 0.339,
+       "tune": 0.0347
+      },
+      "control": 0.1024,
+      "controlDraws": [
+       0.1023,
+       0.1026
+      ],
+      "beyond": 0.0233,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0418,
+       "fair": false
+      },
+      "again": 0.1122,
+      "matched": {
+       "seats_expert": 665104,
+       "seats_control": 1152183,
+       "tokens_expert": 665104,
+       "tokens_control": 951899,
+       "amount_expert": 2924426.1772,
+       "amount_control": 2924427.4795,
+       "weight_expert": 433588.768,
+       "weight_control": 527920.1044
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 1,
+      "load": 0.0902,
+      "cost": 0.0353,
+      "costByCraft": {
+       "scene": 0.0073,
+       "draw": 0.0071,
+       "tune": 0.0915
+      },
+      "control": 0.0278,
+      "controlDraws": [
+       0.0277,
+       0.0279
+      ],
+      "beyond": 0.0075,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0242,
+       "fair": true
+      },
+      "again": 0.0229,
+      "matched": {
+       "seats_expert": 276535,
+       "seats_control": 271309,
+       "tokens_expert": 276535,
+       "tokens_control": 259380,
+       "amount_expert": 797908.9313,
+       "amount_control": 797909.7871,
+       "weight_expert": 126557.4029,
+       "weight_control": 136783.4918
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 2,
+      "load": 0.1202,
+      "cost": 0.0234,
+      "costByCraft": {
+       "scene": 0.0674,
+       "draw": 0.0001,
+       "tune": 0.0026
+      },
+      "control": 0.0296,
+      "controlDraws": [
+       0.0298,
+       0.0294
+      ],
+      "beyond": -0.0062,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0246,
+       "fair": true
+      },
+      "again": 0.0222,
+      "matched": {
+       "seats_expert": 368479,
+       "seats_control": 264802,
+       "tokens_expert": 368479,
+       "tokens_control": 253363,
+       "amount_expert": 805940.1589,
+       "amount_control": 805940.5486,
+       "weight_expert": 158688.8661,
+       "weight_control": 135065.7136
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 3,
+      "load": 0.1428,
+      "cost": 0.0309,
+      "costByCraft": {
+       "scene": 0.0516,
+       "draw": 0.0013,
+       "tune": 0.0398
+      },
+      "control": 0.0458,
+      "controlDraws": [
+       0.0455,
+       0.0461
+      ],
+      "beyond": -0.0149,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0406,
+       "fair": true
+      },
+      "again": 0.0265,
+      "matched": {
+       "seats_expert": 437819,
+       "seats_control": 408060,
+       "tokens_expert": 437819,
+       "tokens_control": 381496,
+       "amount_expert": 1210337.3636,
+       "amount_control": 1210341.3942,
+       "weight_expert": 213732.721,
+       "weight_control": 204774.1927
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 4,
+      "load": 0.1151,
+      "cost": 0.0268,
+      "costByCraft": {
+       "scene": 0.0799,
+       "draw": 0.0001,
+       "tune": 0.0004
+      },
+      "control": 0.0353,
+      "controlDraws": [
+       0.0355,
+       0.0352
+      ],
+      "beyond": -0.0085,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0302,
+       "fair": true
+      },
+      "again": 0.0211,
+      "matched": {
+       "seats_expert": 353077,
+       "seats_control": 323678,
+       "tokens_expert": 353077,
+       "tokens_control": 306802,
+       "amount_expert": 960112.0757,
+       "amount_control": 960113.5766,
+       "weight_expert": 177838.1325,
+       "weight_control": 161482.9543
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 5,
+      "load": 0.1072,
+      "cost": 0.0217,
+      "costByCraft": {
+       "scene": 0.0548,
+       "draw": 0.0032,
+       "tune": 0.0072
+      },
+      "control": 0.0222,
+      "controlDraws": [
+       0.0223,
+       0.0222
+      ],
+      "beyond": -0.0005,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0198,
+       "fair": true
+      },
+      "again": 0.018,
+      "matched": {
+       "seats_expert": 328833,
+       "seats_control": 203261,
+       "tokens_expert": 328833,
+       "tokens_control": 196482,
+       "amount_expert": 622020.4567,
+       "amount_control": 622025.8051,
+       "weight_expert": 123666.0086,
+       "weight_control": 104700.628
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 6,
+      "load": 0.1091,
+      "cost": 0.0333,
+      "costByCraft": {
+       "scene": 0.0915,
+       "draw": 0.0058,
+       "tune": 0.0026
+      },
+      "control": 0.0361,
+      "controlDraws": [
+       0.0361,
+       0.0361
+      ],
+      "beyond": -0.0028,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0306,
+       "fair": true
+      },
+      "again": 0.028,
+      "matched": {
+       "seats_expert": 334677,
+       "seats_control": 342048,
+       "tokens_expert": 334677,
+       "tokens_control": 322904,
+       "amount_expert": 1002621.9749,
+       "amount_control": 1002628.179,
+       "weight_expert": 174461.03,
+       "weight_control": 170073.4115
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 7,
+      "load": 0.0984,
+      "cost": 0.0201,
+      "costByCraft": {
+       "scene": 0.058,
+       "draw": -0.0,
+       "tune": 0.0023
+      },
+      "control": 0.0247,
+      "controlDraws": [
+       0.0247,
+       0.0247
+      ],
+      "beyond": -0.0047,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0206,
+       "fair": true
+      },
+      "again": 0.0173,
+      "matched": {
+       "seats_expert": 301748,
+       "seats_control": 225544,
+       "tokens_expert": 301748,
+       "tokens_control": 217414,
+       "amount_expert": 683176.9406,
+       "amount_control": 683181.8903,
+       "weight_expert": 124603.0704,
+       "weight_control": 115012.4147
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 0,
+      "load": 0.1188,
+      "cost": 0.0124,
+      "costByCraft": {
+       "scene": 0.0171,
+       "draw": 0.0064,
+       "tune": 0.0137
+      },
+      "control": 0.0115,
+      "controlDraws": [
+       0.0115,
+       0.0116
+      ],
+      "beyond": 0.0008,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0122,
+       "fair": true
+      },
+      "again": 0.0126,
+      "matched": {
+       "seats_expert": 364247,
+       "seats_control": 388337,
+       "tokens_expert": 364247,
+       "tokens_control": 363909,
+       "amount_expert": 1331424.1464,
+       "amount_control": 1331424.1583,
+       "weight_expert": 198021.8586,
+       "weight_control": 191914.8395
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 1,
+      "load": 0.1327,
+      "cost": 0.0083,
+      "costByCraft": {
+       "scene": 0.0102,
+       "draw": 0.0027,
+       "tune": 0.012
+      },
+      "control": 0.0102,
+      "controlDraws": [
+       0.0101,
+       0.0102
+      ],
+      "beyond": -0.0019,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0112,
+       "fair": true
+      },
+      "again": 0.0081,
+      "matched": {
+       "seats_expert": 406857,
+       "seats_control": 320802,
+       "tokens_expert": 406857,
+       "tokens_control": 304626,
+       "amount_expert": 1140385.078,
+       "amount_control": 1140387.0264,
+       "weight_expert": 175577.4276,
+       "weight_control": 163786.9221
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 2,
+      "load": 0.1241,
+      "cost": 0.0129,
+      "costByCraft": {
+       "scene": 0.0117,
+       "draw": -0.0,
+       "tune": 0.027
+      },
+      "control": 0.0108,
+      "controlDraws": [
+       0.0106,
+       0.0109
+      ],
+      "beyond": 0.0021,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0119,
+       "fair": true
+      },
+      "again": 0.0127,
+      "matched": {
+       "seats_expert": 380503,
+       "seats_control": 365184,
+       "tokens_expert": 380503,
+       "tokens_control": 343974,
+       "amount_expert": 1266778.9082,
+       "amount_control": 1266781.5817,
+       "weight_expert": 195659.9103,
+       "weight_control": 181823.8066
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 3,
+      "load": 0.0994,
+      "cost": 0.0085,
+      "costByCraft": {
+       "scene": 0.0186,
+       "draw": 0.0005,
+       "tune": 0.0063
+      },
+      "control": 0.0085,
+      "controlDraws": [
+       0.0086,
+       0.0085
+      ],
+      "beyond": -0.0001,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0085,
+       "fair": true
+      },
+      "again": 0.0083,
+      "matched": {
+       "seats_expert": 304711,
+       "seats_control": 282573,
+       "tokens_expert": 304711,
+       "tokens_control": 269884,
+       "amount_expert": 980456.1837,
+       "amount_control": 980456.3543,
+       "weight_expert": 128273.9843,
+       "weight_control": 143482.5315
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 4,
+      "load": 0.1093,
+      "cost": 0.0092,
+      "costByCraft": {
+       "scene": 0.0123,
+       "draw": 0.0001,
+       "tune": 0.0154
+      },
+      "control": 0.0083,
+      "controlDraws": [
+       0.0084,
+       0.0081
+      ],
+      "beyond": 0.001,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0089,
+       "fair": true
+      },
+      "again": 0.0092,
+      "matched": {
+       "seats_expert": 335287,
+       "seats_control": 271135,
+       "tokens_expert": 335287,
+       "tokens_control": 259372,
+       "amount_expert": 957100.6264,
+       "amount_control": 957101.4407,
+       "weight_expert": 143001.9433,
+       "weight_control": 138151.0134
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 5,
+      "load": 0.0841,
+      "cost": 0.0128,
+      "costByCraft": {
+       "scene": 0.0371,
+       "draw": 0.0002,
+       "tune": 0.001
+      },
+      "control": 0.0061,
+      "controlDraws": [
+       0.0061,
+       0.0062
+      ],
+      "beyond": 0.0066,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0058,
+       "fair": true
+      },
+      "again": 0.0142,
+      "matched": {
+       "seats_expert": 257876,
+       "seats_control": 221941,
+       "tokens_expert": 257876,
+       "tokens_control": 213940,
+       "amount_expert": 774764.9729,
+       "amount_control": 774770.5514,
+       "weight_expert": 105291.141,
+       "weight_control": 112777.9268
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 6,
+      "load": 0.1669,
+      "cost": 0.0244,
+      "costByCraft": {
+       "scene": 0.005,
+       "draw": 0.0677,
+       "tune": 0.0005
+      },
+      "control": 0.025,
+      "controlDraws": [
+       0.0251,
+       0.0248
+      ],
+      "beyond": -0.0006,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0097,
+       "fair": false
+      },
+      "again": 0.0239,
+      "matched": {
+       "seats_expert": 511902,
+       "seats_control": 841556,
+       "tokens_expert": 511902,
+       "tokens_control": 731151,
+       "amount_expert": 2624085.9853,
+       "amount_control": 2624086.7056,
+       "weight_expert": 345034.9099,
+       "weight_control": 391401.4983
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 7,
+      "load": 0.1647,
+      "cost": 0.0102,
+      "costByCraft": {
+       "scene": 0.0234,
+       "draw": 0.0056,
+       "tune": 0.0018
+      },
+      "control": 0.0138,
+      "controlDraws": [
+       0.0139,
+       0.0136
+      ],
+      "beyond": -0.0035,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0134,
+       "fair": true
+      },
+      "again": 0.0101,
+      "matched": {
+       "seats_expert": 504889,
+       "seats_control": 426882,
+       "tokens_expert": 504889,
+       "tokens_control": 398214,
+       "amount_expert": 1513127.4431,
+       "amount_control": 1513127.652,
+       "weight_expert": 242274.8249,
+       "weight_control": 215191.8427
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 0,
+      "load": 0.1151,
+      "cost": 0.0131,
+      "costByCraft": {
+       "scene": 0.0365,
+       "draw": 0.0002,
+       "tune": 0.0027
+      },
+      "control": 0.013,
+      "controlDraws": [
+       0.0129,
+       0.0131
+      ],
+      "beyond": 0.0002,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0114,
+       "fair": true
+      },
+      "again": 0.0146,
+      "matched": {
+       "seats_expert": 352879,
+       "seats_control": 355971,
+       "tokens_expert": 352879,
+       "tokens_control": 335752,
+       "amount_expert": 1599390.2079,
+       "amount_control": 1599390.3339,
+       "weight_expert": 199352.9524,
+       "weight_control": 175117.2307
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 1,
+      "load": 0.1397,
+      "cost": 0.0063,
+      "costByCraft": {
+       "scene": 0.0083,
+       "draw": 0.0018,
+       "tune": 0.0089
+      },
+      "control": 0.0128,
+      "controlDraws": [
+       0.0128,
+       0.0129
+      ],
+      "beyond": -0.0065,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0135,
+       "fair": true
+      },
+      "again": 0.007,
+      "matched": {
+       "seats_expert": 428304,
+       "seats_control": 316045,
+       "tokens_expert": 428304,
+       "tokens_control": 300036,
+       "amount_expert": 1479422.7654,
+       "amount_control": 1479427.735,
+       "weight_expert": 226581.163,
+       "weight_control": 156568.839
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 2,
+      "load": 0.0817,
+      "cost": 0.0367,
+      "costByCraft": {
+       "scene": 0.0049,
+       "draw": 0.0502,
+       "tune": 0.0549
+      },
+      "control": 0.0124,
+      "controlDraws": [
+       0.0124,
+       0.0124
+      ],
+      "beyond": 0.0242,
+      "label": "more",
+      "byCraft": {
+       "cost": 0.0109,
+       "fair": true
+      },
+      "again": 0.0354,
+      "matched": {
+       "seats_expert": 250633,
+       "seats_control": 438841,
+       "tokens_expert": 250633,
+       "tokens_control": 407636,
+       "amount_expert": 1859409.6516,
+       "amount_control": 1859415.7257,
+       "weight_expert": 113728.09,
+       "weight_control": 221069.1115
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 3,
+      "load": 0.1378,
+      "cost": 0.0117,
+      "costByCraft": {
+       "scene": 0.0072,
+       "draw": 0.0274,
+       "tune": 0.0004
+      },
+      "control": 0.0143,
+      "controlDraws": [
+       0.0144,
+       0.0142
+      ],
+      "beyond": -0.0026,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0161,
+       "fair": true
+      },
+      "again": 0.0105,
+      "matched": {
+       "seats_expert": 422638,
+       "seats_control": 374106,
+       "tokens_expert": 422638,
+       "tokens_control": 351655,
+       "amount_expert": 1709559.741,
+       "amount_control": 1709567.5283,
+       "weight_expert": 177742.4172,
+       "weight_control": 191726.3462
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 4,
+      "load": 0.1271,
+      "cost": 0.0125,
+      "costByCraft": {
+       "scene": 0.0184,
+       "draw": 0.0179,
+       "tune": 0.0012
+      },
+      "control": 0.0158,
+      "controlDraws": [
+       0.0159,
+       0.0158
+      ],
+      "beyond": -0.0033,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0157,
+       "fair": true
+      },
+      "again": 0.0139,
+      "matched": {
+       "seats_expert": 389699,
+       "seats_control": 417997,
+       "tokens_expert": 389699,
+       "tokens_control": 390197,
+       "amount_expert": 1867064.5521,
+       "amount_control": 1867064.5862,
+       "weight_expert": 217788.2929,
+       "weight_control": 205618.2168
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 5,
+      "load": 0.1193,
+      "cost": 0.0118,
+      "costByCraft": {
+       "scene": 0.0314,
+       "draw": 0.0001,
+       "tune": 0.0039
+      },
+      "control": 0.0133,
+      "controlDraws": [
+       0.0132,
+       0.0134
+      ],
+      "beyond": -0.0015,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.012,
+       "fair": true
+      },
+      "again": 0.0122,
+      "matched": {
+       "seats_expert": 365834,
+       "seats_control": 357666,
+       "tokens_expert": 365834,
+       "tokens_control": 337411,
+       "amount_expert": 1609911.3954,
+       "amount_control": 1609945.5283,
+       "weight_expert": 205832.6497,
+       "weight_control": 175726.2413
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 6,
+      "load": 0.1392,
+      "cost": 0.0098,
+      "costByCraft": {
+       "scene": 0.0288,
+       "draw": -0.0,
+       "tune": 0.0008
+      },
+      "control": 0.0123,
+      "controlDraws": [
+       0.0124,
+       0.0122
+      ],
+      "beyond": -0.0024,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0109,
+       "fair": true
+      },
+      "again": 0.0105,
+      "matched": {
+       "seats_expert": 426884,
+       "seats_control": 316382,
+       "tokens_expert": 426884,
+       "tokens_control": 300313,
+       "amount_expert": 1477385.4951,
+       "amount_control": 1477396.851,
+       "weight_expert": 190260.937,
+       "weight_control": 161070.0066
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 7,
+      "load": 0.14,
+      "cost": 0.0178,
+      "costByCraft": {
+       "scene": 0.0029,
+       "draw": 0.0504,
+       "tune": 0.0001
+      },
+      "control": 0.0182,
+      "controlDraws": [
+       0.0181,
+       0.0184
+      ],
+      "beyond": -0.0004,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0244,
+       "fair": true
+      },
+      "again": 0.0162,
+      "matched": {
+       "seats_expert": 429401,
+       "seats_control": 499131,
+       "tokens_expert": 429401,
+       "tokens_control": 459228,
+       "amount_expert": 2197525.4494,
+       "amount_control": 2197528.9096,
+       "weight_expert": 201849.498,
+       "weight_control": 252303.5211
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 0,
+      "load": 0.1511,
+      "cost": 0.0136,
+      "costByCraft": {
+       "scene": 0.0206,
+       "draw": 0.0027,
+       "tune": 0.0174
+      },
+      "control": 0.0171,
+      "controlDraws": [
+       0.0167,
+       0.0174
+      ],
+      "beyond": -0.0035,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.015,
+       "fair": true
+      },
+      "again": 0.015,
+      "matched": {
+       "seats_expert": 463464,
+       "seats_control": 300184,
+       "tokens_expert": 463464,
+       "tokens_control": 286051,
+       "amount_expert": 2791658.7745,
+       "amount_control": 2791681.4314,
+       "weight_expert": 281705.1314,
+       "weight_control": 144306.6102
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 1,
+      "load": 0.1352,
+      "cost": 0.0141,
+      "costByCraft": {
+       "scene": 0.042,
+       "draw": -0.0,
+       "tune": 0.0001
+      },
+      "control": 0.0143,
+      "controlDraws": [
+       0.0142,
+       0.0143
+      ],
+      "beyond": -0.0002,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0161,
+       "fair": true
+      },
+      "again": 0.0164,
+      "matched": {
+       "seats_expert": 414478,
+       "seats_control": 258883,
+       "tokens_expert": 414478,
+       "tokens_control": 248372,
+       "amount_expert": 2406302.7295,
+       "amount_control": 2406310.6729,
+       "weight_expert": 208823.1437,
+       "weight_control": 129479.0663
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 2,
+      "load": 0.1036,
+      "cost": 0.0164,
+      "costByCraft": {
+       "scene": 0.0491,
+       "draw": 0.0,
+       "tune": 0.0002
+      },
+      "control": 0.0126,
+      "controlDraws": [
+       0.0127,
+       0.0125
+      ],
+      "beyond": 0.0038,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0138,
+       "fair": true
+      },
+      "again": 0.0197,
+      "matched": {
+       "seats_expert": 317766,
+       "seats_control": 248956,
+       "tokens_expert": 317766,
+       "tokens_control": 239087,
+       "amount_expert": 2237049.5214,
+       "amount_control": 2237055.1108,
+       "weight_expert": 170330.0006,
+       "weight_control": 123270.22
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 3,
+      "load": 0.1158,
+      "cost": 0.0782,
+      "costByCraft": {
+       "scene": 0.0004,
+       "draw": 0.2336,
+       "tune": 0.0005
+      },
+      "control": 0.0571,
+      "controlDraws": [
+       0.057,
+       0.0572
+      ],
+      "beyond": 0.021,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0241,
+       "fair": false
+      },
+      "again": 0.079,
+      "matched": {
+       "seats_expert": 354946,
+       "seats_control": 1488294,
+       "tokens_expert": 354946,
+       "tokens_control": 1133111,
+       "amount_expert": 9582457.2775,
+       "amount_control": 9582459.7008,
+       "weight_expert": 226630.9718,
+       "weight_control": 717073.0884
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 4,
+      "load": 0.1435,
+      "cost": 0.0196,
+      "costByCraft": {
+       "scene": 0.0228,
+       "draw": 0.0359,
+       "tune": 0.0001
+      },
+      "control": 0.0216,
+      "controlDraws": [
+       0.0216,
+       0.0217
+      ],
+      "beyond": -0.0021,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0231,
+       "fair": true
+      },
+      "again": 0.0206,
+      "matched": {
+       "seats_expert": 439958,
+       "seats_control": 396519,
+       "tokens_expert": 439958,
+       "tokens_control": 371465,
+       "amount_expert": 3544647.2133,
+       "amount_control": 3544647.7016,
+       "weight_expert": 198407.8557,
+       "weight_control": 201574.6489
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 5,
+      "load": 0.1093,
+      "cost": 0.0133,
+      "costByCraft": {
+       "scene": 0.0211,
+       "draw": 0.0184,
+       "tune": 0.0005
+      },
+      "control": 0.015,
+      "controlDraws": [
+       0.015,
+       0.015
+      ],
+      "beyond": -0.0017,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0157,
+       "fair": true
+      },
+      "again": 0.012,
+      "matched": {
+       "seats_expert": 335090,
+       "seats_control": 284378,
+       "tokens_expert": 335090,
+       "tokens_control": 271341,
+       "amount_expert": 2552902.4998,
+       "amount_control": 2552904.2874,
+       "weight_expert": 112519.3368,
+       "weight_control": 148046.8997
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 6,
+      "load": 0.0935,
+      "cost": 0.0138,
+      "costByCraft": {
+       "scene": 0.0361,
+       "draw": 0.0013,
+       "tune": 0.0039
+      },
+      "control": 0.0102,
+      "controlDraws": [
+       0.0101,
+       0.0103
+      ],
+      "beyond": 0.0036,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0101,
+       "fair": true
+      },
+      "again": 0.0145,
+      "matched": {
+       "seats_expert": 286647,
+       "seats_control": 196298,
+       "tokens_expert": 286647,
+       "tokens_control": 190022,
+       "amount_expert": 1782591.3329,
+       "amount_control": 1782594.7919,
+       "weight_expert": 118679.9547,
+       "weight_control": 99813.3441
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 7,
+      "load": 0.148,
+      "cost": 0.0082,
+      "costByCraft": {
+       "scene": 0.011,
+       "draw": 0.0004,
+       "tune": 0.0132
+      },
+      "control": 0.0131,
+      "controlDraws": [
+       0.0131,
+       0.013
+      ],
+      "beyond": -0.0049,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0112,
+       "fair": true
+      },
+      "again": 0.0101,
+      "matched": {
+       "seats_expert": 453923,
+       "seats_control": 226156,
+       "tokens_expert": 453923,
+       "tokens_control": 218149,
+       "amount_expert": 2149172.7724,
+       "amount_control": 2149174.4117,
+       "weight_expert": 216039.6053,
+       "weight_control": 113706.4688
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 0,
+      "load": 0.1142,
+      "cost": 0.014,
+      "costByCraft": {
+       "scene": 0.0417,
+       "draw": 0.0002,
+       "tune": 0.0
+      },
+      "control": 0.0178,
+      "controlDraws": [
+       0.0177,
+       0.0178
+      ],
+      "beyond": -0.0038,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0361,
+       "fair": true
+      },
+      "again": 0.0146,
+      "matched": {
+       "seats_expert": 350084,
+       "seats_control": 109387,
+       "tokens_expert": 350084,
+       "tokens_control": 107541,
+       "amount_expert": 4115752.4264,
+       "amount_control": 4115934.9458,
+       "weight_expert": 128035.0336,
+       "weight_control": 56599.0867
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 1,
+      "load": 0.1718,
+      "cost": 0.1848,
+      "costByCraft": {
+       "scene": 0.0477,
+       "draw": 0.5068,
+       "tune": 0.0
+      },
+      "control": 0.3399,
+      "controlDraws": [
+       0.3399,
+       0.3399
+      ],
+      "beyond": -0.1551,
+      "label": "unfair",
+      "byCraft": {
+       "cost": 0.0214,
+       "fair": false
+      },
+      "again": 0.1457,
+      "matched": {
+       "seats_expert": 526688,
+       "seats_control": 2539584,
+       "tokens_expert": 526688,
+       "tokens_control": 1533136,
+       "amount_expert": 69413077.4003,
+       "amount_control": 37424002.3576,
+       "weight_expert": 378632.3053,
+       "weight_control": 1154503.6948
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 2,
+      "load": 0.0832,
+      "cost": 0.0171,
+      "costByCraft": {
+       "scene": 0.0513,
+       "draw": 0.0,
+       "tune": 0.0
+      },
+      "control": 0.0106,
+      "controlDraws": [
+       0.0105,
+       0.0107
+      ],
+      "beyond": 0.0065,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0212,
+       "fair": true
+      },
+      "again": 0.0185,
+      "matched": {
+       "seats_expert": 255225,
+       "seats_control": 67752,
+       "tokens_expert": 255225,
+       "tokens_control": 66990,
+       "amount_expert": 2543476.3778,
+       "amount_control": 2543581.9698,
+       "weight_expert": 95577.2728,
+       "weight_control": 34619.9225
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 3,
+      "load": 0.1122,
+      "cost": 0.0701,
+      "costByCraft": {
+       "scene": 0.0002,
+       "draw": 0.0,
+       "tune": 0.2102
+      },
+      "control": 0.0297,
+      "controlDraws": [
+       0.0299,
+       0.0296
+      ],
+      "beyond": 0.0404,
+      "label": "more",
+      "byCraft": {
+       "cost": 0.0099,
+       "fair": false
+      },
+      "again": 0.0437,
+      "matched": {
+       "seats_expert": 343999,
+       "seats_control": 212460,
+       "tokens_expert": 343999,
+       "tokens_control": 205379,
+       "amount_expert": 7682542.2674,
+       "amount_control": 7682564.1372,
+       "weight_expert": 217173.2168,
+       "weight_control": 102491.0394
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 4,
+      "load": 0.1461,
+      "cost": 0.0217,
+      "costByCraft": {
+       "scene": 0.0645,
+       "draw": 0.0005,
+       "tune": 0.0
+      },
+      "control": 0.0197,
+      "controlDraws": [
+       0.0196,
+       0.0198
+      ],
+      "beyond": 0.0019,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0411,
+       "fair": true
+      },
+      "again": 0.0206,
+      "matched": {
+       "seats_expert": 447919,
+       "seats_control": 118439,
+       "tokens_expert": 447919,
+       "tokens_control": 116308,
+       "amount_expert": 4603681.5991,
+       "amount_control": 4603690.4005,
+       "weight_expert": 210382.0642,
+       "weight_control": 59830.5407
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 5,
+      "load": 0.0933,
+      "cost": 0.0937,
+      "costByCraft": {
+       "scene": 0.2706,
+       "draw": 0.0105,
+       "tune": 0.0
+      },
+      "control": 0.0401,
+      "controlDraws": [
+       0.0399,
+       0.0402
+      ],
+      "beyond": 0.0537,
+      "label": "more",
+      "byCraft": {
+       "cost": 0.0455,
+       "fair": true
+      },
+      "again": 0.0873,
+      "matched": {
+       "seats_expert": 286086,
+       "seats_control": 302010,
+       "tokens_expert": 286086,
+       "tokens_control": 287377,
+       "amount_expert": 10448359.12,
+       "amount_control": 10448540.5124,
+       "weight_expert": 158403.0504,
+       "weight_control": 149330.9371
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 6,
+      "load": 0.1406,
+      "cost": 0.0288,
+      "costByCraft": {
+       "scene": 0.0863,
+       "draw": -0.0,
+       "tune": -0.0
+      },
+      "control": 0.0195,
+      "controlDraws": [
+       0.0196,
+       0.0194
+      ],
+      "beyond": 0.0092,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.042,
+       "fair": true
+      },
+      "again": 0.0259,
+      "matched": {
+       "seats_expert": 431199,
+       "seats_control": 119955,
+       "tokens_expert": 431199,
+       "tokens_control": 117730,
+       "amount_expert": 4620146.0254,
+       "amount_control": 4620174.1601,
+       "weight_expert": 198258.8095,
+       "weight_control": 60705.2886
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 7,
+      "load": 0.1386,
+      "cost": 0.0193,
+      "costByCraft": {
+       "scene": 0.0297,
+       "draw": -0.0,
+       "tune": 0.0282
+      },
+      "control": 0.0142,
+      "controlDraws": [
+       0.0142,
+       0.0142
+      ],
+      "beyond": 0.0051,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0294,
+       "fair": true
+      },
+      "again": 0.0165,
+      "matched": {
+       "seats_expert": 425072,
+       "seats_control": 87036,
+       "tokens_expert": 425072,
+       "tokens_control": 85777,
+       "amount_expert": 3410044.5415,
+       "amount_control": 3410070.6858,
+       "weight_expert": 146674.2475,
+       "weight_control": 45707.9557
+      }
+     }
+    ],
+    "outcome": "several",
+    "top": {
+     "layer": 1,
+     "expert": 4
+    },
+    "say": "4 experts cost clearly more than removing the same amount of their layer's output at random, in layers 1, 4 and 6. The largest gap: layer 1, expert 4. Switching it off raised the macro loss by 0.676; its control raised it by 0.282.",
+    "countSay": "Of the 48 experts, 4 cost clearly more than their control, 40 showed no clear difference from it, and 3 cost clearly less. One of them could not be compared: the control could not remove as much output. They are no evidence either way.",
+    "counts": {
+     "more": 4,
+     "same": 40,
+     "less": 3,
+     "unfair": 1
+    },
+    "lowerSay": null,
+    "craftSay": "No craft's loss rose twice as much as each of the others'.",
+    "leadCraft": null,
+    "loads": [
+     {
+      "layer": 1,
+      "expert": 2,
+      "load": 0.3391,
+      "costliest": 2,
+      "costsMost": true,
+      "costRank": 1,
+      "firstBeyondControl": false
+     },
+     {
+      "layer": 2,
+      "expert": 0,
+      "load": 0.2169,
+      "costliest": 0,
+      "costsMost": true,
+      "costRank": 1,
+      "firstBeyondControl": true
+     },
+     {
+      "layer": 3,
+      "expert": 6,
+      "load": 0.1669,
+      "costliest": 6,
+      "costsMost": true,
+      "costRank": 1,
+      "firstBeyondControl": false
+     },
+     {
+      "layer": 4,
+      "expert": 7,
+      "load": 0.14,
+      "costliest": 2,
+      "costsMost": false,
+      "costRank": 2,
+      "firstBeyondControl": false
+     },
+     {
+      "layer": 5,
+      "expert": 0,
+      "load": 0.1511,
+      "costliest": 3,
+      "costsMost": false,
+      "costRank": 6,
+      "firstBeyondControl": false
+     },
+     {
+      "layer": 6,
+      "expert": 1,
+      "load": 0.1718,
+      "costliest": 1,
+      "costsMost": true,
+      "costRank": 1,
+      "firstBeyondControl": false
+     }
+    ],
+    "largestLoadCostsMost": 4,
+    "largestLoadFirstBeyond": 1,
+    "busiestSay": "Losing the expert with the largest load cost the most in 4 of the six layers. Compared with removing the same amount at random, it stood out most in 1 of the six.",
+    "byCraftSay": "The control inside each craft fell short for 7 of the 48 experts: the expert carried most of a craft's output. Those comparisons are marked not fair.",
+    "byCraftUnfair": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      6,
+      3
+     ]
+    ],
+    "againSay": "For 31 of the 48 experts, letting the router choose again from the other seven left the loss lower than switching the expert off did. Choosing again asks who can stand in: a different question.",
+    "moreLayers": [
+     1,
+     4,
+     6
+    ],
+    "repeats": 2,
+    "valRows": 3038
+   },
+   {
+    "seed": 3,
+    "file": "tiny-lead/moe/after/j4/troupe-s3/knockout.json",
+    "sha256": "78c3f99410eed465a87de44f2d3926dac5b15231e165b47a2283eb957bf30ea3",
+    "checkpointSha256": "e74c678deb2a476d50ceb033ca8568b54f1a0610f7fad6e86accbe2b7264031e",
+    "dataSha256": "856d4c4d07948ebd3a7e1da6b5921ac13782d35693d44368f7e6771f566bd66d",
+    "used": true,
+    "why": null,
+    "before": {
+     "macro": 1.3995,
+     "loss": {
+      "scene": 1.4288,
+      "draw": 2.0701,
+      "tune": 0.6995
+     }
+    },
+    "pairs": [
+     {
+      "layer": 1,
+      "expert": 0,
+      "load": 0.0789,
+      "cost": 0.2269,
+      "costByCraft": {
+       "scene": 0.4341,
+       "draw": 0.004,
+       "tune": 0.2426
+      },
+      "control": 0.3057,
+      "controlDraws": [
+       0.3071,
+       0.3044
+      ],
+      "beyond": -0.0788,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.2998,
+       "fair": true
+      },
+      "again": 0.1722,
+      "matched": {
+       "seats_expert": 241782,
+       "seats_control": 330099,
+       "tokens_expert": 241782,
+       "tokens_control": 312560,
+       "amount_expert": 944478.3237,
+       "amount_control": 944479.3142,
+       "weight_expert": 129646.2507,
+       "weight_control": 164049.4928
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 1,
+      "load": 0.1485,
+      "cost": 0.2579,
+      "costByCraft": {
+       "scene": 0.7639,
+       "draw": 0.0098,
+       "tune": 0.0
+      },
+      "control": 0.4208,
+      "controlDraws": [
+       0.4222,
+       0.4195
+      ],
+      "beyond": -0.1629,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.4789,
+       "fair": true
+      },
+      "again": 0.115,
+      "matched": {
+       "seats_expert": 455437,
+       "seats_control": 413155,
+       "tokens_expert": 455437,
+       "tokens_control": 386172,
+       "amount_expert": 1234631.4627,
+       "amount_control": 1234632.4583,
+       "weight_expert": 259122.156,
+       "weight_control": 201695.108
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 2,
+      "load": 0.0483,
+      "cost": 0.0467,
+      "costByCraft": {
+       "scene": 0.0349,
+       "draw": 0.0151,
+       "tune": 0.0899
+      },
+      "control": 0.0935,
+      "controlDraws": [
+       0.0923,
+       0.0948
+      ],
+      "beyond": -0.0468,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0947,
+       "fair": true
+      },
+      "again": 0.0241,
+      "matched": {
+       "seats_expert": 148119,
+       "seats_control": 104920,
+       "tokens_expert": 148119,
+       "tokens_control": 103109,
+       "amount_expert": 310170.7045,
+       "amount_control": 310173.2035,
+       "weight_expert": 62863.3717,
+       "weight_control": 52841.5452
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 3,
+      "load": 0.0797,
+      "cost": 0.0081,
+      "costByCraft": {
+       "scene": 0.0243,
+       "draw": 0.0001,
+       "tune": 0.0001
+      },
+      "control": 0.0525,
+      "controlDraws": [
+       0.054,
+       0.0509
+      ],
+      "beyond": -0.0443,
+      "label": "less",
+      "byCraft": {
+       "cost": 0.051,
+       "fair": true
+      },
+      "again": 0.0063,
+      "matched": {
+       "seats_expert": 244245,
+       "seats_control": 54721,
+       "tokens_expert": 244245,
+       "tokens_control": 54243,
+       "amount_expert": 173987.5839,
+       "amount_control": 173989.6084,
+       "weight_expert": 82028.8168,
+       "weight_control": 28198.0793
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 4,
+      "load": 0.3086,
+      "cost": 0.9753,
+      "costByCraft": {
+       "scene": 0.5848,
+       "draw": 2.2622,
+       "tune": 0.079
+      },
+      "control": 1.7353,
+      "controlDraws": [
+       1.7338,
+       1.7369
+      ],
+      "beyond": -0.76,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.5485,
+       "fair": false
+      },
+      "again": 0.8112,
+      "matched": {
+       "seats_expert": 946175,
+       "seats_control": 1441605,
+       "tokens_expert": 946175,
+       "tokens_control": 1170209,
+       "amount_expert": 3648159.133,
+       "amount_control": 3648163.2983,
+       "weight_expert": 522830.9139,
+       "weight_control": 687274.7468
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 5,
+      "load": 0.1176,
+      "cost": 0.4996,
+      "costByCraft": {
+       "scene": 0.4773,
+       "draw": 0.9747,
+       "tune": 0.0467
+      },
+      "control": 0.2701,
+      "controlDraws": [
+       0.2706,
+       0.2695
+      ],
+      "beyond": 0.2295,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.2488,
+       "fair": true
+      },
+      "again": 0.0906,
+      "matched": {
+       "seats_expert": 360500,
+       "seats_control": 323550,
+       "tokens_expert": 360500,
+       "tokens_control": 307073,
+       "amount_expert": 961666.581,
+       "amount_control": 961668.219,
+       "weight_expert": 141006.0371,
+       "weight_control": 166395.3881
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 6,
+      "load": 0.069,
+      "cost": 0.0134,
+      "costByCraft": {
+       "scene": 0.0147,
+       "draw": 0.0004,
+       "tune": 0.0252
+      },
+      "control": 0.0883,
+      "controlDraws": [
+       0.0879,
+       0.0888
+      ],
+      "beyond": -0.0749,
+      "label": "less",
+      "byCraft": {
+       "cost": 0.0838,
+       "fair": true
+      },
+      "again": 0.0062,
+      "matched": {
+       "seats_expert": 211542,
+       "seats_control": 92596,
+       "tokens_expert": 211542,
+       "tokens_control": 91208,
+       "amount_expert": 283727.0343,
+       "amount_control": 283786.6061,
+       "weight_expert": 83225.2671,
+       "weight_control": 47064.2924
+      }
+     },
+     {
+      "layer": 1,
+      "expert": 7,
+      "load": 0.1495,
+      "cost": 0.3975,
+      "costByCraft": {
+       "scene": 0.1009,
+       "draw": 0.0001,
+       "tune": 1.0914
+      },
+      "control": 0.4826,
+      "controlDraws": [
+       0.4839,
+       0.4812
+      ],
+      "beyond": -0.0851,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.2522,
+       "fair": false
+      },
+      "again": 0.2781,
+      "matched": {
+       "seats_expert": 458472,
+       "seats_control": 499344,
+       "tokens_expert": 458472,
+       "tokens_control": 460150,
+       "amount_expert": 1450192.4044,
+       "amount_control": 1450195.8144,
+       "weight_expert": 252413.1866,
+       "weight_control": 245178.0973
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 0,
+      "load": 0.1822,
+      "cost": 0.129,
+      "costByCraft": {
+       "scene": 0.0133,
+       "draw": 0.3278,
+       "tune": 0.0458
+      },
+      "control": 0.0709,
+      "controlDraws": [
+       0.0711,
+       0.0708
+      ],
+      "beyond": 0.0581,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0247,
+       "fair": false
+      },
+      "again": 0.1197,
+      "matched": {
+       "seats_expert": 558707,
+       "seats_control": 1091315,
+       "tokens_expert": 558707,
+       "tokens_control": 906791,
+       "amount_expert": 2804851.9681,
+       "amount_control": 2804852.1023,
+       "weight_expert": 362535.3245,
+       "weight_control": 509416.3826
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 1,
+      "load": 0.1476,
+      "cost": 0.0227,
+      "costByCraft": {
+       "scene": 0.0652,
+       "draw": 0.0,
+       "tune": 0.003
+      },
+      "control": 0.0448,
+      "controlDraws": [
+       0.0451,
+       0.0446
+      ],
+      "beyond": -0.0221,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0357,
+       "fair": true
+      },
+      "again": 0.0213,
+      "matched": {
+       "seats_expert": 452474,
+       "seats_control": 449146,
+       "tokens_expert": 452474,
+       "tokens_control": 417308,
+       "amount_expert": 1358038.8187,
+       "amount_control": 1358044.3167,
+       "weight_expert": 240339.0794,
+       "weight_control": 222383.0415
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 2,
+      "load": 0.1121,
+      "cost": 0.0198,
+      "costByCraft": {
+       "scene": 0.0289,
+       "draw": 0.0051,
+       "tune": 0.0253
+      },
+      "control": 0.0183,
+      "controlDraws": [
+       0.018,
+       0.0186
+      ],
+      "beyond": 0.0015,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0177,
+       "fair": true
+      },
+      "again": 0.019,
+      "matched": {
+       "seats_expert": 343578,
+       "seats_control": 196143,
+       "tokens_expert": 343578,
+       "tokens_control": 189963,
+       "amount_expert": 622383.7388,
+       "amount_control": 622388.6253,
+       "weight_expert": 113039.8723,
+       "weight_control": 102442.1704
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 3,
+      "load": 0.1452,
+      "cost": 0.0217,
+      "costByCraft": {
+       "scene": 0.0484,
+       "draw": 0.0007,
+       "tune": 0.016
+      },
+      "control": 0.0348,
+      "controlDraws": [
+       0.0348,
+       0.0348
+      ],
+      "beyond": -0.0131,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.03,
+       "fair": true
+      },
+      "again": 0.0201,
+      "matched": {
+       "seats_expert": 445190,
+       "seats_control": 353933,
+       "tokens_expert": 445190,
+       "tokens_control": 334024,
+       "amount_expert": 1102059.8261,
+       "amount_control": 1102101.1113,
+       "weight_expert": 204670.8785,
+       "weight_control": 179518.7622
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 4,
+      "load": 0.0704,
+      "cost": 0.0235,
+      "costByCraft": {
+       "scene": 0.0687,
+       "draw": -0.0,
+       "tune": 0.0017
+      },
+      "control": 0.0194,
+      "controlDraws": [
+       0.0194,
+       0.0195
+      ],
+      "beyond": 0.004,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0154,
+       "fair": true
+      },
+      "again": 0.0229,
+      "matched": {
+       "seats_expert": 215902,
+       "seats_control": 219240,
+       "tokens_expert": 215902,
+       "tokens_control": 211598,
+       "amount_expert": 659801.2845,
+       "amount_control": 659804.0187,
+       "weight_expert": 102081.9327,
+       "weight_control": 110017.1728
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 5,
+      "load": 0.1046,
+      "cost": 0.0253,
+      "costByCraft": {
+       "scene": 0.0442,
+       "draw": 0.0303,
+       "tune": 0.0015
+      },
+      "control": 0.0307,
+      "controlDraws": [
+       0.0306,
+       0.0309
+      ],
+      "beyond": -0.0054,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0283,
+       "fair": true
+      },
+      "again": 0.0269,
+      "matched": {
+       "seats_expert": 320627,
+       "seats_control": 331158,
+       "tokens_expert": 320627,
+       "tokens_control": 313530,
+       "amount_expert": 994001.34,
+       "amount_control": 994002.4553,
+       "weight_expert": 178595.9885,
+       "weight_control": 163128.6868
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 6,
+      "load": 0.1378,
+      "cost": 0.0213,
+      "costByCraft": {
+       "scene": 0.0293,
+       "draw": 0.0001,
+       "tune": 0.0345
+      },
+      "control": 0.0302,
+      "controlDraws": [
+       0.0302,
+       0.0302
+      ],
+      "beyond": -0.0089,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0253,
+       "fair": true
+      },
+      "again": 0.0234,
+      "matched": {
+       "seats_expert": 422472,
+       "seats_control": 310426,
+       "tokens_expert": 422472,
+       "tokens_control": 295154,
+       "amount_expert": 972641.3125,
+       "amount_control": 972645.6967,
+       "weight_expert": 200221.2069,
+       "weight_control": 156469.4023
+      }
+     },
+     {
+      "layer": 2,
+      "expert": 7,
+      "load": 0.1002,
+      "cost": 0.013,
+      "costByCraft": {
+       "scene": 0.0232,
+       "draw": 0.0009,
+       "tune": 0.0147
+      },
+      "control": 0.0226,
+      "controlDraws": [
+       0.0227,
+       0.0226
+      ],
+      "beyond": -0.0097,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0195,
+       "fair": true
+      },
+      "again": 0.0111,
+      "matched": {
+       "seats_expert": 307322,
+       "seats_control": 238662,
+       "tokens_expert": 307322,
+       "tokens_control": 229750,
+       "amount_expert": 737292.7462,
+       "amount_control": 737292.9396,
+       "weight_expert": 131651.7171,
+       "weight_control": 121378.8002
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 0,
+      "load": 0.1292,
+      "cost": 0.011,
+      "costByCraft": {
+       "scene": 0.0111,
+       "draw": -0.0,
+       "tune": 0.0218
+      },
+      "control": 0.011,
+      "controlDraws": [
+       0.0111,
+       0.0109
+      ],
+      "beyond": 0.0,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0139,
+       "fair": true
+      },
+      "again": 0.0116,
+      "matched": {
+       "seats_expert": 396224,
+       "seats_control": 406505,
+       "tokens_expert": 396224,
+       "tokens_control": 380308,
+       "amount_expert": 1298681.0139,
+       "amount_control": 1298681.9248,
+       "weight_expert": 194197.8981,
+       "weight_control": 204019.4016
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 1,
+      "load": 0.1155,
+      "cost": 0.0075,
+      "costByCraft": {
+       "scene": 0.0111,
+       "draw": 0.0023,
+       "tune": 0.0092
+      },
+      "control": 0.0077,
+      "controlDraws": [
+       0.0077,
+       0.0078
+      ],
+      "beyond": -0.0002,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0077,
+       "fair": true
+      },
+      "again": 0.0072,
+      "matched": {
+       "seats_expert": 354071,
+       "seats_control": 283007,
+       "tokens_expert": 354071,
+       "tokens_control": 270207,
+       "amount_expert": 929092.2244,
+       "amount_control": 929094.5066,
+       "weight_expert": 138895.3304,
+       "weight_control": 145490.5606
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 2,
+      "load": 0.0897,
+      "cost": 0.0074,
+      "costByCraft": {
+       "scene": 0.0154,
+       "draw": 0.0009,
+       "tune": 0.0059
+      },
+      "control": 0.0062,
+      "controlDraws": [
+       0.0062,
+       0.0062
+      ],
+      "beyond": 0.0012,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0066,
+       "fair": true
+      },
+      "again": 0.007,
+      "matched": {
+       "seats_expert": 274893,
+       "seats_control": 233087,
+       "tokens_expert": 274893,
+       "tokens_control": 224184,
+       "amount_expert": 756784.9537,
+       "amount_control": 756789.5186,
+       "weight_expert": 107567.4728,
+       "weight_control": 119056.3198
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 3,
+      "load": 0.1083,
+      "cost": 0.0112,
+      "costByCraft": {
+       "scene": 0.0179,
+       "draw": 0.005,
+       "tune": 0.0107
+      },
+      "control": 0.0087,
+      "controlDraws": [
+       0.0087,
+       0.0087
+      ],
+      "beyond": 0.0025,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0083,
+       "fair": true
+      },
+      "again": 0.0109,
+      "matched": {
+       "seats_expert": 332161,
+       "seats_control": 340572,
+       "tokens_expert": 332161,
+       "tokens_control": 322085,
+       "amount_expert": 1089582.4395,
+       "amount_control": 1089587.1981,
+       "weight_expert": 157646.1553,
+       "weight_control": 171415.6999
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 4,
+      "load": 0.0993,
+      "cost": 0.0108,
+      "costByCraft": {
+       "scene": 0.0085,
+       "draw": 0.0031,
+       "tune": 0.0209
+      },
+      "control": 0.0076,
+      "controlDraws": [
+       0.0076,
+       0.0075
+      ],
+      "beyond": 0.0032,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0074,
+       "fair": true
+      },
+      "again": 0.0108,
+      "matched": {
+       "seats_expert": 304557,
+       "seats_control": 294353,
+       "tokens_expert": 304557,
+       "tokens_control": 280445,
+       "amount_expert": 947110.2345,
+       "amount_control": 947110.4295,
+       "weight_expert": 129590.1558,
+       "weight_control": 149767.7594
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 5,
+      "load": 0.1334,
+      "cost": 0.0131,
+      "costByCraft": {
+       "scene": 0.0377,
+       "draw": 0.0001,
+       "tune": 0.0016
+      },
+      "control": 0.0113,
+      "controlDraws": [
+       0.0114,
+       0.0111
+      ],
+      "beyond": 0.0019,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0126,
+       "fair": true
+      },
+      "again": 0.0141,
+      "matched": {
+       "seats_expert": 409110,
+       "seats_control": 429598,
+       "tokens_expert": 409110,
+       "tokens_control": 400225,
+       "amount_expert": 1369706.7712,
+       "amount_control": 1369708.5086,
+       "weight_expert": 245930.4757,
+       "weight_control": 208213.3408
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 6,
+      "load": 0.1436,
+      "cost": 0.0096,
+      "costByCraft": {
+       "scene": 0.0265,
+       "draw": 0.0014,
+       "tune": 0.0009
+      },
+      "control": 0.0129,
+      "controlDraws": [
+       0.0128,
+       0.013
+      ],
+      "beyond": -0.0033,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.015,
+       "fair": true
+      },
+      "again": 0.0098,
+      "matched": {
+       "seats_expert": 440443,
+       "seats_control": 464767,
+       "tokens_expert": 440443,
+       "tokens_control": 430373,
+       "amount_expert": 1477195.9969,
+       "amount_control": 1477200.9633,
+       "weight_expert": 226261.5445,
+       "weight_control": 231245.9074
+      }
+     },
+     {
+      "layer": 3,
+      "expert": 7,
+      "load": 0.1809,
+      "cost": 0.0141,
+      "costByCraft": {
+       "scene": 0.01,
+       "draw": 0.0321,
+       "tune": 0.0
+      },
+      "control": 0.0176,
+      "controlDraws": [
+       0.0178,
+       0.0175
+      ],
+      "beyond": -0.0036,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0109,
+       "fair": false
+      },
+      "again": 0.014,
+      "matched": {
+       "seats_expert": 554813,
+       "seats_control": 625158,
+       "tokens_expert": 554813,
+       "tokens_control": 564441,
+       "amount_expert": 1960065.443,
+       "amount_control": 1960065.5822,
+       "weight_expert": 333046.9674,
+       "weight_control": 298822.7188
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 0,
+      "load": 0.128,
+      "cost": 0.0165,
+      "costByCraft": {
+       "scene": 0.0162,
+       "draw": 0.031,
+       "tune": 0.0024
+      },
+      "control": 0.016,
+      "controlDraws": [
+       0.0161,
+       0.0159
+      ],
+      "beyond": 0.0005,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0167,
+       "fair": true
+      },
+      "again": 0.0158,
+      "matched": {
+       "seats_expert": 392631,
+       "seats_control": 422425,
+       "tokens_expert": 392631,
+       "tokens_control": 393873,
+       "amount_expert": 1737948.6126,
+       "amount_control": 1737949.498,
+       "weight_expert": 218440.8699,
+       "weight_control": 207605.9447
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 1,
+      "load": 0.1558,
+      "cost": 0.0133,
+      "costByCraft": {
+       "scene": 0.0395,
+       "draw": 0.0,
+       "tune": 0.0003
+      },
+      "control": 0.0182,
+      "controlDraws": [
+       0.0182,
+       0.0182
+      ],
+      "beyond": -0.0049,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0206,
+       "fair": true
+      },
+      "again": 0.014,
+      "matched": {
+       "seats_expert": 477667,
+       "seats_control": 452160,
+       "tokens_expert": 477667,
+       "tokens_control": 419715,
+       "amount_expert": 1889711.3601,
+       "amount_control": 1889718.4938,
+       "weight_expert": 262433.1522,
+       "weight_control": 221942.761
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 2,
+      "load": 0.13,
+      "cost": 0.013,
+      "costByCraft": {
+       "scene": 0.007,
+       "draw": 0.0,
+       "tune": 0.0321
+      },
+      "control": 0.0125,
+      "controlDraws": [
+       0.0125,
+       0.0124
+      ],
+      "beyond": 0.0006,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0097,
+       "fair": true
+      },
+      "again": 0.0127,
+      "matched": {
+       "seats_expert": 398594,
+       "seats_control": 317933,
+       "tokens_expert": 398594,
+       "tokens_control": 301910,
+       "amount_expert": 1355047.6011,
+       "amount_control": 1355057.0062,
+       "weight_expert": 188526.2223,
+       "weight_control": 160294.2087
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 3,
+      "load": 0.1069,
+      "cost": 0.0124,
+      "costByCraft": {
+       "scene": 0.0015,
+       "draw": 0.0302,
+       "tune": 0.0053
+      },
+      "control": 0.0104,
+      "controlDraws": [
+       0.0104,
+       0.0105
+      ],
+      "beyond": 0.0019,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0101,
+       "fair": true
+      },
+      "again": 0.014,
+      "matched": {
+       "seats_expert": 327703,
+       "seats_control": 268865,
+       "tokens_expert": 327703,
+       "tokens_control": 257299,
+       "amount_expert": 1140720.6391,
+       "amount_control": 1140731.6768,
+       "weight_expert": 134742.4754,
+       "weight_control": 137426.6921
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 4,
+      "load": 0.1418,
+      "cost": 0.0164,
+      "costByCraft": {
+       "scene": 0.0239,
+       "draw": 0.0194,
+       "tune": 0.0058
+      },
+      "control": 0.0188,
+      "controlDraws": [
+       0.0188,
+       0.0188
+      ],
+      "beyond": -0.0024,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0185,
+       "fair": true
+      },
+      "again": 0.0154,
+      "matched": {
+       "seats_expert": 434827,
+       "seats_control": 487336,
+       "tokens_expert": 434827,
+       "tokens_control": 449781,
+       "amount_expert": 1987979.2667,
+       "amount_control": 1987985.6517,
+       "weight_expert": 241176.7,
+       "weight_control": 239111.0989
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 5,
+      "load": 0.0716,
+      "cost": 0.0259,
+      "costByCraft": {
+       "scene": 0.057,
+       "draw": 0.0188,
+       "tune": 0.002
+      },
+      "control": 0.01,
+      "controlDraws": [
+       0.0099,
+       0.0101
+      ],
+      "beyond": 0.0159,
+      "label": "more",
+      "byCraft": {
+       "cost": 0.0097,
+       "fair": true
+      },
+      "again": 0.0277,
+      "matched": {
+       "seats_expert": 219531,
+       "seats_control": 315274,
+       "tokens_expert": 219531,
+       "tokens_control": 299242,
+       "amount_expert": 1266536.5954,
+       "amount_control": 1266537.0625,
+       "weight_expert": 119106.1279,
+       "weight_control": 156615.7785
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 6,
+      "load": 0.1344,
+      "cost": 0.0127,
+      "costByCraft": {
+       "scene": 0.0136,
+       "draw": 0.0215,
+       "tune": 0.003
+      },
+      "control": 0.0153,
+      "controlDraws": [
+       0.0154,
+       0.0152
+      ],
+      "beyond": -0.0026,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0152,
+       "fair": true
+      },
+      "again": 0.0117,
+      "matched": {
+       "seats_expert": 412051,
+       "seats_control": 389280,
+       "tokens_expert": 412051,
+       "tokens_control": 365156,
+       "amount_expert": 1627933.7623,
+       "amount_control": 1627936.1279,
+       "weight_expert": 190770.6243,
+       "weight_control": 197059.0
+      }
+     },
+     {
+      "layer": 4,
+      "expert": 7,
+      "load": 0.1315,
+      "cost": 0.0118,
+      "costByCraft": {
+       "scene": 0.0034,
+       "draw": 0.0277,
+       "tune": 0.0044
+      },
+      "control": 0.0167,
+      "controlDraws": [
+       0.0167,
+       0.0168
+      ],
+      "beyond": -0.0049,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0176,
+       "fair": true
+      },
+      "again": 0.0099,
+      "matched": {
+       "seats_expert": 403268,
+       "seats_control": 414745,
+       "tokens_expert": 403268,
+       "tokens_control": 387536,
+       "amount_expert": 1716594.7094,
+       "amount_control": 1716596.1314,
+       "weight_expert": 177939.828,
+       "weight_control": 210983.4552
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 0,
+      "load": 0.0988,
+      "cost": 0.017,
+      "costByCraft": {
+       "scene": 0.0507,
+       "draw": 0.0,
+       "tune": 0.0004
+      },
+      "control": 0.0137,
+      "controlDraws": [
+       0.0136,
+       0.0137
+      ],
+      "beyond": 0.0034,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0119,
+       "fair": true
+      },
+      "again": 0.0193,
+      "matched": {
+       "seats_expert": 302831,
+       "seats_control": 212543,
+       "tokens_expert": 302831,
+       "tokens_control": 205266,
+       "amount_expert": 1819537.2892,
+       "amount_control": 1819551.4496,
+       "weight_expert": 132220.9384,
+       "weight_control": 107906.8453
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 1,
+      "load": 0.0948,
+      "cost": 0.0249,
+      "costByCraft": {
+       "scene": 0.0325,
+       "draw": 0.0018,
+       "tune": 0.0405
+      },
+      "control": 0.0149,
+      "controlDraws": [
+       0.015,
+       0.0148
+      ],
+      "beyond": 0.01,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0129,
+       "fair": true
+      },
+      "again": 0.0233,
+      "matched": {
+       "seats_expert": 290673,
+       "seats_control": 241527,
+       "tokens_expert": 290673,
+       "tokens_control": 232223,
+       "amount_expert": 2035075.9893,
+       "amount_control": 2035106.1323,
+       "weight_expert": 96758.7366,
+       "weight_control": 124910.159
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 2,
+      "load": 0.1222,
+      "cost": 0.0139,
+      "costByCraft": {
+       "scene": 0.0338,
+       "draw": 0.0077,
+       "tune": 0.0002
+      },
+      "control": 0.0202,
+      "controlDraws": [
+       0.0202,
+       0.0201
+      ],
+      "beyond": -0.0062,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0189,
+       "fair": true
+      },
+      "again": 0.0163,
+      "matched": {
+       "seats_expert": 374812,
+       "seats_control": 294564,
+       "tokens_expert": 374812,
+       "tokens_control": 280559,
+       "amount_expert": 2507757.9718,
+       "amount_control": 2507766.6466,
+       "weight_expert": 172003.2648,
+       "weight_control": 149201.2913
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 3,
+      "load": 0.1861,
+      "cost": 0.0174,
+      "costByCraft": {
+       "scene": 0.0127,
+       "draw": 0.006,
+       "tune": 0.0336
+      },
+      "control": 0.0266,
+      "controlDraws": [
+       0.0268,
+       0.0264
+      ],
+      "beyond": -0.0092,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0276,
+       "fair": false
+      },
+      "again": 0.019,
+      "matched": {
+       "seats_expert": 570723,
+       "seats_control": 363267,
+       "tokens_expert": 570723,
+       "tokens_control": 342583,
+       "amount_expert": 3225531.2555,
+       "amount_control": 3225537.0322,
+       "weight_expert": 305290.4926,
+       "weight_control": 178719.4489
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 4,
+      "load": 0.1549,
+      "cost": 0.0153,
+      "costByCraft": {
+       "scene": 0.0442,
+       "draw": 0.0001,
+       "tune": 0.0016
+      },
+      "control": 0.0221,
+      "controlDraws": [
+       0.0219,
+       0.0223
+      ],
+      "beyond": -0.0068,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0203,
+       "fair": true
+      },
+      "again": 0.0183,
+      "matched": {
+       "seats_expert": 474922,
+       "seats_control": 312800,
+       "tokens_expert": 474922,
+       "tokens_control": 297384,
+       "amount_expert": 2738557.3634,
+       "amount_control": 2738557.6112,
+       "weight_expert": 270432.4758,
+       "weight_control": 152579.0516
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 5,
+      "load": 0.1366,
+      "cost": 0.038,
+      "costByCraft": {
+       "scene": 0.0216,
+       "draw": 0.092,
+       "tune": 0.0003
+      },
+      "control": 0.026,
+      "controlDraws": [
+       0.0259,
+       0.0261
+      ],
+      "beyond": 0.012,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0262,
+       "fair": true
+      },
+      "again": 0.0509,
+      "matched": {
+       "seats_expert": 418852,
+       "seats_control": 411675,
+       "tokens_expert": 418852,
+       "tokens_control": 384643,
+       "amount_expert": 3403250.2881,
+       "amount_control": 3403302.5842,
+       "weight_expert": 243631.1316,
+       "weight_control": 200452.7792
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 6,
+      "load": 0.1057,
+      "cost": 0.0096,
+      "costByCraft": {
+       "scene": 0.0168,
+       "draw": 0.0115,
+       "tune": 0.0004
+      },
+      "control": 0.0147,
+      "controlDraws": [
+       0.0147,
+       0.0146
+      ],
+      "beyond": -0.0051,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.015,
+       "fair": true
+      },
+      "again": 0.0084,
+      "matched": {
+       "seats_expert": 323983,
+       "seats_control": 216766,
+       "tokens_expert": 323983,
+       "tokens_control": 209284,
+       "amount_expert": 1866276.0676,
+       "amount_control": 1866280.5332,
+       "weight_expert": 121337.4507,
+       "weight_control": 111711.2678
+      }
+     },
+     {
+      "layer": 5,
+      "expert": 7,
+      "load": 0.1009,
+      "cost": 0.0954,
+      "costByCraft": {
+       "scene": 0.0018,
+       "draw": 0.2845,
+       "tune": -0.0001
+      },
+      "control": 0.0589,
+      "controlDraws": [
+       0.0587,
+       0.059
+      ],
+      "beyond": 0.0365,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0455,
+       "fair": false
+      },
+      "again": 0.0866,
+      "matched": {
+       "seats_expert": 309476,
+       "seats_control": 1216720,
+       "tokens_expert": 309476,
+       "tokens_control": 978773,
+       "amount_expert": 7777198.222,
+       "amount_control": 7777205.3589,
+       "weight_expert": 191461.5094,
+       "weight_control": 592422.259
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 0,
+      "load": 0.1539,
+      "cost": 0.0848,
+      "costByCraft": {
+       "scene": 0.0542,
+       "draw": 0.2003,
+       "tune": -0.0
+      },
+      "control": 0.1296,
+      "controlDraws": [
+       0.1295,
+       0.1298
+      ],
+      "beyond": -0.0448,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.074,
+       "fair": true
+      },
+      "again": 0.0583,
+      "matched": {
+       "seats_expert": 471933,
+       "seats_control": 1059311,
+       "tokens_expert": 471933,
+       "tokens_control": 882468,
+       "amount_expert": 29756325.2763,
+       "amount_control": 29756325.5481,
+       "weight_expert": 220626.7121,
+       "weight_control": 535429.5366
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 1,
+      "load": 0.1235,
+      "cost": 0.0875,
+      "costByCraft": {
+       "scene": 0.1395,
+       "draw": 0.1184,
+       "tune": 0.0046
+      },
+      "control": 0.0993,
+      "controlDraws": [
+       0.0999,
+       0.0987
+      ],
+      "beyond": -0.0118,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0777,
+       "fair": true
+      },
+      "again": 0.0465,
+      "matched": {
+       "seats_expert": 378616,
+       "seats_control": 900592,
+       "tokens_expert": 378616,
+       "tokens_control": 771490,
+       "amount_expert": 25740348.1298,
+       "amount_control": 25740353.8713,
+       "weight_expert": 205841.4887,
+       "weight_control": 444473.7294
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 2,
+      "load": 0.1468,
+      "cost": 0.0574,
+      "costByCraft": {
+       "scene": 0.0223,
+       "draw": 0.0,
+       "tune": 0.1498
+      },
+      "control": 0.0232,
+      "controlDraws": [
+       0.0233,
+       0.0232
+      ],
+      "beyond": 0.0341,
+      "label": "more",
+      "byCraft": {
+       "cost": 0.0166,
+       "fair": false
+      },
+      "again": 0.0393,
+      "matched": {
+       "seats_expert": 449990,
+       "seats_control": 196165,
+       "tokens_expert": 449990,
+       "tokens_control": 190065,
+       "amount_expert": 7202245.529,
+       "amount_control": 7202270.5134,
+       "weight_expert": 268629.9676,
+       "weight_control": 94942.9651
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 3,
+      "load": 0.1279,
+      "cost": 0.027,
+      "costByCraft": {
+       "scene": 0.0803,
+       "draw": -0.0,
+       "tune": 0.0008
+      },
+      "control": 0.0139,
+      "controlDraws": [
+       0.0141,
+       0.0137
+      ],
+      "beyond": 0.0131,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0333,
+       "fair": true
+      },
+      "again": 0.0253,
+      "matched": {
+       "seats_expert": 392239,
+       "seats_control": 110141,
+       "tokens_expert": 392239,
+       "tokens_control": 108245,
+       "amount_expert": 4071388.0838,
+       "amount_control": 4071393.4651,
+       "weight_expert": 171901.7978,
+       "weight_control": 56036.7468
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 4,
+      "load": 0.1243,
+      "cost": 0.0424,
+      "costByCraft": {
+       "scene": 0.032,
+       "draw": 0.0952,
+       "tune": -0.0
+      },
+      "control": 0.1109,
+      "controlDraws": [
+       0.1113,
+       0.1105
+      ],
+      "beyond": -0.0685,
+      "label": "less",
+      "byCraft": {
+       "cost": 0.0634,
+       "fair": true
+      },
+      "again": 0.023,
+      "matched": {
+       "seats_expert": 381110,
+       "seats_control": 860294,
+       "tokens_expert": 381110,
+       "tokens_control": 741980,
+       "amount_expert": 24920456.6355,
+       "amount_control": 24920457.5112,
+       "weight_expert": 171061.9258,
+       "weight_control": 436895.0542
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 5,
+      "load": 0.097,
+      "cost": 0.0074,
+      "costByCraft": {
+       "scene": 0.0137,
+       "draw": 0.0,
+       "tune": 0.0085
+      },
+      "control": 0.0089,
+      "controlDraws": [
+       0.0091,
+       0.0088
+      ],
+      "beyond": -0.0015,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0198,
+       "fair": true
+      },
+      "again": 0.0062,
+      "matched": {
+       "seats_expert": 297436,
+       "seats_control": 68432,
+       "tokens_expert": 297436,
+       "tokens_control": 67655,
+       "amount_expert": 2482477.3687,
+       "amount_control": 2482573.0195,
+       "weight_expert": 112333.0016,
+       "weight_control": 35055.6714
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 6,
+      "load": 0.1155,
+      "cost": 0.0308,
+      "costByCraft": {
+       "scene": 0.0925,
+       "draw": 0.0,
+       "tune": 0.0
+      },
+      "control": 0.0158,
+      "controlDraws": [
+       0.0159,
+       0.0158
+      ],
+      "beyond": 0.015,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0398,
+       "fair": true
+      },
+      "again": 0.0298,
+      "matched": {
+       "seats_expert": 354109,
+       "seats_control": 128282,
+       "tokens_expert": 354109,
+       "tokens_control": 125691,
+       "amount_expert": 4632345.2006,
+       "amount_control": 4632408.069,
+       "weight_expert": 222506.061,
+       "weight_control": 61836.2622
+      }
+     },
+     {
+      "layer": 6,
+      "expert": 7,
+      "load": 0.1112,
+      "cost": 0.0208,
+      "costByCraft": {
+       "scene": 0.0625,
+       "draw": -0.0,
+       "tune": 0.0
+      },
+      "control": 0.014,
+      "controlDraws": [
+       0.014,
+       0.014
+      ],
+      "beyond": 0.0068,
+      "label": "same",
+      "byCraft": {
+       "cost": 0.0343,
+       "fair": true
+      },
+      "again": 0.0186,
+      "matched": {
+       "seats_expert": 340839,
+       "seats_control": 111369,
+       "tokens_expert": 340839,
+       "tokens_control": 109421,
+       "amount_expert": 4026054.7779,
+       "amount_control": 4026153.191,
+       "weight_expert": 160235.0453,
+       "weight_control": 56130.3262
+      }
+     }
+    ],
+    "outcome": "several",
+    "top": {
+     "layer": 6,
+     "expert": 2
+    },
+    "say": "2 experts cost clearly more than removing the same amount of their layer's output at random, in layers 4 and 6. The largest gap: layer 6, expert 2. Switching it off raised the macro loss by 0.057; its control raised it by 0.023.",
+    "countSay": "Of the 48 experts, 2 cost clearly more than their control, 43 showed no clear difference from it, and 3 cost clearly less.",
+    "counts": {
+     "more": 2,
+     "same": 43,
+     "less": 3,
+     "unfair": 0
+    },
+    "lowerSay": null,
+    "craftSay": "Its absence raised the loss on tunes most, by 0.150; on scenes the loss rose by 0.022, and on drawings it moved by less than 0.001. That says where its output was used, not what it is about.",
+    "leadCraft": "tune",
+    "loads": [
+     {
+      "layer": 1,
+      "expert": 4,
+      "load": 0.3086,
+      "costliest": 4,
+      "costsMost": true,
+      "costRank": 1,
+      "firstBeyondControl": false
+     },
+     {
+      "layer": 2,
+      "expert": 0,
+      "load": 0.1822,
+      "costliest": 0,
+      "costsMost": true,
+      "costRank": 1,
+      "firstBeyondControl": true
+     },
+     {
+      "layer": 3,
+      "expert": 7,
+      "load": 0.1809,
+      "costliest": 7,
+      "costsMost": true,
+      "costRank": 1,
+      "firstBeyondControl": false
+     },
+     {
+      "layer": 4,
+      "expert": 1,
+      "load": 0.1558,
+      "costliest": 5,
+      "costsMost": false,
+      "costRank": 4,
+      "firstBeyondControl": false
+     },
+     {
+      "layer": 5,
+      "expert": 3,
+      "load": 0.1861,
+      "costliest": 7,
+      "costsMost": false,
+      "costRank": 4,
+      "firstBeyondControl": false
+     },
+     {
+      "layer": 6,
+      "expert": 0,
+      "load": 0.1539,
+      "costliest": 1,
+      "costsMost": false,
+      "costRank": 2,
+      "firstBeyondControl": false
+     }
+    ],
+    "largestLoadCostsMost": 3,
+    "largestLoadFirstBeyond": 1,
+    "busiestSay": "Losing the expert with the largest load cost the most in 3 of the six layers. Compared with removing the same amount at random, it stood out most in 1 of the six.",
+    "byCraftSay": "The control inside each craft fell short for 7 of the 48 experts: the expert carried most of a craft's output. Those comparisons are marked not fair.",
+    "byCraftUnfair": [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      7
+     ],
+     [
+      2,
+      0
+     ],
+     [
+      3,
+      7
+     ],
+     [
+      5,
+      3
+     ],
+     [
+      5,
+      7
+     ],
+     [
+      6,
+      2
+     ]
+    ],
+    "againSay": "For 34 of the 48 experts, letting the router choose again from the other seven left the loss lower than switching the expert off did. Choosing again asks who can stand in: a different question.",
+    "moreLayers": [
+     4,
+     6
+    ],
+    "repeats": 2,
+    "valRows": 3038
+   }
+  ],
+  "pattern": "The three seeds gave the same outcome: in each seed, several experts cost clearly more than their control.",
+  "layerSay": "In all three seeds, layer 6 had an expert that cost clearly more than its control.",
+  "numbers": "Expert numbers mean nothing from one seed to the next: each training numbered its experts by chance. Layers can be compared across seeds; experts cannot."
+ },
+ "source": {
+  "j4": "tiny-lead/moe/after/j4"
+ },
+ "commit": "eabba22c25d97d5e9e8ed21dad0731fc16bc387a"
+}

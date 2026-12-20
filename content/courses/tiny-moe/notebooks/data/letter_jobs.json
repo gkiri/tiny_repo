@@ -1,0 +1,616 @@
+{
+ "status": "read",
+ "madeUp": false,
+ "question": "Does the router see the letter A, or the job it is doing?",
+ "prediction": "early layers follow the letter, late layers follow the job",
+ "letters": "ABCDEFG",
+ "jobs": {
+  "scene": "starts a name or a sentence",
+  "draw": "places the pen at the left or top edge",
+  "tune": "sounds a note"
+ },
+ "jobsSay": "A capital A starts a name or a sentence in a story, sounds a note in a tune, and places the pen at the left or top edge in a drawing. The letters A to G do all three jobs, with one token id each.",
+ "follow": {
+  "letter": "Follows the letter: two tokens of the same letter from different crafts share more of their chosen experts than two different letters from the same craft.",
+  "craft": "Follows the craft: two different letters from the same craft share more of their chosen experts than the same letter from two different crafts."
+ },
+ "jobCraft": "The craft is our clue to a letter's job, so the measurement compares crafts: following the job is measured as following the craft.",
+ "judged": "It holds in a seed only if every layer that follows the letter comes before every layer that follows the craft, and there is at least one of each.",
+ "measure": "The measure: take two tokens in one layer and count how many of their two chosen experts are the same: none (0), one (0.5) or both (1). Then average over many pairs of tokens.",
+ "rule": "A layer follows one more than the other only if the difference is at least 0.05 (one expert in common in one comparison of ten) and more than twice its standard error. The rule was written before the measurement.",
+ "delta": 0.05,
+ "seTimes": 2,
+ "note": "Neither experiment shows that an expert understands a job, or that an expert belongs to a craft.",
+ "minimalNote": "A story read under a <tune> special token never happens in training: this asks how much the special token alone moves the route, not what the model does with real tunes.",
+ "predict1": {
+  "ask": "Two strips of tokens are identical up to the circled A. Only the token right after it differs. Do the two A's get the same two chosen experts?",
+  "options": [
+   "yes, the two A's take the same pair in every layer",
+   "the two A's take the same pair only in the first layers",
+   "no, even in layer 1 they need not take the same pair"
+  ],
+  "answer": "yes, the two A's take the same pair in every layer",
+  "why": "A token's route is computed from that token and the ones before it. Attention never looks ahead, so the token after the A cannot change the A's two chosen experts, in any layer. The token after it is the one the A's experts help to predict."
+ },
+ "predict2Reminder": "All the A's start with the same id. From layer to layer, attention mixes in the tokens before it.",
+ "j4": {
+  "seeds": [
+   {
+    "seed": 1,
+    "file": "training/tiny_moe/records/j2_race_v1/after/j4/troupe-s1/letters.json",
+    "sha256": "f35c45cf8d7a14ed7f999e84201c0e1478f77468f1580fd430969f84c03e0a13",
+    "checkpointSha256": "695a36dfc24bc7a981805aa3aaa82e5fbb46ae88ef7422dd9cbb938df8294d2c",
+    "dataSha256": "856d4c4d07948ebd3a7e1da6b5921ac13782d35693d44368f7e6771f566bd66d",
+    "failedChecks": [],
+    "used": true,
+    "why": null,
+    "layers": [
+     {
+      "layer": 1,
+      "sameLetterOtherCraft": 0.4626,
+      "otherLetterSameCraft": 0.5413,
+      "floor": 0.2175,
+      "ceiling": 0.9099,
+      "diff": -0.0787,
+      "se": 0.0043,
+      "letterEffect": 0.2451,
+      "craftEffect": 0.3238,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.3187,
+       "scene-draw": 0.7883,
+       "scene-tune": 0.2809
+      }
+     },
+     {
+      "layer": 2,
+      "sameLetterOtherCraft": 0.5092,
+      "otherLetterSameCraft": 0.3142,
+      "floor": 0.2528,
+      "ceiling": 0.8736,
+      "diff": 0.195,
+      "se": 0.0047,
+      "letterEffect": 0.2564,
+      "craftEffect": 0.0614,
+      "label": "letter",
+      "byCraftPair": {
+       "draw-tune": 0.3622,
+       "scene-draw": 0.5119,
+       "scene-tune": 0.6535
+      }
+     },
+     {
+      "layer": 3,
+      "sameLetterOtherCraft": 0.4168,
+      "otherLetterSameCraft": 0.5375,
+      "floor": 0.4134,
+      "ceiling": 0.6524,
+      "diff": -0.1207,
+      "se": 0.0047,
+      "letterEffect": 0.0034,
+      "craftEffect": 0.1241,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.5073,
+       "scene-draw": 0.3813,
+       "scene-tune": 0.3617
+      }
+     },
+     {
+      "layer": 4,
+      "sameLetterOtherCraft": 0.2001,
+      "otherLetterSameCraft": 0.4479,
+      "floor": 0.1952,
+      "ceiling": 0.5101,
+      "diff": -0.2478,
+      "se": 0.0051,
+      "letterEffect": 0.0049,
+      "craftEffect": 0.2527,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.1483,
+       "scene-draw": 0.2834,
+       "scene-tune": 0.1686
+      }
+     },
+     {
+      "layer": 5,
+      "sameLetterOtherCraft": 0.2303,
+      "otherLetterSameCraft": 0.3957,
+      "floor": 0.2322,
+      "ceiling": 0.4508,
+      "diff": -0.1655,
+      "se": 0.0046,
+      "letterEffect": -0.0019,
+      "craftEffect": 0.1635,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.2118,
+       "scene-draw": 0.198,
+       "scene-tune": 0.281
+      }
+     },
+     {
+      "layer": 6,
+      "sameLetterOtherCraft": 0.238,
+      "otherLetterSameCraft": 0.5037,
+      "floor": 0.2238,
+      "ceiling": 0.6402,
+      "diff": -0.2658,
+      "se": 0.0046,
+      "letterEffect": 0.0142,
+      "craftEffect": 0.28,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.1432,
+       "scene-draw": 0.1883,
+       "scene-tune": 0.3825
+      }
+     }
+    ],
+    "outcome": "mixed",
+    "letterLayers": [
+     2
+    ],
+    "craftLayers": [
+     1,
+     3,
+     4,
+     5,
+     6
+    ],
+    "bothLayers": [],
+    "say": "The letter (layer 2) and the craft (layers 1 and 3 to 6) took turns through the layers.",
+    "held": false,
+    "verdictSay": "The prediction was wrong in this seed: the letter and the craft took turns.",
+    "tokensKept": 13965,
+    "tokensSeen": 164378,
+    "valRows": 3038,
+    "positionBins": 28,
+    "positionResidual": 15.5338,
+    "minimal": [
+     {
+      "layer": 1,
+      "kept": 0.9053,
+      "se": 0.0022,
+      "pairChanged": 0.2099
+     },
+     {
+      "layer": 2,
+      "kept": 0.8757,
+      "se": 0.0037,
+      "pairChanged": 0.2751
+     },
+     {
+      "layer": 3,
+      "kept": 0.834,
+      "se": 0.0031,
+      "pairChanged": 0.3504
+     },
+     {
+      "layer": 4,
+      "kept": 0.8458,
+      "se": 0.0031,
+      "pairChanged": 0.3226
+     },
+     {
+      "layer": 5,
+      "kept": 0.8508,
+      "se": 0.0018,
+      "pairChanged": 0.3149
+     },
+     {
+      "layer": 6,
+      "kept": 0.8254,
+      "se": 0.0034,
+      "pairChanged": 0.3539
+     }
+    ],
+    "minimalSay": "Only the special token at the start changed; every token after it stayed the same. Before and after the change, the letter's two chosen experts had 0.86 in common on average, from 0.83 in layer 6 to 0.91 in layer 1.",
+    "causal": {
+     "rows": 4,
+     "every": {
+      "positions_compared": 5466,
+      "routes_equal_up_to_the_cut": true,
+      "largest_chance_difference_up_to_the_cut": 0.0,
+      "routes_changed_after_the_cut": 6623
+     },
+     "next": {
+      "positions_compared": 8208,
+      "routes_equal_up_to_the_cut": true,
+      "largest_chance_difference_up_to_the_cut": 0.0,
+      "routes_changed_after_the_cut": 121
+     }
+    },
+    "causalSay": "In 4 documents, every token after a cut was replaced by another. All 5,466 routes up to the cut (one token in one layer each) kept their two chosen experts, and their router probabilities moved by no more than one in a billion; after the cut, 6,623 routes changed. Then only the token right after the cut was replaced: again all 8,208 routes up to the cut kept their two chosen experts."
+   },
+   {
+    "seed": 2,
+    "file": "training/tiny_moe/records/j2_race_v1/after/j4/troupe-s2/letters.json",
+    "sha256": "1b30df6011c711488fcc7b85db068ef435d8428c729de0b0647c63928a08ee1e",
+    "checkpointSha256": "d1ff547a7ea5e3e4a0375456f5378bdee8985b4e730f92acd4741a819e5a1678",
+    "dataSha256": "856d4c4d07948ebd3a7e1da6b5921ac13782d35693d44368f7e6771f566bd66d",
+    "failedChecks": [],
+    "used": true,
+    "why": null,
+    "layers": [
+     {
+      "layer": 1,
+      "sameLetterOtherCraft": 0.5283,
+      "otherLetterSameCraft": 0.6264,
+      "floor": 0.3298,
+      "ceiling": 0.8846,
+      "diff": -0.0981,
+      "se": 0.0036,
+      "letterEffect": 0.1985,
+      "craftEffect": 0.2966,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.3993,
+       "scene-draw": 0.7455,
+       "scene-tune": 0.4401
+      }
+     },
+     {
+      "layer": 2,
+      "sameLetterOtherCraft": 0.4107,
+      "otherLetterSameCraft": 0.5001,
+      "floor": 0.3839,
+      "ceiling": 0.8044,
+      "diff": -0.0894,
+      "se": 0.0046,
+      "letterEffect": 0.0268,
+      "craftEffect": 0.1162,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.5259,
+       "scene-draw": 0.331,
+       "scene-tune": 0.3752
+      }
+     },
+     {
+      "layer": 3,
+      "sameLetterOtherCraft": 0.2274,
+      "otherLetterSameCraft": 0.4863,
+      "floor": 0.1647,
+      "ceiling": 0.7006,
+      "diff": -0.2589,
+      "se": 0.0053,
+      "letterEffect": 0.0627,
+      "craftEffect": 0.3216,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.2236,
+       "scene-draw": 0.1735,
+       "scene-tune": 0.285
+      }
+     },
+     {
+      "layer": 4,
+      "sameLetterOtherCraft": 0.1706,
+      "otherLetterSameCraft": 0.5162,
+      "floor": 0.1622,
+      "ceiling": 0.5973,
+      "diff": -0.3456,
+      "se": 0.0064,
+      "letterEffect": 0.0084,
+      "craftEffect": 0.3539,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.1456,
+       "scene-draw": 0.1785,
+       "scene-tune": 0.1876
+      }
+     },
+     {
+      "layer": 5,
+      "sameLetterOtherCraft": 0.2062,
+      "otherLetterSameCraft": 0.4693,
+      "floor": 0.2005,
+      "ceiling": 0.5838,
+      "diff": -0.2631,
+      "se": 0.0024,
+      "letterEffect": 0.0057,
+      "craftEffect": 0.2688,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.1252,
+       "scene-draw": 0.0854,
+       "scene-tune": 0.408
+      }
+     },
+     {
+      "layer": 6,
+      "sameLetterOtherCraft": 0.1741,
+      "otherLetterSameCraft": 0.6505,
+      "floor": 0.1674,
+      "ceiling": 0.7675,
+      "diff": -0.4765,
+      "se": 0.0029,
+      "letterEffect": 0.0066,
+      "craftEffect": 0.4831,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.0311,
+       "scene-draw": 0.3175,
+       "scene-tune": 0.1736
+      }
+     }
+    ],
+    "outcome": "craft",
+    "letterLayers": [],
+    "craftLayers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "bothLayers": [],
+    "say": "In every layer, the routes followed the craft more than the letter. In no layer did they follow the letter more.",
+    "held": false,
+    "verdictSay": "The prediction was wrong in this seed: no layer followed the letter more.",
+    "tokensKept": 13965,
+    "tokensSeen": 164378,
+    "valRows": 3038,
+    "positionBins": 28,
+    "positionResidual": 15.5338,
+    "minimal": [
+     {
+      "layer": 1,
+      "kept": 0.8127,
+      "se": 0.0017,
+      "pairChanged": 0.4001
+     },
+     {
+      "layer": 2,
+      "kept": 0.8131,
+      "se": 0.0037,
+      "pairChanged": 0.3796
+     },
+     {
+      "layer": 3,
+      "kept": 0.7999,
+      "se": 0.0026,
+      "pairChanged": 0.3857
+     },
+     {
+      "layer": 4,
+      "kept": 0.7973,
+      "se": 0.0047,
+      "pairChanged": 0.4047
+     },
+     {
+      "layer": 5,
+      "kept": 0.7849,
+      "se": 0.0032,
+      "pairChanged": 0.3992
+     },
+     {
+      "layer": 6,
+      "kept": 0.8261,
+      "se": 0.0053,
+      "pairChanged": 0.3488
+     }
+    ],
+    "minimalSay": "Only the special token at the start changed; every token after it stayed the same. Before and after the change, the letter's two chosen experts had 0.81 in common on average, from 0.78 in layer 5 to 0.83 in layer 6.",
+    "causal": {
+     "rows": 4,
+     "every": {
+      "positions_compared": 5466,
+      "routes_equal_up_to_the_cut": true,
+      "largest_chance_difference_up_to_the_cut": 1.5543122344752192e-15,
+      "routes_changed_after_the_cut": 6538
+     },
+     "next": {
+      "positions_compared": 8208,
+      "routes_equal_up_to_the_cut": true,
+      "largest_chance_difference_up_to_the_cut": 0.0,
+      "routes_changed_after_the_cut": 127
+     }
+    },
+    "causalSay": "In 4 documents, every token after a cut was replaced by another. All 5,466 routes up to the cut (one token in one layer each) kept their two chosen experts, and their router probabilities moved by no more than one in a billion; after the cut, 6,538 routes changed. Then only the token right after the cut was replaced: again all 8,208 routes up to the cut kept their two chosen experts."
+   },
+   {
+    "seed": 3,
+    "file": "training/tiny_moe/records/j2_race_v1/after/j4/troupe-s3/letters.json",
+    "sha256": "a80ffd9a2b88a40d54c957fc1629fab5bcfac00a5deb0da4ac73a811f29320ca",
+    "checkpointSha256": "e74c678deb2a476d50ceb033ca8568b54f1a0610f7fad6e86accbe2b7264031e",
+    "dataSha256": "856d4c4d07948ebd3a7e1da6b5921ac13782d35693d44368f7e6771f566bd66d",
+    "failedChecks": [],
+    "used": true,
+    "why": null,
+    "layers": [
+     {
+      "layer": 1,
+      "sameLetterOtherCraft": 0.3184,
+      "otherLetterSameCraft": 0.5977,
+      "floor": 0.0988,
+      "ceiling": 0.9376,
+      "diff": -0.2793,
+      "se": 0.0019,
+      "letterEffect": 0.2196,
+      "craftEffect": 0.4989,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.3701,
+       "scene-draw": 0.3975,
+       "scene-tune": 0.1876
+      }
+     },
+     {
+      "layer": 2,
+      "sameLetterOtherCraft": 0.3271,
+      "otherLetterSameCraft": 0.64,
+      "floor": 0.2853,
+      "ceiling": 0.8356,
+      "diff": -0.3129,
+      "se": 0.003,
+      "letterEffect": 0.0417,
+      "craftEffect": 0.3546,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.2071,
+       "scene-draw": 0.2529,
+       "scene-tune": 0.5212
+      }
+     },
+     {
+      "layer": 3,
+      "sameLetterOtherCraft": 0.2186,
+      "otherLetterSameCraft": 0.5117,
+      "floor": 0.2147,
+      "ceiling": 0.6087,
+      "diff": -0.2931,
+      "se": 0.0058,
+      "letterEffect": 0.0039,
+      "craftEffect": 0.297,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.1671,
+       "scene-draw": 0.2903,
+       "scene-tune": 0.1983
+      }
+     },
+     {
+      "layer": 4,
+      "sameLetterOtherCraft": 0.3176,
+      "otherLetterSameCraft": 0.3811,
+      "floor": 0.2822,
+      "ceiling": 0.5443,
+      "diff": -0.0635,
+      "se": 0.0046,
+      "letterEffect": 0.0353,
+      "craftEffect": 0.0989,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.2932,
+       "scene-draw": 0.2913,
+       "scene-tune": 0.3683
+      }
+     },
+     {
+      "layer": 5,
+      "sameLetterOtherCraft": 0.2592,
+      "otherLetterSameCraft": 0.4664,
+      "floor": 0.2557,
+      "ceiling": 0.552,
+      "diff": -0.2072,
+      "se": 0.0064,
+      "letterEffect": 0.0034,
+      "craftEffect": 0.2107,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.2173,
+       "scene-draw": 0.2547,
+       "scene-tune": 0.3055
+      }
+     },
+     {
+      "layer": 6,
+      "sameLetterOtherCraft": 0.2348,
+      "otherLetterSameCraft": 0.6057,
+      "floor": 0.2362,
+      "ceiling": 0.7706,
+      "diff": -0.3708,
+      "se": 0.0047,
+      "letterEffect": -0.0014,
+      "craftEffect": 0.3694,
+      "label": "craft",
+      "byCraftPair": {
+       "draw-tune": 0.0263,
+       "scene-draw": 0.1936,
+       "scene-tune": 0.4847
+      }
+     }
+    ],
+    "outcome": "craft",
+    "letterLayers": [],
+    "craftLayers": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "bothLayers": [],
+    "say": "In every layer, the routes followed the craft more than the letter. In no layer did they follow the letter more.",
+    "held": false,
+    "verdictSay": "The prediction was wrong in this seed: no layer followed the letter more.",
+    "tokensKept": 13965,
+    "tokensSeen": 164378,
+    "valRows": 3038,
+    "positionBins": 28,
+    "positionResidual": 15.5338,
+    "minimal": [
+     {
+      "layer": 1,
+      "kept": 0.88,
+      "se": 0.0022,
+      "pairChanged": 0.2513
+     },
+     {
+      "layer": 2,
+      "kept": 0.8927,
+      "se": 0.0027,
+      "pairChanged": 0.2167
+     },
+     {
+      "layer": 3,
+      "kept": 0.8735,
+      "se": 0.0021,
+      "pairChanged": 0.2426
+     },
+     {
+      "layer": 4,
+      "kept": 0.8457,
+      "se": 0.003,
+      "pairChanged": 0.3112
+     },
+     {
+      "layer": 5,
+      "kept": 0.8521,
+      "se": 0.0043,
+      "pairChanged": 0.2806
+     },
+     {
+      "layer": 6,
+      "kept": 0.8866,
+      "se": 0.0024,
+      "pairChanged": 0.2071
+     }
+    ],
+    "minimalSay": "Only the special token at the start changed; every token after it stayed the same. Before and after the change, the letter's two chosen experts had 0.87 in common on average, from 0.85 in layer 4 to 0.89 in layer 2.",
+    "causal": {
+     "rows": 4,
+     "every": {
+      "positions_compared": 5466,
+      "routes_equal_up_to_the_cut": true,
+      "largest_chance_difference_up_to_the_cut": 0.0,
+      "routes_changed_after_the_cut": 6594
+     },
+     "next": {
+      "positions_compared": 8208,
+      "routes_equal_up_to_the_cut": true,
+      "largest_chance_difference_up_to_the_cut": 0.0,
+      "routes_changed_after_the_cut": 108
+     }
+    },
+    "causalSay": "In 4 documents, every token after a cut was replaced by another. All 5,466 routes up to the cut (one token in one layer each) kept their two chosen experts, and their router probabilities moved by no more than one in a billion; after the cut, 6,594 routes changed. Then only the token right after the cut was replaced: again all 8,208 routes up to the cut kept their two chosen experts."
+   }
+  ],
+  "overall": {
+   "held": 0,
+   "used": 3,
+   "say": "The prediction did not hold in any of the three seeds."
+  },
+  "pattern": "The seeds did not give the same pattern, so the lesson shows each one alone and says no pattern of Troupe as a whole.",
+  "link": "In layer 1 of all three seeds, the same letter did not always take the same route in other crafts. A router that read only the token could not do that: X14 replaces each router with such a table and measures what it costs."
+ },
+ "source": {
+  "j4": "training/tiny_moe/records/j2_race_v1/after/j4"
+ },
+ "commit": "44ebda4552a2804fddf294947d446c7e6df1a041"
+}

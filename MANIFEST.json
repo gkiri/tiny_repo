@@ -4,6 +4,330 @@
  "commit": "0d11f4904536bee3be722e400046473cb8d2ea28",
  "generator": "tools/labs/publish.py",
  "files": {
+  "content/courses/tiny-moe/notebooks/data/README.md": {
+   "source": "content/courses/tiny-moe/notebooks/data/README.md",
+   "sha256": "bc88d60d43570d6062324f1b3f7901f9f3375e051ec48432b81f589b2a8bbe50",
+   "bytes": 7167,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/fixtures.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/fixtures.json",
+   "sha256": "19d2d934d86d838675763a01a8188a07cb296ac87ce8ed1ca58c3e5465523338",
+   "bytes": 6192,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/granite_config.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/granite_config.json",
+   "sha256": "25af0a4e4e85b781fa22c7cab240cda31714254a9d3d0f2f67e079693e1dd614",
+   "bytes": 891,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/grow.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/grow.json",
+   "sha256": "cef49aa2709f10dbb3b2266c42c34c184d5c53205716390f3b9b21accfe6e8a4",
+   "bytes": 450185,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/knockout_seed1.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/knockout_seed1.json",
+   "sha256": "d9475e6e0342ff9b0585d79ad49792d8f38360cfda66a04f377160a3c2414dc3",
+   "bytes": 232058,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/knockout_seed2.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/knockout_seed2.json",
+   "sha256": "60a3e91a52f95ce256618bb7dddd0f3c8c56aebf4ae05b8fa4f8144b1f0438f3",
+   "bytes": 232195,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/knockout_seed3.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/knockout_seed3.json",
+   "sha256": "78c3f99410eed465a87de44f2d3926dac5b15231e165b47a2283eb957bf30ea3",
+   "bytes": 232170,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/letter_jobs.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/letter_jobs.json",
+   "sha256": "8b818c285b729890ea834c5518f9a4a4467cb6bec0dbb7e9735a1c8d4536cef2",
+   "bytes": 18616,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/letter_routes.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/letter_routes.json",
+   "sha256": "babcd819df1816157d0e747c807105f7aeeb3b94e197cc7858021bd1a74261c8",
+   "bytes": 29583,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/letters_seed1.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/letters_seed1.json",
+   "sha256": "f35c45cf8d7a14ed7f999e84201c0e1478f77468f1580fd430969f84c03e0a13",
+   "bytes": 29965,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/letters_seed2.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/letters_seed2.json",
+   "sha256": "1b30df6011c711488fcc7b85db068ef435d8428c729de0b0647c63928a08ee1e",
+   "bytes": 30026,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/letters_seed3.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/letters_seed3.json",
+   "sha256": "a80ffd9a2b88a40d54c957fc1629fab5bcfac00a5deb0da4ac73a811f29320ca",
+   "bytes": 30019,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/merges.txt": {
+   "source": "content/courses/tiny-moe/notebooks/data/merges.txt",
+   "sha256": "ff3bb83926553570d5a6597e5173e841fbfa430505932891b3e54db946f22951",
+   "bytes": 58500,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/mixtral_8x7b_config.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/mixtral_8x7b_config.json",
+   "sha256": "9d56d04b36d0fd12ff54ae4c5bac769cc176e254e64ff71144614b6318b40793",
+   "bytes": 720,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/mixtral_parity.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/mixtral_parity.json",
+   "sha256": "81ec8f0bfeee668b8faf6a3f99cf5c1304003235a858b4c298bf7e6f0f6a8371",
+   "bytes": 5454,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race.json",
+   "sha256": "d17f29012ebe9ba36f970a03572c8546d70755c0e1a5c88508a96ff64c2d6fbb",
+   "bytes": 18924,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race_dense_awake-s1.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race_dense_awake-s1.json",
+   "sha256": "43be84bc3f2fd96f4ed2b05ebd6794c621ed44dd7923c1e49566037e614a97e2",
+   "bytes": 7404,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race_dense_awake-s2.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race_dense_awake-s2.json",
+   "sha256": "c6c6ec2a97080911fb237fd50711923db78b46fe443a597aaf9d5844d0028174",
+   "bytes": 6822,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race_dense_awake-s3.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race_dense_awake-s3.json",
+   "sha256": "5499d846390ff67fb5e39d81a48fe3a4fe1a6cde2b1f34064c4ad624a1ff6124",
+   "bytes": 6827,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race_dense_stored-s1.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race_dense_stored-s1.json",
+   "sha256": "4269345922eddc65db7e3ce530ee55873e85bd816389d6743199bea7d9a86cd3",
+   "bytes": 7398,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race_dense_stored-s2.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race_dense_stored-s2.json",
+   "sha256": "573b4168b3048f63aabeb1fd9be6d99c37afb0571d307da979973978d886a466",
+   "bytes": 6815,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race_dense_stored-s3.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race_dense_stored-s3.json",
+   "sha256": "4d6cb575bd8b6d72a4423faf1e484ebb66f79601585a8f1650dc64bba4286dbd",
+   "bytes": 6819,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race_result.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race_result.json",
+   "sha256": "d80ec08dbd92d5a73089e0fd0c226e501ee76bcb987c5161f792def9e6f82969",
+   "bytes": 18390,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race_settings.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race_settings.json",
+   "sha256": "5ef0e3ac9fd317b20f7fa1472cc5d9f5160640cd8e18fa938406fe892ca776a0",
+   "bytes": 863,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race_troupe-s1.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race_troupe-s1.json",
+   "sha256": "327c4f4b23c552d72671022a5fdcf8446a9ed11fe5d69f839ecf3511e91d89c3",
+   "bytes": 15006,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race_troupe-s2.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race_troupe-s2.json",
+   "sha256": "6b1ae34bd23e3ac8be672eacbd5a80d76bdee0183d6d1e1d47e85cda90153b38",
+   "bytes": 14425,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/race_troupe-s3.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/race_troupe-s3.json",
+   "sha256": "00ac29fa1b39d183f6fc2d6d2ce2db47f381f483311e8d53f6b8e1242434cce1",
+   "bytes": 14423,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/scene_routes.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/scene_routes.json",
+   "sha256": "fd1678869ff966b603b605a4812b3cc8644a1ef40b0b27b4e3f85ac8f2baf3dd",
+   "bytes": 17771,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/send_home.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/send_home.json",
+   "sha256": "5b3171d0ef4b244a59c56a04462abc0ea157e322edb58c213392a3d708833c4f",
+   "bytes": 118751,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/toy_runs.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/toy_runs.json",
+   "sha256": "5bf0486b09e47ded0c2304b61a9dec99aee859ab4e490b50467ab5890fd1410a",
+   "bytes": 13947,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/troupe_tuning.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/troupe_tuning.json",
+   "sha256": "36330eb4e99e82be39b3681c3e125b74221323ab3646730b4a445edbbcfed7ea",
+   "bytes": 1196,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/val_rows.npz": {
+   "source": "content/courses/tiny-moe/notebooks/data/val_rows.npz",
+   "sha256": "63d72586c55af82826b9c5dc744bdf9a8b9a4bdcc56a9e8ca48a78bcd58d0433",
+   "bytes": 6578,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/variants.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/variants.json",
+   "sha256": "3491b49e9b7f52ff12dddd13b597e8e3472aff6e0086b7a8722b9a0ed5a71fa8",
+   "bytes": 112041,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x13_engine.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x13_engine.json",
+   "sha256": "bb437967c0b78c4b5c5b021f337a333da7073a7f5f138e741c699a48ee8825ad",
+   "bytes": 6016,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x13_facts.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x13_facts.json",
+   "sha256": "c0144a3f47f0a8ad3b4301451430d19f597a3e4f0b66e7c4a65345a291133343",
+   "bytes": 41396,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x13_recorded_shows.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x13_recorded_shows.json",
+   "sha256": "ea08a1e86dce08e572443a97209f91d936eb831dae4bd73f6cf6bdd1c6907ca3",
+   "bytes": 68016,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x13_your_show.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x13_your_show.json",
+   "sha256": "cfe3cf0931701e4cd32e3648e2776dca6deb0b636da1716ac04337c72087d2fc",
+   "bytes": 11463,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x14_fire_router.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x14_fire_router.json",
+   "sha256": "b2282e8aa34bda05911d71fd82f3299dab1dcb02630c7b73c249e4729ae1da13",
+   "bytes": 106572,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x14_rows.npz": {
+   "source": "content/courses/tiny-moe/notebooks/data/x14_rows.npz",
+   "sha256": "4f08027aa62747578e4073b3a37d1cefe37690a193f411113aaeca0e252f999c",
+   "bytes": 168024,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x14_variants.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x14_variants.json",
+   "sha256": "3491b49e9b7f52ff12dddd13b597e8e3472aff6e0086b7a8722b9a0ed5a71fa8",
+   "bytes": 112041,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x18_sort_tokens.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x18_sort_tokens.json",
+   "sha256": "0809105fc2d4d88467bbca0839848b74e5da14f81c40ff28d5dadcf9dc7ec87f",
+   "bytes": 30074,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x19_capacity.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x19_capacity.json",
+   "sha256": "6aef66ab2e0363d2cd2754ec2569bf0166609aa8f1ed7ef74b9cab4923ce17cc",
+   "bytes": 214906,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x21_settings.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x21_settings.json",
+   "sha256": "985234c139f149e772f8296faeae06d5e502589c947dc1b92041f9da8a84bfa5",
+   "bytes": 26717,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x22_granite.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x22_granite.json",
+   "sha256": "e2193dca989f8173e7ab4fd3c24ff30da98e88b2cfe7bf5ce9b1e612066e34ce",
+   "bytes": 166950,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x22_run.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x22_run.json",
+   "sha256": "193403eaa316eb8986c0e60a8eac330214722c133134d7766d3f3f1689fab8de",
+   "bytes": 4453,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x23_claims.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x23_claims.json",
+   "sha256": "c98fb39653778f6c6feadc3d8c662c96233a8b7044b4550eab20987243c3a2a6",
+   "bytes": 98974,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x23_routes.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x23_routes.json",
+   "sha256": "f814f580ad11b302f34b040f8c81fcd08dbedad8fb56f27e2f05e588e628337c",
+   "bytes": 48741,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x23_subjects.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x23_subjects.json",
+   "sha256": "bcaaf60e848b0df2b7e911419a191e3b6f941364eaf865724c9a57732e197893",
+   "bytes": 66587,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x24_beyond.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x24_beyond.json",
+   "sha256": "3f501c078ca0d04eff2654ef06a55454d6ac3a96888fc1f18cccb7f00322de01",
+   "bytes": 43492,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x3_facts.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x3_facts.json",
+   "sha256": "f9a987c491d046e3b09d3b5f19d72b7177a79125d83663420542687fa27f248d",
+   "bytes": 235710,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x3_rows.npz": {
+   "source": "content/courses/tiny-moe/notebooks/data/x3_rows.npz",
+   "sha256": "efc71a6c9ec61936fcb5701f0d505e6ab59e7252d5e0a19a0a42c6172af4b0c1",
+   "bytes": 17127,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x7_facts.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x7_facts.json",
+   "sha256": "78b7bfd5314fee5bf15800c51f96be2b408461f1bf70f9dfdc53aac68dbf3da4",
+   "bytes": 12648,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/data/x8_facts.json": {
+   "source": "content/courses/tiny-moe/notebooks/data/x8_facts.json",
+   "sha256": "d6a583771630141491b4822d3173c8f823018124ef928582b876a644ea11384d",
+   "bytes": 49003,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "content/courses/tiny-moe/notebooks/requirements.txt": {
+   "source": "content/courses/tiny-moe/notebooks/requirements.txt",
+   "sha256": "7e476bf8f89dc6074ccbd367a2af2a20c97e84a7abc35bfe492d4c5687fca7d1",
+   "bytes": 142,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
   "content/courses/tiny-vlm/facts/from-tiny-to-real.json": {
    "source": "content/courses/tiny-vlm/facts/from-tiny-to-real.json",
    "sha256": "1fd202050e9c300b2521d2630a1914d0f02488b8e45fd110a513faab4fc1a844",
@@ -79,6 +403,192 @@
    "source": "content/courses/tiny-llm/notebooks/requirements.txt",
    "sha256": "0a5d8f41189429154b7ff9ff1210a6c2e3da0f66c1ddb60a1189fb2cbdb7a02a",
    "bytes": 270
+  },
+  "tiny-moe/data/merges.txt": {
+   "source": "content/courses/tiny-moe/notebooks/data/merges.txt",
+   "sha256": "ff3bb83926553570d5a6597e5173e841fbfa430505932891b3e54db946f22951",
+   "bytes": 58500,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/data/quick.doc.npy.gz": {
+   "source": "make_x9_labs.py",
+   "sha256": "be762ae117ebc9357f2f8032abf8b94cbd458896f6a1f5e62e5ead825bb47ac1",
+   "bytes": 299521,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/data/quick.tokens.npy.gz": {
+   "source": "make_x9_labs.py",
+   "sha256": "87087b7df03232ebfabb1420e4275b91068a51df583877424b84341664f861f1",
+   "bytes": 37323007,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/data/val.craft.npy.gz": {
+   "source": "make_x9_labs.py",
+   "sha256": "59f3d7860a2c6aaa8e9840578aafde7fe751b104b3c5850ea799e4f0f2f6cd34",
+   "bytes": 16848,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/data/val.doc.npy.gz": {
+   "source": "make_x9_labs.py",
+   "sha256": "9aa1554041b33e9d24213797b5ccf7924d784ab41a83dff101184ee92100e735",
+   "bytes": 12219,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/data/val.tokens.npy.gz": {
+   "source": "make_x9_labs.py",
+   "sha256": "0847a4dd6c5c1919f161ce0f1fe05d4b244f207b537f0e4c76483a05527411b9",
+   "bytes": 1483913,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/model/troupe-s1-record.json": {
+   "source": "make_x9_labs.py",
+   "sha256": "3bbf71fe05fb4c597a23771775d98b422385d317c730d95d95a9bbd67c3147a5",
+   "bytes": 24110,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X10-same-letter-three-jobs.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X10-same-letter-three-jobs.ipynb",
+   "sha256": "9862265e8b259bbe831ba8d560f00e2fe9d456b9afb4e6138a198565dd5d3fb4",
+   "bytes": 252063,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X11-send-an-expert-home.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X11-send-an-expert-home.ipynb",
+   "sha256": "1330ef5e1e61457229db0a87d15d4b4add14513af4e147159351e587e010b12b",
+   "bytes": 307548,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X12-race-three-models.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X12-race-three-models.ipynb",
+   "sha256": "35e83da1fd0d219a8a4da9627ff5eb192a2404d553af86880b90a9932bba6d9b",
+   "bytes": 169454,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X13-pocket-theatre.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X13-pocket-theatre.ipynb",
+   "sha256": "99ab4cfcd34084a760fa08ee17082fd376cff8826c411e74e1ca227e3f880aed",
+   "bytes": 142436,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X14-fire-the-router.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X14-fire-the-router.ipynb",
+   "sha256": "142ce5c945833da697458ddd88bdf2642ac15465f74b865b1d8a656ab77cfe55",
+   "bytes": 155612,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X15-divide-the-budget.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X15-divide-the-budget.ipynb",
+   "sha256": "9089ebbba43873602c2b4a10c0de769dcd3be19fe9ea9e0761f112549ded74ae",
+   "bytes": 48401,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X16-always-awake.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X16-always-awake.ipynb",
+   "sha256": "01a44ed4cd0e99e68c4151d0b8279078fb5b7df1206899af8ee17abf5a7a1b78",
+   "bytes": 40585,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X17-balance-without-a-loss.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X17-balance-without-a-loss.ipynb",
+   "sha256": "cce27d8606da78a4c57502bf6d8996d8652c4b77baf66af3417b0f8cc955cd21",
+   "bytes": 85308,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X18-sort-the-tokens.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X18-sort-the-tokens.ipynb",
+   "sha256": "50c04f12ae2f0749d788ae6f6104047562b38c14ff21a4c1ff9d0e5c1d1a6f49",
+   "bytes": 47836,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X19-expert-capacity.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X19-expert-capacity.ipynb",
+   "sha256": "128e9fe6cbd6e14ad482c0bb747061efe5823a06b744ff33699c5a352c7285ee",
+   "bytes": 41168,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X2-stored-and-awake.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X2-stored-and-awake.ipynb",
+   "sha256": "d15d579f99825fec7657d70ec7d45c216774f7a0592990cd430676a054fe154d",
+   "bytes": 68058,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X20-grow-a-mixture.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X20-grow-a-mixture.ipynb",
+   "sha256": "f567b5fcd5c9b7a90dba494cb0af9d653990e34150cb485a1b8236e6c516d25a",
+   "bytes": 171477,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X21-read-the-settings.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X21-read-the-settings.ipynb",
+   "sha256": "92366966b586972664b7f4e0a859b78da25a66744c56130765261ff4834c9b28",
+   "bytes": 260263,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X22-open-granite.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X22-open-granite.ipynb",
+   "sha256": "c97d795f5dfcbf027bdf14ecfec1a5d1e2377f5b4e136e4e1add8ef8bcb6f17c",
+   "bytes": 237836,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X23-what-did-the-experts-learn.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X23-what-did-the-experts-learn.ipynb",
+   "sha256": "1da34c52510a7154d3bb43626a882c6566bf9f4f6b4714c0c69e1a0614193af9",
+   "bytes": 270955,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X24-beyond-ram.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X24-beyond-ram.ipynb",
+   "sha256": "12c842497f56a24462246bc537df46e6a7d5e403bb3e82b8ddc3478745cd66da",
+   "bytes": 65632,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X3-choose-two.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X3-choose-two.ipynb",
+   "sha256": "dbbb803a09ab049335e820cda0d2b92e56d1fec724f68c7fc5cb9e385fa7c871",
+   "bytes": 460916,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X4-build-a-mixture.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X4-build-a-mixture.ipynb",
+   "sha256": "f9ec2b15ccf9d57112f43979877b0ae5c356b1349fbb2e81a37fe049bd618908",
+   "bytes": 57809,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X5-train-a-router.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X5-train-a-router.ipynb",
+   "sha256": "5555e4ac343d25daf815c22976bc48f1176173ed129d45fdfe9a74ed92c9fe44",
+   "bytes": 389040,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X6-balance-the-work.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X6-balance-the-work.ipynb",
+   "sha256": "1ec561eb36b02d39a7520c44482b9de19de65ca8009ab48a59217d903abb4e98",
+   "bytes": 249931,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X7-write-the-performance.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X7-write-the-performance.ipynb",
+   "sha256": "b340bf02b307bba808b5c56b517e4f22d232caadd100402de2286af5837ac572",
+   "bytes": 159460,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X8-assemble-troupe.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X8-assemble-troupe.ipynb",
+   "sha256": "91620c342359dda65a4df81fa3c3ceb5dc0a76ae2018066b854e757ad6546840",
+   "bytes": 59911,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/X9-train-your-own.ipynb": {
+   "source": "content/courses/tiny-moe/notebooks/X9-train-your-own.ipynb",
+   "sha256": "caa9e33ffcaa1f78ef96d6130508ce458bd69b536ee3faec1df4d9ca35e89132",
+   "bytes": 60098,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "tiny-moe/notebooks/requirements.txt": {
+   "source": "content/courses/tiny-moe/notebooks/requirements.txt",
+   "sha256": "7e476bf8f89dc6074ccbd367a2af2a20c97e84a7abc35bfe492d4c5687fca7d1",
+   "bytes": 142,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
   },
   "tiny-transformer/data/TINY_SHAKESPEARE.md": {
    "source": "training/prompter/DATASHEET.md",
@@ -828,6 +1338,138 @@
    "sha256": "dd114b3138baf6476225eb0b11f40891b291ee0687e6d4933094b4b0ba59632f",
    "bytes": 6703,
    "rewritten": "line 1's provenance path: relative to the DoodleViT project (tinyvit_course/visualize.py)"
+  },
+  "training/tiny_moe/alphabet.py": {
+   "source": "training/tiny_moe/alphabet.py",
+   "sha256": "748ca5a9c65d28836086e0ca017b9976cd047b603ec02a84c9fb43476077d5b1",
+   "bytes": 8333,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/data.py": {
+   "source": "training/tiny_moe/data.py",
+   "sha256": "a8bef116e1ebf0e65148d41ed4e598d3fe2ea0e22ef6062d9ee7945bd8d914bf",
+   "bytes": 36879,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/doodles.py": {
+   "source": "training/tiny_moe/doodles.py",
+   "sha256": "d4dce24fa59caa241ca90151126c862dcbc8459466742dc70ff1ec0e67124689",
+   "bytes": 4383,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/evaluate.py": {
+   "source": "training/tiny_moe/evaluate.py",
+   "sha256": "5c8056b5bedceb596b9c281cf39b02f7a63b8d47b9c4941243009cf50ccb64e1",
+   "bytes": 6789,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/fast.py": {
+   "source": "training/tiny_moe/fast.py",
+   "sha256": "e939e6062994be6e0b88ecc711d5f371a7f1c4f799d8b96ba636dbbce313a320",
+   "bytes": 5158,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/granite/granite.py": {
+   "source": "training/tiny_moe/granite/granite.py",
+   "sha256": "72eb13f0ba2bea018d38614008d3cc351994323f4fd0362f7300312155fa944e",
+   "bytes": 16455,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/jobs/j2_after/checks.py": {
+   "source": "training/tiny_moe/jobs/j2_after/checks.py",
+   "sha256": "f2813689ea728bc9547cf81a6aeff6dd576e56ba88ff280eb366312316f5edb5",
+   "bytes": 3744,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/model.py": {
+   "source": "training/tiny_moe/model.py",
+   "sha256": "b7615b50266ce00afcca52904379bed56d6140bb3724041cfc3f475a29c5403c",
+   "bytes": 14655,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/probes/capacity.py": {
+   "source": "training/tiny_moe/probes/capacity.py",
+   "sha256": "1e44f429e855fb275ac398ad5b53e1a5c712b5c8ff8e430718cb969d73499540",
+   "bytes": 27634,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/probes/fixed_table.py": {
+   "source": "training/tiny_moe/probes/fixed_table.py",
+   "sha256": "9040438fc06ce533ea8248c02676a5f7a7545e325bf3eee94ea2858837f9048b",
+   "bytes": 6188,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/probes/sweep.py": {
+   "source": "training/tiny_moe/probes/sweep.py",
+   "sha256": "84dc705417fd59c8714ea81ed82b45f0b7bf70bbb856bbac4aa73fc2737142f8",
+   "bytes": 11815,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/scenes.py": {
+   "source": "training/tiny_moe/scenes.py",
+   "sha256": "d10663b5298bd4c36caf9d694b6e87fc0d4a4c4f74353d2ab5dd259e806df702",
+   "bytes": 13997,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/toy_router.py": {
+   "source": "training/tiny_moe/toy_router.py",
+   "sha256": "08ade9737a0c80ddb114168578111e2570dc5d04c03d8721b215b87084162e36",
+   "bytes": 24596,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/train.py": {
+   "source": "training/tiny_moe/train.py",
+   "sha256": "4883589e495e6fc7f2824043b00b0dd472436c8fe6b01e5cc35229922bdae2ef",
+   "bytes": 24967,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/troupe_weights.py": {
+   "source": "training/tiny_moe/troupe_weights.py",
+   "sha256": "4ed7e8ddf1fb5c3e61a281b437051bfeb53a5707b157db65f4e150e5642a3322",
+   "bytes": 3205,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/tunes.py": {
+   "source": "training/tiny_moe/tunes.py",
+   "sha256": "1b8f538e7959249255fc23389aada8b76bea772b105dfe39f8b6a73a00e44149",
+   "bytes": 13001,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/variants/compare.py": {
+   "source": "training/tiny_moe/variants/compare.py",
+   "sha256": "3b8c8564ee845703d25d26216965dcd77b8d90522ee969c8bb1f660142492b08",
+   "bytes": 3666,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/variants/grow.py": {
+   "source": "training/tiny_moe/variants/grow.py",
+   "sha256": "cd15af2d97ab7ba815529d97126d756373118424c364691c79a2974db79135f5",
+   "bytes": 23810,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/variants/routers.py": {
+   "source": "training/tiny_moe/variants/routers.py",
+   "sha256": "20bb7e55fc75cb81ff8865cb295877c8797ff43f9a24e3c83c759f4a0c5e6e3c",
+   "bytes": 12467,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/variants/train_variant.py": {
+   "source": "training/tiny_moe/variants/train_variant.py",
+   "sha256": "a9825862b024ad7e846010e5ff3b7852f0f25de958871a67fd642fa130757e5e",
+   "bytes": 1850,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/weights-release.json": {
+   "source": "training/tiny_moe/weights-release.json",
+   "sha256": "eb2f6df21d62d776a1dc7d8c40b728025563290950ec28a0a0de424ebccef3ef",
+   "bytes": 846,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/write.py": {
+   "source": "training/tiny_moe/write.py",
+   "sha256": "c58ade52176c496c97545a79ea88d10a604e51f22cf65ae6dcdd9ac0089d9d6e",
+   "bytes": 5150,
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
   },
   "training/tiny_vlm/__init__.py": {
    "source": "training/tiny_vlm/__init__.py",
@@ -19679,6 +20321,11 @@
    "commit": "230b70d02545d7c4600c6299fba541e0f72db62f",
    "files": 3166,
    "how": "tools/labs/publish.py --only tiny-vlm; each Tiny VLM entry names its course commit"
+  },
+  "tiny-moe": {
+   "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5",
+   "files": 107,
+   "how": "tools/labs/publish.py --only tiny-moe; each Tiny MoE entry names its course commit"
   }
  }
 }

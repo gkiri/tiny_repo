@@ -1,0 +1,230 @@
+{
+ "what": "Small inputs for Tiny MoE's Build notebooks, written by make_fixtures.py",
+ "licences": {
+  "scenes": "SimpleStories/SimpleStories, MIT (stories written by an OpenAI model)",
+  "doodles": "Quick, Draw! by Google, CC BY 4.0 (https://quickdraw.withgoogle.com/data)",
+  "tunes": "sander-wood/irishman, MIT"
+ },
+ "sources": {
+  "merges.txt": "ff3bb83926553570d5a6597e5173e841fbfa430505932891b3e54db946f22951",
+  "val.tokens.npy": "856d4c4d07948ebd3a7e1da6b5921ac13782d35693d44368f7e6771f566bd66d",
+  "val.doc.npy": "01946d622ecf6989483ccad8687ebc825932f9931829fa2a50c9617998b35e4d",
+  "val.craft.npy": "dfe6437d7460e30af30d0a843aa3241c8016b7fea422d01f0525930e318dcc75",
+  "heldout_doodles.jsonl": "21511d972cc7f25b3069d65f8240001594c5d2caf6e1702c46e2de33b76c8595",
+  "heldout_tunes.jsonl": "3a50f6b469fc0b875e903c8a0134b9411e8c59b9f57ee6a6b1c99390009878d6",
+  "scenes_val.jsonl.gz": "c1203abe50511246632edee852e1b9c02bb452df9ba64c17523a389af8c6d62b",
+  "sun.head3500.ndjson": "f45a9e903a4d15ddd0e00c464764eecc95f14a167c1aecf94fe2a56d127416a2",
+  "x3_facts.json": "d2c036cc93131c3bcaaf8515b8d96a2facaab8473377187838ea735dbcd54900"
+ },
+ "show": {
+  "scene": "Suddenly, the walls of the room begin to shimmer. Rita feels a rush of wind and gasps. \"What is happening?\" she shouts. A door appears, glowing with light. \"Step through,\" a voice calls. She hesitates, thinking of her lost cat.",
+  "guest": "cat",
+  "twin": "book",
+  "twin_scene": "Suddenly, the walls of the room begin to shimmer. Rita feels a rush of wind and gasps. \"What is happening?\" she shouts. A door appears, glowing with light. \"Step through,\" a voice calls. She hesitates, thinking of her lost book.",
+  "source": "scenes_val.jsonl.gz id cd20aa35a79805d2"
+ },
+ "raw_drawing": {
+  "word": "sun",
+  "key_id": "5712076074909696",
+  "recognized": true,
+  "drawing": [
+   [
+    [
+     180,
+     142,
+     116,
+     103,
+     95,
+     92,
+     104,
+     120,
+     142,
+     179,
+     196,
+     207,
+     211,
+     212,
+     204,
+     194,
+     178
+    ],
+    [
+     38,
+     34,
+     41,
+     51,
+     70,
+     94,
+     106,
+     115,
+     123,
+     125,
+     116,
+     104,
+     95,
+     72,
+     53,
+     47,
+     45
+    ]
+   ],
+   [
+    [
+     190,
+     215,
+     255
+    ],
+    [
+     40,
+     30,
+     6
+    ]
+   ],
+   [
+    [
+     146,
+     145
+    ],
+    [
+     32,
+     3
+    ]
+   ],
+   [
+    [
+     112,
+     102,
+     55
+    ],
+    [
+     36,
+     25,
+     0
+    ]
+   ],
+   [
+    [
+     91,
+     65,
+     0
+    ],
+    [
+     72,
+     66,
+     65
+    ]
+   ],
+   [
+    [
+     108,
+     88,
+     46
+    ],
+    [
+     110,
+     128,
+     154
+    ]
+   ],
+   [
+    [
+     148,
+     146
+    ],
+    [
+     122,
+     167
+    ]
+   ],
+   [
+    [
+     209,
+     209,
+     215,
+     229
+    ],
+    [
+     99,
+     106,
+     115,
+     126
+    ]
+   ]
+  ]
+ },
+ "doodles": [
+  {
+   "guest": "sun",
+   "doodle": "sFnDfCZEWGTIQOPRPYQaSdUeYgfgmdtZyTzNvEsCpBkE,VGQBOAMA,RONNHMENAP,SWPWLYDdAh,TdPhPl,Zfclem,lepi,dHbJZNYS,kJjL"
+  },
+  {
+   "guest": "cat",
+   "doodle": "oQmPaNUNONHREVBcBmDpHuMxTzdzmuqrtovkwgvWuVtToS,kPqEtAvBvKsT,MPBBADAMCTDV,iUhVgZiajakUjS,PWNYObTcUYUWSVPV,ZhYkYocodnemeicgbfaf,ehhhrd"
+  },
+  {
+   "guest": "house",
+   "doodle": "DZAyGzOzlvpunULVCZIUWFcAgIkS"
+  },
+  {
+   "guest": "fish",
+   "doodle": "TIbDiAnArBwCyFzJwOpWmYkYZYUWPTBFBTAXETXHbDcB"
+  },
+  {
+   "guest": "star",
+   "doodle": "AwRPWBYAZDfZosrzlwgsYkCVQQxKrPjZdfTmKqDw"
+  },
+  {
+   "guest": "moon",
+   "doodle": "TAPBLEFKATAbEpIvLwTzcygxmuprtnxfwXsNoIfCcBQB"
+  }
+ ],
+ "tunes": [
+  {
+   "tune": "M:2/2\nK:G\nB/A/|:G2 EG DGBG|DGBG AGEG|G2 EG DGBc|dBAc BG G2:|Bd d2 ec c2|dBGB AGED|Bd d2 efge|dBAc BG G2|Bd d2 ec c2|dBGB AGED|Bdef gage|dBAc BGAF|]"
+  },
+  {
+   "tune": "M:2/2\nK:D\nFAAA BAFA|dfed B2 A2|FAAA BAFA|dfed B2 A2|FAAA BAFA|dfed B2 (3def|g2 ge f2 fe|dfed B2 A2::faaa baaf|gfed B2 A2|faaa baaf|gfed B2 A2|faaa baaf|gfed B2 (3def|g2 ge f2 fe|dfed B2 A2:|"
+  },
+  {
+   "tune": "M:4/4\nK:D\nF2 D2 A,2 D2|FEFG F4|D6 B,B,|A,8|F2 D2 A,2 D2|FEFG F4|F6 EE|D8|A6 FA|A2 F2 E2 D2|D6 B,B,|A,8|A,2 B,2 D2 DE|FEFG F4|F6 EE|D8||"
+  },
+  {
+   "tune": "M:6/8\nK:G\n|:G,B,D GBd|b3 bfa|gfg Bcd|c3{d} cBc|DFA{e} d^cd|fef a2 g|1{g} fef ABc|ed^c{e} dBG:|2{g} fed bfa|g3 g3|:GBd gdB|Ace a2 g|faf ABc|ed^c{e} dBG|DGB{e} dBG|Ace a2 g|{g} fed bfa|g3 g3:|"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "5cdb6c60460ab6a3",
+   "guest": "butterfly",
+   "first_mention": true,
+   "scene": "Suddenly, a boy found himself lost in an enchanted forest. The trees stood tall and wise, watching him with ancient eyes. He had wandered away from home, chasing a bright butterfly."
+  },
+  {
+   "id": "2551e0fb8ceff8e8",
+   "guest": "book",
+   "first_mention": false,
+   "scene": "Accidentally, he stumbled upon a forgotten trail while walking home. Samuel, who had faced many hardships, felt a tug of curiosity. He had lost his home in a fire last year, and life had been hard since. But he wanted to believe in something better. As he walked along the path, he discovered a small cave hidden by vines.\n\nInside the cave, he found something incredible: a chest full of old books and letters. His heart raced with excitement. These treasures seemed to whisper stories of the past. They belonged to a family that had once lived nearby. Samuel carefully opened a letter and read about their dreams and hopes. He felt a deep connection to their words.\n\nEach day, he returned to the cave, learning from the letters and the books. They filled him with hope and courage. Samuel began to write his own story, sharing his thoughts and dreams on paper. The letters reminded him that others had faced trials too, and they had found strength in their words.\n\nOne day, while writing, he found a note tucked inside a book."
+  },
+  {
+   "id": "5ed461ec08289b59",
+   "guest": "moon",
+   "first_mention": true,
+   "scene": "From the edge of the forest, the launch site glowed brightly. Emmanuel checked his watch, feeling nervous. The day had finally come to send a rover to a distant moon."
+  }
+ ],
+ "val_rows": {
+  "rows": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   10,
+   12
+  ],
+  "from": "val.tokens.npy, val.doc.npy, val.craft.npy: rows 0-7, then the first 2 rows holding a tune"
+ }
+}

@@ -1,0 +1,711 @@
+{
+ "what": "X18 Sort the tokens: every number the optional lesson draws (keys x18.*), written by training/tiny_moe/x18_facts.py from J0's T4 timing and designs_time.py's CPU record",
+ "keys": "x18",
+ "script": "training/tiny_moe/x18_facts.py",
+ "madeUp": false,
+ "status": "read",
+ "rules": {
+  "t4Statistic": "the slowest of three windows of 100 training steps (forward, backward, AdamW, fp16 autocast), after 15 warm-up steps, on a freshly initialised Troupe; peak memory = torch.cuda.max_memory_allocated in GiB",
+  "t4Label": "A faster than B when A's slowest window is quicker than B's quickest; slower when A's quickest is slower than B's slowest; else too close to call",
+  "cpuStatistic": "median of the samples; spread = interquartile range (25th to 75th percentile); milliseconds, 4 significant figures",
+  "cpuLabel": "A faster than B when A's 75th percentile is below B's 25th; slower when A's 25th is above B's 75th; else too close to call (the interquartile ranges overlap)",
+  "pairKeys": "a_vs_b.label is a's label against b; ratio / medianRatio = b's time / a's time",
+  "padding": "C = busiest expert's count rounded up to 64; seats = 8 x C; notRealPerReal = (seats - 2 x real tokens) / (2 x real tokens), padding positions counted as seats without a real assignment; each count names its model and rows (countedOn); freshRow and freshBatch are the same rows on a freshly initialised Troupe, the state J0's T4 timing began from",
+  "notCause": "the times and the empty seats are recorded apart; nothing here says how much of a time the empty seats explain",
+  "oneTokenModel": "the whole model, one token at a time with write.py's key-value cache (the way generation runs), seconds per token over a written show",
+  "oneTokenLayer": "layer 1's mixture alone on one token's vector"
+ },
+ "t4": {
+  "file": "training/tiny_moe/records/j0_probe_v2/results.json",
+  "sha256": "02a805c42a09f2743461d98e5e2ab767d49a859cdb5824a9021ccc4391ee0457",
+  "commit": "3f1e895999b958236cc1693eaab0ffb4baf462fd",
+  "job": "moe-j0-probe",
+  "card": "Tesla T4",
+  "cardIndex": 0,
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "seed": "torch.manual_seed(1) before building each model (jobs/j0_probe/main.py time_one)",
+  "code": "training/tiny_moe/jobs/j0_probe/main.py time_one",
+  "equalityNote": "gpu_equality is J0's own check on an untrained model: fp32 and fp16 logits of sorted and padded against the loop, and the share of chosen experts that agree"
+ },
+ "cpu": {
+  "file": "training/tiny_moe/records/x18_designs_v1/designs.json",
+  "sha256": "240ed3bb6aab3f7d2fa3968c400d79f090c47a4d98440893410a38221255f5f1",
+  "commit": "aae94c75b8906686c24aedf1b3cf74117c41c60f",
+  "modelPyClean": true,
+  "machine": {
+   "cpu": "AMD EPYC-Genoa Processor",
+   "logicalCpus": 8,
+   "torchThreads": 4,
+   "torchInteropThreads": 8,
+   "python": "3.12.3",
+   "torch": "2.10.0+cpu",
+   "precision": "float32",
+   "cap": "flock heavy.lock; systemd-run MemoryMax=3200M MemorySwapMax=0; nice -n 19 (LANE-RULES Machine)",
+   "loadAverageAtStart": [2.46, 2.39, 1.64]
+  },
+  "loadAverageAtEnd": [5.09, 3.84, 2.36],
+  "checkpointSha256": "695a36dfc24bc7a981805aa3aaa82e5fbb46ae88ef7422dd9cbb938df8294d2c",
+  "step": 11926,
+  "seed": "torch.manual_seed(0) at start; the show's sampler seed 1 (write.py)",
+  "code": "training/tiny_moe/probes/designs_time.py",
+  "reproduce": "under the heavy lock and memory cap (LANE-RULES Machine): python -B training/tiny_moe/probes/designs_time.py --threads 4"
+ },
+ "fresh": {
+  "file": "training/tiny_moe/records/x18_designs_v1/fresh_padding.json",
+  "sha256": "4dda76b36b6d10b70ccd9cc51e0eb3e83753fa29e78fdf445553757c21871f13",
+  "commit": "514f7d5eb3f9b1a9736894681eec5d87589aa8a8",
+  "model": {
+   "state": "freshly initialised, untrained",
+   "seed": 1,
+   "built": "torch.manual_seed(1); model.build('troupe') (jobs/j0_probe/main.py time_one)"
+  },
+  "code": "training/tiny_moe/probes/designs_time.py --fresh-count"
+ },
+ "facts": {
+  "x18.cpu.name": "AMD EPYC-Genoa Processor",
+  "x18.cpu.oneToken.layer.loop.medianMs": 0.4204,
+  "x18.cpu.oneToken.layer.loop.spreadMs": [0.3971, 0.4608],
+  "x18.cpu.oneToken.layer.loop_vs_padded.label": "faster",
+  "x18.cpu.oneToken.layer.loop_vs_padded.medianRatio": 10.4,
+  "x18.cpu.oneToken.layer.loop_vs_sorted.label": "too close to call",
+  "x18.cpu.oneToken.layer.loop_vs_sorted.medianRatio": 0.912,
+  "x18.cpu.oneToken.layer.padded.medianMs": 4.388,
+  "x18.cpu.oneToken.layer.padded.spreadMs": [4.251, 4.547],
+  "x18.cpu.oneToken.layer.repeats": 200,
+  "x18.cpu.oneToken.layer.sorted.medianMs": 0.3833,
+  "x18.cpu.oneToken.layer.sorted.spreadMs": [0.365, 0.4169],
+  "x18.cpu.oneToken.layer.sorted_vs_padded.label": "faster",
+  "x18.cpu.oneToken.layer.sorted_vs_padded.medianRatio": 11.4,
+  "x18.cpu.oneToken.layer.vectors": 64,
+  "x18.cpu.oneToken.model.kvCache": true,
+  "x18.cpu.oneToken.model.loop.medianMs": 7.355,
+  "x18.cpu.oneToken.model.loop.spreadMs": [7.046, 7.624],
+  "x18.cpu.oneToken.model.loop.tokensPerSecond": 136,
+  "x18.cpu.oneToken.model.loop_vs_padded.label": "faster",
+  "x18.cpu.oneToken.model.loop_vs_padded.medianRatio": 4.15,
+  "x18.cpu.oneToken.model.loop_vs_sorted.label": "too close to call",
+  "x18.cpu.oneToken.model.loop_vs_sorted.medianRatio": 0.994,
+  "x18.cpu.oneToken.model.padded.medianMs": 30.52,
+  "x18.cpu.oneToken.model.padded.spreadMs": [29.98, 31.11],
+  "x18.cpu.oneToken.model.padded.tokensPerSecond": 33,
+  "x18.cpu.oneToken.model.repeats": 15,
+  "x18.cpu.oneToken.model.showTokens": 116,
+  "x18.cpu.oneToken.model.sorted.medianMs": 7.309,
+  "x18.cpu.oneToken.model.sorted.spreadMs": [7.057, 7.61],
+  "x18.cpu.oneToken.model.sorted.tokensPerSecond": 137,
+  "x18.cpu.oneToken.model.sorted_vs_padded.label": "faster",
+  "x18.cpu.oneToken.model.sorted_vs_padded.medianRatio": 4.18,
+  "x18.cpu.oneToken.model.steps": 115,
+  "x18.cpu.precision": "float32",
+  "x18.cpu.row.loop.medianMs": 80.53,
+  "x18.cpu.row.loop.positionsPerSecond": 6358,
+  "x18.cpu.row.loop.spreadMs": [77.72, 82.69],
+  "x18.cpu.row.loop_vs_padded.label": "faster",
+  "x18.cpu.row.loop_vs_padded.medianRatio": 1.19,
+  "x18.cpu.row.loop_vs_sorted.label": "too close to call",
+  "x18.cpu.row.loop_vs_sorted.medianRatio": 0.95,
+  "x18.cpu.row.padded.medianMs": 95.51,
+  "x18.cpu.row.padded.positionsPerSecond": 5361,
+  "x18.cpu.row.padded.spreadMs": [93.36, 97.8],
+  "x18.cpu.row.repeats": 30,
+  "x18.cpu.row.sorted.medianMs": 76.46,
+  "x18.cpu.row.sorted.positionsPerSecond": 6696,
+  "x18.cpu.row.sorted.spreadMs": [75.38, 79.06],
+  "x18.cpu.row.sorted_vs_padded.label": "faster",
+  "x18.cpu.row.sorted_vs_padded.medianRatio": 1.25,
+  "x18.cpu.row.tokens": 512,
+  "x18.cpu.row.validationRow": 12,
+  "x18.cpu.threads": 4,
+  "x18.oneTokenPlaces.loop.expertsAsked": 8,
+  "x18.oneTokenPlaces.loop.expertsRun": 2,
+  "x18.oneTokenPlaces.padded.C": 64,
+  "x18.oneTokenPlaces.padded.realAssignments": 2,
+  "x18.oneTokenPlaces.padded.seatsLaidOut": 512,
+  "x18.oneTokenPlaces.rule": "counted while the real code ran on one token's vector: the loop's torch.where calls (one per expert asked) and expert calls; sorted's torch.argsort input; padded's first torch.bmm input [experts, C, d]",
+  "x18.oneTokenPlaces.sorted.assignmentsSorted": 2,
+  "x18.oneTokenPlaces.sorted.expertsRun": 2,
+  "x18.padding.batch.allLayers.notRealPerReal": 0.51,
+  "x18.padding.batch.allLayers.realAssignments": 387108,
+  "x18.padding.batch.allLayers.seats": 585216,
+  "x18.padding.batch.countedOn": "the trained Troupe (troupe-s1, the race's last checkpoint), validation rows 0 to 63 together",
+  "x18.padding.batch.layer1.C": 17728,
+  "x18.padding.batch.layer1.busiest": 17674,
+  "x18.padding.batch.layer1.counts": [9497, 5525, 6002, 10517, 6997, 17674, 4290, 5034],
+  "x18.padding.batch.layer1.notRealPerReal": 1.2,
+  "x18.padding.batch.layer1.realAssignments": 64518,
+  "x18.padding.batch.layer1.seats": 141824,
+  "x18.padding.batch.layer2.C": 11712,
+  "x18.padding.batch.layer2.busiest": 11671,
+  "x18.padding.batch.layer2.counts": [5845, 6436, 7935, 10110, 6447, 8555, 11671, 8537],
+  "x18.padding.batch.layer2.notRealPerReal": 0.45,
+  "x18.padding.batch.layer2.realAssignments": 64518,
+  "x18.padding.batch.layer2.seats": 93696,
+  "x18.padding.batch.layer3.C": 14016,
+  "x18.padding.batch.layer3.busiest": 13984,
+  "x18.padding.batch.layer3.counts": [6123, 8932, 7460, 4895, 5028, 13984, 8828, 10286],
+  "x18.padding.batch.layer3.notRealPerReal": 0.74,
+  "x18.padding.batch.layer3.realAssignments": 64518,
+  "x18.padding.batch.layer3.seats": 112128,
+  "x18.padding.batch.layer4.C": 9664,
+  "x18.padding.batch.layer4.busiest": 9637,
+  "x18.padding.batch.layer4.counts": [9510, 7162, 8230, 9021, 8080, 5696, 8200, 9637],
+  "x18.padding.batch.layer4.notRealPerReal": 0.2,
+  "x18.padding.batch.layer4.realAssignments": 64518,
+  "x18.padding.batch.layer4.seats": 77312,
+  "x18.padding.batch.layer5.C": 10816,
+  "x18.padding.batch.layer5.busiest": 10804,
+  "x18.padding.batch.layer5.counts": [6749, 8145, 6331, 8433, 6503, 10804, 10683, 7888],
+  "x18.padding.batch.layer5.notRealPerReal": 0.34,
+  "x18.padding.batch.layer5.realAssignments": 64518,
+  "x18.padding.batch.layer5.seats": 86528,
+  "x18.padding.batch.layer6.C": 9216,
+  "x18.padding.batch.layer6.busiest": 9206,
+  "x18.padding.batch.layer6.counts": [8769, 9206, 8036, 9191, 8107, 8883, 8811, 4533],
+  "x18.padding.batch.layer6.notRealPerReal": 0.14,
+  "x18.padding.batch.layer6.realAssignments": 64518,
+  "x18.padding.batch.layer6.seats": 73728,
+  "x18.padding.batch.notRealPerReal.least": 0.14,
+  "x18.padding.batch.notRealPerReal.most": 1.2,
+  "x18.padding.batch.positions": 32768,
+  "x18.padding.batch.realTokens": 32259,
+  "x18.padding.batch.rows": [0, 63],
+  "x18.padding.freshBatch.allLayers.notRealPerReal": 0.85,
+  "x18.padding.freshBatch.allLayers.realAssignments": 387108,
+  "x18.padding.freshBatch.allLayers.seats": 716288,
+  "x18.padding.freshBatch.countedOn": "a freshly initialised Troupe (J0's seed 1, untrained), validation rows 0 to 63 together",
+  "x18.padding.freshBatch.layer1.C": 11008,
+  "x18.padding.freshBatch.layer1.busiest": 10968,
+  "x18.padding.freshBatch.layer1.counts": [10968, 6906, 6272, 8487, 8690, 10620, 6861, 6732],
+  "x18.padding.freshBatch.layer1.notRealPerReal": 0.36,
+  "x18.padding.freshBatch.layer1.realAssignments": 64518,
+  "x18.padding.freshBatch.layer1.seats": 88064,
+  "x18.padding.freshBatch.layer2.C": 14080,
+  "x18.padding.freshBatch.layer2.busiest": 14048,
+  "x18.padding.freshBatch.layer2.counts": [4602, 6932, 7744, 4958, 8637, 14048, 6971, 11644],
+  "x18.padding.freshBatch.layer2.notRealPerReal": 0.75,
+  "x18.padding.freshBatch.layer2.realAssignments": 64518,
+  "x18.padding.freshBatch.layer2.seats": 112640,
+  "x18.padding.freshBatch.layer3.C": 14464,
+  "x18.padding.freshBatch.layer3.busiest": 14426,
+  "x18.padding.freshBatch.layer3.counts": [4542, 14426, 8615, 9027, 2415, 10537, 3792, 12182],
+  "x18.padding.freshBatch.layer3.notRealPerReal": 0.79,
+  "x18.padding.freshBatch.layer3.realAssignments": 64518,
+  "x18.padding.freshBatch.layer3.seats": 115712,
+  "x18.padding.freshBatch.layer4.C": 14976,
+  "x18.padding.freshBatch.layer4.busiest": 14935,
+  "x18.padding.freshBatch.layer4.counts": [9599, 14935, 7093, 1534, 12990, 3424, 6747, 9214],
+  "x18.padding.freshBatch.layer4.notRealPerReal": 0.86,
+  "x18.padding.freshBatch.layer4.realAssignments": 64518,
+  "x18.padding.freshBatch.layer4.seats": 119808,
+  "x18.padding.freshBatch.layer5.C": 14848,
+  "x18.padding.freshBatch.layer5.busiest": 14834,
+  "x18.padding.freshBatch.layer5.counts": [8790, 14834, 3010, 5553, 13010, 5872, 3204, 11263],
+  "x18.padding.freshBatch.layer5.notRealPerReal": 0.84,
+  "x18.padding.freshBatch.layer5.realAssignments": 64518,
+  "x18.padding.freshBatch.layer5.seats": 118784,
+  "x18.padding.freshBatch.layer6.C": 20160,
+  "x18.padding.freshBatch.layer6.busiest": 20125,
+  "x18.padding.freshBatch.layer6.counts": [1585, 20125, 16308, 2684, 5633, 13178, 1215, 4808],
+  "x18.padding.freshBatch.layer6.notRealPerReal": 1.5,
+  "x18.padding.freshBatch.layer6.realAssignments": 64518,
+  "x18.padding.freshBatch.layer6.seats": 161280,
+  "x18.padding.freshBatch.notRealPerReal.least": 0.36,
+  "x18.padding.freshBatch.notRealPerReal.most": 1.5,
+  "x18.padding.freshBatch.positions": 32768,
+  "x18.padding.freshBatch.realTokens": 32259,
+  "x18.padding.freshBatch.rows": [0, 63],
+  "x18.padding.freshRow.allLayers.notRealPerReal": 1.42,
+  "x18.padding.freshRow.allLayers.realAssignments": 6144,
+  "x18.padding.freshRow.allLayers.seats": 14848,
+  "x18.padding.freshRow.countedOn": "a freshly initialised Troupe (J0's seed 1, untrained), validation row 12 alone",
+  "x18.padding.freshRow.layer1.C": 320,
+  "x18.padding.freshRow.layer1.busiest": 261,
+  "x18.padding.freshRow.layer1.counts": [261, 120, 138, 194, 87, 72, 64, 88],
+  "x18.padding.freshRow.layer1.notRealPerReal": 1.5,
+  "x18.padding.freshRow.layer1.realAssignments": 1024,
+  "x18.padding.freshRow.layer1.seats": 2560,
+  "x18.padding.freshRow.layer2.C": 256,
+  "x18.padding.freshRow.layer2.busiest": 211,
+  "x18.padding.freshRow.layer2.counts": [45, 145, 99, 75, 160, 201, 88, 211],
+  "x18.padding.freshRow.layer2.notRealPerReal": 1.0,
+  "x18.padding.freshRow.layer2.realAssignments": 1024,
+  "x18.padding.freshRow.layer2.seats": 2048,
+  "x18.padding.freshRow.layer3.C": 256,
+  "x18.padding.freshRow.layer3.busiest": 240,
+  "x18.padding.freshRow.layer3.counts": [124, 101, 236, 93, 17, 165, 48, 240],
+  "x18.padding.freshRow.layer3.notRealPerReal": 1.0,
+  "x18.padding.freshRow.layer3.realAssignments": 1024,
+  "x18.padding.freshRow.layer3.seats": 2048,
+  "x18.padding.freshRow.layer4.C": 320,
+  "x18.padding.freshRow.layer4.busiest": 303,
+  "x18.padding.freshRow.layer4.counts": [185, 161, 303, 43, 68, 9, 16, 239],
+  "x18.padding.freshRow.layer4.notRealPerReal": 1.5,
+  "x18.padding.freshRow.layer4.realAssignments": 1024,
+  "x18.padding.freshRow.layer4.seats": 2560,
+  "x18.padding.freshRow.layer5.C": 384,
+  "x18.padding.freshRow.layer5.busiest": 380,
+  "x18.padding.freshRow.layer5.counts": [73, 103, 6, 32, 335, 380, 3, 92],
+  "x18.padding.freshRow.layer5.notRealPerReal": 2.0,
+  "x18.padding.freshRow.layer5.realAssignments": 1024,
+  "x18.padding.freshRow.layer5.seats": 3072,
+  "x18.padding.freshRow.layer6.C": 320,
+  "x18.padding.freshRow.layer6.busiest": 286,
+  "x18.padding.freshRow.layer6.counts": [11, 286, 159, 141, 245, 120, 19, 43],
+  "x18.padding.freshRow.layer6.notRealPerReal": 1.5,
+  "x18.padding.freshRow.layer6.realAssignments": 1024,
+  "x18.padding.freshRow.layer6.seats": 2560,
+  "x18.padding.freshRow.notRealPerReal.least": 1.0,
+  "x18.padding.freshRow.notRealPerReal.most": 2.0,
+  "x18.padding.freshRow.positions": 512,
+  "x18.padding.freshRow.realTokens": 512,
+  "x18.padding.freshRow.rows": [12],
+  "x18.padding.oneToken.C": 64,
+  "x18.padding.oneToken.countedOn": "any Troupe: one token alone (arithmetic of the rounding, the same for every model)",
+  "x18.padding.oneToken.notRealPerReal": 255.0,
+  "x18.padding.oneToken.realAssignments": 2,
+  "x18.padding.oneToken.seats": 512,
+  "x18.padding.row.allLayers.notRealPerReal": 1.17,
+  "x18.padding.row.allLayers.realAssignments": 6144,
+  "x18.padding.row.allLayers.seats": 13312,
+  "x18.padding.row.countedOn": "the trained Troupe (troupe-s1, the race's last checkpoint), validation row 12 alone",
+  "x18.padding.row.layer1.C": 320,
+  "x18.padding.row.layer1.busiest": 314,
+  "x18.padding.row.layer1.counts": [144, 114, 142, 314, 79, 105, 28, 98],
+  "x18.padding.row.layer1.notRealPerReal": 1.5,
+  "x18.padding.row.layer1.realAssignments": 1024,
+  "x18.padding.row.layer1.seats": 2560,
+  "x18.padding.row.layer2.C": 192,
+  "x18.padding.row.layer2.busiest": 186,
+  "x18.padding.row.layer2.counts": [119, 65, 105, 165, 149, 86, 149, 186],
+  "x18.padding.row.layer2.notRealPerReal": 0.5,
+  "x18.padding.row.layer2.realAssignments": 1024,
+  "x18.padding.row.layer2.seats": 1536,
+  "x18.padding.row.layer3.C": 320,
+  "x18.padding.row.layer3.busiest": 258,
+  "x18.padding.row.layer3.counts": [107, 66, 110, 89, 85, 258, 174, 135],
+  "x18.padding.row.layer3.notRealPerReal": 1.5,
+  "x18.padding.row.layer3.realAssignments": 1024,
+  "x18.padding.row.layer3.seats": 2560,
+  "x18.padding.row.layer4.C": 192,
+  "x18.padding.row.layer4.busiest": 189,
+  "x18.padding.row.layer4.counts": [78, 125, 129, 181, 189, 120, 135, 67],
+  "x18.padding.row.layer4.notRealPerReal": 0.5,
+  "x18.padding.row.layer4.realAssignments": 1024,
+  "x18.padding.row.layer4.seats": 1536,
+  "x18.padding.row.layer5.C": 256,
+  "x18.padding.row.layer5.busiest": 255,
+  "x18.padding.row.layer5.counts": [95, 177, 58, 141, 60, 136, 255, 102],
+  "x18.padding.row.layer5.notRealPerReal": 1.0,
+  "x18.padding.row.layer5.realAssignments": 1024,
+  "x18.padding.row.layer5.seats": 2048,
+  "x18.padding.row.layer6.C": 384,
+  "x18.padding.row.layer6.busiest": 334,
+  "x18.padding.row.layer6.counts": [41, 276, 145, 334, 67, 82, 49, 30],
+  "x18.padding.row.layer6.notRealPerReal": 2.0,
+  "x18.padding.row.layer6.realAssignments": 1024,
+  "x18.padding.row.layer6.seats": 3072,
+  "x18.padding.row.notRealPerReal.least": 0.5,
+  "x18.padding.row.notRealPerReal.most": 2.0,
+  "x18.padding.row.positions": 512,
+  "x18.padding.row.realTokens": 512,
+  "x18.padding.row.rows": [12],
+  "x18.parity.allGiveLoopOutputs": true,
+  "x18.parity.largestAbsDiff": 5.7220458984375e-06,
+  "x18.parity.padded.givesLoopOutputs": true,
+  "x18.parity.padded.oneToken.layer.outputMaxAbsDiff": 1.1920928955078125e-06,
+  "x18.parity.padded.oneToken.model.logitsMaxAbsDiff": 5.7220458984375e-06,
+  "x18.parity.padded.oneToken.model.sameShowWritten": true,
+  "x18.parity.padded.row.chosenEqual": true,
+  "x18.parity.padded.row.logitsMaxAbsDiff": 5.7220458984375e-06,
+  "x18.parity.sorted.givesLoopOutputs": true,
+  "x18.parity.sorted.oneToken.layer.outputMaxAbsDiff": 0.0,
+  "x18.parity.sorted.oneToken.model.logitsMaxAbsDiff": 0.0,
+  "x18.parity.sorted.oneToken.model.sameShowWritten": true,
+  "x18.parity.sorted.row.chosenEqual": true,
+  "x18.parity.sorted.row.logitsMaxAbsDiff": 0.0,
+  "x18.t4.card": "Tesla T4",
+  "x18.t4.equality.fp16.padded.chosenEqual": 0.16666666666666666,
+  "x18.t4.equality.fp16.padded.logitsMaxAbsDiff": 0.17657470703125,
+  "x18.t4.equality.fp16.sorted.chosenEqual": 1.0,
+  "x18.t4.equality.fp16.sorted.logitsMaxAbsDiff": 0.0,
+  "x18.t4.equality.fp32.padded.chosenEqual": 1.0,
+  "x18.t4.equality.fp32.padded.logitsMaxAbsDiff": 1.430511474609375e-06,
+  "x18.t4.equality.fp32.sorted.chosenEqual": 1.0,
+  "x18.t4.equality.fp32.sorted.logitsMaxAbsDiff": 0.0,
+  "x18.t4.loop.peakGb": 6.43,
+  "x18.t4.loop.positionsPerSecond": 79204,
+  "x18.t4.loop.secondsPerStep": 0.4137,
+  "x18.t4.loop.startupSeconds": 6.3,
+  "x18.t4.loop.windowsSeconds": [38.9, 40.55, 41.37],
+  "x18.t4.loop_vs_padded.label": "faster",
+  "x18.t4.loop_vs_padded.ratio": 1.13,
+  "x18.t4.loop_vs_paddedCompiled.label": "slower",
+  "x18.t4.loop_vs_paddedCompiled.ratio": 0.724,
+  "x18.t4.loop_vs_sorted.label": "too close to call",
+  "x18.t4.loop_vs_sorted.ratio": 0.95,
+  "x18.t4.loop_vs_sortedCompiled.label": "slower",
+  "x18.t4.loop_vs_sortedCompiled.ratio": 0.616,
+  "x18.t4.modelSay": "These T4 times are training steps (forward pass, backward pass and the AdamW update, in fp16) on a Troupe at the start of training, freshly initialised, not on the trained Troupe.",
+  "x18.t4.modelState": "freshly initialised (torch.manual_seed(1)), at the start of training",
+  "x18.t4.padded.peakGb": 8.19,
+  "x18.t4.padded.positionsPerSecond": 70203,
+  "x18.t4.padded.secondsPerStep": 0.4668,
+  "x18.t4.padded.startupSeconds": 7.6,
+  "x18.t4.padded.windowsSeconds": [46.68, 46.34, 46.19],
+  "x18.t4.paddedCompiled.peakGb": 6.74,
+  "x18.t4.paddedCompiled.positionsPerSecond": 109376,
+  "x18.t4.paddedCompiled.secondsPerStep": 0.2996,
+  "x18.t4.paddedCompiled.startupSeconds": 20.1,
+  "x18.t4.paddedCompiled.windowsSeconds": [29.52, 29.62, 29.96],
+  "x18.t4.padded_vs_paddedCompiled.label": "slower",
+  "x18.t4.padded_vs_paddedCompiled.ratio": 0.642,
+  "x18.t4.padded_vs_sortedCompiled.label": "slower",
+  "x18.t4.padded_vs_sortedCompiled.ratio": 0.546,
+  "x18.t4.positionsPerStep": 32768,
+  "x18.t4.rows": 64,
+  "x18.t4.sorted.peakGb": 6.43,
+  "x18.t4.sorted.positionsPerSecond": 83350,
+  "x18.t4.sorted.secondsPerStep": 0.3931,
+  "x18.t4.sorted.startupSeconds": 6.1,
+  "x18.t4.sorted.windowsSeconds": [38.82, 39.31, 39.27],
+  "x18.t4.sortedCompiled.peakGb": 4.98,
+  "x18.t4.sortedCompiled.positionsPerSecond": 128633,
+  "x18.t4.sortedCompiled.secondsPerStep": 0.2547,
+  "x18.t4.sortedCompiled.startupSeconds": 47.1,
+  "x18.t4.sortedCompiled.windowsSeconds": [24.58, 24.96, 25.47],
+  "x18.t4.sortedCompiled_vs_paddedCompiled.label": "faster",
+  "x18.t4.sortedCompiled_vs_paddedCompiled.ratio": 1.18,
+  "x18.t4.sorted_vs_padded.label": "faster",
+  "x18.t4.sorted_vs_padded.ratio": 1.19,
+  "x18.t4.sorted_vs_paddedCompiled.label": "slower",
+  "x18.t4.sorted_vs_paddedCompiled.ratio": 0.762,
+  "x18.t4.sorted_vs_sortedCompiled.label": "slower",
+  "x18.t4.sorted_vs_sortedCompiled.ratio": 0.648,
+  "x18.t4.statistic": "the slowest of three windows of 100 training steps (forward, backward, AdamW, fp16 autocast), after 15 warm-up steps, on a freshly initialised Troupe; peak memory = torch.cuda.max_memory_allocated in GiB"
+ },
+ "inputs": {
+  "training/tiny_moe/records/j0_probe_v2/results.json": "02a805c42a09f2743461d98e5e2ab767d49a859cdb5824a9021ccc4391ee0457",
+  "training/tiny_moe/records/x18_designs_v1/designs.json": "240ed3bb6aab3f7d2fa3968c400d79f090c47a4d98440893410a38221255f5f1",
+  "training/tiny_moe/records/x18_designs_v1/fresh_padding.json": "4dda76b36b6d10b70ccd9cc51e0eb3e83753fa29e78fdf445553757c21871f13"
+ },
+ "checks": [
+  {
+   "id": "T1",
+   "what": "J0's record is the real run (not a smoke) and holds the troupe timing part",
+   "pass": true
+  },
+  {
+   "id": "T2",
+   "what": "the troupe part timed 64 rows, three windows of 100 steps",
+   "pass": true
+  },
+  {
+   "id": "T3.loop",
+   "what": "loop: seconds per step is the slowest window / 100, positions per second 64 x 512 / that",
+   "pass": true
+  },
+  {
+   "id": "T3.sorted",
+   "what": "sorted: seconds per step is the slowest window / 100, positions per second 64 x 512 / that",
+   "pass": true
+  },
+  {
+   "id": "T3.padded",
+   "what": "padded: seconds per step is the slowest window / 100, positions per second 64 x 512 / that",
+   "pass": true
+  },
+  {
+   "id": "T3.sortedCompiled",
+   "what": "sortedCompiled: seconds per step is the slowest window / 100, positions per second 64 x 512 / that",
+   "pass": true
+  },
+  {
+   "id": "T3.paddedCompiled",
+   "what": "paddedCompiled: seconds per step is the slowest window / 100, positions per second 64 x 512 / that",
+   "pass": true
+  },
+  {
+   "id": "C1",
+   "what": "the CPU record read the race's troupe-s1 (sha256) at its last step",
+   "pass": true
+  },
+  {
+   "id": "C2",
+   "what": "model.py and fast.py were clean when the CPU record was made",
+   "pass": true
+  },
+  {
+   "id": "C3",
+   "what": "the CPU record read the race's validation rows (sha256 equal to the race run's)",
+   "pass": true
+  },
+  {
+   "id": "C6",
+   "what": "the probe was committed when the CPU record was made",
+   "pass": true
+  },
+  {
+   "id": "C4.row.loop",
+   "what": "row loop: median inside its spread, 30 samples kept",
+   "pass": true
+  },
+  {
+   "id": "C4.row.sorted",
+   "what": "row sorted: median inside its spread, 30 samples kept",
+   "pass": true
+  },
+  {
+   "id": "C4.row.padded",
+   "what": "row padded: median inside its spread, 30 samples kept",
+   "pass": true
+  },
+  {
+   "id": "C5.row.loop_vs_sorted",
+   "what": "row loop_vs_sorted: the record's label follows the written rule",
+   "pass": true
+  },
+  {
+   "id": "C5.row.loop_vs_padded",
+   "what": "row loop_vs_padded: the record's label follows the written rule",
+   "pass": true
+  },
+  {
+   "id": "C5.row.sorted_vs_padded",
+   "what": "row sorted_vs_padded: the record's label follows the written rule",
+   "pass": true
+  },
+  {
+   "id": "C4.oneTokenModel.loop",
+   "what": "oneToken.model loop: median inside its spread, 15 samples kept",
+   "pass": true
+  },
+  {
+   "id": "C4.oneTokenModel.sorted",
+   "what": "oneToken.model sorted: median inside its spread, 15 samples kept",
+   "pass": true
+  },
+  {
+   "id": "C4.oneTokenModel.padded",
+   "what": "oneToken.model padded: median inside its spread, 15 samples kept",
+   "pass": true
+  },
+  {
+   "id": "C5.oneTokenModel.loop_vs_sorted",
+   "what": "oneToken.model loop_vs_sorted: the record's label follows the written rule",
+   "pass": true
+  },
+  {
+   "id": "C5.oneTokenModel.loop_vs_padded",
+   "what": "oneToken.model loop_vs_padded: the record's label follows the written rule",
+   "pass": true
+  },
+  {
+   "id": "C5.oneTokenModel.sorted_vs_padded",
+   "what": "oneToken.model sorted_vs_padded: the record's label follows the written rule",
+   "pass": true
+  },
+  {
+   "id": "C4.oneTokenLayer.loop",
+   "what": "oneToken.layer loop: median inside its spread, 200 samples kept",
+   "pass": true
+  },
+  {
+   "id": "C4.oneTokenLayer.sorted",
+   "what": "oneToken.layer sorted: median inside its spread, 200 samples kept",
+   "pass": true
+  },
+  {
+   "id": "C4.oneTokenLayer.padded",
+   "what": "oneToken.layer padded: median inside its spread, 200 samples kept",
+   "pass": true
+  },
+  {
+   "id": "C5.oneTokenLayer.loop_vs_sorted",
+   "what": "oneToken.layer loop_vs_sorted: the record's label follows the written rule",
+   "pass": true
+  },
+  {
+   "id": "C5.oneTokenLayer.loop_vs_padded",
+   "what": "oneToken.layer loop_vs_padded: the record's label follows the written rule",
+   "pass": true
+  },
+  {
+   "id": "C5.oneTokenLayer.sorted_vs_padded",
+   "what": "oneToken.layer sorted_vs_padded: the record's label follows the written rule",
+   "pass": true
+  },
+  {
+   "id": "P1.row.1",
+   "what": "padding row layer 1: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P1.row.2",
+   "what": "padding row layer 2: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P1.row.3",
+   "what": "padding row layer 3: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P1.row.4",
+   "what": "padding row layer 4: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P1.row.5",
+   "what": "padding row layer 5: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P1.row.6",
+   "what": "padding row layer 6: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P1.batch.1",
+   "what": "padding batch layer 1: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P1.batch.2",
+   "what": "padding batch layer 2: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P1.batch.3",
+   "what": "padding batch layer 3: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P1.batch.4",
+   "what": "padding batch layer 4: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P1.batch.5",
+   "what": "padding batch layer 5: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P1.batch.6",
+   "what": "padding batch layer 6: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P2",
+   "what": "one token: C = 64, 512 seats for 2 real assignments",
+   "pass": true
+  },
+  {
+   "id": "O1",
+   "what": "one token, counted from the running code: the loop asks all 8 experts and runs 2; sorted sorts 2 assignments and runs 2 experts; padded lays out 8 x 64 seats",
+   "pass": true,
+   "loop": {
+    "expertsRun": 2,
+    "rowsThroughExperts": 2,
+    "expertsAsked": 8
+   },
+   "sorted": {
+    "expertsRun": 2,
+    "rowsThroughExperts": 2,
+    "assignmentsSorted": 2
+   },
+   "padded": {
+    "expertsRun": 0,
+    "rowsThroughExperts": 512,
+    "assignmentsSorted": 2,
+    "bmmInput": [8, 64, 256],
+    "seatsLaidOut": 512
+   }
+  },
+  {
+   "id": "Q1",
+   "what": "sorted and padded give the loop's outputs on the CPU inputs (same experts, same show)",
+   "pass": true
+  },
+  {
+   "id": "F1",
+   "what": "the fresh count's model is J0's: torch.manual_seed(1), then build('troupe'), untrained",
+   "pass": true
+  },
+  {
+   "id": "F2",
+   "what": "model.py was clean when the fresh count was made",
+   "pass": true
+  },
+  {
+   "id": "F3",
+   "what": "the fresh count read the race's validation rows",
+   "pass": true
+  },
+  {
+   "id": "P3.freshRow.1",
+   "what": "padding freshRow layer 1: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P3.freshRow.2",
+   "what": "padding freshRow layer 2: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P3.freshRow.3",
+   "what": "padding freshRow layer 3: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P3.freshRow.4",
+   "what": "padding freshRow layer 4: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P3.freshRow.5",
+   "what": "padding freshRow layer 5: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P3.freshRow.6",
+   "what": "padding freshRow layer 6: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P3.freshBatch.1",
+   "what": "padding freshBatch layer 1: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P3.freshBatch.2",
+   "what": "padding freshBatch layer 2: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P3.freshBatch.3",
+   "what": "padding freshBatch layer 3: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P3.freshBatch.4",
+   "what": "padding freshBatch layer 4: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P3.freshBatch.5",
+   "what": "padding freshBatch layer 5: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "P3.freshBatch.6",
+   "what": "padding freshBatch layer 6: C rounds the busiest up to 64; seats 8 x C",
+   "pass": true
+  },
+  {
+   "id": "Z1",
+   "what": "no absolute path of this machine in the fixture",
+   "pass": true
+  }
+ ]
+}

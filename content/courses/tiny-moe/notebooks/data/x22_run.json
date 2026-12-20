@@ -1,0 +1,155 @@
+{
+ "job": "j5_granite",
+ "smoke": false,
+ "repo": "ibm-granite/granite-3.1-1b-a400m-base",
+ "revision": "408b6e90baab8cf24f4aa9f8e19703ffa0a53b29",
+ "versions": {
+  "python": "3.13.18",
+  "torch": "2.11.0+cpu",
+  "numpy": "2.1.3",
+  "transformers": "5.20.2",
+  "transformers_pinned": "5.20.0",
+  "hf_file_sha256": "493ad75906ef3b72deaa614cd887f0546bd9338abd1883197744634c4cd40ef3",
+  "hf_file_is_the_cited_one": true
+ },
+ "machine": {
+  "cpus": 4,
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "processor": "x86_64"
+ },
+ "manifest": {
+  "commit": "a05cb1cf7b60e4afc347f8e1f3c9dc9664b3414c",
+  "built": "2026-12-17T09:25:39Z",
+  "source": "training/tiny_moe/granite",
+  "files": {
+   "granite.py": "72eb13f0ba2bea018d38614008d3cc351994323f4fd0362f7300312155fa944e",
+   "parity.py": "01872d26af98e1552adf38b12fa3320ca8d31fb1224397e671a89f63345a72f7",
+   "claims.py": "a82559b39943433af1eab4e6d32c95edd6e79919824c7b2e7825d1d578d65994",
+   "config.json": "25af0a4e4e85b781fa22c7cab240cda31714254a9d3d0f2f67e079693e1dd614",
+   "texts.jsonl": "e35c39ab4ac95501153d140c78ff0dfb1a40760a13db2dd8487aea64f1df18df"
+  },
+  "main.py": "e14a205d2fbdbe32719870e3799d8720d2b0c03e985d08e4e48cc47f3befd629"
+ },
+ "texts": {
+  "count": 452,
+  "tokens": 34417,
+  "header": {
+   "header": true,
+   "tokenizer_sha256": "d3b4df07a0ce3940b15c77e2ea17ab5627ca0c4bf982d2eb37966aea0a81c918",
+   "ss_revision": "e63b8adc3b1a1bdc7cac5b500d150b71346b0628",
+   "code_commit": "84d71d8ba4bbadb4888481e5a34555de7750272d",
+   "rule": "see texts.py docstring"
+  }
+ },
+ "files": {
+  "weights_sha256": {
+   "model-00001-of-00002.safetensors": "6933b6375074dc6cc4c0b98c9e126cd5fc899ef0cd80db0a932a232c6393c9cd",
+   "model-00002-of-00002.safetensors": "271870f88e36f28ca87e86e11fa971b0b3e268fb9ac4495d42c66fdd1bc9d060"
+  },
+  "config_sha256": "25af0a4e4e85b781fa22c7cab240cda31714254a9d3d0f2f67e079693e1dd614",
+  "tokenizer_sha256": "d3b4df07a0ce3940b15c77e2ea17ab5627ca0c4bf982d2eb37966aea0a81c918"
+ },
+ "tokenizer": {
+  "texts_checked": 396,
+  "differ": [],
+  "same": true,
+  "transformers_tokenizer_same": true
+ },
+ "seconds_load": 4.8,
+ "counts": {
+  "stored": 1334625280,
+  "awake": 428655616
+ },
+ "parity": {
+  "pass": true,
+  "texts": 12,
+  "tokens": 1371,
+  "tolerance": {
+   "logits": 0.001,
+   "scores": 0.001,
+   "weights": 0.0001,
+   "near_tie": 0.001
+  },
+  "logits_max_abs_diff": 5.435943603515625e-05,
+  "scores_max_abs_diff": 5.9604644775390625e-06,
+  "weights_max_abs_diff": 8.940696716308594e-07,
+  "token_layers": 32904,
+  "chosen_set_differs_at_near_tie": 0,
+  "chosen_set_differs_outside_near_tie": 0,
+  "chosen_order_differs": 1.4e-05
+ },
+ "seconds_parity": 40.8,
+ "seconds_trace": 524.2,
+ "tokens_per_second": 65.7,
+ "next_token_loss_nats": {
+  "code": 2.3012,
+  "numbers": 2.1,
+  "prose-de": 2.0716,
+  "prose-en": 1.9037,
+  "prose-es": 1.8981,
+  "prose-fr": 1.8253,
+  "prose-ja": 2.4651,
+  "prose-zh": 2.9483,
+  "story": 1.9875
+ },
+ "trace_files": {
+  "code.chosen.u8": 606144,
+  "code.weights.u16": 1212288,
+  "homograph.chosen.u8": 160512,
+  "homograph.scores.f16": 1284096,
+  "homograph.weights.u16": 321024,
+  "index.json": 715255,
+  "meaning.chosen.u8": 305664,
+  "meaning.scores.f16": 2445312,
+  "meaning.weights.u16": 611328,
+  "numbers.chosen.u8": 341952,
+  "numbers.weights.u16": 683904,
+  "position.chosen.u8": 1213632,
+  "position.weights.u16": 2427264,
+  "prose.chosen.u8": 1634304,
+  "prose.weights.u16": 3268608,
+  "same_prefix.chosen.u8": 20352,
+  "same_prefix.scores.f16": 162816,
+  "same_prefix.weights.u16": 40704,
+  "story.chosen.u8": 2325504,
+  "story.weights.u16": 4651008
+ },
+ "seconds_claims": 24.2,
+ "verdicts": [
+  {
+   "claim": "An expert follows the word itself.",
+   "verdict": "survives"
+  },
+  {
+   "claim": "Experts follow the neighbouring word (the one before).",
+   "verdict": "survives"
+  },
+  {
+   "claim": "Experts specialise in languages.",
+   "verdict": "mixed"
+  },
+  {
+   "claim": "Experts specialise in subjects (topics).",
+   "verdict": "fails"
+  },
+  {
+   "claim": "There is a code expert (and a numbers expert).",
+   "verdict": "survives"
+  },
+  {
+   "claim": "Experts specialise by position.",
+   "verdict": "fails"
+  },
+  {
+   "claim": "The route follows the meaning, not only the word.",
+   "verdict": "survives"
+  },
+  {
+   "claim": "A token's experts cannot depend on the words after it (a sure fact, checked).",
+   "verdict": "holds"
+  }
+ ],
+ "output_bytes": 24644503,
+ "seconds_total": 643.2,
+ "pass": true
+}

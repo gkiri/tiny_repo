@@ -1,0 +1,5 @@
+# The versions Tiny MoE's Build notebooks ran with (the course venv, 2026-12-17)
+torch==2.10.0
+numpy==2.2.6
+matplotlib==3.10.8
+pillow==12.1.1

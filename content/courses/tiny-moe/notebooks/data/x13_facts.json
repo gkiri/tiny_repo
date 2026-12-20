@@ -1,0 +1,2242 @@
+{
+ "what": "X13 Pocket theatre: every fact the module says (src/specimen/tiny-moe/lab/yourShow_facts.py)",
+ "commit": "40ee1249855520d01f4996d12685d56d6aaabb74",
+ "status": "read",
+ "reason": null,
+ "facts": {
+  "x13.question": {
+   "value": "What does it take to run the whole show on a small computer?",
+   "type": "exact",
+   "source": "the plan of record, X13"
+  },
+  "x13.rule": {
+   "value": "The rule, written before any show was read: if at least 60 of 100 shows work end to end and at least 50 of 100 guest swaps have both drawings named correctly, Troupe writes the whole show here. If only the swaps clear their mark, you bring a real scene and Troupe draws. If the swaps do not, you watch the recorded shows, with the routing worked out live.",
+   "type": "exact",
+   "source": "this file's RULE, written 17 December 2026 before the bar's files"
+  },
+  "x13.mark.shows": {
+   "value": 60,
+   "type": "exact",
+   "source": "SPEC 5"
+  },
+  "x13.mark.swaps": {
+   "value": 50,
+   "type": "exact",
+   "source": "SPEC 5"
+  },
+  "x13.params.troupe.stored": {
+   "value": 21511424,
+   "type": "exact",
+   "source": "SPEC 1; engine/arch.ts countParams"
+  },
+  "x13.params.troupe.awake": {
+   "value": 7355648,
+   "type": "exact",
+   "source": "SPEC 1; engine/arch.ts countParams"
+  },
+  "x13.params.dense_awake.stored": {
+   "value": 7343360,
+   "type": "exact",
+   "source": "SPEC 1; engine/arch.ts countParams"
+  },
+  "x13.params.dense_awake.awake": {
+   "value": 7343360,
+   "type": "exact",
+   "source": "SPEC 1; engine/arch.ts countParams"
+  },
+  "x13.params.dense_stored.stored": {
+   "value": 21499136,
+   "type": "exact",
+   "source": "SPEC 1; engine/arch.ts countParams"
+  },
+  "x13.params.dense_stored.awake": {
+   "value": 21499136,
+   "type": "exact",
+   "source": "SPEC 1; engine/arch.ts countParams"
+  },
+  "x13.params.awakeShareOfStored": {
+   "value": 0.3421,
+   "type": "exact",
+   "source": "Troupe's numbers for each token over dense_stored's"
+  },
+  "x13.predict.answer": {
+   "value": "dense_awake",
+   "type": "exact",
+   "source": "the measured download and start, x13.engine.json (check P1)"
+  },
+  "x13.size.troupe.download": {
+   "value": 43138622,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "files": [
+    {
+     "file": "manifest.json",
+     "bytes": 26042
+    },
+    {
+     "file": "weights.bin",
+     "bytes": 43054080
+    },
+    {
+     "file": "merges.txt",
+     "bytes": 58500
+    }
+   ]
+  },
+  "x13.size.troupe.loaded": {
+   "value": 92736512,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.size.troupe.whileLoading": {
+   "value": 172547072,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "note": "host.ts's copy for the browser's cache is made the same way here"
+  },
+  "x13.size.troupe.float32": {
+   "value": 86045696,
+   "type": "exact",
+   "source": "4 bytes x the total parameters"
+  },
+  "x13.size.troupe.cache": {
+   "value": 6291456,
+   "type": "exact",
+   "source": "keys and values: 6 layers x 2 x 8 heads x 512 x 32 x 4 bytes"
+  },
+  "x13.size.troupe.rest": {
+   "value": 399360,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "note": "what the loaded engine holds beyond its 32-bit numbers and its keys and values; the downloaded file is not among it since lane C's c9ec0db14 (check E4)"
+  },
+  "x13.engine.agreement": {
+   "value": {
+    "f16": {
+     "pairsEqual": 0.999756,
+     "meanKl": 1.1546348694268594e-06
+    },
+    "q8": {
+     "pairsEqual": 0.995565,
+     "meanKl": 0.0003413220646512854
+    },
+    "positions": 4096,
+    "gate": {
+     "q8": true,
+     "f16": true
+    }
+   },
+   "type": "measured",
+   "source": "docs/track1/tiny-moe/lane-c/engine-agreement-troupe-s1.json (lane C; gate: pairs >= 99%, mean KL <= 0.001)"
+  },
+  "x13.size.troupeQ8.download": {
+   "value": 22992615,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.size.troupeQ8.loaded": {
+   "value": 92474368,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.size.dense_awake.download": {
+   "value": 14701163,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "random": true
+  },
+  "x13.size.dense_awake.loaded": {
+   "value": 35802112,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.size.dense_stored.download": {
+   "value": 43012742,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "random": true
+  },
+  "x13.size.dense_stored.loaded": {
+   "value": 92425216,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.say.size": {
+   "value": "This downloads 43.1 MB: Troupe's 21.5 million parameters in 16-bit form, and its vocabulary. Once loaded, it holds about 93 MB of your device's memory (up to about 173 MB for a moment while it loads); your browser and the page need more beside it.",
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.say.sizeRivals": {
+   "value": "The race loads both rivals too: dense_awake downloads 14.7 MB and holds about 36 MB; dense_stored downloads 43.0 MB and holds about 92 MB.",
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.say.sizeSource": {
+   "value": "Measured in the engine's own memory with the exported files (not on a phone): the browser engine under Node v24.20.0 on the course's server (AMD EPYC-Genoa Processor), 2026-12-17.",
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.time.engine.troupe.stepMs": {
+   "value": 8.57,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "stretch": "64-128",
+   "byStretch": {
+    "64-128": 8.57,
+    "128-256": 8.96,
+    "256-384": 9.6,
+    "384-512": 10.22
+   }
+  },
+  "x13.time.engine.dense_awake.stepMs": {
+   "value": 7.83,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "stretch": "64-128",
+   "byStretch": {
+    "64-128": 7.83,
+    "128-256": 8.3,
+    "256-384": 8.58,
+    "384-512": 9.12
+   }
+  },
+  "x13.time.engine.dense_stored.stepMs": {
+   "value": 18.7,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "stretch": "64-128",
+   "byStretch": {
+    "64-128": 18.7,
+    "128-256": 18.79,
+    "256-384": 19.38,
+    "384-512": 20.03
+   }
+  },
+  "x13.time.engine.troupe.prompt64Ms": {
+   "value": 235.9,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.time.engine.troupe.checkAndUnpackMs": {
+   "value": 159.9,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "hashMs": 65.2,
+   "decodeMs": 94.8
+  },
+  "x13.time.engine.dense_awake.prompt64Ms": {
+   "value": 187.4,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.time.engine.dense_awake.checkAndUnpackMs": {
+   "value": 31.4,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "hashMs": 11.3,
+   "decodeMs": 20.1
+  },
+  "x13.time.engine.dense_stored.prompt64Ms": {
+   "value": 592.4,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.time.engine.dense_stored.checkAndUnpackMs": {
+   "value": 129.8,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "hashMs": 75.8,
+   "decodeMs": 54.0
+  },
+  "x13.time.engine.pickMs": {
+   "value": 0.91,
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.time.engine.where": {
+   "value": "the browser engine under Node v24.20.0 on the course's server (AMD EPYC-Genoa Processor), 2026-12-17",
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)",
+   "rivalsRandom": true
+  },
+  "x13.time.engine.keepsPaceWith": {
+   "value": "dense_awake",
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.say.pace": {
+   "value": "In the course's measurement (the same engine under Node on the course's server, no slowdown), a Troupe token took 8.6 ms, a dense_awake token 7.8 ms and a dense_stored token 18.7 ms, early in the window.",
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts)"
+  },
+  "x13.time.torch.troupe.oneAtATimeMs": {
+   "value": 8.33,
+   "type": "measured",
+   "source": "x13.torch.json (yourShow_torch_time.py)"
+  },
+  "x13.time.torch.troupe.allAtOnceMs": {
+   "value": 0.226,
+   "type": "measured",
+   "source": "x13.torch.json (yourShow_torch_time.py)"
+  },
+  "x13.time.torch.dense_awake.oneAtATimeMs": {
+   "value": 6.0,
+   "type": "measured",
+   "source": "x13.torch.json (yourShow_torch_time.py)"
+  },
+  "x13.time.torch.dense_awake.allAtOnceMs": {
+   "value": 0.137,
+   "type": "measured",
+   "source": "x13.torch.json (yourShow_torch_time.py)"
+  },
+  "x13.time.torch.dense_stored.oneAtATimeMs": {
+   "value": 13.02,
+   "type": "measured",
+   "source": "x13.torch.json (yourShow_torch_time.py)"
+  },
+  "x13.time.torch.dense_stored.allAtOnceMs": {
+   "value": 0.576,
+   "type": "measured",
+   "source": "x13.torch.json (yourShow_torch_time.py)"
+  },
+  "x13.time.torch.where": {
+   "value": "PyTorch 2.10.0+cpu, 2 threads, on the course's server, 2026-12-17",
+   "type": "measured",
+   "source": "x13.torch.json (yourShow_torch_time.py)"
+  },
+  "x13.time.torch.troupeOverStored.oneAtATime": {
+   "value": 0.64,
+   "type": "measured",
+   "source": "x13.torch.json (yourShow_torch_time.py)"
+  },
+  "x13.time.torch.troupeOverStored.allAtOnce": {
+   "value": 0.393,
+   "type": "measured",
+   "source": "x13.torch.json (yourShow_torch_time.py)"
+  },
+  "x13.say.worst": {
+   "value": "Read all at once, a Troupe token took 0.39 of a dense_stored token's time in PyTorch; written one at a time, 0.64. Each Troupe token uses about a third as many parameters as a dense_stored token.",
+   "type": "measured",
+   "source": "x13.torch.json (yourShow_torch_time.py)"
+  },
+  "x13.say.worstWhy": {
+   "value": "One token at a time, each token pays costs that do not shrink with the experts: choosing the next token from 4,096, attention over everything written so far, and in PyTorch's readable layer a loop that visits all eight experts of every layer to find the two it chose.",
+   "type": "exact",
+   "source": "generate.ts pick and attention; model.py MixtureLayer.forward's loop"
+  },
+  "x13.say.less": {
+   "value": "Less arithmetic is not always less time: each Troupe token does as much arithmetic as a dense_awake token, yet Troupe started like dense_stored and wrote like dense_awake, in our measurement; and a third of dense_stored's arithmetic took more than a third of its time.",
+   "type": "measured",
+   "source": "x13.engine.json (yourShow.measure.ts); x13.torch.json (yourShow_torch_time.py)"
+  },
+  "x13.time.browser.troupe.tokensPerSecond": {
+   "value": 26.9,
+   "type": "measured",
+   "source": "docs/track1/tiny-moe/lane-c/browser-troupe-s1-f16-x4.json (lane C)",
+   "model": "troupe-695a36df",
+   "throttle": 4,
+   "cores": 2
+  },
+  "x13.time.browser.dense_awake.tokensPerSecond": {
+   "value": 28.2,
+   "type": "measured",
+   "source": "docs/track1/tiny-moe/lane-c/browser-dense_awake-f16-x4.json (lane C)",
+   "model": "dense_awake-random-s0",
+   "throttle": 4,
+   "cores": 2
+  },
+  "x13.time.browser.dense_stored.tokensPerSecond": {
+   "value": 11.8,
+   "type": "measured",
+   "source": "docs/track1/tiny-moe/lane-c/browser-dense_stored-f16-x4.json (lane C)",
+   "model": "dense_stored-random-s0",
+   "throttle": 4,
+   "cores": 2
+  },
+  "x13.say.laneC": {
+   "value": "In a browser slowed four times on two cores, Troupe wrote 27 tokens a second; the rivals, each measured with random numbers of its full size (the time does not depend on the numbers), wrote 28 (dense_awake) and 12 (dense_stored).",
+   "type": "measured",
+   "source": "lane C's bench"
+  },
+  "x13.mode": {
+   "value": "whole",
+   "type": "bar",
+   "source": "THE RULE on the Opus reading"
+  },
+  "x13.bar.showsWorked": {
+   "value": 84,
+   "type": "bar",
+   "source": "grade.opus.json"
+  },
+  "x13.bar.swapsNamed": {
+   "value": 71,
+   "type": "bar",
+   "source": "grade.opus.json"
+  },
+  "x13.bar.ceiling": {
+   "value": 95,
+   "type": "bar",
+   "source": "grade.opus.json"
+  },
+  "x13.bar.auto.scene_ends_on_guest": {
+   "value": 100,
+   "type": "bar",
+   "source": "bar.jsonl recounted with checks.py"
+  },
+  "x13.bar.auto.drawing_parses": {
+   "value": 96,
+   "type": "bar",
+   "source": "bar.jsonl recounted with checks.py"
+  },
+  "x13.bar.auto.tune_parses_full_bars": {
+   "value": 96,
+   "type": "bar",
+   "source": "bar.jsonl recounted with checks.py"
+  },
+  "x13.bar.auto.auto_ok": {
+   "value": 92,
+   "type": "bar",
+   "source": "bar.jsonl recounted with checks.py"
+  },
+  "x13.bar.states.scene_window": {
+   "value": 0,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.states.scene_no_drawing": {
+   "value": 0,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.states.scene_not_guest": {
+   "value": 0,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.states.drawing_unfinished_window": {
+   "value": 2,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.states.drawing_malformed": {
+   "value": 0,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.states.drawing_length": {
+   "value": 2,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.states.tune_unfinished": {
+   "value": 2,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.states.tune_layout": {
+   "value": 0,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.states.tune_header": {
+   "value": 0,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.states.tune_body": {
+   "value": 0,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.states.tune_bars": {
+   "value": 2,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.states.tune_short": {
+   "value": 0,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.swapDrawings.drawings": {
+   "value": 200,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.swapDrawings.unfinished": {
+   "value": 3,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.swapDrawings.malformed": {
+   "value": 0,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.swapDrawings.length": {
+   "value": 4,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.bar.swapDrawings.ok": {
+   "value": 193,
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.say.mode": {
+   "value": "Troupe writes the whole show here, live: the scene, its drawing, then a tune. Change the guest and it draws again.",
+   "type": "bar",
+   "source": "THE RULE"
+  },
+  "x13.say.bar": {
+   "value": "84 of 100 shows worked end to end (the mark: 60). 71 of 100 guest swaps had both drawings named correctly (the mark: 50).",
+   "type": "bar",
+   "source": "the bar's files and the deciding reading"
+  },
+  "x13.say.readers": {
+   "value": "Every picture and every show was read by AI models, not people: one Opus 5.5 reading, blind, decides; a separate Haiku 5.5 reading is shown beside it and decides nothing.",
+   "type": "exact",
+   "source": "SPEC 5"
+  },
+  "x13.say.ceiling": {
+   "value": "The same readers named 95 of 100 real drawings, made by people and shuffled among Troupe's: that is as well as these readers name drawings at all. It is shown beside the mark and never changes it.",
+   "type": "bar",
+   "source": "the bar's files and the deciding reading"
+  },
+  "x13.say.auto": {
+   "value": "Checked by the course's code, before any reader: of the 100 shows, 100 had a scene that ended on a guest, 96 a drawing that parsed and 96 a tune that parsed with full bars; 92 had all three.",
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  },
+  "x13.say.states": {
+   "value": "Of the 100 shows written for the bar, 2 drawings did not finish, 2 drawings could not be read as strokes of 8 to 160 characters, 2 tunes did not finish and 2 tunes could not be read with full bars.",
+   "type": "bar",
+   "source": "bar.jsonl recounted"
+  }
+ },
+ "checks": [
+  {
+   "id": "S1",
+   "what": "SPEC 5 still says the bar, the deciding reading, the AI readers and the ceiling",
+   "pass": true
+  },
+  {
+   "id": "S2",
+   "what": "the approved plan still says the fallback and the Pi extension as this file uses them",
+   "pass": true
+  },
+  {
+   "id": "E1",
+   "what": "the measured Troupe export is the kit's FINAL pin, exported from troupe-s1's final.pt",
+   "pass": true,
+   "pins": {
+    "manifest": "2d1eb2fad9e52333359216dcc7b7d8036a71d66627030a9919dbe16ae37edef7",
+    "bytes": 43054080,
+    "merges": 58500
+   },
+   "measured": "2d1eb2fad9e52333359216dcc7b7d8036a71d66627030a9919dbe16ae37edef7"
+  },
+  {
+   "id": "E2",
+   "what": "the engine measured is the engine in this tree (its five files hash the same)",
+   "pass": true,
+   "recorded": "855f1f1d03c90b3a7359096f85fab3611376357c33637f26cdc67cc73786aca8"
+  },
+  {
+   "id": "E3",
+   "what": "troupe f16: loaded memory holds at least its float32 numbers and its cache",
+   "pass": true,
+   "memory": {
+    "baseline": 143895,
+    "whileLoading": 172547072,
+    "loaded": 92736512,
+    "afterWriting": 92736512,
+    "cacheBytes": 6291456,
+    "weightsF32Bytes": 86045696
+   }
+  },
+  {
+   "id": "E3",
+   "what": "troupe q8: loaded memory holds at least its float32 numbers and its cache",
+   "pass": true,
+   "memory": {
+    "baseline": 406039,
+    "whileLoading": 131980288,
+    "loaded": 92474368,
+    "afterWriting": 92474368,
+    "cacheBytes": 6291456,
+    "weightsF32Bytes": 86045696
+   }
+  },
+  {
+   "id": "E3",
+   "what": "dense_awake f16: loaded memory holds at least its float32 numbers and its cache",
+   "pass": true,
+   "memory": {
+    "baseline": 406039,
+    "whileLoading": 58891264,
+    "loaded": 35802112,
+    "afterWriting": 35802112,
+    "cacheBytes": 6291456,
+    "weightsF32Bytes": 29373440
+   }
+  },
+  {
+   "id": "E3",
+   "what": "dense_stored f16: loaded memory holds at least its float32 numbers and its cache",
+   "pass": true,
+   "memory": {
+    "baseline": 406039,
+    "whileLoading": 172137472,
+    "loaded": 92425216,
+    "afterWriting": 92425216,
+    "cacheBytes": 6291456,
+    "weightsF32Bytes": 85996544
+   }
+  },
+  {
+   "id": "E4",
+   "what": "the loaded engine keeps no copy of the downloaded file: beyond its numbers and its keys and values it holds under a tenth of the file",
+   "pass": true,
+   "rest": 399360,
+   "file": 43054080
+  },
+  {
+   "id": "E5",
+   "what": "the engine agreement gate passed on troupe-s1's 16-bit export before any X13 number is said (ruling 6)",
+   "pass": true,
+   "gate": {
+    "q8": true,
+    "f16": true
+   }
+  },
+  {
+   "id": "P1",
+   "what": "the Predict's answer holds in the measurement: dense_awake downloads under half of Troupe's bytes and checks and unpacks faster",
+   "pass": true,
+   "download": [
+    43138622,
+    14701163
+   ],
+   "start": {
+    "troupe": 159.93198299999995,
+    "dense_awake": 31.364644999999655,
+    "dense_stored": 129.79532550000295
+   }
+  },
+  {
+   "id": "W1",
+   "what": "one token at a time is the mixture's worst case here: its time share of dense_stored's is larger one at a time than all at once, in PyTorch and in the engine",
+   "pass": true,
+   "torch": [
+    0.6397226566279829,
+    0.3931079281028667
+   ],
+   "engine": [
+    0.45831168056369714,
+    0.3982081585847967
+   ]
+  },
+  {
+   "id": "W2",
+   "what": "a third of the arithmetic took more than a third of the time, in both",
+   "pass": true,
+   "torch": 0.6397226566279829,
+   "engine": 0.45831168056369714
+  },
+  {
+   "id": "B1",
+   "what": "the bar is troupe-s1's, from its final.pt",
+   "pass": true,
+   "hero": "troupe-s1",
+   "sha": "695a36dfc24bc7a981805aa3aaa82e5fbb46ae88ef7422dd9cbb938df8294d2c"
+  },
+  {
+   "id": "B2",
+   "what": "bar.jsonl is the file bar.json describes",
+   "pass": true
+  },
+  {
+   "id": "B3",
+   "what": "plan.json is the plan the bar was written from",
+   "pass": true,
+   "plan": "tiny-lead/moe/colab/after-pack/after/plan.json"
+  },
+  {
+   "id": "B4",
+   "what": "the bar's sampling is the plan's (temperature 0.8, top-p 0.95, 170 for a drawing, 511 for a document)",
+   "pass": true,
+   "bar": {
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "drawing_max_new": 170,
+    "scene_max_new": 511,
+    "tune_max_new": 511,
+    "layer": "model.py's readable layer, float32",
+    "seeds": "swap 1000 + i (both drawings), show scene 2000 + i, show tune 3000 + i",
+    "source": "records/j0_probe_v2 settings.trial; jobs/j0_probe/main.py samples()"
+   },
+   "plan": {
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "drawing_max_new": 170,
+    "scene_max_new": 511,
+    "tune_max_new": 511,
+    "layer": "model.py's readable layer, float32",
+    "seeds": "swap 1000 + i (both drawings), show scene 2000 + i, show tune 3000 + i",
+    "source": "records/j0_probe_v2 settings.trial; jobs/j0_probe/main.py samples()"
+   }
+  },
+  {
+   "id": "C1",
+   "what": "show 0: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 1: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 2: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 3: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 4: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 5: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 6: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 7: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 8: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    false,
+    true
+   ],
+   "checks": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 9: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 10: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 11: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 12: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 13: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 14: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 15: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 16: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 17: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 18: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 19: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 20: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 21: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 22: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 23: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 24: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 25: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 26: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 27: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 28: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 29: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 30: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 31: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 32: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    false,
+    true
+   ],
+   "checks": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 33: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 34: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 35: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 36: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 37: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 38: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 39: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 40: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 41: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 42: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    false
+   ],
+   "checks": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 43: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 44: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 45: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 46: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 47: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 48: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 49: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 50: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 51: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 52: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 53: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 54: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 55: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 56: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 57: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 58: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 59: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 60: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    false
+   ],
+   "checks": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 61: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 62: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 63: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 64: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 65: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 66: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    false,
+    true
+   ],
+   "checks": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 67: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 68: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 69: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 70: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 71: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 72: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 73: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 74: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 75: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 76: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 77: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    false
+   ],
+   "checks": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 78: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 79: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 80: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 81: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 82: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 83: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 84: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 85: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    false,
+    true
+   ],
+   "checks": [
+    true,
+    false,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 86: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 87: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 88: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    false
+   ],
+   "checks": [
+    true,
+    true,
+    false
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 89: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 90: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 91: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 92: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 93: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 94: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 95: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 96: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 97: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 98: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "C1",
+   "what": "show 99: the states agree with checks.py",
+   "pass": true,
+   "mine": [
+    true,
+    true,
+    true
+   ],
+   "checks": [
+    true,
+    true,
+    true
+   ]
+  },
+  {
+   "id": "G1",
+   "what": "the reading's key was made from this bar.jsonl",
+   "pass": true
+  },
+  {
+   "id": "G2",
+   "what": "the deciding reading was graded from a complete bar",
+   "pass": true
+  },
+  {
+   "id": "G3",
+   "what": "the deciding reading's automatic counts are this bar's, recounted here",
+   "pass": true,
+   "reading": {
+    "scene_ends_on_guest": 100,
+    "drawing_parses": 96,
+    "tune_parses_full_bars": 96,
+    "auto_ok": 92
+   },
+   "recount": {
+    "scene_ends_on_guest": 100,
+    "drawing_parses": 96,
+    "tune_parses_full_bars": 96,
+    "auto_ok": 92
+   }
+  },
+  {
+   "id": "G4",
+   "what": "the key's automatic parts agree with the recount, show by show",
+   "pass": true
+  },
+  {
+   "id": "G5",
+   "what": "the answer forms give the deciding grade's counts",
+   "pass": true,
+   "forms": [
+    84,
+    71
+   ],
+   "grade": [
+    84,
+    71
+   ]
+  },
+  {
+   "id": "R1",
+   "what": "the recorded file stays under 300 KB in git (the first twelve of each)",
+   "pass": true,
+   "bytes": 68016
+  }
+ ]
+}

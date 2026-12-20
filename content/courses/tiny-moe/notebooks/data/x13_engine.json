@@ -1,0 +1,277 @@
+{
+ "what": "X13: the browser engine as it is, measured under Node (yourShow.measure.ts); not a phone, not a throttled browser",
+ "env": {
+  "node": "v24.20.0",
+  "cpu": "AMD EPYC-Genoa Processor",
+  "cores": 8,
+  "load": [
+   6.52,
+   6.21,
+   5.77
+  ],
+  "throttle": "none",
+  "commit": "b752287a77b82d9e8ff370c6f6af3a5548533f1c",
+  "engineSha256": "855f1f1d03c90b3a7359096f85fab3611376357c33637f26cdc67cc73786aca8"
+ },
+ "settings": {
+  "prompt": 64,
+  "window": 512,
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "temperature": 0.8,
+  "topP": 0.95,
+  "stretches": [
+   [
+    64,
+    128
+   ],
+   [
+    128,
+    256
+   ],
+   [
+    256,
+    384
+   ],
+   [
+    384,
+    512
+   ]
+  ]
+ },
+ "pickMs": 0.9148435000000035,
+ "models": [
+  {
+   "name": "troupe",
+   "id": "troupe-695a36df",
+   "source": "tiny-lead/moe/stage-kit/web/troupe-695a36df",
+   "random": false,
+   "precision": "f16",
+   "manifestSha256": "2d1eb2fad9e52333359216dcc7b7d8036a71d66627030a9919dbe16ae37edef7",
+   "weightsSha256": "1a97057e8dbb2251b83bdab97e7f258787c52b48eebde42f2b3d96fcec84ab34",
+   "stored": 21511424,
+   "awake": 7355648,
+   "download": {
+    "files": [
+     {
+      "file": "manifest.json",
+      "bytes": 26042
+     },
+     {
+      "file": "weights.bin",
+      "bytes": 43054080
+     },
+     {
+      "file": "merges.txt",
+      "bytes": 58500
+     }
+    ],
+    "bytes": 43138622
+   },
+   "memory": {
+    "baseline": 143895,
+    "whileLoading": 172547072,
+    "loaded": 92736512,
+    "afterWriting": 92736512,
+    "cacheBytes": 6291456,
+    "weightsF32Bytes": 86045696
+   },
+   "start": {
+    "hashMs": 65.17305799999997,
+    "decodeMs": 94.75892499999998
+   },
+   "time": {
+    "firstTokenMs": [
+     264.7348549999999,
+     225.67384199999924,
+     235.91610199999923
+    ],
+    "forwardMs": {
+     "64-128": 7.24119799999994,
+     "128-256": 7.791200999999774,
+     "256-384": 8.3619920000001,
+     "384-512": 8.987916000000041
+    },
+    "stepMs": {
+     "64-128": 8.569314499999905,
+     "128-256": 8.960038000000623,
+     "256-384": 9.59838050000053,
+     "384-512": 10.216867000000093
+    },
+    "tokens": 1344
+   }
+  },
+  {
+   "name": "troupe",
+   "id": "troupe-695a36df",
+   "source": "tiny-lead/moe/stage-kit/web/troupe-695a36df",
+   "random": false,
+   "precision": "q8",
+   "manifestSha256": "298ac4d97d9ed45a948453c9149c5c6240f80ab065611cb53f20d996eae10ef0",
+   "weightsSha256": "967e540e4cfafe0a9c0953948439b7b8f26da7d71cd58216b1405f727ca8d503",
+   "stored": 21511424,
+   "awake": 7355648,
+   "download": {
+    "files": [
+     {
+      "file": "manifest.json",
+      "bytes": 32355
+     },
+     {
+      "file": "weights.bin",
+      "bytes": 22901760
+     },
+     {
+      "file": "merges.txt",
+      "bytes": 58500
+     }
+    ],
+    "bytes": 22992615
+   },
+   "memory": {
+    "baseline": 406039,
+    "whileLoading": 131980288,
+    "loaded": 92474368,
+    "afterWriting": 92474368,
+    "cacheBytes": 6291456,
+    "weightsF32Bytes": 86045696
+   },
+   "start": {
+    "hashMs": 19.73547299999882,
+    "decodeMs": 84.4430124999999
+   },
+   "time": {
+    "firstTokenMs": [],
+    "forwardMs": {
+     "64-128": null,
+     "128-256": null,
+     "256-384": null,
+     "384-512": null
+    },
+    "stepMs": {
+     "64-128": null,
+     "128-256": null,
+     "256-384": null,
+     "384-512": null
+    },
+    "tokens": 448
+   }
+  },
+  {
+   "name": "dense_awake",
+   "id": "dense_awake-random-s0",
+   "source": "tiny-lead/moe/lane-c/dense_awake-random",
+   "random": true,
+   "precision": "f16",
+   "manifestSha256": "380445fbb3539424a5575e0eb244275b362b1b2142d4a3754cbe63d41c2c66b1",
+   "weightsSha256": "14c52a3532d5180a59da3a49623ba4467ee7d2915c17d2f66240321416dc6745",
+   "stored": 7343360,
+   "awake": 7343360,
+   "download": {
+    "files": [
+     {
+      "file": "manifest.json",
+      "bytes": 7787
+     },
+     {
+      "file": "weights.bin",
+      "bytes": 14693376
+     }
+    ],
+    "bytes": 14701163
+   },
+   "memory": {
+    "baseline": 406039,
+    "whileLoading": 58891264,
+    "loaded": 35802112,
+    "afterWriting": 35802112,
+    "cacheBytes": 6291456,
+    "weightsF32Bytes": 29373440
+   },
+   "start": {
+    "hashMs": 11.252598999999464,
+    "decodeMs": 20.11204600000019
+   },
+   "time": {
+    "firstTokenMs": [
+     258.2753569999986,
+     187.42111499999737,
+     183.78763100000288
+    ],
+    "forwardMs": {
+     "64-128": 6.738655999999537,
+     "128-256": 7.176310500000909,
+     "256-384": 7.5001979999997275,
+     "384-512": 8.028430000002118
+    },
+    "stepMs": {
+     "64-128": 7.831397500001913,
+     "128-256": 8.300559999999678,
+     "256-384": 8.57843849999881,
+     "384-512": 9.123999999999796
+    },
+    "tokens": 1344
+   }
+  },
+  {
+   "name": "dense_stored",
+   "id": "dense_stored-random-s0",
+   "source": "tiny-lead/moe/lane-c/dense_stored-random",
+   "random": true,
+   "precision": "f16",
+   "manifestSha256": "72b124dc9976f9a725c06e0e5bdcc4d22c4c24e8e0a12e92c9526d449daf757d",
+   "weightsSha256": "fba5b0d5d3072a307e18713c885ca7fe01a2d315c7e26c40068fb8efd4ddb6d2",
+   "stored": 21499136,
+   "awake": 21499136,
+   "download": {
+    "files": [
+     {
+      "file": "manifest.json",
+      "bytes": 7814
+     },
+     {
+      "file": "weights.bin",
+      "bytes": 43004928
+     }
+    ],
+    "bytes": 43012742
+   },
+   "memory": {
+    "baseline": 406039,
+    "whileLoading": 172137472,
+    "loaded": 92425216,
+    "afterWriting": 92425216,
+    "cacheBytes": 6291456,
+    "weightsF32Bytes": 85996544
+   },
+   "start": {
+    "hashMs": 75.83974200000375,
+    "decodeMs": 53.95558349999919
+   },
+   "time": {
+    "firstTokenMs": [
+     658.1938990000053,
+     582.4410680000001,
+     592.4441700000025
+    ],
+    "forwardMs": {
+     "64-128": 17.590721500000654,
+     "128-256": 17.68255599999611,
+     "256-384": 18.27237999999852,
+     "384-512": 18.922578999998223
+    },
+    "stepMs": {
+     "64-128": 18.69756949999646,
+     "128-256": 18.793935499998042,
+     "256-384": 19.376980000000913,
+     "384-512": 20.026194999998552
+    },
+    "tokens": 1344
+   }
+  }
+ ],
+ "measuredAt": "2026-12-17T17:38:38.558Z"
+}

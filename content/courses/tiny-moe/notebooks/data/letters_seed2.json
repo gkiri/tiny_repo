@@ -1,0 +1,1086 @@
+{
+ "probe": "X10 letters",
+ "status": "race checkpoint (J2), the last step",
+ "checkpoint": {
+  "path": "/content/out/j2/runs/troupe-s2/final.pt",
+  "sha256": "d1ff547a7ea5e3e4a0375456f5378bdee8985b4e730f92acd4741a819e5a1678",
+  "model": "troupe",
+  "seed": 2,
+  "step": 11926,
+  "total": 11926,
+  "run": "troupe-s2",
+  "job": "moe-j2-race",
+  "commit": "25fcbb1f56c9f7ec73ceecf149ce325a28668238",
+  "race_run": true,
+  "status": "race checkpoint (J2), the last step"
+ },
+ "seed": 2,
+ "commit": "5bfbb7d85c10b4d2ac01b0bb8de5daaf44e25c19",
+ "data": {
+  "folder": "/content/data",
+  "sha256": {
+   "val.tokens.npy": "856d4c4d07948ebd3a7e1da6b5921ac13782d35693d44368f7e6771f566bd66d",
+   "val.doc.npy": "01946d622ecf6989483ccad8687ebc825932f9931829fa2a50c9617998b35e4d",
+   "val.craft.npy": "dfe6437d7460e30af30d0a843aa3241c8016b7fea422d01f0525930e318dcc75",
+   "train.tokens.npy": "a585b5589fca7a3dff5615565ce5d7450520ba46bd4b8ae569349657e0105d59",
+   "train.doc.npy": "f67fe8bbc7d84efb44ee295d5e65f174ceeb78df0b6627817e6295f4d7007910",
+   "train.craft.npy": "a943163e2795ab3244e0f83ce9fa664e135bf78872d1e133788239749a86f52b",
+   "meta.json": "bbed21173dcdb67fa13916e2ef9fa5b3b060fe92ff0f669c0630e053fb8d9038",
+   "vocab.json": "bf019e6b07081b06bc826237a8fea575ec048c2ebbad0ab5135aa257949ed616"
+  }
+ },
+ "environment": {
+  "python": "3.13.18",
+  "torch": "2.11.0+cu130",
+  "numpy": "2.1.3",
+  "host": "2db6ecf329db",
+  "cpus": 2,
+  "card": {
+   "name": "Tesla T4",
+   "memory_gb": 14.56,
+   "visible": "0"
+  }
+ },
+ "settings": {
+  "ckpt": "/content/out/j2/runs/troupe-s2/final.pt",
+  "data": "/content/data",
+  "out": "/content/out/after/j4/j4/troupe-s2",
+  "rows": null,
+  "train_rows": 4096,
+  "batch": 64,
+  "only": "letters,knockout,table,follow",
+  "repeats": 2,
+  "no_again": false,
+  "no_by_craft": false,
+  "knockout_pairs": null,
+  "shuffles": 16,
+  "causal_rows": 4,
+  "seed": 0,
+  "fp32": false,
+  "threads": null,
+  "fp16": true,
+  "val_rows": 3038
+ },
+ "seconds": 35.4,
+ "written": "2026-12-19T16:07:58Z",
+ "natural": {
+  "tokens_kept": 13965,
+  "tokens_seen": 164378,
+  "position_bins_kept": [
+   {
+    "position_bin": 12,
+    "doc_bin": 3,
+    "row_bin": 0,
+    "n": 35,
+    "letters": "AE"
+   },
+   {
+    "position_bin": 13,
+    "doc_bin": 3,
+    "row_bin": 1,
+    "n": 11,
+    "letters": "AE"
+   },
+   {
+    "position_bin": 14,
+    "doc_bin": 3,
+    "row_bin": 2,
+    "n": 6,
+    "letters": "ABCD"
+   },
+   {
+    "position_bin": 16,
+    "doc_bin": 4,
+    "row_bin": 0,
+    "n": 39,
+    "letters": "ABCE"
+   },
+   {
+    "position_bin": 17,
+    "doc_bin": 4,
+    "row_bin": 1,
+    "n": 20,
+    "letters": "ABE"
+   },
+   {
+    "position_bin": 18,
+    "doc_bin": 4,
+    "row_bin": 2,
+    "n": 7,
+    "letters": "ABCDEG"
+   },
+   {
+    "position_bin": 19,
+    "doc_bin": 4,
+    "row_bin": 3,
+    "n": 13,
+    "letters": "AE"
+   },
+   {
+    "position_bin": 20,
+    "doc_bin": 5,
+    "row_bin": 0,
+    "n": 149,
+    "letters": "ABE"
+   },
+   {
+    "position_bin": 21,
+    "doc_bin": 5,
+    "row_bin": 1,
+    "n": 42,
+    "letters": "ABCE"
+   },
+   {
+    "position_bin": 22,
+    "doc_bin": 5,
+    "row_bin": 2,
+    "n": 43,
+    "letters": "ABCE"
+   },
+   {
+    "position_bin": 23,
+    "doc_bin": 5,
+    "row_bin": 3,
+    "n": 22,
+    "letters": "ABE"
+   },
+   {
+    "position_bin": 24,
+    "doc_bin": 6,
+    "row_bin": 0,
+    "n": 127,
+    "letters": "ABE"
+   },
+   {
+    "position_bin": 25,
+    "doc_bin": 6,
+    "row_bin": 1,
+    "n": 26,
+    "letters": "ABCE"
+   },
+   {
+    "position_bin": 26,
+    "doc_bin": 6,
+    "row_bin": 2,
+    "n": 29,
+    "letters": "ABCDEF"
+   },
+   {
+    "position_bin": 27,
+    "doc_bin": 6,
+    "row_bin": 3,
+    "n": 20,
+    "letters": "ABEF"
+   },
+   {
+    "position_bin": 28,
+    "doc_bin": 7,
+    "row_bin": 0,
+    "n": 105,
+    "letters": "ABE"
+   },
+   {
+    "position_bin": 29,
+    "doc_bin": 7,
+    "row_bin": 1,
+    "n": 20,
+    "letters": "ABE"
+   },
+   {
+    "position_bin": 30,
+    "doc_bin": 7,
+    "row_bin": 2,
+    "n": 77,
+    "letters": "AB"
+   },
+   {
+    "position_bin": 31,
+    "doc_bin": 7,
+    "row_bin": 3,
+    "n": 13,
+    "letters": "ABCDE"
+   },
+   {
+    "position_bin": 33,
+    "doc_bin": 8,
+    "row_bin": 1,
+    "n": 279,
+    "letters": "AB"
+   },
+   {
+    "position_bin": 34,
+    "doc_bin": 8,
+    "row_bin": 2,
+    "n": 116,
+    "letters": "AB"
+   },
+   {
+    "position_bin": 35,
+    "doc_bin": 8,
+    "row_bin": 3,
+    "n": 31,
+    "letters": "ABEF"
+   },
+   {
+    "position_bin": 37,
+    "doc_bin": 9,
+    "row_bin": 1,
+    "n": 194,
+    "letters": "AB"
+   },
+   {
+    "position_bin": 38,
+    "doc_bin": 9,
+    "row_bin": 2,
+    "n": 15,
+    "letters": "ABCDEF"
+   },
+   {
+    "position_bin": 39,
+    "doc_bin": 9,
+    "row_bin": 3,
+    "n": 14,
+    "letters": "ABCDEF"
+   },
+   {
+    "position_bin": 42,
+    "doc_bin": 10,
+    "row_bin": 2,
+    "n": 237,
+    "letters": "AB"
+   },
+   {
+    "position_bin": 43,
+    "doc_bin": 10,
+    "row_bin": 3,
+    "n": 17,
+    "letters": "ABEF"
+   },
+   {
+    "position_bin": 47,
+    "doc_bin": 11,
+    "row_bin": 3,
+    "n": 17,
+    "letters": "ABF"
+   }
+  ],
+  "position_residual_tokens": {
+   "mean": 3.7902169759251954,
+   "max": 15.533755274261637,
+   "meaning": "inside a kept position bin, the largest gap between the three crafts' mean place in the document, in tokens"
+  },
+  "doc_edges": [
+   1,
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   96,
+   128,
+   192,
+   256,
+   384,
+   512
+  ],
+  "row_edges": [
+   0,
+   128,
+   256,
+   384,
+   512
+  ],
+  "layers": [
+   {
+    "layer": 1,
+    "same_letter_other_craft": 0.5283162515742377,
+    "other_letter_same_craft": 0.6264463976258469,
+    "other_letter_other_craft": 0.32983685362626997,
+    "same_letter_same_craft": 0.884557561678321,
+    "letter_minus_job": -0.09813014605160919,
+    "letter_effect": 0.1984793979479677,
+    "craft_effect": 0.2966095439995769,
+    "craft_effect_same_letter": 0.35624131010408333,
+    "letter_effect_same_craft": 0.25811116405247414,
+    "same_letter_by_craft_pair": {
+     "draw-tune": 0.39933642552661364,
+     "scene-draw": 0.7455314705550012,
+     "scene-tune": 0.4400808586410982
+    },
+    "se": {
+     "same_letter_other_craft": 0.003011933581980729,
+     "other_letter_same_craft": 0.003995401600733208,
+     "other_letter_other_craft": 0.0030356100196095846,
+     "same_letter_same_craft": 0.0034305208151727638,
+     "letter_minus_job": 0.003592975447018914,
+     "letter_effect": 0.0027349585435876584,
+     "craft_effect": 0.0015896081004441228,
+     "craft_effect_same_letter": 0.0034701545102517753,
+     "letter_effect_same_craft": 0.0034079683927513375
+    },
+    "shuffled_crafts": {
+     "craft_effect": 2.439816808037787e-06,
+     "letter_minus_job": 0.21407485710141078
+    },
+    "shuffled_letters": {
+     "letter_effect": -2.7008718524207387e-05,
+     "letter_minus_job": -0.3116111064915408
+    }
+   },
+   {
+    "layer": 2,
+    "same_letter_other_craft": 0.41069046713475343,
+    "other_letter_same_craft": 0.5000563791843926,
+    "other_letter_other_craft": 0.38385102322191095,
+    "same_letter_same_craft": 0.8043559308172143,
+    "letter_minus_job": -0.08936591204963917,
+    "letter_effect": 0.026839443912842487,
+    "craft_effect": 0.11620535596248166,
+    "craft_effect_same_letter": 0.3936654636824609,
+    "letter_effect_same_craft": 0.30429955163282174,
+    "same_letter_by_craft_pair": {
+     "draw-tune": 0.5259415216861504,
+     "scene-draw": 0.33097191962604805,
+     "scene-tune": 0.37515796009206204
+    },
+    "se": {
+     "same_letter_other_craft": 0.004522275800903234,
+     "other_letter_same_craft": 0.0018504651634291673,
+     "other_letter_other_craft": 0.0027705083434149944,
+     "same_letter_same_craft": 0.004124495323121949,
+     "letter_minus_job": 0.004628954614393006,
+     "letter_effect": 0.0028370764942708257,
+     "craft_effect": 0.0029097822344698724,
+     "craft_effect_same_letter": 0.006000702099711086,
+     "letter_effect_same_craft": 0.0038579000039116527
+    },
+    "shuffled_crafts": {
+     "craft_effect": -0.0003112309684619556,
+     "letter_minus_job": 0.11444529772033352
+    },
+    "shuffled_letters": {
+     "letter_effect": 8.839358395297536e-05,
+     "letter_minus_job": -0.19213310566189312
+    }
+   },
+   {
+    "layer": 3,
+    "same_letter_other_craft": 0.22736339632367372,
+    "other_letter_same_craft": 0.48629677438722635,
+    "other_letter_other_craft": 0.16468215637945885,
+    "same_letter_same_craft": 0.7006376831536836,
+    "letter_minus_job": -0.25893337806355265,
+    "letter_effect": 0.06268123994421487,
+    "craft_effect": 0.32161461800776747,
+    "craft_effect_same_letter": 0.4732742868300098,
+    "letter_effect_same_craft": 0.21434090876645723,
+    "same_letter_by_craft_pair": {
+     "draw-tune": 0.2235561374457416,
+     "scene-draw": 0.17353301646245448,
+     "scene-tune": 0.2850010350628251
+    },
+    "se": {
+     "same_letter_other_craft": 0.0030876949219106062,
+     "other_letter_same_craft": 0.003316339430471771,
+     "other_letter_other_craft": 0.002509328864435198,
+     "same_letter_same_craft": 0.003348890277749619,
+     "letter_minus_job": 0.00533826677188131,
+     "letter_effect": 0.002300409143110632,
+     "craft_effect": 0.0039899714485202705,
+     "craft_effect_same_letter": 0.0045063436598066255,
+     "letter_effect_same_craft": 0.003276184363887897
+    },
+    "shuffled_crafts": {
+     "craft_effect": -0.00012142528945669265,
+     "letter_minus_job": 0.10752089802694403
+    },
+    "shuffled_letters": {
+     "letter_effect": 0.0001218472172255531,
+     "letter_minus_job": -0.36066661307690007
+    }
+   },
+   {
+    "layer": 4,
+    "same_letter_other_craft": 0.17057458955870644,
+    "other_letter_same_craft": 0.5161633627367348,
+    "other_letter_other_craft": 0.1622208731184364,
+    "same_letter_same_craft": 0.5972893820095692,
+    "letter_minus_job": -0.3455887731780284,
+    "letter_effect": 0.008353716440270054,
+    "craft_effect": 0.35394248961829844,
+    "craft_effect_same_letter": 0.42671479245086275,
+    "letter_effect_same_craft": 0.08112601927283436,
+    "same_letter_by_craft_pair": {
+     "draw-tune": 0.14558438068986515,
+     "scene-draw": 0.17853915209776153,
+     "scene-tune": 0.18760023588849262
+    },
+    "se": {
+     "same_letter_other_craft": 0.002664592418464372,
+     "other_letter_same_craft": 0.004132915540923427,
+     "other_letter_other_craft": 0.002461907825931407,
+     "same_letter_same_craft": 0.006475800521864178,
+     "letter_minus_job": 0.006402973693125068,
+     "letter_effect": 0.0022116634574529917,
+     "craft_effect": 0.0058481044615410665,
+     "craft_effect_same_letter": 0.008361275946252359,
+     "letter_effect_same_craft": 0.004825978712879377
+    },
+    "shuffled_crafts": {
+     "craft_effect": -6.07610642979102e-05,
+     "letter_minus_job": 0.02753106548525224
+    },
+    "shuffled_letters": {
+     "letter_effect": -5.862342990404015e-05,
+     "letter_minus_job": -0.37327896236611535
+    }
+   },
+   {
+    "layer": 5,
+    "same_letter_other_craft": 0.20619135553191495,
+    "other_letter_same_craft": 0.4693201915268323,
+    "other_letter_other_craft": 0.20051909299132706,
+    "same_letter_same_craft": 0.5838232713483682,
+    "letter_minus_job": -0.2631288359949173,
+    "letter_effect": 0.005672262540587891,
+    "craft_effect": 0.26880109853550527,
+    "craft_effect_same_letter": 0.3776319158164533,
+    "letter_effect_same_craft": 0.1145030798215359,
+    "same_letter_by_craft_pair": {
+     "draw-tune": 0.1251978030102701,
+     "scene-draw": 0.08540421614225402,
+     "scene-tune": 0.40797204744322074
+    },
+    "se": {
+     "same_letter_other_craft": 0.0025783577999505,
+     "other_letter_same_craft": 0.0023868547019827574,
+     "other_letter_other_craft": 0.0017594759798625586,
+     "same_letter_same_craft": 0.0026084321228360633,
+     "letter_minus_job": 0.0024272912933307393,
+     "letter_effect": 0.002859153776456915,
+     "craft_effect": 0.0027732883057642287,
+     "craft_effect_same_letter": 0.0032992967899851166,
+     "letter_effect_same_craft": 0.0024244207045976884
+    },
+    "shuffled_crafts": {
+     "craft_effect": 0.00020345988116124425,
+     "letter_minus_job": 0.03734392111262014
+    },
+    "shuffled_letters": {
+     "letter_effect": 0.00027980611756959865,
+     "letter_minus_job": -0.2987813976459086
+    }
+   },
+   {
+    "layer": 6,
+    "same_letter_other_craft": 0.17407398001955993,
+    "other_letter_same_craft": 0.6505315289076399,
+    "other_letter_other_craft": 0.16742410557627005,
+    "same_letter_same_craft": 0.7674617571352244,
+    "letter_minus_job": -0.47645754888807995,
+    "letter_effect": 0.006649874443289877,
+    "craft_effect": 0.4831074233313698,
+    "craft_effect_same_letter": 0.5933877771156644,
+    "letter_effect_same_craft": 0.11693022822758448,
+    "same_letter_by_craft_pair": {
+     "draw-tune": 0.031061767409000046,
+     "scene-draw": 0.31753675106302093,
+     "scene-tune": 0.17362342158665883
+    },
+    "se": {
+     "same_letter_other_craft": 0.001523307681224904,
+     "other_letter_same_craft": 0.003051449622972884,
+     "other_letter_other_craft": 0.002019727886384334,
+     "same_letter_same_craft": 0.003687930134139172,
+     "letter_minus_job": 0.0028982374780935857,
+     "letter_effect": 0.002026129015744135,
+     "craft_effect": 0.0021205126430712574,
+     "craft_effect_same_letter": 0.0030683922923992785,
+     "letter_effect_same_craft": 0.002422779170353707
+    },
+    "shuffled_crafts": {
+     "craft_effect": -0.0002640671850615804,
+     "letter_minus_job": 0.036230590236511546
+    },
+    "shuffled_letters": {
+     "letter_effect": 4.53737668040851e-05,
+     "letter_minus_job": -0.5145886374631383
+    }
+   }
+  ],
+  "checks": [
+   {
+    "check": "layer 1: craft labels shuffled, no craft_effect left",
+    "mean": 2.439816808037787e-06,
+    "bound": 0.0009205509212267311,
+    "real": 0.2966095439995769,
+    "pass": true
+   },
+   {
+    "check": "layer 1: craft labels shuffled, no craft_effect_same_letter left",
+    "mean": 0.0001361715358113788,
+    "bound": 0.001418837602584853,
+    "real": 0.35624131010408333,
+    "pass": true
+   },
+   {
+    "check": "layer 1: letter labels shuffled, no letter_effect left",
+    "mean": -2.7008718524207387e-05,
+    "bound": 0.0008894054127392851,
+    "real": 0.1984793979479677,
+    "pass": true
+   },
+   {
+    "check": "layer 1: letter labels shuffled, no letter_effect_same_craft left",
+    "mean": 2.2613513757568926e-05,
+    "bound": 0.0012876856751670488,
+    "real": 0.25811116405247414,
+    "pass": true
+   },
+   {
+    "check": "layer 2: craft labels shuffled, no craft_effect left",
+    "mean": -0.0003112309684619556,
+    "bound": 0.001035747806397275,
+    "real": 0.11620535596248166,
+    "pass": true
+   },
+   {
+    "check": "layer 2: craft labels shuffled, no craft_effect_same_letter left",
+    "mean": 0.0002731360315574097,
+    "bound": 0.0022429688523438996,
+    "real": 0.3936654636824609,
+    "pass": true
+   },
+   {
+    "check": "layer 2: letter labels shuffled, no letter_effect left",
+    "mean": 8.839358395297536e-05,
+    "bound": 0.0008992770116845067,
+    "real": 0.026839443912842487,
+    "pass": true
+   },
+   {
+    "check": "layer 2: letter labels shuffled, no letter_effect_same_craft left",
+    "mean": -5.880126989895457e-05,
+    "bound": 0.002131198392734777,
+    "real": 0.30429955163282174,
+    "pass": true
+   },
+   {
+    "check": "layer 3: craft labels shuffled, no craft_effect left",
+    "mean": -0.00012142528945669265,
+    "bound": 0.0009895825797918523,
+    "real": 0.32161461800776747,
+    "pass": true
+   },
+   {
+    "check": "layer 3: craft labels shuffled, no craft_effect_same_letter left",
+    "mean": 3.286029576466884e-05,
+    "bound": 0.002273689993427719,
+    "real": 0.4732742868300098,
+    "pass": true
+   },
+   {
+    "check": "layer 3: letter labels shuffled, no letter_effect left",
+    "mean": 0.0001218472172255531,
+    "bound": 0.0006884742997157504,
+    "real": 0.06268123994421487,
+    "pass": true
+   },
+   {
+    "check": "layer 3: letter labels shuffled, no letter_effect_same_craft left",
+    "mean": 0.00026395388707421,
+    "bound": 0.0021854653525641135,
+    "real": 0.21434090876645723,
+    "pass": true
+   },
+   {
+    "check": "layer 4: craft labels shuffled, no craft_effect left",
+    "mean": -6.07610642979102e-05,
+    "bound": 0.0013353335080923624,
+    "real": 0.35394248961829844,
+    "pass": true
+   },
+   {
+    "check": "layer 4: craft labels shuffled, no craft_effect_same_letter left",
+    "mean": -0.00026801006060491253,
+    "bound": 0.0020330465288999635,
+    "real": 0.42671479245086275,
+    "pass": true
+   },
+   {
+    "check": "layer 4: letter labels shuffled, no letter_effect left",
+    "mean": -5.862342990404015e-05,
+    "bound": 0.0008320315442895359,
+    "real": 0.008353716440270054,
+    "pass": true
+   },
+   {
+    "check": "layer 4: letter labels shuffled, no letter_effect_same_craft left",
+    "mean": 0.0004158233328197952,
+    "bound": 0.0018516322864377609,
+    "real": 0.08112601927283436,
+    "pass": true
+   },
+   {
+    "check": "layer 5: craft labels shuffled, no craft_effect left",
+    "mean": 0.00020345988116124425,
+    "bound": 0.001231152990991232,
+    "real": 0.26880109853550527,
+    "pass": true
+   },
+   {
+    "check": "layer 5: craft labels shuffled, no craft_effect_same_letter left",
+    "mean": -1.6305671455777576e-05,
+    "bound": 0.0015742396059194818,
+    "real": 0.3776319158164533,
+    "pass": true
+   },
+   {
+    "check": "layer 5: letter labels shuffled, no letter_effect left",
+    "mean": 0.00027980611756959865,
+    "bound": 0.0011675221126137393,
+    "real": 0.005672262540587891,
+    "pass": true
+   },
+   {
+    "check": "layer 5: letter labels shuffled, no letter_effect_same_craft left",
+    "mean": -0.0002684810740513112,
+    "bound": 0.002106852907194697,
+    "real": 0.1145030798215359,
+    "pass": true
+   },
+   {
+    "check": "layer 6: craft labels shuffled, no craft_effect left",
+    "mean": -0.0002640671850615804,
+    "bound": 0.001590877378899055,
+    "real": 0.4831074233313698,
+    "pass": true
+   },
+   {
+    "check": "layer 6: craft labels shuffled, no craft_effect_same_letter left",
+    "mean": 0.0006492702462183239,
+    "bound": 0.0030876288250910986,
+    "real": 0.5933877771156644,
+    "pass": true
+   },
+   {
+    "check": "layer 6: letter labels shuffled, no letter_effect left",
+    "mean": 4.53737668040851e-05,
+    "bound": 0.00047291417184137035,
+    "real": 0.006649874443289877,
+    "pass": true
+   },
+   {
+    "check": "layer 6: letter labels shuffled, no letter_effect_same_craft left",
+    "mean": -0.0003643879941643627,
+    "bound": 0.0011872963087039285,
+    "real": 0.11693022822758448,
+    "pass": true
+   },
+   {
+    "check": "equal counts in every kept cell of a position bin",
+    "pass": true
+   }
+  ]
+ },
+ "minimal_pairs": {
+  "letters_kept": 5577,
+  "documents_run": 2837,
+  "distance_bins_kept": [
+   {
+    "position_bin": 12,
+    "doc_bin": 3,
+    "row_bin": 0,
+    "n": 70,
+    "letters": "AE"
+   },
+   {
+    "position_bin": 16,
+    "doc_bin": 4,
+    "row_bin": 0,
+    "n": 70,
+    "letters": "ABCE"
+   },
+   {
+    "position_bin": 20,
+    "doc_bin": 5,
+    "row_bin": 0,
+    "n": 100,
+    "letters": "ABCDE"
+   },
+   {
+    "position_bin": 24,
+    "doc_bin": 6,
+    "row_bin": 0,
+    "n": 100,
+    "letters": "ABCDEF"
+   },
+   {
+    "position_bin": 28,
+    "doc_bin": 7,
+    "row_bin": 0,
+    "n": 49,
+    "letters": "ABCDEF"
+   },
+   {
+    "position_bin": 32,
+    "doc_bin": 8,
+    "row_bin": 0,
+    "n": 9,
+    "letters": "ABCEG"
+   }
+  ],
+  "layers": [
+   {
+    "layer": 1,
+    "kept_when_only_the_tag_changes": 0.812698817622287,
+    "se": 0.0016527637689162317,
+    "pair_changed": 0.40012551551013087,
+    "by_tag_swap": {
+     "scene tag -> draw tag": 0.7579343733189887,
+     "scene tag -> tune tag": 0.6019365250134481,
+     "draw tag -> scene tag": 0.8464228079612695,
+     "draw tag -> tune tag": 0.6845077998924153,
+     "tune tag -> scene tag": 0.92845615922539,
+     "tune tag -> draw tag": 0.9419042495965573
+    },
+    "by_distance_from_tag": {
+     "8-15": 0.5952380952380952,
+     "16-31": 0.7089285714285715,
+     "32-63": 0.7791666666666667,
+     "64-95": 0.8431944444444445,
+     "96-127": 0.8744331065759637,
+     "128-191": 0.9055555555555556
+    }
+   },
+   {
+    "layer": 2,
+    "kept_when_only_the_tag_changes": 0.8131077232480293,
+    "se": 0.0037002801242202107,
+    "pair_changed": 0.3795947642101488,
+    "by_tag_swap": {
+     "scene tag -> draw tag": 0.49865519096288324,
+     "scene tag -> tune tag": 0.9072081764389457,
+     "draw tag -> scene tag": 0.7366863905325444,
+     "draw tag -> tune tag": 0.7205486820871436,
+     "tune tag -> scene tag": 0.9491662183969877,
+     "tune tag -> draw tag": 0.8875739644970414
+    },
+    "by_distance_from_tag": {
+     "8-15": 0.5767857142857142,
+     "16-31": 0.6883928571428571,
+     "32-63": 0.7373333333333333,
+     "64-95": 0.8501388888888889,
+     "96-127": 0.8886054421768708,
+     "128-191": 0.9481481481481482
+    }
+   },
+   {
+    "layer": 3,
+    "kept_when_only_the_tag_changes": 0.7998679273296619,
+    "se": 0.002619384490969693,
+    "pair_changed": 0.385691231845078,
+    "by_tag_swap": {
+     "scene tag -> draw tag": 0.6070467993544917,
+     "scene tag -> tune tag": 0.8461538461538461,
+     "draw tag -> scene tag": 0.7678859601936525,
+     "draw tag -> tune tag": 0.6156535771920387,
+     "tune tag -> scene tag": 0.9475524475524476,
+     "tune tag -> draw tag": 0.8792361484669177
+    },
+    "by_distance_from_tag": {
+     "8-15": 0.5714285714285714,
+     "16-31": 0.6958333333333333,
+     "32-63": 0.7471666666666666,
+     "64-95": 0.8305555555555556,
+     "96-127": 0.8767006802721088,
+     "128-191": 0.8981481481481481
+    }
+   },
+   {
+    "layer": 4,
+    "kept_when_only_the_tag_changes": 0.7972875499406112,
+    "se": 0.004666552229509925,
+    "pair_changed": 0.40469786623632775,
+    "by_tag_swap": {
+     "scene tag -> draw tag": 0.6823561054330285,
+     "scene tag -> tune tag": 0.8380849919311458,
+     "draw tag -> scene tag": 0.7366863905325444,
+     "draw tag -> tune tag": 0.6108122646584185,
+     "tune tag -> scene tag": 0.9298009682625067,
+     "tune tag -> draw tag": 0.8431952662721893
+    },
+    "by_distance_from_tag": {
+     "8-15": 0.6214285714285714,
+     "16-31": 0.6839285714285714,
+     "32-63": 0.746,
+     "64-95": 0.8238888888888889,
+     "96-127": 0.8543083900226758,
+     "128-191": 0.9092592592592592
+    }
+   },
+   {
+    "layer": 5,
+    "kept_when_only_the_tag_changes": 0.7848807499190154,
+    "se": 0.0031602601326327405,
+    "pair_changed": 0.39922897615205305,
+    "by_tag_swap": {
+     "scene tag -> draw tag": 0.4289940828402367,
+     "scene tag -> tune tag": 0.8695535233996773,
+     "draw tag -> scene tag": 0.741796664873588,
+     "draw tag -> tune tag": 0.6646046261430877,
+     "tune tag -> scene tag": 0.9376008606777838,
+     "tune tag -> draw tag": 0.8714362560516407
+    },
+    "by_distance_from_tag": {
+     "8-15": 0.5714285714285714,
+     "16-31": 0.6488095238095238,
+     "32-63": 0.7103333333333334,
+     "64-95": 0.8093055555555555,
+     "96-127": 0.8653628117913832,
+     "128-191": 0.9277777777777778
+    }
+   },
+   {
+    "layer": 6,
+    "kept_when_only_the_tag_changes": 0.826104969765684,
+    "se": 0.005300001799881422,
+    "pair_changed": 0.3488434642280796,
+    "by_tag_swap": {
+     "scene tag -> draw tag": 0.5836471221086605,
+     "scene tag -> tune tag": 0.8402366863905325,
+     "draw tag -> scene tag": 0.7850995158687466,
+     "draw tag -> tune tag": 0.7175901022054868,
+     "tune tag -> scene tag": 0.9830554061323292,
+     "tune tag -> draw tag": 0.9435180204410973
+    },
+    "by_distance_from_tag": {
+     "8-15": 0.6309523809523809,
+     "16-31": 0.7306547619047619,
+     "32-63": 0.7963333333333333,
+     "64-95": 0.8534722222222222,
+     "96-127": 0.8829365079365079,
+     "128-191": 0.9092592592592592
+    }
+   }
+  ],
+  "note": "a story read under a <tune> tag never happens in training: the swap asks how much the tag alone moves the route, not what the model does with real tunes"
+ },
+ "causality": {
+  "rows": 4,
+  "dtype": "float64",
+  "every later token": {
+   "positions_compared": 5466,
+   "routes_equal_up_to_the_cut": true,
+   "largest_chance_difference_up_to_the_cut": 1.5543122344752192e-15,
+   "routes_changed_after_the_cut": 6538,
+   "pass": true
+  },
+  "only the next token": {
+   "positions_compared": 8208,
+   "routes_equal_up_to_the_cut": true,
+   "largest_chance_difference_up_to_the_cut": 0.0,
+   "routes_changed_after_the_cut": 127,
+   "pass": true
+  },
+  "pass": true
+ },
+ "checks": [
+  {
+   "check": "layer 1: craft labels shuffled, no craft_effect left",
+   "mean": 2.439816808037787e-06,
+   "bound": 0.0009205509212267311,
+   "real": 0.2966095439995769,
+   "pass": true
+  },
+  {
+   "check": "layer 1: craft labels shuffled, no craft_effect_same_letter left",
+   "mean": 0.0001361715358113788,
+   "bound": 0.001418837602584853,
+   "real": 0.35624131010408333,
+   "pass": true
+  },
+  {
+   "check": "layer 1: letter labels shuffled, no letter_effect left",
+   "mean": -2.7008718524207387e-05,
+   "bound": 0.0008894054127392851,
+   "real": 0.1984793979479677,
+   "pass": true
+  },
+  {
+   "check": "layer 1: letter labels shuffled, no letter_effect_same_craft left",
+   "mean": 2.2613513757568926e-05,
+   "bound": 0.0012876856751670488,
+   "real": 0.25811116405247414,
+   "pass": true
+  },
+  {
+   "check": "layer 2: craft labels shuffled, no craft_effect left",
+   "mean": -0.0003112309684619556,
+   "bound": 0.001035747806397275,
+   "real": 0.11620535596248166,
+   "pass": true
+  },
+  {
+   "check": "layer 2: craft labels shuffled, no craft_effect_same_letter left",
+   "mean": 0.0002731360315574097,
+   "bound": 0.0022429688523438996,
+   "real": 0.3936654636824609,
+   "pass": true
+  },
+  {
+   "check": "layer 2: letter labels shuffled, no letter_effect left",
+   "mean": 8.839358395297536e-05,
+   "bound": 0.0008992770116845067,
+   "real": 0.026839443912842487,
+   "pass": true
+  },
+  {
+   "check": "layer 2: letter labels shuffled, no letter_effect_same_craft left",
+   "mean": -5.880126989895457e-05,
+   "bound": 0.002131198392734777,
+   "real": 0.30429955163282174,
+   "pass": true
+  },
+  {
+   "check": "layer 3: craft labels shuffled, no craft_effect left",
+   "mean": -0.00012142528945669265,
+   "bound": 0.0009895825797918523,
+   "real": 0.32161461800776747,
+   "pass": true
+  },
+  {
+   "check": "layer 3: craft labels shuffled, no craft_effect_same_letter left",
+   "mean": 3.286029576466884e-05,
+   "bound": 0.002273689993427719,
+   "real": 0.4732742868300098,
+   "pass": true
+  },
+  {
+   "check": "layer 3: letter labels shuffled, no letter_effect left",
+   "mean": 0.0001218472172255531,
+   "bound": 0.0006884742997157504,
+   "real": 0.06268123994421487,
+   "pass": true
+  },
+  {
+   "check": "layer 3: letter labels shuffled, no letter_effect_same_craft left",
+   "mean": 0.00026395388707421,
+   "bound": 0.0021854653525641135,
+   "real": 0.21434090876645723,
+   "pass": true
+  },
+  {
+   "check": "layer 4: craft labels shuffled, no craft_effect left",
+   "mean": -6.07610642979102e-05,
+   "bound": 0.0013353335080923624,
+   "real": 0.35394248961829844,
+   "pass": true
+  },
+  {
+   "check": "layer 4: craft labels shuffled, no craft_effect_same_letter left",
+   "mean": -0.00026801006060491253,
+   "bound": 0.0020330465288999635,
+   "real": 0.42671479245086275,
+   "pass": true
+  },
+  {
+   "check": "layer 4: letter labels shuffled, no letter_effect left",
+   "mean": -5.862342990404015e-05,
+   "bound": 0.0008320315442895359,
+   "real": 0.008353716440270054,
+   "pass": true
+  },
+  {
+   "check": "layer 4: letter labels shuffled, no letter_effect_same_craft left",
+   "mean": 0.0004158233328197952,
+   "bound": 0.0018516322864377609,
+   "real": 0.08112601927283436,
+   "pass": true
+  },
+  {
+   "check": "layer 5: craft labels shuffled, no craft_effect left",
+   "mean": 0.00020345988116124425,
+   "bound": 0.001231152990991232,
+   "real": 0.26880109853550527,
+   "pass": true
+  },
+  {
+   "check": "layer 5: craft labels shuffled, no craft_effect_same_letter left",
+   "mean": -1.6305671455777576e-05,
+   "bound": 0.0015742396059194818,
+   "real": 0.3776319158164533,
+   "pass": true
+  },
+  {
+   "check": "layer 5: letter labels shuffled, no letter_effect left",
+   "mean": 0.00027980611756959865,
+   "bound": 0.0011675221126137393,
+   "real": 0.005672262540587891,
+   "pass": true
+  },
+  {
+   "check": "layer 5: letter labels shuffled, no letter_effect_same_craft left",
+   "mean": -0.0002684810740513112,
+   "bound": 0.002106852907194697,
+   "real": 0.1145030798215359,
+   "pass": true
+  },
+  {
+   "check": "layer 6: craft labels shuffled, no craft_effect left",
+   "mean": -0.0002640671850615804,
+   "bound": 0.001590877378899055,
+   "real": 0.4831074233313698,
+   "pass": true
+  },
+  {
+   "check": "layer 6: craft labels shuffled, no craft_effect_same_letter left",
+   "mean": 0.0006492702462183239,
+   "bound": 0.0030876288250910986,
+   "real": 0.5933877771156644,
+   "pass": true
+  },
+  {
+   "check": "layer 6: letter labels shuffled, no letter_effect left",
+   "mean": 4.53737668040851e-05,
+   "bound": 0.00047291417184137035,
+   "real": 0.006649874443289877,
+   "pass": true
+  },
+  {
+   "check": "layer 6: letter labels shuffled, no letter_effect_same_craft left",
+   "mean": -0.0003643879941643627,
+   "bound": 0.0011872963087039285,
+   "real": 0.11693022822758448,
+   "pass": true
+  },
+  {
+   "check": "equal counts in every kept cell of a position bin",
+   "pass": true
+  },
+  {
+   "check": "a later token never changes an earlier token's route",
+   "pass": true,
+   "detail": {
+    "rows": 4,
+    "dtype": "float64",
+    "every later token": {
+     "positions_compared": 5466,
+     "routes_equal_up_to_the_cut": true,
+     "largest_chance_difference_up_to_the_cut": 1.5543122344752192e-15,
+     "routes_changed_after_the_cut": 6538,
+     "pass": true
+    },
+    "only the next token": {
+     "positions_compared": 8208,
+     "routes_equal_up_to_the_cut": true,
+     "largest_chance_difference_up_to_the_cut": 0.0,
+     "routes_changed_after_the_cut": 127,
+     "pass": true
+    },
+    "pass": true
+   }
+  }
+ ]
+}

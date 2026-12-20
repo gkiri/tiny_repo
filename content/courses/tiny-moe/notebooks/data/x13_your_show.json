@@ -1,0 +1,218 @@
+{
+ "status": "read",
+ "reason": null,
+ "reasonSay": null,
+ "madeUp": false,
+ "question": "What does it take to run the whole show on a small computer?",
+ "rule": "The rule, written before any show was read: if at least 60 of 100 shows work end to end and at least 50 of 100 guest swaps have both drawings named correctly, Troupe writes the whole show here. If only the swaps clear their mark, you bring a real scene and Troupe draws. If the swaps do not, you watch the recorded shows, with the routing worked out live.",
+ "readersSay": "Every picture and every show was read by AI models, not people: one Opus 5.5 reading, blind, decides; a separate Haiku 5.5 reading is shown beside it and decides nothing.",
+ "stateSay": {
+  "scene_window": "This scene ran to the end of the window (512 tokens) without starting a drawing.",
+  "scene_no_drawing": "The scene ended without starting a drawing.",
+  "scene_not_guest": "The scene's last word before the drawing is not one of the 24 guests, so there is no guest to read the drawing against.",
+  "drawing_unfinished_window": "The drawing did not finish: it reached the end of the window (512 tokens) without its end.",
+  "drawing_unfinished_limit": "The drawing did not finish: it reached 170 tokens without its end.",
+  "drawing_malformed": "The drawing does not parse: it is not strokes of letter pairs split by commas.",
+  "drawing_length": "The drawing has {chars}; the drawings Troupe learned from have 8 to 160 characters.",
+  "tune_unfinished": "The tune did not finish: it reached the end of the window (512 tokens) without its end.",
+  "tune_layout": "The tune is not laid out as a metre line, a key line, then the notes.",
+  "tune_header": "The tune's metre or key cannot be read.",
+  "tune_body": "The tune's notes cannot be read to the end.",
+  "tune_bars": "Not every inner bar of the tune adds up to its metre.",
+  "tune_short": "The tune is too short to check: it has no bar with a bar line on both sides.",
+  "stopped": "You stopped this show. What was written stays.",
+  "engine_error": "The engine failed while writing this show. Nothing was tried again."
+ },
+ "samplerSay": "Your show uses the settings of the measured ones (temperature 0.8, top-p 0.95), with your browser's own random draws: a seed here does not give back a recorded show.",
+ "noFitSay": "The tune is written in a fresh context: Troupe never reads the scene while it writes the tune, so nothing here says the tune fits the story.",
+ "noRetrySay": "Every show stays as it was written, failures included. Nothing is written again unless you ask, and a new show is a new show.",
+ "piSay": "An extension, only if a Raspberry Pi 4 is connected: the same show on the Pi, with a runtime that already exists. No Pi speeds are given here until one has been measured.",
+ "cacheSay": "Troupe came from this browser's own copy, saved in an earlier visit: nothing was downloaded.",
+ "notPhoneSay": "These are the course's measurements on its own server. Your device's numbers are its own: the Lab measures them as you go and shows them beside these.",
+ "sizes": {
+  "troupe": {
+   "download": 43138622,
+   "files": [
+    {
+     "file": "manifest.json",
+     "bytes": 26042
+    },
+    {
+     "file": "weights.bin",
+     "bytes": 43054080
+    },
+    {
+     "file": "merges.txt",
+     "bytes": 58500
+    }
+   ],
+   "loaded": 92736512,
+   "whileLoading": 172547072,
+   "precision": "f16",
+   "id": "troupe-695a36df"
+  },
+  "rivals": {
+   "dense_awake": {
+    "download": 14701163,
+    "loaded": 35802112,
+    "random": true
+   },
+   "dense_stored": {
+    "download": 43012742,
+    "loaded": 92425216,
+    "random": true
+   }
+  }
+ },
+ "sizeSay": "This downloads 43.1 MB: Troupe's 21.5 million parameters in 16-bit form, and its vocabulary. Once loaded, it holds about 93 MB of your device's memory (up to about 173 MB for a moment while it loads); your browser and the page need more beside it.",
+ "sizeRivalsSay": "The race loads both rivals too: dense_awake downloads 14.7 MB and holds about 36 MB; dense_stored downloads 43.0 MB and holds about 92 MB.",
+ "sizeSourceSay": "Measured in the engine's own memory with the exported files (not on a phone): the browser engine under Node v24.20.0 on the course's server (AMD EPYC-Genoa Processor), 2026-12-17.",
+ "time": {
+  "stepMs": {
+   "troupe": 8.57,
+   "dense_awake": 7.83,
+   "dense_stored": 18.7
+  },
+  "checkAndUnpackMs": {
+   "troupe": 159.9,
+   "dense_awake": 31.4,
+   "dense_stored": 129.8
+  },
+  "torchOneAtATimeMs": {
+   "troupe": 8.33,
+   "dense_awake": 6.0,
+   "dense_stored": 13.02
+  },
+  "keepsPaceWith": "dense_awake",
+  "browserTokensPerSecond": {
+   "troupe": 26.9,
+   "dense_awake": 28.2,
+   "dense_stored": 11.8
+  }
+ },
+ "timeWhere": "the browser engine under Node v24.20.0 on the course's server (AMD EPYC-Genoa Processor), 2026-12-17",
+ "paceSay": "In the course's measurement (the same engine under Node on the course's server, no slowdown), a Troupe token took 8.6 ms, a dense_awake token 7.8 ms and a dense_stored token 18.7 ms, early in the window.",
+ "laneCSay": "In a browser slowed four times on two cores, Troupe wrote 27 tokens a second; the rivals, each measured with random numbers of its full size (the time does not depend on the numbers), wrote 28 (dense_awake) and 12 (dense_stored).",
+ "worstSay": "Read all at once, a Troupe token took 0.39 of a dense_stored token's time in PyTorch; written one at a time, 0.64. Each Troupe token uses about a third as many parameters as a dense_stored token.",
+ "worstWhySay": "One token at a time, each token pays costs that do not shrink with the experts: choosing the next token from 4,096, attention over everything written so far, and in PyTorch's readable layer a loop that visits all eight experts of every layer to find the two it chose.",
+ "lessSay": "Less arithmetic is not always less time: each Troupe token does as much arithmetic as a dense_awake token, yet Troupe started like dense_stored and wrote like dense_awake, in our measurement; and a third of dense_stored's arithmetic took more than a third of its time.",
+ "predict": {
+  "ask": "Troupe has 21.5 million parameters in total; each token uses 7.4 million of them, its active parameters. dense_awake has 7.3 million, and each token uses all of them. On a first visit, you press the button to start a show with each. Which is ready to write first?",
+  "options": [
+   "Troupe",
+   "about the same time",
+   "dense_awake"
+  ],
+  "answer": "dense_awake",
+  "why": "About the same time is tempting: each uses about the same number of parameters for a token. But before the first token, the page downloads every parameter, checks it and unpacks it: 43.1 MB for Troupe, 14.7 MB for dense_awake. That work follows the total parameters, not the active ones. Using a third of its parameters for each token does not make Troupe's start any shorter.",
+  "wrong": {
+   "Troupe": "Each Troupe token does about as much arithmetic as a dense_awake token, but Troupe has three times as many parameters to fetch and unpack first.",
+   "about the same time": "Their tokens cost about the same; their downloads do not: 43.1 MB against 14.7 MB."
+  }
+ },
+ "pace": {
+  "ask": "Now token by token, one at a time: which rival does Troupe keep pace with on your device?",
+  "options": [
+   "dense_awake",
+   "dense_stored",
+   "neither"
+  ]
+ },
+ "swapSay": {
+  "ok": "Change the guest: only that word changes (and a or an before it), and both drawings use the same seed.",
+  "no_drawing": "This scene never reached its drawing, so there is no guest to change.",
+  "not_guest": "This scene does not end on one of the 24 guests, so there is no guest to change.",
+  "named_twice": "This scene names its guest before the end too, so changing the last word would leave the old guest in the story: no swap for this scene, as in the measured swaps."
+ },
+ "deviceSay": {
+  "own": "On your device, Troupe was ready {ready} after your press; its first token came {first} after you asked, then {rate} tokens a second.",
+  "tokens": "On your device, one token at a time: Troupe {troupe} a token, dense_awake {awake}, dense_stored {stored}.",
+  "ready": "From your press to ready: Troupe {troupe}, dense_awake {awake}, dense_stored {stored}.",
+  "cached": "{model} came from this browser's own copy, so its time skipped the download.",
+  "pace": {
+   "dense_awake": "On your device, Troupe kept pace with dense_awake.",
+   "dense_stored": "On your device, Troupe kept pace with dense_stored.",
+   "neither": "On your device, Troupe kept pace with neither: its time per token was not within a factor of 1.5 of either rival's."
+  },
+  "paceBoth": "On your device, Troupe's time per token was within a factor of 1.5 of both rivals': nearer {nearer}'s.",
+  "paceTie": "On your device, Troupe's time per token was within a factor of 1.5 of both rivals', and as near one as the other.",
+  "missing": "Not measured on your device yet: {models}."
+ },
+ "limits": {
+  "drawing": 170,
+  "window": 512,
+  "temperature": 0.8,
+  "topP": 0.95
+ },
+ "result": {
+  "mode": "whole",
+  "modeSay": "Troupe writes the whole show here, live: the scene, its drawing, then a tune. Change the guest and it draws again.",
+  "shows": {
+   "n": 84,
+   "bar": 60,
+   "clears": true
+  },
+  "swaps": {
+   "n": 71,
+   "bar": 50,
+   "clears": true
+  },
+  "ceiling": 95,
+  "barSay": "84 of 100 shows worked end to end (the mark: 60). 71 of 100 guest swaps had both drawings named correctly (the mark: 50).",
+  "ceilingSay": "The same readers named 95 of 100 real drawings, made by people and shuffled among Troupe's: that is as well as these readers name drawings at all. It is shown beside the mark and never changes it.",
+  "autoSay": "Checked by the course's code, before any reader: of the 100 shows, 100 had a scene that ended on a guest, 96 a drawing that parsed and 96 a tune that parsed with full bars; 92 had all three.",
+  "statesSay": "Of the 100 shows written for the bar, 2 drawings did not finish, 2 drawings could not be read as strokes of 8 to 160 characters, 2 tunes did not finish and 2 tunes could not be read with full bars.",
+  "agreeSay": null,
+  "personSay": null,
+  "auto": {
+   "scene_ends_on_guest": 100,
+   "drawing_parses": 96,
+   "tune_parses_full_bars": 96,
+   "auto_ok": 92
+  },
+  "stateCounts": {
+   "scene_window": 0,
+   "scene_no_drawing": 0,
+   "scene_not_guest": 0,
+   "drawing_unfinished_window": 2,
+   "drawing_unfinished_limit": 0,
+   "drawing_malformed": 0,
+   "drawing_length": 2,
+   "tune_unfinished": 2,
+   "tune_layout": 0,
+   "tune_header": 0,
+   "tune_body": 0,
+   "tune_bars": 2,
+   "tune_short": 0,
+   "stopped": 0,
+   "engine_error": 0,
+   "drawing_unfinished": 2,
+   "tune_bad": 2
+  },
+  "swapDrawings": {
+   "drawings": 200,
+   "unfinished": 3,
+   "malformed": 0,
+   "length": 4,
+   "ok": 193
+  },
+  "perItem": true
+ },
+ "recorded": {
+  "file": "yourShow.recorded.json",
+  "shows": 12,
+  "swaps": 12,
+  "of": {
+   "shows": 100,
+   "swaps": 100
+  }
+ },
+ "keepSay": "Keep this show: a text file with the scene, the drawing, the tune and every state, failures included. A show is kept with its settings; the Lab does not replay a show from its seed.",
+ "copySay": "The model stays in this browser's copy: no download while your browser keeps its copy.",
+ "source": {
+  "bar": "tiny-lead/moe/colab/home/after/bar",
+  "plan": "tiny-lead/moe/colab/after-pack/after/plan.json",
+  "reading": "tiny-lead/moe/after/reading"
+ },
+ "commit": "a8887d3cef2c463f4fd4e8cf483d0755b80dc213"
+}
