@@ -1,0 +1,396 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 1,
+  "id": "the-machine-that-refuses-to-let-go",
+  "title": "The machine that refuses to let go"
+ },
+ "values": {
+  "recording": {
+   "value": {
+    "sha256": "3dd5406c7be29bf9f87eab260d4eaa4e88d0051433a5168d4a1497271b3c52ee",
+    "about": "the release experiment's own model (SPEC section 8), trained on a special set made to show the fault; not the bench model",
+    "text": "drop the ink disc into the dotted tray",
+    "horizon": 30,
+    "weights_sha256": "8cd6a32902dba90760ef5347c4675565d85557bae9571f70cdb53fa55c5ba197",
+    "chunk": 8,
+    "rows": {
+     "l1": "L1 (equal tugs)",
+     "squared": "squared error (springs)",
+     "tokens_likely": "tokens, most likely",
+     "tokens_sampled": "tokens, sampled",
+     "flow_k4": "flow, 4 flow steps",
+     "flow_k10": "flow, 10 flow steps",
+     "flow_k1": "flow, 1 flow step",
+     "l1_countdown": "L1 with the countdown lamp"
+    },
+    "released": {
+     "l1": {
+      "1": [
+       0
+      ],
+      "2": [
+       2
+      ],
+      "4": [
+       2
+      ],
+      "8": [
+       2
+      ]
+     },
+     "squared": {
+      "1": [
+       0
+      ],
+      "2": [
+       2
+      ],
+      "4": [
+       2
+      ],
+      "8": [
+       2
+      ]
+     },
+     "tokens_likely": {
+      "1": [
+       0
+      ],
+      "2": [
+       2
+      ],
+      "4": [
+       2
+      ],
+      "8": [
+       2
+      ]
+     },
+     "tokens_sampled": {
+      "1": [
+       6,
+       3,
+       1,
+       3,
+       1,
+       6
+      ],
+      "2": [
+       2,
+       2,
+       1,
+       2,
+       2,
+       2
+      ],
+      "4": [
+       2,
+       1,
+       2,
+       2,
+       3,
+       3
+      ],
+      "8": [
+       3,
+       2,
+       2,
+       3,
+       3,
+       1
+      ]
+     },
+     "flow_k4": {
+      "1": [
+       5,
+       2,
+       1,
+       1,
+       12,
+       2
+      ],
+      "2": [
+       4,
+       7,
+       4,
+       2,
+       4,
+       3
+      ],
+      "4": [
+       2,
+       1,
+       3,
+       1,
+       3,
+       3
+      ],
+      "8": [
+       1,
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     },
+     "flow_k10": {
+      "1": [
+       1,
+       1,
+       1,
+       2,
+       2,
+       4
+      ],
+      "2": [
+       1,
+       1,
+       2,
+       1,
+       2,
+       2
+      ],
+      "4": [
+       3,
+       3,
+       2,
+       2,
+       2,
+       1
+      ],
+      "8": [
+       2,
+       1,
+       1,
+       2,
+       1,
+       3
+      ]
+     },
+     "flow_k1": {
+      "1": [
+       16,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "2": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "4": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ],
+      "8": [
+       2,
+       2,
+       2,
+       2,
+       2,
+       2
+      ]
+     },
+     "l1_countdown": {
+      "1": [
+       3
+      ],
+      "2": [
+       3
+      ],
+      "4": [
+       3
+      ],
+      "8": [
+       3
+      ]
+     }
+    }
+   },
+   "source": {
+    "recompute": "release_recording",
+    "reads": [
+     "content/courses/tiny-vla/recordings/release.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show recording"
+   }
+  },
+  "probe.n": {
+   "value": 200,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "probes",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "probe.horizon": {
+   "value": 30,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "horizon",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.squared.by_execute": {
+   "value": {
+    "1": {
+     "never": 1.0,
+     "mean_release_tick": null,
+     "release_tick_histogram": {
+      "0": 200
+     },
+     "dropped_in_tray": 0.0
+    },
+    "2": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    },
+    "4": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    },
+    "8": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.squared.by_execute",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.l1.by_execute": {
+   "value": {
+    "1": {
+     "never": 1.0,
+     "mean_release_tick": null,
+     "release_tick_histogram": {
+      "0": 200
+     },
+     "dropped_in_tray": 0.0
+    },
+    "2": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    },
+    "4": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    },
+    "8": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.l1.by_execute",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.flow.by_execute": {
+   "value": {
+    "1": {
+     "never": 0.0,
+     "mean_release_tick": 3.18,
+     "release_tick_histogram": {
+      "1": 66,
+      "2": 35,
+      "3": 30,
+      "4": 20,
+      "5": 19,
+      "6": 12,
+      "7": 5,
+      "8": 5,
+      "9": 1,
+      "10": 3,
+      "11": 1,
+      "12": 2,
+      "14": 1
+     },
+     "dropped_in_tray": 1.0
+    },
+    "2": {
+     "never": 0.0,
+     "mean_release_tick": 2.385,
+     "release_tick_histogram": {
+      "1": 60,
+      "2": 83,
+      "3": 17,
+      "4": 25,
+      "5": 4,
+      "6": 6,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 2
+     },
+     "dropped_in_tray": 1.0
+    },
+    "4": {
+     "never": 0.0,
+     "mean_release_tick": 2.005,
+     "release_tick_histogram": {
+      "1": 60,
+      "2": 79,
+      "3": 61
+     },
+     "dropped_in_tray": 1.0
+    },
+    "8": {
+     "never": 0.0,
+     "mean_release_tick": 2.015,
+     "release_tick_histogram": {
+      "1": 58,
+      "2": 81,
+      "3": 61
+     },
+     "dropped_in_tray": 1.0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.flow.by_execute",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  }
+ }
+}

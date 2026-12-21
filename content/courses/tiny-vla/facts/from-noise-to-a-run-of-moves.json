@@ -1,0 +1,471 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 12,
+  "id": "from-noise-to-a-run-of-moves",
+  "title": "From noise to a run of moves"
+ },
+ "values": {
+  "flow.constants": {
+   "value": {
+    "t_min": 0.001,
+    "euler_times_4": [
+     1.0,
+     0.75,
+     0.5,
+     0.25,
+     0.0
+    ]
+   },
+   "source": {
+    "recompute": "flow_constants",
+    "reads": [
+     "training/tiny_vla/flow.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show flow.constants"
+   }
+  },
+  "model.config": {
+   "value": {
+    "size": "small",
+    "grid": 12,
+    "patches": 144,
+    "patch_size": 8,
+    "patch_numbers": 192,
+    "words": 16,
+    "prefix_tokens": 162,
+    "where_index": 161,
+    "width": 192,
+    "heads": 6,
+    "head_width": 32,
+    "depth": 6,
+    "mark_after": 3,
+    "expert_width": 128,
+    "horizon": 8
+   },
+   "source": {
+    "recompute": "trunk_config",
+    "reads": [
+     "training/tiny_vla/model.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.config"
+   }
+  },
+  "sweep.seed": {
+   "value": 0,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/flow.json",
+    "field": "seed",
+    "sha256": "ae0264e0973ed432ff5de4e8f3e248841dd8455055e7c0f09c98eb65cd12095f"
+   }
+  },
+  "sweep.e4.k1": {
+   "value": {
+    "execute": 4,
+    "steps": 1,
+    "score": 0.58,
+    "score_exact": "29/50",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.1501048983422489,
+    "checks": {
+     "1": {
+      "k": 141,
+      "n": 200,
+      "rate": 0.705,
+      "wilson95": [
+       0.638412854206739,
+       0.7638605618589861
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 11,
+       "wrong tray": 0,
+       "never picked": 47,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "5": {
+      "k": 84,
+      "n": 200,
+      "rate": 0.42,
+      "wilson95": [
+       0.3537359911147436,
+       0.48927926115229037
+      ],
+      "each_order": {
+       "k": 244,
+       "n": 400,
+       "rate": 0.61,
+       "wilson95": [
+        0.5613714060579523,
+        0.6565358891558025
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 45,
+       "wrong tray": 0,
+       "never picked": 105,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 5
+      }
+     },
+     "6": {
+      "k": 123,
+      "n": 200,
+      "rate": 0.615,
+      "wilson95": [
+       0.5459986716511277,
+       0.6796669032150108
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 21,
+       "wrong tray": 0,
+       "never picked": 52,
+       "never released": 2,
+       "missed drop": 0,
+       "time": 2
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/flow.json",
+    "field": "sweep.8",
+    "sha256": "ae0264e0973ed432ff5de4e8f3e248841dd8455055e7c0f09c98eb65cd12095f"
+   }
+  },
+  "sweep.e4.k2": {
+   "value": {
+    "execute": 4,
+    "steps": 2,
+    "score": 0.61,
+    "score_exact": "61/100",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.22903125803460478,
+    "checks": {
+     "1": {
+      "k": 153,
+      "n": 200,
+      "rate": 0.765,
+      "wilson95": [
+       0.7015863106396482,
+       0.8184256662258015
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 15,
+       "wrong tray": 0,
+       "never picked": 31,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "5": {
+      "k": 92,
+      "n": 200,
+      "rate": 0.46,
+      "wilson95": [
+       0.39233051748177505,
+       0.529177108651742
+      ],
+      "each_order": {
+       "k": 260,
+       "n": 400,
+       "rate": 0.65,
+       "wilson95": [
+        0.6020319603212176,
+        0.6951143513339026
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 50,
+       "wrong tray": 0,
+       "never picked": 85,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 4
+      }
+     },
+     "6": {
+      "k": 121,
+      "n": 200,
+      "rate": 0.605,
+      "wilson95": [
+       0.5358834910421801,
+       0.6701589903573376
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 22,
+       "wrong tray": 0,
+       "never picked": 49,
+       "never released": 2,
+       "missed drop": 0,
+       "time": 6
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/flow.json",
+    "field": "sweep.9",
+    "sha256": "ae0264e0973ed432ff5de4e8f3e248841dd8455055e7c0f09c98eb65cd12095f"
+   }
+  },
+  "sweep.e4.k4": {
+   "value": {
+    "execute": 4,
+    "steps": 4,
+    "score": 0.6083333333333333,
+    "score_exact": "73/120",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.34877734114742054,
+    "checks": {
+     "1": {
+      "k": 145,
+      "n": 200,
+      "rate": 0.725,
+      "wilson95": [
+       0.6593166058798847,
+       0.7822029971190819
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 16,
+       "wrong tray": 0,
+       "never picked": 38,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 0
+      }
+     },
+     "5": {
+      "k": 86,
+      "n": 200,
+      "rate": 0.43,
+      "wilson95": [
+       0.36334322282848375,
+       0.4992951229051709
+      ],
+      "each_order": {
+       "k": 251,
+       "n": 400,
+       "rate": 0.6275,
+       "wilson95": [
+        0.5791182275153923,
+        0.6734561373914597
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 59,
+       "wrong tray": 0,
+       "never picked": 80,
+       "never released": 2,
+       "missed drop": 0,
+       "time": 8
+      }
+     },
+     "6": {
+      "k": 134,
+      "n": 200,
+      "rate": 0.67,
+      "wilson95": [
+       0.6021668471867698,
+       0.7314257417457829
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 24,
+       "wrong tray": 0,
+       "never picked": 36,
+       "never released": 4,
+       "missed drop": 0,
+       "time": 2
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/flow.json",
+    "field": "sweep.10",
+    "sha256": "ae0264e0973ed432ff5de4e8f3e248841dd8455055e7c0f09c98eb65cd12095f"
+   }
+  },
+  "sweep.e4.k10": {
+   "value": {
+    "execute": 4,
+    "steps": 10,
+    "score": 0.6316666666666667,
+    "score_exact": "379/600",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.7579557662915137,
+    "checks": {
+     "1": {
+      "k": 151,
+      "n": 200,
+      "rate": 0.755,
+      "wilson95": [
+       0.6909575639021187,
+       0.8094313194967102
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 14,
+       "wrong tray": 0,
+       "never picked": 28,
+       "never released": 0,
+       "missed drop": 1,
+       "time": 6
+      }
+     },
+     "5": {
+      "k": 90,
+      "n": 200,
+      "rate": 0.45,
+      "wilson95": [
+       0.38264068350836655,
+       0.5192438491585296
+      ],
+      "each_order": {
+       "k": 257,
+       "n": 400,
+       "rate": 0.6425,
+       "wilson95": [
+        0.5943817780932296,
+        0.6879072179791347
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 57,
+       "wrong tray": 0,
+       "never picked": 74,
+       "never released": 3,
+       "missed drop": 0,
+       "time": 9
+      }
+     },
+     "6": {
+      "k": 138,
+      "n": 200,
+      "rate": 0.69,
+      "wilson95": [
+       0.6228282237882907,
+       0.7500105520775032
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 24,
+       "wrong tray": 0,
+       "never picked": 32,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 6
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/flow.json",
+    "field": "sweep.11",
+    "sha256": "ae0264e0973ed432ff5de4e8f3e248841dd8455055e7c0f09c98eb65cd12095f"
+   }
+  },
+  "p3.seed0.check1": {
+   "value": {
+    "k": 199,
+    "n": 200,
+    "rate": 0.995,
+    "wilson95": [
+     0.9722262953035721,
+     0.9991168312941546
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 1,
+     "wrong tray": 0,
+     "never picked": 0,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed0_val.json",
+    "field": "checks.1",
+    "sha256": "0f0aa185fd7387f58202a73b8eedb5f69fe717c8a52a0970caddc6beb5983ce6"
+   }
+  },
+  "p3.seed1.check1": {
+   "value": {
+    "k": 200,
+    "n": 200,
+    "rate": 1.0,
+    "wilson95": [
+     0.9811546733310369,
+     0.9999999999999998
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 0,
+     "wrong tray": 0,
+     "never picked": 0,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed1_val.json",
+    "field": "checks.1",
+    "sha256": "b640060915815720489250943a32aaff1b4a376bb199bae239b6507a471a289e"
+   }
+  },
+  "p3.seed2.check1": {
+   "value": {
+    "k": 200,
+    "n": 200,
+    "rate": 1.0,
+    "wilson95": [
+     0.9811546733310369,
+     0.9999999999999998
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 0,
+     "wrong tray": 0,
+     "never picked": 0,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed2_val.json",
+    "field": "checks.1",
+    "sha256": "13243447474db78d992fcc7e4e9b2488a672051df9d4aa87bc7467977f7f0434"
+   }
+  },
+  "p3.setting": {
+   "value": {
+    "execute": 4,
+    "steps": 10,
+    "decode": "likely"
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed0_val.json",
+    "field": "setting",
+    "sha256": "0f0aa185fd7387f58202a73b8eedb5f69fe717c8a52a0970caddc6beb5983ce6"
+   }
+  }
+ }
+}

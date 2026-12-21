@@ -1,0 +1,388 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 14,
+  "id": "flow-time-and-robot-time",
+  "title": "Flow time and robot time"
+ },
+ "values": {
+  "p3.setting": {
+   "value": {
+    "execute": 4,
+    "steps": 10,
+    "decode": "likely"
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed0_val.json",
+    "field": "setting",
+    "sha256": "0f0aa185fd7387f58202a73b8eedb5f69fe717c8a52a0970caddc6beb5983ce6"
+   }
+  },
+  "p3.seed0.check1": {
+   "value": {
+    "k": 199,
+    "n": 200,
+    "rate": 0.995,
+    "wilson95": [
+     0.9722262953035721,
+     0.9991168312941546
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 1,
+     "wrong tray": 0,
+     "never picked": 0,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed0_val.json",
+    "field": "checks.1",
+    "sha256": "0f0aa185fd7387f58202a73b8eedb5f69fe717c8a52a0970caddc6beb5983ce6"
+   }
+  },
+  "p3.seed0.check6": {
+   "value": {
+    "k": 198,
+    "n": 200,
+    "rate": 0.99,
+    "wilson95": [
+     0.9642782379732652,
+     0.997253341891151
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 2,
+     "wrong tray": 0,
+     "never picked": 0,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed0_val.json",
+    "field": "checks.6",
+    "sha256": "0f0aa185fd7387f58202a73b8eedb5f69fe717c8a52a0970caddc6beb5983ce6"
+   }
+  },
+  "p3.seed1.check1": {
+   "value": {
+    "k": 200,
+    "n": 200,
+    "rate": 1.0,
+    "wilson95": [
+     0.9811546733310369,
+     0.9999999999999998
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 0,
+     "wrong tray": 0,
+     "never picked": 0,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed1_val.json",
+    "field": "checks.1",
+    "sha256": "b640060915815720489250943a32aaff1b4a376bb199bae239b6507a471a289e"
+   }
+  },
+  "p3.seed1.check6": {
+   "value": {
+    "k": 198,
+    "n": 200,
+    "rate": 0.99,
+    "wilson95": [
+     0.9642782379732652,
+     0.997253341891151
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 2,
+     "wrong tray": 0,
+     "never picked": 0,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed1_val.json",
+    "field": "checks.6",
+    "sha256": "b640060915815720489250943a32aaff1b4a376bb199bae239b6507a471a289e"
+   }
+  },
+  "p3.seed2.check1": {
+   "value": {
+    "k": 200,
+    "n": 200,
+    "rate": 1.0,
+    "wilson95": [
+     0.9811546733310369,
+     0.9999999999999998
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 0,
+     "wrong tray": 0,
+     "never picked": 0,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed2_val.json",
+    "field": "checks.1",
+    "sha256": "13243447474db78d992fcc7e4e9b2488a672051df9d4aa87bc7467977f7f0434"
+   }
+  },
+  "p3.seed2.check6": {
+   "value": {
+    "k": 198,
+    "n": 200,
+    "rate": 0.99,
+    "wilson95": [
+     0.9642782379732652,
+     0.997253341891151
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 2,
+     "wrong tray": 0,
+     "never picked": 0,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed2_val.json",
+    "field": "checks.6",
+    "sha256": "13243447474db78d992fcc7e4e9b2488a672051df9d4aa87bc7467977f7f0434"
+   }
+  },
+  "weights.seed0.sha256": {
+   "value": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/SHA256SUMS",
+    "field": "stage3/flow_seed0/weights.pt",
+    "sha256": "099ab773a33cdc23d8789a4a79bc9638095ffcc790c9623f99d730f9b1e4e823"
+   }
+  },
+  "model.parameters": {
+   "value": {
+    "trunk": 2868296,
+    "l1": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "squared": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "tokens": {
+     "expert": 2046848,
+     "last_layer": 2580,
+     "policy": 4917724
+    },
+    "flow": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    }
+   },
+   "source": {
+    "recompute": "parameters",
+    "reads": [
+     "training/tiny_vla/model.py",
+     "training/tiny_vla/expert.py",
+     "training/tiny_vla/heads.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.parameters"
+   }
+  },
+  "bench.jump": {
+   "value": 12,
+   "source": {
+    "recompute": "jump_trigger",
+    "reads": [
+     "training/tiny_vla/bench.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show bench.jump"
+   }
+  },
+  "looks.execute": {
+   "value": 4,
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/looks.json",
+    "field": "execute",
+    "sha256": "07db347ca07cc831f7f775825e708b747c62dd2e7f457f6db4e1bddb95a3de04"
+   }
+  },
+  "looks.flow_steps": {
+   "value": 10,
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/looks.json",
+    "field": "flow_steps",
+    "sha256": "07db347ca07cc831f7f775825e708b747c62dd2e7f457f6db4e1bddb95a3de04"
+   }
+  },
+  "looks.layouts": {
+   "value": 200,
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/looks.json",
+    "field": "layouts_per_check",
+    "sha256": "07db347ca07cc831f7f775825e708b747c62dd2e7f457f6db4e1bddb95a3de04"
+   }
+  },
+  "looks.noise": {
+   "value": "exam_run.generator(1000 + seed, check, mode, 0)",
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/looks.json",
+    "field": "noise",
+    "sha256": "07db347ca07cc831f7f775825e708b747c62dd2e7f457f6db4e1bddb95a3de04"
+   }
+  },
+  "looks.table": {
+   "value": {
+    "1": {
+     "look again": {
+      "0": {
+       "k": 200,
+       "n": 200,
+       "rate": 1.0,
+       "wilson95": [
+        0.9811546733310369,
+        0.9999999999999998
+       ]
+      },
+      "1": {
+       "k": 200,
+       "n": 200,
+       "rate": 1.0,
+       "wilson95": [
+        0.9811546733310369,
+        0.9999999999999998
+       ]
+      },
+      "2": {
+       "k": 200,
+       "n": 200,
+       "rate": 1.0,
+       "wilson95": [
+        0.9811546733310369,
+        0.9999999999999998
+       ]
+      }
+     },
+     "first picture": {
+      "0": {
+       "k": 199,
+       "n": 200,
+       "rate": 0.995,
+       "wilson95": [
+        0.9722262953035721,
+        0.9991168312941546
+       ]
+      },
+      "1": {
+       "k": 189,
+       "n": 200,
+       "rate": 0.945,
+       "wilson95": [
+        0.904213000830331,
+        0.9690146584342919
+       ]
+      },
+      "2": {
+       "k": 200,
+       "n": 200,
+       "rate": 1.0,
+       "wilson95": [
+        0.9811546733310369,
+        0.9999999999999998
+       ]
+      }
+     }
+    },
+    "6": {
+     "look again": {
+      "0": {
+       "k": 198,
+       "n": 200,
+       "rate": 0.99,
+       "wilson95": [
+        0.9642782379732652,
+        0.997253341891151
+       ]
+      },
+      "1": {
+       "k": 199,
+       "n": 200,
+       "rate": 0.995,
+       "wilson95": [
+        0.9722262953035721,
+        0.9991168312941546
+       ]
+      },
+      "2": {
+       "k": 198,
+       "n": 200,
+       "rate": 0.99,
+       "wilson95": [
+        0.9642782379732652,
+        0.997253341891151
+       ]
+      }
+     },
+     "first picture": {
+      "0": {
+       "k": 17,
+       "n": 200,
+       "rate": 0.085,
+       "wilson95": [
+        0.05374574998400461,
+        0.13189587115123463
+       ]
+      },
+      "1": {
+       "k": 20,
+       "n": 200,
+       "rate": 0.1,
+       "wilson95": [
+        0.06567044845124732,
+        0.14940581288392302
+       ]
+      },
+      "2": {
+       "k": 19,
+       "n": 200,
+       "rate": 0.095,
+       "wilson95": [
+        0.061663102507449205,
+        0.14360161209441077
+       ]
+      }
+     }
+    }
+   },
+   "source": {
+    "recompute": "looks_table",
+    "reads": [
+     "content/courses/tiny-vla/facts/records/looks.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show looks.table"
+   }
+  }
+ }
+}

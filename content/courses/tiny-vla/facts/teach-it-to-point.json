@@ -1,0 +1,344 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 7,
+  "id": "teach-it-to-point",
+  "title": "Teach it to point"
+ },
+ "values": {
+  "model.config": {
+   "value": {
+    "size": "small",
+    "grid": 12,
+    "patches": 144,
+    "patch_size": 8,
+    "patch_numbers": 192,
+    "words": 16,
+    "prefix_tokens": 162,
+    "where_index": 161,
+    "width": 192,
+    "heads": 6,
+    "head_width": 32,
+    "depth": 6,
+    "mark_after": 3,
+    "expert_width": 128,
+    "horizon": 8
+   },
+   "source": {
+    "recompute": "trunk_config",
+    "reads": [
+     "training/tiny_vla/model.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.config"
+   }
+  },
+  "model.parameters": {
+   "value": {
+    "trunk": 2868296,
+    "l1": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "squared": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "tokens": {
+     "expert": 2046848,
+     "last_layer": 2580,
+     "policy": 4917724
+    },
+    "flow": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    }
+   },
+   "source": {
+    "recompute": "parameters",
+    "reads": [
+     "training/tiny_vla/model.py",
+     "training/tiny_vla/expert.py",
+     "training/tiny_vla/heads.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.parameters"
+   }
+  },
+  "patch": {
+   "value": {
+    "xy": [
+     37,
+     52
+    ],
+    "row": 6,
+    "column": 4,
+    "patch": 76,
+    "offset": [
+     0.625,
+     0.5
+    ]
+   },
+   "source": {
+    "recompute": "patch_example",
+    "reads": [
+     "training/tiny_vla/pointing.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show patch"
+   }
+  },
+  "loss.flat": {
+   "value": {
+    "patches": 144,
+    "cross_entropy": 4.9698
+   },
+   "source": {
+    "recompute": "flat_loss",
+    "reads": [],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show loss.flat"
+   }
+  },
+  "words.colour_positions": {
+   "value": {
+    "exam_train": [
+     2
+    ],
+    "train_data": [
+     1,
+     2,
+     5,
+     7
+    ],
+    "held_out": [
+     6
+    ],
+    "added_by_ruling4": [
+     "the {c} {s} goes in the {p} tray",
+     "the {p} tray gets the {c} {s}",
+     "find the {p} tray and put the {c} {s} in it"
+    ]
+   },
+   "source": {
+    "recompute": "colour_positions",
+    "reads": [
+     "training/tiny_vla/words.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show words.colour_positions"
+   }
+  },
+  "p1.pilot.small": {
+   "value": {
+    "eval_scene_badge_within5": 0.9955000281333923,
+    "eval_scene_tray_within5": 0.9980000257492065,
+    "eval_demo_badge_within5": 0.9990000128746033,
+    "eval_demo_tray_within5": 1.0,
+    "pass_90": true,
+    "steps": 6000,
+    "seconds_per_step": 0.1155
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p1/metrics.json",
+    "field": "pointing_pilot.patch_small_seed0",
+    "sha256": "f782126aeb5171f6eb8afd6f2025b8aeb419a3c0f20f434d24fee357476f91be"
+   }
+  },
+  "p1.small.familiar": {
+   "value": {
+    "badge": 1.0,
+    "tray": 1.0
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p1/metrics.json",
+    "field": "pointing_early_warnings.runs.patch_small_seed0.checks.1.after_block_6",
+    "sha256": "f782126aeb5171f6eb8afd6f2025b8aeb419a3c0f20f434d24fee357476f91be"
+   }
+  },
+  "p1.small.held_out": {
+   "value": {
+    "badge": 0.615,
+    "tray": 0.81
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p1/metrics.json",
+    "field": "pointing_early_warnings.runs.patch_small_seed0.checks.4.after_block_6",
+    "sha256": "f782126aeb5171f6eb8afd6f2025b8aeb419a3c0f20f434d24fee357476f91be"
+   }
+  },
+  "p1.small.drop": {
+   "value": {
+    "badge_points": -38.5,
+    "tray_points": -18.999999999999993
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p1/metrics.json",
+    "field": "ruling_3.patch_small_seed0",
+    "sha256": "f782126aeb5171f6eb8afd6f2025b8aeb419a3c0f20f434d24fee357476f91be"
+   }
+  },
+  "p1.base0.held_out": {
+   "value": {
+    "badge": 0.38,
+    "tray": 0.95
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p1/metrics.json",
+    "field": "pointing_early_warnings.runs.patch_seed0.checks.4.after_block_6",
+    "sha256": "f782126aeb5171f6eb8afd6f2025b8aeb419a3c0f20f434d24fee357476f91be"
+   }
+  },
+  "p1.base1.held_out": {
+   "value": {
+    "badge": 0.665,
+    "tray": 0.865
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p1/metrics.json",
+    "field": "pointing_early_warnings.runs.patch_seed1.checks.4.after_block_6",
+    "sha256": "f782126aeb5171f6eb8afd6f2025b8aeb419a3c0f20f434d24fee357476f91be"
+   }
+  },
+  "p1.conv.held_out": {
+   "value": {
+    "badge": 0.585,
+    "tray": 0.63
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p1/metrics.json",
+    "field": "pointing_early_warnings.runs.conv_seed0.checks.4.after_block_6",
+    "sha256": "f782126aeb5171f6eb8afd6f2025b8aeb419a3c0f20f434d24fee357476f91be"
+   }
+  },
+  "p1.n": {
+   "value": 200,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p1/metrics.json",
+    "field": "pointing_early_warnings.runs.patch_small_seed0.n.4",
+    "sha256": "f782126aeb5171f6eb8afd6f2025b8aeb419a3c0f20f434d24fee357476f91be"
+   }
+  },
+  "p2.seed0.gate": {
+   "value": {
+    "eval_scene_badge_within5": 0.9980000257492065,
+    "eval_scene_tray_within5": 1.0,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 1.0,
+    "steps": 20000,
+    "complete": true,
+    "pass_90": true
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "trunks.small_seed0.gate",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "p2.seed1.gate": {
+   "value": {
+    "eval_scene_badge_within5": 0.9975000023841858,
+    "eval_scene_tray_within5": 0.9994999766349792,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 0.9994999766349792,
+    "steps": 20000,
+    "complete": true,
+    "pass_90": true
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "trunks.small_seed1.gate",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "p2.seed2.gate": {
+   "value": {
+    "eval_scene_badge_within5": 0.996999979019165,
+    "eval_scene_tray_within5": 1.0,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 1.0,
+    "steps": 20000,
+    "complete": true,
+    "pass_90": true
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "trunks.small_seed2.gate",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "p2.seed0.familiar": {
+   "value": {
+    "badge": 1.0,
+    "tray": 1.0
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "trunks.small_seed0.warnings.checks.1.sites.after_block_6",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "p2.seed1.familiar": {
+   "value": {
+    "badge": 1.0,
+    "tray": 1.0
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "trunks.small_seed1.warnings.checks.1.sites.after_block_6",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "p2.seed2.familiar": {
+   "value": {
+    "badge": 1.0,
+    "tray": 1.0
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "trunks.small_seed2.warnings.checks.1.sites.after_block_6",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "p2.seed0.held_out": {
+   "value": {
+    "badge": 1.0,
+    "tray": 1.0
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "trunks.small_seed0.warnings.checks.4.sites.after_block_6",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "p2.seed1.held_out": {
+   "value": {
+    "badge": 1.0,
+    "tray": 1.0
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "trunks.small_seed1.warnings.checks.4.sites.after_block_6",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "p2.seed2.held_out": {
+   "value": {
+    "badge": 1.0,
+    "tray": 1.0
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "trunks.small_seed2.warnings.checks.4.sites.after_block_6",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "p2.n": {
+   "value": 200,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "trunks.small_seed0.warnings.checks.4.n",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  }
+ }
+}

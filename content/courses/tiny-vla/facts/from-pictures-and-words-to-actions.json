@@ -1,0 +1,364 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 2,
+  "id": "from-pictures-and-words-to-actions",
+  "title": "From pictures and words to actions"
+ },
+ "values": {
+  "bench": {
+   "value": {
+    "camera": 96,
+    "reach_area": [
+     9,
+     86
+    ],
+    "step_max": 4,
+    "reach": 5,
+    "act": 2,
+    "window": [
+     8,
+     6
+    ],
+    "max_ticks": 80,
+    "spacing": 17,
+    "badge_sprite": 15,
+    "tray": [
+     28,
+     24
+    ],
+    "colours": [
+     "coral",
+     "cobalt",
+     "gold",
+     "mint",
+     "plum",
+     "ink"
+    ],
+    "shapes": [
+     "star",
+     "disc",
+     "square",
+     "triangle"
+    ],
+    "trays": [
+     "striped",
+     "dotted"
+    ],
+    "kinds": 24,
+    "badges_per_scene": 4,
+    "hz": 10
+   },
+   "source": {
+    "recompute": "bench_constants",
+    "reads": [
+     "training/tiny_vla/bench.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show bench"
+   }
+  },
+  "m02": {
+   "value": {
+    "sha256": "b343d598ab74b8fd8a25ea515ff0e377e2c28371b1ed995f07c2821b31a8ec59",
+    "weights_sha256": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+    "layout": 23,
+    "setting": {
+     "flow_steps": 4,
+     "execute": 4,
+     "noise_seed": 0,
+     "sentence_template": 0
+    },
+    "fan": [
+     {
+      "badge": 0,
+      "tray": 0,
+      "closest": 0,
+      "aims": 0,
+      "off_named_deg": 17.8,
+      "to_named": 1.07
+     },
+     {
+      "badge": 0,
+      "tray": 1,
+      "closest": 0,
+      "aims": 0,
+      "off_named_deg": 44.5,
+      "to_named": 1.16
+     },
+     {
+      "badge": 1,
+      "tray": 0,
+      "closest": 1,
+      "aims": 1,
+      "off_named_deg": 0.9,
+      "to_named": 1.42
+     },
+     {
+      "badge": 1,
+      "tray": 1,
+      "closest": 1,
+      "aims": 1,
+      "off_named_deg": 0.7,
+      "to_named": 1.33
+     },
+     {
+      "badge": 2,
+      "tray": 0,
+      "closest": 3,
+      "aims": 2,
+      "off_named_deg": 2.1,
+      "to_named": 26.2
+     },
+     {
+      "badge": 2,
+      "tray": 1,
+      "closest": 3,
+      "aims": 2,
+      "off_named_deg": 2.7,
+      "to_named": 26.24
+     },
+     {
+      "badge": 3,
+      "tray": 0,
+      "closest": 3,
+      "aims": 3,
+      "off_named_deg": 26.9,
+      "to_named": 2.06
+     },
+     {
+      "badge": 3,
+      "tray": 1,
+      "closest": 3,
+      "aims": 3,
+      "off_named_deg": 1.1,
+      "to_named": 2.09
+     }
+    ],
+    "runs": [
+     {
+      "badge": 0,
+      "tray": 0,
+      "outcome": "success",
+      "ticks": 17
+     },
+     {
+      "badge": 0,
+      "tray": 1,
+      "outcome": "success",
+      "ticks": 16
+     },
+     {
+      "badge": 1,
+      "tray": 0,
+      "outcome": "success",
+      "ticks": 16
+     },
+     {
+      "badge": 1,
+      "tray": 1,
+      "outcome": "success",
+      "ticks": 14
+     },
+     {
+      "badge": 2,
+      "tray": 0,
+      "outcome": "success",
+      "ticks": 23
+     },
+     {
+      "badge": 2,
+      "tray": 1,
+      "outcome": "success",
+      "ticks": 32
+     },
+     {
+      "badge": 3,
+      "tray": 0,
+      "outcome": "success",
+      "ticks": 14
+     },
+     {
+      "badge": 3,
+      "tray": 1,
+      "outcome": "success",
+      "ticks": 22
+     }
+    ],
+    "pickup": [
+     {
+      "badge": 0,
+      "tick": 8,
+      "off_named_tray_deg": [
+       0.1,
+       0.6
+      ],
+      "off_other_tray_deg": [
+       96.0,
+       95.5
+      ]
+     },
+     {
+      "badge": 1,
+      "tick": 8,
+      "off_named_tray_deg": [
+       0.1,
+       0.8
+      ],
+      "off_other_tray_deg": [
+       129.8,
+       129.1
+      ]
+     },
+     {
+      "badge": 2,
+      "tick": 16,
+      "off_named_tray_deg": [
+       0.5,
+       0.1
+      ],
+      "off_other_tray_deg": [
+       18.0,
+       18.6
+      ]
+     },
+     {
+      "badge": 3,
+      "tick": 8,
+      "off_named_tray_deg": [
+       1.9,
+       0.7
+      ],
+      "off_other_tray_deg": [
+       77.0,
+       79.6
+      ]
+     }
+    ],
+    "swap": [
+     {
+      "swapped_with": 0,
+      "aims": 3,
+      "to_new_place": 1.13,
+      "to_old_place": 22.31,
+      "outcome": "success",
+      "first_badge_picked": 3
+     },
+     {
+      "swapped_with": 1,
+      "aims": 3,
+      "to_new_place": 1.18,
+      "to_old_place": 25.24,
+      "outcome": "success",
+      "first_badge_picked": 3
+     },
+     {
+      "swapped_with": 2,
+      "aims": 3,
+      "to_new_place": 26.15,
+      "to_old_place": 14.73,
+      "outcome": "success",
+      "first_badge_picked": 3
+     }
+    ],
+    "senses": {
+     "blank_order": {
+      "outcome": "wrong badge",
+      "ticks": 15,
+      "aims": 2,
+      "off_named_deg": 60.6,
+      "first_badge_picked": 2
+     },
+     "black_picture": {
+      "outcome": "never picked",
+      "ticks": 80,
+      "aims": 2,
+      "off_named_deg": 93.3,
+      "first_badge_picked": -1
+     }
+    },
+    "fan_holds": {
+     "noise_seeds": [
+      36,
+      36
+     ],
+     "model_seeds": [
+      8,
+      8
+     ]
+    }
+   },
+   "source": {
+    "recompute": "m02_recording",
+    "reads": [
+     "content/courses/tiny-vla/recordings/m02.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show m02"
+   }
+  },
+  "senses": {
+   "value": {
+    "policy": "flow_seed0",
+    "weights_sha256": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+    "check": "1",
+    "layouts": 200,
+    "execute": 4,
+    "flow_steps": 4,
+    "conditions": [
+     "true",
+     "blank order",
+     "black picture"
+    ],
+    "table": {
+     "true": {
+      "k": 200,
+      "n": 200,
+      "rate": 1.0,
+      "wilson95": [
+       0.9811546733310369,
+       0.9999999999999998
+      ],
+      "failures": {}
+     },
+     "blank order": {
+      "k": 16,
+      "n": 200,
+      "rate": 0.08,
+      "wilson95": [
+       0.04984058570487163,
+       0.12598948869705726
+      ],
+      "failures": {
+       "missed drop": 2,
+       "never picked": 37,
+       "time": 12,
+       "wrong badge": 121,
+       "wrong tray": 12
+      }
+     },
+     "black picture": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ],
+      "failures": {
+       "never picked": 149,
+       "time": 14,
+       "wrong badge": 37
+      }
+     }
+    }
+   },
+   "source": {
+    "recompute": "senses_rollouts",
+    "reads": [
+     "content/courses/tiny-vla/facts/records/senses.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show senses"
+   }
+  }
+ }
+}

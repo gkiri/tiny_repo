@@ -1,0 +1,1432 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/notebooks/make_facts_a06b.py (do not edit)",
+ "module": {
+  "n": 26,
+  "id": "change-a-learned-number",
+  "title": "Change a learned number"
+ },
+ "values": {
+  "precision": {
+   "value": "float32 on the CPU, 4 threads; the runs themselves trained in bfloat16 on a GPU, so a recomputed training number agrees with the run's own to bfloat16 precision, not to the last digit",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "recorder.precision",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "state": {
+   "value": {
+    "what": "step 0 of stage 1, seed 0 (train.build): the trunk drawn from the seed, nothing trained",
+    "rule": "the earliest state of stage 1 at which every part has learned numbers with a non-zero slope",
+    "loss": 5.3642964
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "state",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "parts": {
+   "value": {
+    "tile layer": {
+     "learned_numbers": 37056,
+     "with_a_nonzero_slope": 37056,
+     "share": 1.0
+    },
+    "tile places": {
+     "learned_numbers": 4608,
+     "with_a_nonzero_slope": 4608,
+     "share": 1.0
+    },
+    "word table": {
+     "learned_numbers": 5184,
+     "with_a_nonzero_slope": 4800,
+     "share": 0.9259
+    },
+    "word places": {
+     "learned_numbers": 3072,
+     "with_a_nonzero_slope": 2112,
+     "share": 0.6875
+    },
+    "hand layer": {
+     "learned_numbers": 768,
+     "with_a_nonzero_slope": 768,
+     "share": 1.0
+    },
+    "where token": {
+     "learned_numbers": 192,
+     "with_a_nonzero_slope": 192,
+     "share": 1.0
+    },
+    "block 1": {
+     "learned_numbers": 444480,
+     "with_a_nonzero_slope": 444480,
+     "share": 1.0
+    },
+    "block 2": {
+     "learned_numbers": 444480,
+     "with_a_nonzero_slope": 444479,
+     "share": 1.0
+    },
+    "block 3": {
+     "learned_numbers": 444480,
+     "with_a_nonzero_slope": 444480,
+     "share": 1.0
+    },
+    "block 4": {
+     "learned_numbers": 444480,
+     "with_a_nonzero_slope": 444480,
+     "share": 1.0
+    },
+    "block 5": {
+     "learned_numbers": 444480,
+     "with_a_nonzero_slope": 444480,
+     "share": 1.0
+    },
+    "block 6": {
+     "learned_numbers": 444480,
+     "with_a_nonzero_slope": 444480,
+     "share": 1.0
+    },
+    "pointing exits": {
+     "learned_numbers": 150152,
+     "with_a_nonzero_slope": 150152,
+     "share": 1.0
+    },
+    "tile marks": {
+     "learned_numbers": 384,
+     "with_a_nonzero_slope": 384,
+     "share": 1.0
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "learned_numbers_with_a_nonzero_slope",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "handful.size": {
+   "value": 32,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "pin_walk_long.handful_pins_home_of",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "knob": {
+   "value": {
+    "learned_number": "trunk.patch_embedding.weight[188, 149]",
+    "rule": "the largest |slope| in the tile layer's weights (192 x 192)",
+    "row": 188,
+    "column": 149,
+    "meaning": "how much pixel number 149 of a tile (row 6, column 1, colour B) adds to channel 188 of the tile's token",
+    "value_at_step0": 0.0021432,
+    "curve": {
+     "values": [
+      -0.097857,
+      -0.077857,
+      -0.057857,
+      -0.037857,
+      -0.017857,
+      0.002143,
+      0.022143,
+      0.042143,
+      0.062143,
+      0.082143,
+      0.102143
+     ],
+     "losses": [
+      5.3719358,
+      5.3704033,
+      5.368875,
+      5.3673511,
+      5.3658247,
+      5.3642964,
+      5.3627663,
+      5.3612337,
+      5.3597031,
+      5.3581743,
+      5.3566437
+     ],
+     "delta": 0.02
+    },
+    "slope_by_nudging": {
+     "h=0.01": -0.0765085,
+     "h=0.001": -0.0767708,
+     "h=0.0001": -0.0762939
+    },
+    "slope_by_backpropagation": -0.0764715,
+    "agreement_h_1e-3": {
+     "absolute_difference": 0.000299,
+     "relative_difference": 0.0039,
+     "significant_digits_that_agree": 2
+    },
+    "agreement_best_h": {
+     "absolute_difference": 3.7e-05,
+     "relative_difference": 0.000483,
+     "significant_digits_that_agree": 3
+    },
+    "turn_it_up": "the loss falls",
+    "to_say": "slope by nudging -0.07677, by backpropagation -0.07647: equal to 2 significant digits at h = 1e-3 (joined with ≈)",
+    "real_step": {
+     "value_after": 0.002143535,
+     "moved_by": 2.999e-07,
+     "learning_rate_at_this_step": 3e-07
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "named.0",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "other_knob": {
+   "value": {
+    "learned_number": "trunk.patch_embedding.weight[129, 76]",
+    "rule": "the largest |slope| in the tile layer's weights among those of the other sign",
+    "row": 129,
+    "column": 76,
+    "meaning": "how much pixel number 76 of a tile (row 3, column 1, colour G) adds to channel 129 of the tile's token",
+    "value_at_step0": -0.0616364,
+    "curve": {
+     "values": [
+      -0.161636,
+      -0.141636,
+      -0.121636,
+      -0.101636,
+      -0.081636,
+      -0.061636,
+      -0.041636,
+      -0.021636,
+      -0.001636,
+      0.018364,
+      0.038364
+     ],
+     "losses": [
+      5.3568363,
+      5.3583288,
+      5.3598208,
+      5.3613133,
+      5.3628044,
+      5.3642964,
+      5.3657875,
+      5.3672791,
+      5.3687696,
+      5.370286,
+      5.3718052
+     ],
+     "delta": 0.02
+    },
+    "slope_by_nudging": {
+     "h=0.01": 0.0746012,
+     "h=0.001": 0.0748634,
+     "h=0.0001": 0.0762939
+    },
+    "slope_by_backpropagation": 0.0745764,
+    "agreement_h_1e-3": {
+     "absolute_difference": 0.000287,
+     "relative_difference": 0.00383,
+     "significant_digits_that_agree": 2
+    },
+    "agreement_best_h": {
+     "absolute_difference": 2.48e-05,
+     "relative_difference": 0.000332,
+     "significant_digits_that_agree": 3
+    },
+    "turn_it_up": "the loss rises",
+    "to_say": "slope by nudging 0.07486, by backpropagation 0.07458: equal to 2 significant digits at h = 1e-3 (joined with ≈)",
+    "real_step": {
+     "value_after": -0.061636724,
+     "moved_by": -3.017e-07,
+     "learning_rate_at_this_step": 3e-07
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "named.1",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "limit_to_say": {
+   "value": "the curve turns one learned number and holds the other 2,868,295 still; a real step turns them all",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "limit_to_say",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "one_real_step": {
+   "value": {
+    "step": 0,
+    "learning_rate": 3e-07,
+    "lr_factor": 0.001,
+    "batch": "the step's own batch: 128 lessons + the 32 pointing scenes of the handful (train.Batches[0])",
+    "batch_loss_at_step": 5.351706,
+    "handful_loss_before": 5.3642964,
+    "handful_loss_after": 5.361897,
+    "handful_loss_fell_by": 0.002399,
+    "right_tile_share_badge_after_block_6": {
+     "before": [
+      0.00529203,
+      0.01107707,
+      0.00756063,
+      0.01005542
+     ],
+     "after": [
+      0.00529652,
+      0.01113075,
+      0.00757181,
+      0.01007756
+     ],
+     "handful_mean_before": 0.00921673,
+     "handful_mean_after": 0.00924104
+    },
+    "largest_move_by_part": {
+     "tile layer": 3.017e-07,
+     "tile places": 3.017e-07,
+     "word table": 3.017e-07,
+     "word places": 3.017e-07,
+     "hand layer": 2.999e-07,
+     "where token": 3.017e-07,
+     "block 1": 3.576e-07,
+     "block 2": 3.576e-07,
+     "block 3": 3.576e-07,
+     "block 4": 3.576e-07,
+     "block 5": 3.576e-07,
+     "block 6": 3.576e-07,
+     "pointing exits": 3.576e-07,
+     "tile marks": 2.999e-07
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "one_real_step",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "ring.at_steps": {
+   "value": [
+    {
+     "step": 0,
+     "handful_loss": 5.364296,
+     "lessons": [
+      {
+       "pin_tile": 90,
+       "pin_point_px": [
+        52.0,
+        60.87
+       ],
+       "right_tile": 87,
+       "on_right_tile": false,
+       "right_tile_share": 0.005292,
+       "loss": 5.52701
+      },
+      {
+       "pin_tile": 87,
+       "pin_point_px": [
+        30.87,
+        58.78
+       ],
+       "right_tile": 125,
+       "on_right_tile": false,
+       "right_tile_share": 0.011077,
+       "loss": 5.22756
+      },
+      {
+       "pin_tile": 55,
+       "pin_point_px": [
+        65.45,
+        34.66
+       ],
+       "right_tile": 104,
+       "on_right_tile": false,
+       "right_tile_share": 0.007561,
+       "loss": 5.57717
+      }
+     ],
+     "validation_scenes": [
+      {
+       "pin_tile": 65,
+       "pin_point_px": [
+        50.26,
+        45.83
+       ],
+       "right_tile": 121,
+       "on_right_tile": false,
+       "right_tile_share": 0.010459,
+       "loss": 5.1973
+      },
+      {
+       "pin_tile": 139,
+       "pin_point_px": [
+        60.73,
+        86.76
+       ],
+       "right_tile": 50,
+       "on_right_tile": false,
+       "right_tile_share": 0.00683,
+       "loss": 5.43426
+      },
+      {
+       "pin_tile": 126,
+       "pin_point_px": [
+        55.05,
+        82.01
+       ],
+       "right_tile": 94,
+       "on_right_tile": false,
+       "right_tile_share": 0.011315,
+       "loss": 5.01092
+      }
+     ],
+     "handful_badge_pins_on_right_tile": 1
+    },
+    {
+     "step": 1,
+     "handful_loss": 5.361897,
+     "lessons": [
+      {
+       "pin_tile": 90,
+       "pin_point_px": [
+        51.98,
+        60.89
+       ],
+       "right_tile": 87,
+       "on_right_tile": false,
+       "right_tile_share": 0.005297,
+       "loss": 5.52511
+      },
+      {
+       "pin_tile": 87,
+       "pin_point_px": [
+        30.84,
+        58.8
+       ],
+       "right_tile": 125,
+       "on_right_tile": false,
+       "right_tile_share": 0.011131,
+       "loss": 5.22415
+      },
+      {
+       "pin_tile": 55,
+       "pin_point_px": [
+        65.43,
+        34.68
+       ],
+       "right_tile": 104,
+       "on_right_tile": false,
+       "right_tile_share": 0.007572,
+       "loss": 5.57481
+      }
+     ],
+     "validation_scenes": [
+      {
+       "pin_tile": 65,
+       "pin_point_px": [
+        50.24,
+        45.85
+       ],
+       "right_tile": 121,
+       "on_right_tile": false,
+       "right_tile_share": 0.010488,
+       "loss": 5.19423
+      },
+      {
+       "pin_tile": 139,
+       "pin_point_px": [
+        60.71,
+        86.77
+       ],
+       "right_tile": 50,
+       "on_right_tile": false,
+       "right_tile_share": 0.006846,
+       "loss": 5.43233
+      },
+      {
+       "pin_tile": 126,
+       "pin_point_px": [
+        55.03,
+        82.03
+       ],
+       "right_tile": 94,
+       "on_right_tile": false,
+       "right_tile_share": 0.011369,
+       "loss": 5.00781
+      }
+     ],
+     "handful_badge_pins_on_right_tile": 1
+    },
+    {
+     "step": 2,
+     "handful_loss": 5.357169,
+     "lessons": [
+      {
+       "pin_tile": 90,
+       "pin_point_px": [
+        51.93,
+        60.93
+       ],
+       "right_tile": 87,
+       "on_right_tile": false,
+       "right_tile_share": 0.005305,
+       "loss": 5.52136
+      },
+      {
+       "pin_tile": 87,
+       "pin_point_px": [
+        30.79,
+        58.84
+       ],
+       "right_tile": 125,
+       "on_right_tile": false,
+       "right_tile_share": 0.011237,
+       "loss": 5.21739
+      },
+      {
+       "pin_tile": 55,
+       "pin_point_px": [
+        65.39,
+        34.71
+       ],
+       "right_tile": 104,
+       "on_right_tile": false,
+       "right_tile_share": 0.007595,
+       "loss": 5.57015
+      }
+     ],
+     "validation_scenes": [
+      {
+       "pin_tile": 65,
+       "pin_point_px": [
+        50.19,
+        45.89
+       ],
+       "right_tile": 121,
+       "on_right_tile": false,
+       "right_tile_share": 0.010543,
+       "loss": 5.18815
+      },
+      {
+       "pin_tile": 139,
+       "pin_point_px": [
+        60.67,
+        86.81
+       ],
+       "right_tile": 50,
+       "on_right_tile": false,
+       "right_tile_share": 0.006878,
+       "loss": 5.42847
+      },
+      {
+       "pin_tile": 126,
+       "pin_point_px": [
+        54.98,
+        82.07
+       ],
+       "right_tile": 94,
+       "on_right_tile": false,
+       "right_tile_share": 0.011478,
+       "loss": 5.00159
+      }
+     ],
+     "handful_badge_pins_on_right_tile": 1
+    },
+    {
+     "step": 5,
+     "handful_loss": 5.329641,
+     "lessons": [
+      {
+       "pin_tile": 90,
+       "pin_point_px": [
+        51.66,
+        61.15
+       ],
+       "right_tile": 87,
+       "on_right_tile": false,
+       "right_tile_share": 0.005357,
+       "loss": 5.4989
+      },
+      {
+       "pin_tile": 87,
+       "pin_point_px": [
+        30.51,
+        59.09
+       ],
+       "right_tile": 125,
+       "on_right_tile": false,
+       "right_tile_share": 0.011889,
+       "loss": 5.17758
+      },
+      {
+       "pin_tile": 55,
+       "pin_point_px": [
+        65.13,
+        34.91
+       ],
+       "right_tile": 104,
+       "on_right_tile": false,
+       "right_tile_share": 0.007726,
+       "loss": 5.54268
+      }
+     ],
+     "validation_scenes": [
+      {
+       "pin_tile": 65,
+       "pin_point_px": [
+        49.9,
+        46.1
+       ],
+       "right_tile": 121,
+       "on_right_tile": false,
+       "right_tile_share": 0.010894,
+       "loss": 5.15078
+      },
+      {
+       "pin_tile": 139,
+       "pin_point_px": [
+        60.4,
+        87.04
+       ],
+       "right_tile": 50,
+       "on_right_tile": false,
+       "right_tile_share": 0.007069,
+       "loss": 5.40604
+      },
+      {
+       "pin_tile": 126,
+       "pin_point_px": [
+        54.71,
+        82.31
+       ],
+       "right_tile": 94,
+       "on_right_tile": false,
+       "right_tile_share": 0.012145,
+       "loss": 4.965
+      }
+     ],
+     "handful_badge_pins_on_right_tile": 1
+    },
+    {
+     "step": 10,
+     "handful_loss": 5.24194,
+     "lessons": [
+      {
+       "pin_tile": 90,
+       "pin_point_px": [
+        50.76,
+        61.82
+       ],
+       "right_tile": 87,
+       "on_right_tile": false,
+       "right_tile_share": 0.005528,
+       "loss": 5.42531
+      },
+      {
+       "pin_tile": 87,
+       "pin_point_px": [
+        29.57,
+        59.85
+       ],
+       "right_tile": 125,
+       "on_right_tile": false,
+       "right_tile_share": 0.014313,
+       "loss": 5.04334
+      },
+      {
+       "pin_tile": 55,
+       "pin_point_px": [
+        64.28,
+        35.51
+       ],
+       "right_tile": 104,
+       "on_right_tile": false,
+       "right_tile_share": 0.008177,
+       "loss": 5.45136
+      }
+     ],
+     "validation_scenes": [
+      {
+       "pin_tile": 65,
+       "pin_point_px": [
+        48.96,
+        46.75
+       ],
+       "right_tile": 121,
+       "on_right_tile": false,
+       "right_tile_share": 0.012128,
+       "loss": 5.02884
+      },
+      {
+       "pin_tile": 139,
+       "pin_point_px": [
+        59.53,
+        87.72
+       ],
+       "right_tile": 50,
+       "on_right_tile": false,
+       "right_tile_share": 0.007729,
+       "loss": 5.33082
+      },
+      {
+       "pin_tile": 126,
+       "pin_point_px": [
+        53.81,
+        83.03
+       ],
+       "right_tile": 94,
+       "on_right_tile": false,
+       "right_tile_share": 0.014633,
+       "loss": 4.84277
+      }
+     ],
+     "handful_badge_pins_on_right_tile": 2
+    },
+    {
+     "step": 20,
+     "handful_loss": 4.945271,
+     "lessons": [
+      {
+       "pin_tile": 90,
+       "pin_point_px": [
+        47.49,
+        63.15
+       ],
+       "right_tile": 87,
+       "on_right_tile": false,
+       "right_tile_share": 0.006113,
+       "loss": 5.22993
+      },
+      {
+       "pin_tile": 87,
+       "pin_point_px": [
+        26.16,
+        61.48
+       ],
+       "right_tile": 125,
+       "on_right_tile": false,
+       "right_tile_share": 0.029586,
+       "loss": 4.6028
+      },
+      {
+       "pin_tile": 105,
+       "pin_point_px": [
+        79.64,
+        69.39
+       ],
+       "right_tile": 104,
+       "on_right_tile": false,
+       "right_tile_share": 0.010278,
+       "loss": 5.15334
+      }
+     ],
+     "validation_scenes": [
+      {
+       "pin_tile": 121,
+       "pin_point_px": [
+        12.53,
+        81.51
+       ],
+       "right_tile": 121,
+       "on_right_tile": true,
+       "right_tile_share": 0.018625,
+       "loss": 4.62162
+      },
+      {
+       "pin_tile": 127,
+       "pin_point_px": [
+        57.65,
+        82.98
+       ],
+       "right_tile": 50,
+       "on_right_tile": false,
+       "right_tile_share": 0.010676,
+       "loss": 5.06803
+      },
+      {
+       "pin_tile": 126,
+       "pin_point_px": [
+        50.5,
+        84.56
+       ],
+       "right_tile": 94,
+       "on_right_tile": false,
+       "right_tile_share": 0.030806,
+       "loss": 4.49887
+      }
+     ],
+     "handful_badge_pins_on_right_tile": 3
+    },
+    {
+     "step": 50,
+     "handful_loss": 3.871504,
+     "lessons": [
+      {
+       "pin_tile": 92,
+       "pin_point_px": [
+        64.76,
+        60.46
+       ],
+       "right_tile": 87,
+       "on_right_tile": false,
+       "right_tile_share": 0.003847,
+       "loss": 5.35443
+      },
+      {
+       "pin_tile": 87,
+       "pin_point_px": [
+        26.07,
+        60.22
+       ],
+       "right_tile": 125,
+       "on_right_tile": false,
+       "right_tile_share": 0.195297,
+       "loss": 3.20842
+      },
+      {
+       "pin_tile": 102,
+       "pin_point_px": [
+        53.59,
+        69.77
+       ],
+       "right_tile": 104,
+       "on_right_tile": false,
+       "right_tile_share": 0.079708,
+       "loss": 3.86012
+      }
+     ],
+     "validation_scenes": [
+      {
+       "pin_tile": 121,
+       "pin_point_px": [
+        11.53,
+        81.13
+       ],
+       "right_tile": 121,
+       "on_right_tile": true,
+       "right_tile_share": 0.160732,
+       "loss": 2.84619
+      },
+      {
+       "pin_tile": 127,
+       "pin_point_px": [
+        57.7,
+        82.17
+       ],
+       "right_tile": 50,
+       "on_right_tile": false,
+       "right_tile_share": 0.042162,
+       "loss": 4.06362
+      },
+      {
+       "pin_tile": 126,
+       "pin_point_px": [
+        50.38,
+        83.51
+       ],
+       "right_tile": 94,
+       "on_right_tile": false,
+       "right_tile_share": 0.298371,
+       "loss": 3.18559
+      }
+     ],
+     "handful_badge_pins_on_right_tile": 4
+    }
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "pin_walk.at_steps",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "ring.re_run": {
+   "value": "a re-run in float32 on the CPU of the first 50 steps of stage 1 from its seed with our recipe (the batches, learning rate warm-up, AdamW, clipping as train.py takes them); not the GPU run. The pin is read from the trained numbers (not the run's average)",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "pin_walk.re_run",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "ring.batch_loss_by_step": {
+   "value": [
+    5.351706,
+    5.34252,
+    5.329717,
+    5.323805,
+    5.314448,
+    5.317932,
+    5.286448,
+    5.288073,
+    5.24077,
+    5.240097,
+    5.206098,
+    5.178062,
+    5.145378,
+    5.134207,
+    5.103593,
+    5.066861,
+    5.039555,
+    5.017597,
+    4.943749,
+    4.940491,
+    4.885426,
+    4.858171,
+    4.821514,
+    4.815372,
+    4.764055,
+    4.669514,
+    4.612197,
+    4.606313,
+    4.56841,
+    4.534175,
+    4.453656,
+    4.457334,
+    4.367642,
+    4.322191,
+    4.289952,
+    4.265646,
+    4.176373,
+    4.157952,
+    4.145191,
+    4.092848,
+    4.04377,
+    3.994799,
+    3.976796,
+    3.935959,
+    3.879389,
+    3.867286,
+    3.768602,
+    3.87418,
+    3.756662,
+    3.757478,
+    3.663816,
+    3.572844,
+    3.519409,
+    3.527306,
+    3.597439,
+    3.562006,
+    3.534093,
+    3.406268,
+    3.395655,
+    3.363484,
+    3.376123,
+    3.340777,
+    3.248847,
+    3.134941,
+    3.203577,
+    3.142357,
+    3.116807,
+    3.067662,
+    3.031286,
+    2.97457,
+    2.9885,
+    2.983685,
+    2.942943,
+    2.938423,
+    2.843423,
+    2.859866,
+    2.778294,
+    2.773342,
+    2.758613,
+    2.730736,
+    2.690413
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "pin_walk_long.batch_loss_by_step",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "ring.handful_pins_home": {
+   "value": {
+    "50": 4,
+    "81": 6
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "pin_walk_long.handful_pins_home",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "ring.validation_bench0": {
+   "value": {
+    "validation_position": 0,
+    "scene": 2253,
+    "split": "val",
+    "sentence": "put the cobalt square in the striped tray",
+    "word_ids": [
+     2,
+     5,
+     11,
+     18,
+     6,
+     5,
+     20,
+     9,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "badge_xy": [
+     10,
+     81
+    ],
+    "tray_xy": [
+     33,
+     47
+    ],
+    "bench": {
+     "kinds": [
+      3,
+      6,
+      7,
+      2
+     ],
+     "names": [
+      "coral triangle",
+      "cobalt square",
+      "cobalt triangle",
+      "coral square"
+     ],
+     "badges": [
+      [
+       82,
+       54
+      ],
+      [
+       10,
+       81
+      ],
+      [
+       12,
+       15
+      ],
+      [
+       9,
+       56
+      ]
+     ],
+     "trays": [
+      [
+       33,
+       47
+      ],
+      [
+       60,
+       75
+      ]
+     ],
+     "magnet": [
+      38,
+      53
+     ],
+     "magnet_on": 0,
+     "held": -1
+    },
+    "picture": "n06b.npz validation_images[0]",
+    "right_tile": 121,
+    "first_step_its_pin_stays_home": 79,
+    "steps_on_the_right_tile": 36
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "pin_walk_long.validation_benches.0",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "real_stage1_curve.steps": {
+   "value": [
+    200,
+    400,
+    600,
+    800,
+    1000,
+    1200,
+    1400,
+    1600,
+    1800,
+    2000,
+    2200,
+    2400,
+    2600,
+    2800,
+    3000,
+    3200,
+    3400,
+    3600,
+    3800,
+    4000,
+    4200,
+    4400,
+    4600,
+    4800,
+    5000,
+    5200,
+    5400,
+    5600,
+    5800,
+    6000,
+    6200,
+    6400,
+    6600,
+    6800,
+    7000,
+    7200,
+    7400,
+    7600,
+    7800,
+    8000,
+    8200,
+    8400,
+    8600,
+    8800,
+    9000,
+    9200,
+    9400,
+    9600,
+    9800,
+    10000,
+    10200,
+    10400,
+    10600,
+    10800,
+    11000,
+    11200,
+    11400,
+    11600,
+    11800,
+    12000,
+    12200,
+    12400,
+    12600,
+    12800,
+    13000,
+    13200,
+    13400,
+    13600,
+    13800,
+    14000,
+    14200,
+    14400,
+    14600,
+    14800,
+    15000,
+    15200,
+    15400,
+    15600,
+    15800,
+    16000,
+    16200,
+    16400,
+    16600,
+    16800,
+    17000,
+    17200,
+    17400,
+    17600,
+    17800,
+    18000,
+    18200,
+    18400,
+    18600,
+    18800,
+    19000,
+    19200,
+    19400,
+    19600,
+    19800,
+    20000
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "real_stage1_curve.steps",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "real_stage1_curve.loss": {
+   "value": [
+    2.92719,
+    1.34044,
+    0.79,
+    0.49063,
+    0.31385,
+    0.22719,
+    0.17044,
+    0.13688,
+    0.11607,
+    0.10121,
+    0.08634,
+    0.08237,
+    0.07249,
+    0.06911,
+    0.06355,
+    0.06188,
+    0.05662,
+    0.05775,
+    0.04711,
+    0.04763,
+    0.04284,
+    0.04348,
+    0.04307,
+    0.03813,
+    0.0357,
+    0.03664,
+    0.0352,
+    0.03107,
+    0.03381,
+    0.03543,
+    0.02964,
+    0.02826,
+    0.02569,
+    0.02662,
+    0.02729,
+    0.02845,
+    0.02614,
+    0.02242,
+    0.0223,
+    0.02246,
+    0.01924,
+    0.02198,
+    0.02038,
+    0.01998,
+    0.01805,
+    0.01581,
+    0.01537,
+    0.01709,
+    0.01537,
+    0.01552,
+    0.0174,
+    0.01748,
+    0.01604,
+    0.01432,
+    0.01467,
+    0.01335,
+    0.01155,
+    0.01232,
+    0.01156,
+    0.01101,
+    0.01123,
+    0.01071,
+    0.00963,
+    0.00988,
+    0.00879,
+    0.00884,
+    0.00891,
+    0.00873,
+    0.0083,
+    0.00794,
+    0.00749,
+    0.00796,
+    0.00736,
+    0.00732,
+    0.00722,
+    0.00664,
+    0.00717,
+    0.0068,
+    0.00625,
+    0.00637,
+    0.00607,
+    0.00608,
+    0.00571,
+    0.00567,
+    0.00594,
+    0.00565,
+    0.00533,
+    0.00533,
+    0.0054,
+    0.00533,
+    0.00521,
+    0.00536,
+    0.00526,
+    0.0051,
+    0.005,
+    0.00495,
+    0.00499,
+    0.00516,
+    0.00494,
+    0.00486
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "real_stage1_curve.loss",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "real_stage1_curve.precision": {
+   "value": "bf16",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n06b.json",
+    "field": "real_stage1_curve.precision",
+    "sha256": "7a0d1421228f18bbeccb0daef5a00ca1fefc259c835bcd1e914c16a262dfea9f"
+   }
+  },
+  "moves.loss_rule": {
+   "value": "heads.regression_loss(pred, actions, \"squared\") = (pred - actions).square().mean()",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n04b.json",
+    "field": "loss.code",
+    "sha256": "9a17c379c861320164a85a9dd6fc71842d7d9415bd9a6ac87fd77ee2ab33d8c2"
+   }
+  },
+  "moves.step0_answers_zero": {
+   "value": "heads.ActionHead starts its last layer at zero, so at step 0 every raw move is exactly 0 (rounded: still, magnet off) and the loss is the mean of the lessons' own squares",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n04b.json",
+    "field": "step0_answers_zero",
+    "sha256": "9a17c379c861320164a85a9dd6fc71842d7d9415bd9a6ac87fd77ee2ab33d8c2"
+   }
+  },
+  "moves.loss": {
+   "value": 0.63928223,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n04c.json",
+    "field": "loss.at_step0",
+    "sha256": "f1562b5792f8d034357bf16d0403da2f49c31eeffca258f28db99e5f44f3c39b"
+   }
+  },
+  "moves.parts": {
+   "value": {
+    "trunk": {
+     "parameters": 2868296,
+     "with_a_nonzero_gradient": 0
+    },
+    "expert (all but its last layer)": {
+     "parameters": 2046848,
+     "with_a_nonzero_gradient": 0
+    },
+    "last layer": {
+     "parameters": 387,
+     "with_a_nonzero_gradient": 387
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n04c.json",
+    "field": "parameters_with_a_gradient_of_this_loss",
+    "sha256": "f1562b5792f8d034357bf16d0403da2f49c31eeffca258f28db99e5f44f3c39b"
+   }
+  },
+  "moves.why_only_the_last_layer": {
+   "value": "the last layer starts at zero (heads.ActionHead), so every path from the loss back to any earlier parameter is multiplied by zero at step 0: only the last layer's 387 numbers have a gradient of the move loss. The pointing loss (in the real step) gives the trunk its gradients.",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n04c.json",
+    "field": "why_only_the_last_layer",
+    "sha256": "f1562b5792f8d034357bf16d0403da2f49c31eeffca258f28db99e5f44f3c39b"
+   }
+  },
+  "moves.knob": {
+   "value": {
+    "parameter": "head.action_out_proj.weight[2, 25]",
+    "row": 2,
+    "column": 25,
+    "meaning": "how much feature 25 of the expert's last hidden vector adds to every move's magnet number",
+    "value_at_step0": 0.0,
+    "curve": {
+     "values": [
+      -0.0365,
+      -0.0292,
+      -0.0219,
+      -0.0146,
+      -0.0073,
+      0.0,
+      0.0073,
+      0.0146,
+      0.0219,
+      0.0292,
+      0.0365
+     ],
+     "losses": [
+      0.64270163,
+      0.64180809,
+      0.6410194,
+      0.6403355,
+      0.63975644,
+      0.63928223,
+      0.63891286,
+      0.63864827,
+      0.63848847,
+      0.63843364,
+      0.63848352
+     ],
+     "delta": 0.0073,
+     "lowest_point_along_this_parameter": 0.02937,
+     "second_differences": [
+      0.00010484,
+      0.00010478,
+      0.00010484,
+      0.00010484,
+      0.00010484,
+      0.00010478,
+      0.00010478,
+      0.00010496,
+      0.00010473
+     ]
+    },
+    "gradient_by_nudging": {
+     "h=0.01": -0.0577837,
+     "h=0.001": -0.0577867,
+     "h=0.0001": -0.0575185
+    },
+    "gradient_by_backpropagation": -0.0577822,
+    "agreement": {
+     "absolute_difference": 4.49e-06,
+     "relative_difference": 7.77e-05,
+     "significant_digits_that_agree": 4
+    },
+    "to_say": "slope by nudging -0.05779, by backpropagation -0.05778: equal to 4 significant digits (the film joins them with ≈)",
+    "turn_it_up": "the loss falls",
+    "rule": "the largest |gradient| in the expert's last layer weights (3 x 128)",
+    "real_step": {
+     "value_after": 3e-07,
+     "moved_by": 3e-07,
+     "learning_rate_at_this_step": 3e-07,
+     "moved_against_its_gradient": true
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n04c.json",
+    "field": "named.0",
+    "sha256": "f1562b5792f8d034357bf16d0403da2f49c31eeffca258f28db99e5f44f3c39b"
+   }
+  },
+  "moves.one_real_step": {
+   "value": {
+    "step": 0,
+    "learning_rate": 3e-07,
+    "lr_factor": 0.001,
+    "loss_action": 0.6392822265625,
+    "loss_pointing": 0.005344969220459461,
+    "loss_total": 0.6446272134780884,
+    "gradient_norm_before_clipping": 1.0320355892181396,
+    "clip": 1.0,
+    "weight_decay": 0.05,
+    "loss_before": 0.63928223,
+    "loss_after": 0.63928002,
+    "loss_fell_by": 2.205e-06,
+    "largest_move_by_part": {
+     "trunk": 3.576e-07,
+     "expert (all but its last layer)": 0.0,
+     "last layer": 3e-07
+    },
+    "adamw_first_step": "AdamW's first step moves every parameter whose gradient is not zero by about the learning rate (its update is lr x g / (|g| + 1e-8)), against the sign of its gradient; weight decay multiplies by (1 - lr x 0.05) first"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n04c.json",
+    "field": "one_real_step",
+    "sha256": "f1562b5792f8d034357bf16d0403da2f49c31eeffca258f28db99e5f44f3c39b"
+   }
+  },
+  "moves.trunk.sha256": {
+   "value": "830991bb0be8e63025a3981b13b9561a6a4d890d923bc35ecaf2b859484e512e",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/SHA256SUMS",
+    "field": "trunks/small_seed0/weights.pt",
+    "sha256": "9c25e767170b3c9ae446e0e413744b49db08f20c09cb5ed3d000bdce62a76ab7"
+   }
+  }
+ }
+}

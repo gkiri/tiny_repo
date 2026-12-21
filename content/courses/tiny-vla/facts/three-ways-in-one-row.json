@@ -1,0 +1,353 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/notebooks/make_facts_a05a.py (do not edit)",
+ "module": {
+  "n": 22,
+  "id": "three-ways-in-one-row",
+  "title": "Three ways in, one row"
+ },
+ "values": {
+  "weights.sha256": {
+   "value": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "weights.sha256",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "precision": {
+   "value": "float32 on the CPU, 4 threads; the runs themselves trained in bfloat16 on a GPU, so a recomputed training number agrees with the run's own to bfloat16 precision, not to the last digit",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "recorder.precision",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "recording.npz.sha256": {
+   "value": "1ecab81e4ba49d7389e82a9c31f55c4e73a2af47f41024daf3ddd1411727b2bd",
+   "source": {
+    "recompute": "npz_sha256",
+    "reads": [
+     "content/courses/tiny-vla/recordings/n05a.npz"
+    ],
+    "command": "python -B content/courses/tiny-vla/notebooks/make_facts_a05a.py --show recording.npz.sha256"
+   }
+  },
+  "scene": {
+   "value": {
+    "check": "1",
+    "index": 0,
+    "kinds": [
+     12,
+     0,
+     13,
+     1
+    ],
+    "names": [
+     "mint star",
+     "coral star",
+     "mint disc",
+     "coral disc"
+    ],
+    "badges": [
+     [
+      82,
+      86
+     ],
+     [
+      53,
+      12
+     ],
+     [
+      49,
+      83
+     ],
+     [
+      83,
+      63
+     ]
+    ],
+    "trays": [
+     [
+      43,
+      58
+     ],
+     [
+      15,
+      27
+     ]
+    ],
+    "magnet": [
+     20,
+     21
+    ],
+    "order": {
+     "badge": 0,
+     "tray": 0,
+     "template": 0
+    },
+    "sentence": "put the mint star in the striped tray"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "scene",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "words.sentence": {
+   "value": "put the mint star in the striped tray",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "words.sentence",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "words.vocabulary": {
+   "value": [
+    "<pad>",
+    "<unk>",
+    "put",
+    "move",
+    "drop",
+    "the",
+    "in",
+    "to",
+    "into",
+    "tray",
+    "coral",
+    "cobalt",
+    "gold",
+    "mint",
+    "plum",
+    "ink",
+    "star",
+    "disc",
+    "square",
+    "triangle",
+    "striped",
+    "dotted",
+    "goes",
+    "gets",
+    "find",
+    "and",
+    "it"
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "words.vocabulary",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "words.table.rows": {
+   "value": 27,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "words.table.rows",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "words.table.width": {
+   "value": 192,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "words.table.width",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "words.table.pad": {
+   "value": 0,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "words.table.pad",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "words.table.unk": {
+   "value": 1,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "words.table.unk",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "words.star": {
+   "value": {
+    "slot": 3,
+    "word": "star",
+    "id": 16,
+    "empty": false,
+    "row_norm": 0.5499
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "words.slots.3",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "words.seats": {
+   "value": 16,
+   "source": {
+    "recompute": "seats",
+    "reads": [
+     "content/courses/tiny-vla/recordings/n05a.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/notebooks/make_facts_a05a.py --show words.seats"
+   }
+  },
+  "words.words_used": {
+   "value": 8,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "words.words_used",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "words.the_tokens": {
+   "value": {
+    "slots": [
+     1,
+     5
+    ],
+    "tokens": [
+     145,
+     149
+    ],
+    "same_table_row": true,
+    "numbers_that_differ": 192,
+    "of": 192,
+    "why": "the same table row plus a different slot place (word_position) in each slot"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "words.the_tokens",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "mask.empty_slots": {
+   "value": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "mask.empty_slots",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "hand.raw": {
+   "value": {
+    "x": 20,
+    "y": 21,
+    "magnet": 0
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "hand.raw",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "hand.scaled": {
+   "value": [
+    -0.714286,
+    -0.688312,
+    -1.0
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "hand.scaled",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "hand.trunk_layer.weight_shape": {
+   "value": [
+    192,
+    3
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "hand.trunk_layer.weight_shape",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "hand.trunk_layer.output_norm": {
+   "value": 6.52955,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "hand.trunk_layer.output_norm",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "places.hand_and_where": {
+   "value": "no place mark: the hand and where tokens are recognised by their own learned numbers",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "places.hand_and_where",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "row.tiles": {
+   "value": 144,
+   "source": {
+    "recompute": "tiles",
+    "reads": [
+     "content/courses/tiny-vla/recordings/n05a.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/notebooks/make_facts_a05a.py --show row.tiles"
+   }
+  },
+  "row.tokens": {
+   "value": 162,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "row.tokens",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "row.width": {
+   "value": 192,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "row.width",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "row.order": {
+   "value": "0..143 tiles row by row, 144..159 word slots, 160 hand, 161 where",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "row.order",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "row.size.star": {
+   "value": 0.62471,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "row.row_norms.147",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "row.size.tile130": {
+   "value": 5.76754,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "row.row_norms.130",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  },
+  "checked.rows_rebuilt": {
+   "value": 0.0,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05a.json",
+    "field": "checked.rows_rebuilt_from_parts_vs_embed_prefix",
+    "sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1"
+   }
+  }
+ }
+}

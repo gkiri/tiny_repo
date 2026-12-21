@@ -1,0 +1,742 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 8,
+  "id": "give-it-a-body",
+  "title": "Give it a body"
+ },
+ "values": {
+  "bench": {
+   "value": {
+    "camera": 96,
+    "reach_area": [
+     9,
+     86
+    ],
+    "step_max": 4,
+    "reach": 5,
+    "act": 2,
+    "window": [
+     8,
+     6
+    ],
+    "max_ticks": 80,
+    "spacing": 17,
+    "badge_sprite": 15,
+    "tray": [
+     28,
+     24
+    ],
+    "colours": [
+     "coral",
+     "cobalt",
+     "gold",
+     "mint",
+     "plum",
+     "ink"
+    ],
+    "shapes": [
+     "star",
+     "disc",
+     "square",
+     "triangle"
+    ],
+    "trays": [
+     "striped",
+     "dotted"
+    ],
+    "kinds": 24,
+    "badges_per_scene": 4,
+    "hz": 10
+   },
+   "source": {
+    "recompute": "bench_constants",
+    "reads": [
+     "training/tiny_vla/bench.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show bench"
+   }
+  },
+  "model.config": {
+   "value": {
+    "size": "small",
+    "grid": 12,
+    "patches": 144,
+    "patch_size": 8,
+    "patch_numbers": 192,
+    "words": 16,
+    "prefix_tokens": 162,
+    "where_index": 161,
+    "width": 192,
+    "heads": 6,
+    "head_width": 32,
+    "depth": 6,
+    "mark_after": 3,
+    "expert_width": 128,
+    "horizon": 8
+   },
+   "source": {
+    "recompute": "trunk_config",
+    "reads": [
+     "training/tiny_vla/model.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.config"
+   }
+  },
+  "weights.flow_seed0.sha256": {
+   "value": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/SHA256SUMS",
+    "field": "stage3/flow_seed0/weights.pt",
+    "sha256": "099ab773a33cdc23d8789a4a79bc9638095ffcc790c9623f99d730f9b1e4e823"
+   }
+  },
+  "weights.squared_seed0.sha256": {
+   "value": "3186dbc29fd21103f12165e114c2962fd171deda6b75788592d08f1a9f16fced",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/SHA256SUMS",
+    "field": "stage3/squared_seed0/weights.pt",
+    "sha256": "de83b9d3539df962e87769fcada0951dbbd674d141ddf1bbd7ac9ce37cc3a4de"
+   }
+  },
+  "body.rollouts": {
+   "value": {
+    "check": "1",
+    "layouts": 200,
+    "execute": 4,
+    "flow_steps": 4,
+    "conditions": [
+     "true",
+     "blank",
+     "magnet flipped",
+     "place mirrored",
+     "told 10 right",
+     "frozen",
+     "first picture",
+     "first picture, blank"
+    ],
+    "table": {
+     "flow_seed0": {
+      "true": {
+       "k": 199,
+       "n": 200,
+       "rate": 0.995,
+       "wilson95": [
+        0.9722262953035721,
+        0.9991168312941546
+       ],
+       "failures": {
+        "wrong badge": 1
+       }
+      },
+      "blank": {
+       "k": 0,
+       "n": 200,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.018845326668962936
+       ],
+       "failures": {
+        "missed drop": 7,
+        "never picked": 185,
+        "wrong badge": 8
+       }
+      },
+      "magnet flipped": {
+       "k": 23,
+       "n": 200,
+       "rate": 0.115,
+       "wilson95": [
+        0.07786373208518774,
+        0.16664716944991373
+       ],
+       "failures": {
+        "never picked": 163,
+        "never released": 1,
+        "wrong badge": 13
+       }
+      },
+      "place mirrored": {
+       "k": 0,
+       "n": 200,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.018845326668962936
+       ],
+       "failures": {
+        "never picked": 199,
+        "wrong badge": 1
+       }
+      },
+      "told 10 right": {
+       "k": 63,
+       "n": 200,
+       "rate": 0.315,
+       "wilson95": [
+        0.2546232094605245,
+        0.38234956140699167
+       ],
+       "failures": {
+        "missed drop": 1,
+        "never picked": 118,
+        "wrong badge": 18
+       }
+      },
+      "frozen": {
+       "k": 0,
+       "n": 200,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.018845326668962936
+       ],
+       "failures": {
+        "never picked": 200
+       }
+      },
+      "first picture": {
+       "k": 200,
+       "n": 200,
+       "rate": 1.0,
+       "wilson95": [
+        0.9811546733310369,
+        0.9999999999999998
+       ],
+       "failures": {}
+      },
+      "first picture, blank": {
+       "k": 0,
+       "n": 200,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.018845326668962936
+       ],
+       "failures": {
+        "missed drop": 5,
+        "never picked": 189,
+        "time": 2,
+        "wrong badge": 4
+       }
+      }
+     },
+     "flow_seed1": {
+      "true": {
+       "k": 200,
+       "n": 200,
+       "rate": 1.0,
+       "wilson95": [
+        0.9811546733310369,
+        0.9999999999999998
+       ],
+       "failures": {}
+      },
+      "blank": {
+       "k": 0,
+       "n": 200,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.018845326668962936
+       ],
+       "failures": {
+        "missed drop": 7,
+        "never picked": 187,
+        "wrong badge": 6
+       }
+      }
+     },
+     "flow_seed2": {
+      "true": {
+       "k": 200,
+       "n": 200,
+       "rate": 1.0,
+       "wilson95": [
+        0.9811546733310369,
+        0.9999999999999998
+       ],
+       "failures": {}
+      },
+      "blank": {
+       "k": 0,
+       "n": 200,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.018845326668962936
+       ],
+       "failures": {
+        "missed drop": 9,
+        "never picked": 183,
+        "time": 2,
+        "wrong badge": 6
+       }
+      }
+     },
+     "squared_seed0": {
+      "true": {
+       "k": 200,
+       "n": 200,
+       "rate": 1.0,
+       "wilson95": [
+        0.9811546733310369,
+        0.9999999999999998
+       ],
+       "failures": {}
+      },
+      "blank": {
+       "k": 1,
+       "n": 200,
+       "rate": 0.005,
+       "wilson95": [
+        0.0008831687058453758,
+        0.02777370469642793
+       ],
+       "failures": {
+        "missed drop": 4,
+        "never picked": 186,
+        "time": 2,
+        "wrong badge": 7
+       }
+      },
+      "magnet flipped": {
+       "k": 25,
+       "n": 200,
+       "rate": 0.125,
+       "wilson95": [
+        0.0861197445025044,
+        0.1780142504992178
+       ],
+       "failures": {
+        "never picked": 163,
+        "wrong badge": 12
+       }
+      },
+      "place mirrored": {
+       "k": 0,
+       "n": 200,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.018845326668962936
+       ],
+       "failures": {
+        "never picked": 199,
+        "wrong badge": 1
+       }
+      },
+      "told 10 right": {
+       "k": 68,
+       "n": 200,
+       "rate": 0.34,
+       "wilson95": [
+        0.2779154592508567,
+        0.4081150452832114
+       ],
+       "failures": {
+        "missed drop": 2,
+        "never picked": 114,
+        "wrong badge": 16
+       }
+      },
+      "frozen": {
+       "k": 0,
+       "n": 200,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.018845326668962936
+       ],
+       "failures": {
+        "never picked": 200
+       }
+      },
+      "first picture": {
+       "k": 193,
+       "n": 200,
+       "rate": 0.965,
+       "wilson95": [
+        0.9295293881131225,
+        0.9829444580847421
+       ],
+       "failures": {
+        "missed drop": 6,
+        "wrong badge": 1
+       }
+      },
+      "first picture, blank": {
+       "k": 0,
+       "n": 200,
+       "rate": 0.0,
+       "wilson95": [
+        0.0,
+        0.018845326668962936
+       ],
+       "failures": {
+        "missed drop": 1,
+        "never picked": 189,
+        "time": 3,
+        "wrong badge": 7
+       }
+      }
+     }
+    }
+   },
+   "source": {
+    "recompute": "body_rollouts",
+    "reads": [
+     "content/courses/tiny-vla/facts/records/body.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show body.rollouts"
+   }
+  },
+  "body.slide": {
+   "value": {
+    "frames": 24,
+    "noises": 5,
+    "flow_steps": 4,
+    "positions": 78,
+    "told_equals_operator_from_told": 0.9297,
+    "told_equals_operator_from_true": 0.4085,
+    "shift_told_10_right": {
+     "model_mean_abs": 1.002,
+     "max": 7.755,
+     "operator_mean_abs": 1.053,
+     "frames": 19,
+     "n": 95
+    },
+    "noise_spread": {
+     "mean": 0.103,
+     "max": 0.91
+    },
+    "curve": {
+     "offsets": [
+      -30,
+      -29,
+      -28,
+      -27,
+      -26,
+      -25,
+      -24,
+      -23,
+      -22,
+      -21,
+      -20,
+      -19,
+      -18,
+      -17,
+      -16,
+      -15,
+      -14,
+      -13,
+      -12,
+      -11,
+      -10,
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+     ],
+     "flow_mean": [
+      1.31,
+      1.385,
+      1.485,
+      1.577,
+      1.51,
+      1.447,
+      1.387,
+      1.623,
+      1.572,
+      1.522,
+      1.604,
+      1.556,
+      1.509,
+      1.463,
+      1.418,
+      1.512,
+      1.599,
+      1.545,
+      1.488,
+      1.564,
+      1.387,
+      1.17,
+      0.923,
+      0.649,
+      0.355,
+      0.072,
+      -0.176,
+      -0.384,
+      -0.553,
+      -0.697,
+      -0.827,
+      -0.96,
+      -1.085,
+      -1.209,
+      -1.348,
+      -1.52,
+      -1.54,
+      -1.705,
+      -1.847,
+      -1.98,
+      -2.133,
+      -2.16,
+      -2.175,
+      -2.096,
+      -2.114,
+      -2.135,
+      -2.156,
+      -2.191,
+      -2.236,
+      -2.29,
+      -2.353,
+      -2.415,
+      -2.478,
+      -2.457,
+      -2.436,
+      -2.507,
+      -2.572,
+      -2.627,
+      -2.672,
+      -2.622,
+      -2.657
+     ],
+     "squared_mean": [
+      1.36,
+      1.416,
+      1.524,
+      1.612,
+      1.547,
+      1.484,
+      1.422,
+      1.653,
+      1.601,
+      1.55,
+      1.633,
+      1.588,
+      1.544,
+      1.501,
+      1.46,
+      1.539,
+      1.614,
+      1.562,
+      1.524,
+      1.613,
+      1.468,
+      1.285,
+      1.065,
+      0.808,
+      0.513,
+      0.204,
+      -0.075,
+      -0.299,
+      -0.479,
+      -0.632,
+      -0.771,
+      -0.907,
+      -1.047,
+      -1.195,
+      -1.358,
+      -1.535,
+      -1.536,
+      -1.693,
+      -1.82,
+      -1.919,
+      -2.156,
+      -2.182,
+      -2.202,
+      -2.117,
+      -2.133,
+      -2.149,
+      -2.168,
+      -2.191,
+      -2.22,
+      -2.258,
+      -2.307,
+      -2.366,
+      -2.432,
+      -2.413,
+      -2.389,
+      -2.458,
+      -2.52,
+      -2.576,
+      -2.624,
+      -2.571,
+      -2.607
+     ],
+     "operator_mean": [
+      1.308,
+      1.357,
+      1.533,
+      1.625,
+      1.625,
+      1.375,
+      1.375,
+      1.611,
+      1.556,
+      1.556,
+      1.579,
+      1.579,
+      1.579,
+      1.526,
+      1.474,
+      1.5,
+      1.619,
+      1.619,
+      1.682,
+      1.708,
+      1.5,
+      1.333,
+      0.917,
+      0.542,
+      0.417,
+      0.25,
+      0.042,
+      -0.167,
+      -0.458,
+      -0.708,
+      -0.833,
+      -1.0,
+      -1.125,
+      -1.25,
+      -1.583,
+      -1.75,
+      -1.667,
+      -1.762,
+      -1.905,
+      -2.1,
+      -2.211,
+      -2.211,
+      -2.211,
+      -2.111,
+      -2.111,
+      -2.111,
+      -2.111,
+      -2.167,
+      -2.222,
+      -2.333,
+      -2.333,
+      -2.389,
+      -2.5,
+      -2.529,
+      -2.5,
+      -2.5,
+      -2.562,
+      -2.625,
+      -2.625,
+      -2.533,
+      -2.667
+     ],
+     "frames_counted": [
+      13,
+      14,
+      15,
+      16,
+      16,
+      16,
+      16,
+      18,
+      18,
+      18,
+      19,
+      19,
+      19,
+      19,
+      19,
+      20,
+      21,
+      21,
+      22,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      21,
+      21,
+      21,
+      20,
+      19,
+      19,
+      19,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      18,
+      17,
+      16,
+      16,
+      16,
+      16,
+      16,
+      15,
+      15
+     ]
+    }
+   },
+   "source": {
+    "recompute": "body_slide",
+    "reads": [
+     "content/courses/tiny-vla/facts/records/body.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show body.slide"
+   }
+  }
+ }
+}

@@ -1,0 +1,629 @@
+{
+ "job": "p2",
+ "trunks": {
+  "small_seed0": {
+   "gate": {
+    "eval_scene_badge_within5": 0.9980000257492065,
+    "eval_scene_tray_within5": 1.0,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 1.0,
+    "steps": 20000,
+    "complete": true,
+    "pass_90": true
+   },
+   "warnings": {
+    "checkpoint": "/workspace/jobs/tvla_p2/output/trunks/small_seed0/weights.pt",
+    "size": "small",
+    "stem": "patch",
+    "tolerance": 5,
+    "data": {
+     "exam_sha256": "ac0ad3e481e79e42a8a3448692ba0e15ff040ef131496470fb47d6945a4170fd"
+    },
+    "checkpoint_sha256": "830991bb0be8e63025a3981b13b9561a6a4d890d923bc35ecaf2b859484e512e",
+    "streams_for_checks_2_3_4": {
+     "warn-2": 2002,
+     "warn-3": 2003,
+     "warn-4": 2004
+    },
+    "checks": {
+     "1": {
+      "label": "familiar",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "2": {
+      "label": "held-out kind is the target",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "3": {
+      "label": "target in the held-out region",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "4": {
+      "label": "held-out sentence",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "5": {
+      "label": "one-word swap (both orders right)",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     }
+    }
+   }
+  },
+  "small_seed1": {
+   "gate": {
+    "eval_scene_badge_within5": 0.9975000023841858,
+    "eval_scene_tray_within5": 0.9994999766349792,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 0.9994999766349792,
+    "steps": 20000,
+    "complete": true,
+    "pass_90": true
+   },
+   "warnings": {
+    "checkpoint": "/workspace/jobs/tvla_p2/output/trunks/small_seed1/weights.pt",
+    "size": "small",
+    "stem": "patch",
+    "tolerance": 5,
+    "data": {
+     "exam_sha256": "ac0ad3e481e79e42a8a3448692ba0e15ff040ef131496470fb47d6945a4170fd"
+    },
+    "checkpoint_sha256": "36e54cfb3cf0a2a8cb7a56de06c71c80c9dd22ac3f892804fa2ac355c2419494",
+    "streams_for_checks_2_3_4": {
+     "warn-2": 2002,
+     "warn-3": 2003,
+     "warn-4": 2004
+    },
+    "checks": {
+     "1": {
+      "label": "familiar",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "2": {
+      "label": "held-out kind is the target",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "3": {
+      "label": "target in the held-out region",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "4": {
+      "label": "held-out sentence",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "5": {
+      "label": "one-word swap (both orders right)",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     }
+    }
+   }
+  },
+  "small_seed2": {
+   "gate": {
+    "eval_scene_badge_within5": 0.996999979019165,
+    "eval_scene_tray_within5": 1.0,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 1.0,
+    "steps": 20000,
+    "complete": true,
+    "pass_90": true
+   },
+   "warnings": {
+    "checkpoint": "/workspace/jobs/tvla_p2/output/trunks/small_seed2/weights.pt",
+    "size": "small",
+    "stem": "patch",
+    "tolerance": 5,
+    "data": {
+     "exam_sha256": "ac0ad3e481e79e42a8a3448692ba0e15ff040ef131496470fb47d6945a4170fd"
+    },
+    "checkpoint_sha256": "b7e08841c70437ccbc6110c39b36776716e1864bf031901f679350ab31e7da8a",
+    "streams_for_checks_2_3_4": {
+     "warn-2": 2002,
+     "warn-3": 2003,
+     "warn-4": 2004
+    },
+    "checks": {
+     "1": {
+      "label": "familiar",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "2": {
+      "label": "held-out kind is the target",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 0.995
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "3": {
+      "label": "target in the held-out region",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "4": {
+      "label": "held-out sentence",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     },
+     "5": {
+      "label": "one-word swap (both orders right)",
+      "n": 200,
+      "sites": {
+       "after_block_3": {
+        "badge": 1.0,
+        "tray": 1.0
+       },
+       "after_block_6": {
+        "badge": 1.0,
+        "tray": 1.0
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "motor_pilot": {
+  "l1": {
+   "steps": 4000,
+   "final_validation": {
+    "point_demo_badge": 1.0,
+    "point_demo_tray": 1.0,
+    "point_scene_badge": 0.9921875,
+    "point_scene_tray": 0.9921875,
+    "l1_loss": 0.42990660667419434,
+    "l1_first_command": 0.109375,
+    "l1_whole_chunk": 0.0390625,
+    "eval_scene_badge_within5": 0.9975000023841858,
+    "eval_scene_tray_within5": 0.9990000128746033,
+    "eval_scene_n": 2000,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 0.9990000128746033,
+    "eval_demo_n": 2000
+   },
+   "own_128_layouts": {
+    "k": 117,
+    "n": 128,
+    "rate": 0.9140625,
+    "wilson95": [
+     0.8526590888721747,
+     0.9513368688442636
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 4,
+     "wrong tray": 0,
+     "never picked": 7,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "fresh_val_check1": {
+    "k": 12,
+    "n": 200,
+    "rate": 0.06,
+    "wilson95": [
+     0.03465219410651454,
+     0.10193169336217282
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 43,
+     "wrong tray": 0,
+     "never picked": 142,
+     "never released": 0,
+     "missed drop": 2,
+     "time": 1
+    }
+   },
+   "setting": {
+    "execute": 4,
+    "steps": 4,
+    "decode": "likely"
+   }
+  },
+  "squared": {
+   "steps": 4000,
+   "final_validation": {
+    "point_demo_badge": 1.0,
+    "point_demo_tray": 1.0,
+    "point_scene_badge": 0.9921875,
+    "point_scene_tray": 0.9921875,
+    "squared_loss": 0.5324351787567139,
+    "squared_first_command": 0.109375,
+    "squared_whole_chunk": 0.015625,
+    "eval_scene_badge_within5": 0.9959999918937683,
+    "eval_scene_tray_within5": 0.9994999766349792,
+    "eval_scene_n": 2000,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 0.9990000128746033,
+    "eval_demo_n": 2000
+   },
+   "own_128_layouts": {
+    "k": 125,
+    "n": 128,
+    "rate": 0.9765625,
+    "wilson95": [
+     0.9333562544609976,
+     0.991997583665469
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 0,
+     "wrong tray": 0,
+     "never picked": 3,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "fresh_val_check1": {
+    "k": 10,
+    "n": 200,
+    "rate": 0.05,
+    "wilson95": [
+     0.027382645473457017,
+     0.08957814852860962
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 52,
+     "wrong tray": 0,
+     "never picked": 135,
+     "never released": 0,
+     "missed drop": 3,
+     "time": 0
+    }
+   },
+   "setting": {
+    "execute": 4,
+    "steps": 4,
+    "decode": "likely"
+   }
+  },
+  "tokens": {
+   "steps": 4000,
+   "final_validation": {
+    "point_demo_badge": 1.0,
+    "point_demo_tray": 1.0,
+    "point_scene_badge": 0.9921875,
+    "point_scene_tray": 1.0,
+    "tokens_loss": 7.506052017211914,
+    "tokens_first_command": 0.0546875,
+    "tokens_whole_chunk": 0.015625,
+    "eval_scene_badge_within5": 0.996999979019165,
+    "eval_scene_tray_within5": 0.9984999895095825,
+    "eval_scene_n": 2000,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 0.9975000023841858,
+    "eval_demo_n": 2000
+   },
+   "own_128_layouts": {
+    "k": 109,
+    "n": 128,
+    "rate": 0.8515625,
+    "wilson95": [
+     0.7797727081324192,
+     0.9028653691739906
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 8,
+     "wrong tray": 0,
+     "never picked": 8,
+     "never released": 0,
+     "missed drop": 2,
+     "time": 1
+    }
+   },
+   "fresh_val_check1": {
+    "k": 11,
+    "n": 200,
+    "rate": 0.055,
+    "wilson95": [
+     0.03098534156570805,
+     0.09578699916966896
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 65,
+     "wrong tray": 0,
+     "never picked": 117,
+     "never released": 1,
+     "missed drop": 3,
+     "time": 3
+    }
+   },
+   "setting": {
+    "execute": 4,
+    "steps": 4,
+    "decode": "likely"
+   }
+  },
+  "flow": {
+   "steps": 4000,
+   "final_validation": {
+    "point_demo_badge": 1.0,
+    "point_demo_tray": 1.0,
+    "point_scene_badge": 0.9921875,
+    "point_scene_tray": 1.0,
+    "flow_loss": 1.2428010702133179,
+    "flow_first_command": 0.1328125,
+    "flow_whole_chunk": 0.03125,
+    "eval_scene_badge_within5": 0.9965000152587891,
+    "eval_scene_tray_within5": 0.9994999766349792,
+    "eval_scene_n": 2000,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 0.9994999766349792,
+    "eval_demo_n": 2000
+   },
+   "own_128_layouts": {
+    "k": 126,
+    "n": 128,
+    "rate": 0.984375,
+    "wilson95": [
+     0.9448190228492296,
+     0.9957045503284908
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 0,
+     "wrong tray": 0,
+     "never picked": 2,
+     "never released": 0,
+     "missed drop": 0,
+     "time": 0
+    }
+   },
+   "fresh_val_check1": {
+    "k": 19,
+    "n": 200,
+    "rate": 0.095,
+    "wilson95": [
+     0.061663102507449205,
+     0.14360161209441077
+    ],
+    "uniform_guess": 0.125,
+    "failures": {
+     "wrong badge": 40,
+     "wrong tray": 0,
+     "never picked": 139,
+     "never released": 0,
+     "missed drop": 1,
+     "time": 1
+    }
+   },
+   "setting": {
+    "execute": 4,
+    "steps": 4,
+    "decode": "likely"
+   }
+  }
+ },
+ "release": {
+  "verdicts": [
+   {
+    "rule": "main \u00b7 l1: replanning every command traps it (>= 95% never release)",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 l1: carrying out 2 frees it (>= 95% release at tick 2)",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 squared: replanning every command traps it (>= 95% never release)",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 squared: carrying out 2 frees it (>= 95% release at tick 2)",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 tokens_likely: replanning every command traps it (>= 95% never release)",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 tokens_likely: carrying out 2 frees it (>= 95% release at tick 2)",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 tokens_expected: replanning every command traps it (>= 95% never release)",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 tokens_expected: carrying out 2 frees it (>= 95% release at tick 2)",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 tokens_sampled: replanning every command, mean release tick in [2.5, 3.5], <= 5% never",
+    "measured": {
+     "mean": 3.18,
+     "never": 0.0
+    },
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 flow: replanning every command, mean release tick in [2.5, 3.5], <= 5% never",
+    "measured": {
+     "mean": 3.18,
+     "never": 0.0
+    },
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 squared: first three outputs within 0.1 of 1/3, 2/3, 1",
+    "measured": [
+     0.31859293580055237,
+     0.6681273579597473,
+     1.0011773109436035
+    ],
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 flow: 101 in at most 3% of first plans",
+    "measured": 0.001,
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "main \u00b7 tokens_sampled: 101 in 1/9 +- 0.05 of first plans",
+    "measured": 0.12,
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "countdown \u00b7 every head, every number carried out: >= 95% release at tick 3",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   },
+   {
+    "rule": "immediate \u00b7 every head, every number carried out: >= 95% release at tick 1",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   }
+  ],
+  "appears": 15,
+  "rules": 15,
+  "predictions_sha256": "f5c02a6a356334d32c6591cba49b1dc77b5f3fda1a01769e61825e5a0b46414b"
+ }
+}

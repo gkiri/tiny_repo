@@ -1,0 +1,417 @@
+{
+ "job": "p1",
+ "timing_500_steps": {
+  "s1": {
+   "seconds_per_step": 0.036,
+   "timed_steps": 500,
+   "data_wait_fraction": 0.019,
+   "gpu": "NVIDIA GeForce RTX 5070 Ti",
+   "precision": "bf16"
+  },
+  "s2": {
+   "seconds_per_step": 0.0322,
+   "timed_steps": 500,
+   "data_wait_fraction": 0.006,
+   "gpu": "NVIDIA GeForce RTX 5070 Ti",
+   "precision": "bf16"
+  },
+  "s3": {
+   "seconds_per_step": 0.0445,
+   "timed_steps": 500,
+   "data_wait_fraction": 0.019,
+   "gpu": "NVIDIA GeForce RTX 5070 Ti",
+   "precision": "bf16"
+  },
+  "s3_small": {
+   "seconds_per_step": 0.0332,
+   "timed_steps": 500,
+   "data_wait_fraction": 0.026,
+   "gpu": "NVIDIA GeForce RTX 5070 Ti",
+   "precision": "bf16"
+  }
+ },
+ "full_plan_projection": {
+  "runs": {
+   "s1": 3,
+   "s2": 1,
+   "s3": 6
+  },
+  "steps_per_run": 20000,
+  "gpu_hours_per_full_run": {
+   "s1": 0.2,
+   "s2": 0.17888888888888888,
+   "s3": 0.24722222222222223,
+   "s3_small": 0.18444444444444444
+  },
+  "gpu_hours_one_at_a_time (base plan)": {
+   "s1": 0.6,
+   "s2": 0.17888888888888888,
+   "s3": 1.4833333333333334
+  },
+  "gpu_hours_total": 2.2622222222222224,
+  "price_per_hour": null,
+  "dollars_per_full_run": null,
+  "shrink_first": null,
+  "rule": "SPEC 9.2: shrink first if a full run projects above $3 (PRICE_PER_HOUR unset: the lead multiplies gpu_hours_per_full_run by the rental's $/h)",
+  "note": "measured alone, one run at a time; multiply by the rental's $/h for the cost. Running independent runs side by side shares the same GPU, so it saves boot time, not GPU hours, once the GPU is busy."
+ },
+ "pointing_pilot": {
+  "conv_seed0": {
+   "eval_scene_badge_within5": 0.9975000023841858,
+   "eval_scene_tray_within5": 1.0,
+   "eval_demo_badge_within5": 1.0,
+   "eval_demo_tray_within5": 1.0,
+   "pass_90": true,
+   "steps": 6000,
+   "seconds_per_step": 0.1402
+  },
+  "patch_seed0": {
+   "eval_scene_badge_within5": 0.996999979019165,
+   "eval_scene_tray_within5": 0.9984999895095825,
+   "eval_demo_badge_within5": 0.9994999766349792,
+   "eval_demo_tray_within5": 0.9994999766349792,
+   "pass_90": true,
+   "steps": 6000,
+   "seconds_per_step": 0.1403
+  },
+  "patch_seed1": {
+   "eval_scene_badge_within5": 0.9975000023841858,
+   "eval_scene_tray_within5": 0.9994999766349792,
+   "eval_demo_badge_within5": 1.0,
+   "eval_demo_tray_within5": 1.0,
+   "pass_90": true,
+   "steps": 6000,
+   "seconds_per_step": 0.1403
+  },
+  "patch_small_seed0": {
+   "eval_scene_badge_within5": 0.9955000281333923,
+   "eval_scene_tray_within5": 0.9980000257492065,
+   "eval_demo_badge_within5": 0.9990000128746033,
+   "eval_demo_tray_within5": 1.0,
+   "pass_90": true,
+   "steps": 6000,
+   "seconds_per_step": 0.1155
+  }
+ },
+ "pointing_rule": "SPEC 9.3: at least 90% within 5 units (both axes) on fresh familiar scenes, badge and tray",
+ "pointing_early_warnings": {
+  "about": "validation episodes of checks 1-5 (never the exam), first frame, within 5 units on both axes; the swap counts an episode only if both orders are right. Early warnings: the gate is pointing_pilot's pass_90 alone.",
+  "runs": {
+   "conv_seed0": {
+    "n": {
+     "1": 200,
+     "2": 200,
+     "3": 200,
+     "4": 200,
+     "5": 200
+    },
+    "checks": {
+     "1": {
+      "label": "familiar",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 1.0
+      }
+     },
+     "2": {
+      "label": "held-out kind is the target",
+      "after_block_3": {
+       "badge": 0.97,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 0.965,
+       "tray": 1.0
+      }
+     },
+     "3": {
+      "label": "target in the held-out region",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 1.0
+      }
+     },
+     "4": {
+      "label": "held-out sentence",
+      "after_block_3": {
+       "badge": 0.595,
+       "tray": 0.63
+      },
+      "after_block_6": {
+       "badge": 0.585,
+       "tray": 0.63
+      }
+     },
+     "5": {
+      "label": "one-word swap (both orders right)",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 1.0
+      }
+     }
+    }
+   },
+   "patch_seed0": {
+    "n": {
+     "1": 200,
+     "2": 200,
+     "3": 200,
+     "4": 200,
+     "5": 200
+    },
+    "checks": {
+     "1": {
+      "label": "familiar",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 1.0
+      }
+     },
+     "2": {
+      "label": "held-out kind is the target",
+      "after_block_3": {
+       "badge": 0.995,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 0.995,
+       "tray": 1.0
+      }
+     },
+     "3": {
+      "label": "target in the held-out region",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 1.0
+      }
+     },
+     "4": {
+      "label": "held-out sentence",
+      "after_block_3": {
+       "badge": 0.385,
+       "tray": 0.94
+      },
+      "after_block_6": {
+       "badge": 0.38,
+       "tray": 0.95
+      }
+     },
+     "5": {
+      "label": "one-word swap (both orders right)",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 1.0
+      }
+     }
+    }
+   },
+   "patch_seed1": {
+    "n": {
+     "1": 200,
+     "2": 200,
+     "3": 200,
+     "4": 200,
+     "5": 200
+    },
+    "checks": {
+     "1": {
+      "label": "familiar",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 1.0
+      }
+     },
+     "2": {
+      "label": "held-out kind is the target",
+      "after_block_3": {
+       "badge": 0.99,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 0.995,
+       "tray": 1.0
+      }
+     },
+     "3": {
+      "label": "target in the held-out region",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 0.995
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 0.995
+      }
+     },
+     "4": {
+      "label": "held-out sentence",
+      "after_block_3": {
+       "badge": 0.685,
+       "tray": 0.83
+      },
+      "after_block_6": {
+       "badge": 0.665,
+       "tray": 0.865
+      }
+     },
+     "5": {
+      "label": "one-word swap (both orders right)",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 1.0
+      }
+     }
+    }
+   },
+   "patch_small_seed0": {
+    "n": {
+     "1": 200,
+     "2": 200,
+     "3": 200,
+     "4": 200,
+     "5": 200
+    },
+    "checks": {
+     "1": {
+      "label": "familiar",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 1.0
+      }
+     },
+     "2": {
+      "label": "held-out kind is the target",
+      "after_block_3": {
+       "badge": 0.995,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 0.995,
+       "tray": 1.0
+      }
+     },
+     "3": {
+      "label": "target in the held-out region",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 1.0
+      }
+     },
+     "4": {
+      "label": "held-out sentence",
+      "after_block_3": {
+       "badge": 0.6,
+       "tray": 0.82
+      },
+      "after_block_6": {
+       "badge": 0.615,
+       "tray": 0.81
+      }
+     },
+     "5": {
+      "label": "one-word swap (both orders right)",
+      "after_block_3": {
+       "badge": 1.0,
+       "tray": 1.0
+      },
+      "after_block_6": {
+       "badge": 1.0,
+       "tray": 1.0
+      }
+     }
+    }
+   }
+  }
+ },
+ "ruling_2": {
+  "rule": "SPEC 9 ruling 2: small if it passes item 3's gate and its mean early-warning rate is at most 5 points below the mean of the two base seeds; else base",
+  "sites": {
+   "after_block_6": {
+    "small": 0.942,
+    "base_seeds": [
+     0.9324999999999999,
+     0.952
+    ],
+    "base_mean": 0.9422499999999999,
+    "gap_points": -0.024999999999997247
+   },
+   "after_block_3": {
+    "small": 0.9414999999999999,
+    "base_seeds": [
+     0.932,
+     0.95
+    ],
+    "base_mean": 0.9410000000000001,
+    "gap_points": 0.04999999999998339
+   }
+  },
+  "small_gate": "PASS",
+  "small_gate_rates": {
+   "eval_scene_badge_within5": 0.9955000281333923,
+   "eval_scene_tray_within5": 0.9980000257492065,
+   "eval_demo_badge_within5": 0.9990000128746033,
+   "eval_demo_tray_within5": 1.0,
+   "pass_90": true,
+   "steps": 6000,
+   "seconds_per_step": 0.1155
+  }
+ },
+ "ruling_3": {
+  "conv_seed0": {
+   "badge_points": -41.5,
+   "tray_points": -37.0
+  },
+  "patch_seed0": {
+   "badge_points": -62.0,
+   "tray_points": -5.000000000000004
+  },
+  "patch_seed1": {
+   "badge_points": -33.5,
+   "tray_points": -13.5
+  },
+  "patch_small_seed0": {
+   "badge_points": -38.5,
+   "tray_points": -18.999999999999993
+  }
+ }
+}

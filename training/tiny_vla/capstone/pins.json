@@ -1,0 +1,28 @@
+{
+ "about": "Film 21's pins (CAPSTONE-21-DESIGN.md decision 1). fetch.py refuses to go on if the Hub serves anything else.",
+ "lerobot": {
+  "repo": "https://github.com/huggingface/lerobot",
+  "commit": "97683c4d08f458efd27f6fa67425fddfed0ca6c3",
+  "version": "0.7.2",
+  "extras": "smolvla,training",
+  "vla_utils_sha256": "88efbc82314a0ffd826f4693ff42fc580a5385424370b271351e2674cf0e33cb"
+ },
+ "policy": {
+  "repo": "lerobot/smolvla_base",
+  "revision": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+  "model_safetensors_sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+  "model_safetensors_bytes": 906712520,
+  "files": ["config.json", "model.safetensors", "policy_preprocessor.json",
+            "policy_preprocessor_step_5_normalizer_processor.safetensors", "policy_postprocessor.json",
+            "policy_postprocessor_step_0_unnormalizer_processor.safetensors", "README.md"]
+ },
+ "vlm": {
+  "repo": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+  "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+  "model_safetensors_sha256": "b9bfd456c9472c0acd5719d6e514c4b859891af205ee1a736552fd3497b8b0c3",
+  "model_safetensors_bytes": 2029990624,
+  "why": "load_vlm_weights=True builds the backbone from this repo before the policy weights load, and the saved processor of smolvla_base names it without a revision for its tokenizer: both must be the pinned files",
+  "allow_patterns": ["*.json", "*.txt", "model.safetensors"]
+ },
+ "read_on": "2026-12-19 (Hub API, no token)"
+}

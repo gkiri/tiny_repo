@@ -1,0 +1,150 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 13,
+  "id": "the-action-expert-layer-by-layer",
+  "title": "The action expert, layer by layer"
+ },
+ "values": {
+  "model.config": {
+   "value": {
+    "size": "small",
+    "grid": 12,
+    "patches": 144,
+    "patch_size": 8,
+    "patch_numbers": 192,
+    "words": 16,
+    "prefix_tokens": 162,
+    "where_index": 161,
+    "width": 192,
+    "heads": 6,
+    "head_width": 32,
+    "depth": 6,
+    "mark_after": 3,
+    "expert_width": 128,
+    "horizon": 8
+   },
+   "source": {
+    "recompute": "trunk_config",
+    "reads": [
+     "training/tiny_vla/model.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.config"
+   }
+  },
+  "model.parameters": {
+   "value": {
+    "trunk": 2868296,
+    "l1": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "squared": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "tokens": {
+     "expert": 2046848,
+     "last_layer": 2580,
+     "policy": 4917724
+    },
+    "flow": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    }
+   },
+   "source": {
+    "recompute": "parameters",
+    "reads": [
+     "training/tiny_vla/model.py",
+     "training/tiny_vla/expert.py",
+     "training/tiny_vla/heads.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.parameters"
+   }
+  },
+  "weights.seed0.sha256": {
+   "value": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/SHA256SUMS",
+    "field": "stage3/flow_seed0/weights.pt",
+    "sha256": "099ab773a33cdc23d8789a4a79bc9638095ffcc790c9623f99d730f9b1e4e823"
+   }
+  },
+  "p3.setting": {
+   "value": {
+    "execute": 4,
+    "steps": 10,
+    "decode": "likely"
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed0_val.json",
+    "field": "setting",
+    "sha256": "0f0aa185fd7387f58202a73b8eedb5f69fe717c8a52a0970caddc6beb5983ce6"
+   }
+  },
+  "timing": {
+   "value": {
+    "cpu": "AMD EPYC Processor (with IBPB)",
+    "cpus": 8,
+    "date": "2026-12-17",
+    "calls": 100,
+    "torch": "2.10.0+cpu",
+    "weights_sha256": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+    "load": [
+     6.4,
+     9.3
+    ],
+    "threads": {
+     "1": {
+      "trunk": {
+       "median": 45.01,
+       "p95": 147.58
+      },
+      "expert": {
+       "median": 11.56,
+       "p95": 32.17
+      },
+      "plan_k4": {
+       "median": 92.6,
+       "p95": 301.27
+      },
+      "plan_k10": {
+       "median": 174.64,
+       "p95": 526.3
+      }
+     },
+     "4": {
+      "trunk": {
+       "median": 28.29,
+       "p95": 620.8
+      },
+      "expert": {
+       "median": 12.71,
+       "p95": 353.82
+      },
+      "plan_k4": {
+       "median": 101.29,
+       "p95": 1174.18
+      },
+      "plan_k10": {
+       "median": 239.95,
+       "p95": 2751.41
+      }
+     }
+    }
+   },
+   "source": {
+    "recompute": "expert_timing",
+    "reads": [
+     "content/courses/tiny-vla/facts/records/expert-timing.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show timing"
+   }
+  }
+ }
+}

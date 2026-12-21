@@ -1,0 +1,10 @@
+# Tiny VLA's notebooks: the environment they were executed in (Python 3.12, CPU; tools/notebooks/check.py). The course's
+# code, its stored records, facts and pictures are in the labs repository (tiny-vla/ and the paths beside it); the weights
+# files a notebook reads are downloaded by its Setup cell from the release tiny-vla-weights-v1, each checked by its sha256.
+# In Colab, Setup installs only what Colab lacks, at these versions; onnx and onnxruntime are used by the live loop (A15).
+# On your own computer: pip install -r requirements.txt
+torch==2.10.0
+numpy==2.2.6
+matplotlib==3.10.8
+onnx==1.23.2
+onnxruntime==1.31.0

@@ -1,0 +1,1607 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/notebooks/make_facts_a12a.py (do not edit)",
+ "module": {
+  "n": 27,
+  "id": "one-arrow-a-lesson",
+  "title": "One arrow a lesson"
+ },
+ "values": {
+  "precision": {
+   "value": "float32 on the CPU, 4 threads; the runs themselves trained in bfloat16 on a GPU, so a recomputed training number agrees with the run's own to bfloat16 precision, not to the last digit",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n12a.json",
+    "field": "recorder.precision",
+    "sha256": "f2bf9de1cc71fe78e1573628aade1c6d4d658a22ade72ba395828f347f0447b2"
+   }
+  },
+  "batch.lessons": {
+   "value": [
+    {
+     "frame": 70767,
+     "run": 3119,
+     "tick": 13
+    },
+    {
+     "frame": 120586,
+     "run": 5326,
+     "tick": 8
+    },
+    {
+     "frame": 134574,
+     "run": 5959,
+     "tick": 1
+    },
+    {
+     "frame": 75508,
+     "run": 3331,
+     "tick": 21
+    },
+    {
+     "frame": 41058,
+     "run": 1799,
+     "tick": 15
+    },
+    {
+     "frame": 108547,
+     "run": 4786,
+     "tick": 0
+    },
+    {
+     "frame": 30994,
+     "run": 1361,
+     "tick": 7
+    },
+    {
+     "frame": 129636,
+     "run": 5735,
+     "tick": 5
+    },
+    {
+     "frame": 120795,
+     "run": 5336,
+     "tick": 17
+    },
+    {
+     "frame": 7944,
+     "run": 347,
+     "tick": 5
+    },
+    {
+     "frame": 8587,
+     "run": 376,
+     "tick": 7
+    },
+    {
+     "frame": 32039,
+     "run": 1408,
+     "tick": 11
+    },
+    {
+     "frame": 33994,
+     "run": 1492,
+     "tick": 3
+    },
+    {
+     "frame": 106772,
+     "run": 4707,
+     "tick": 8
+    },
+    {
+     "frame": 34326,
+     "run": 1507,
+     "tick": 22
+    },
+    {
+     "frame": 41,
+     "run": 2,
+     "tick": 7
+    },
+    {
+     "frame": 5252,
+     "run": 227,
+     "tick": 17
+    },
+    {
+     "frame": 98357,
+     "run": 4336,
+     "tick": 12
+    },
+    {
+     "frame": 129713,
+     "run": 5738,
+     "tick": 29
+    },
+    {
+     "frame": 83861,
+     "run": 3703,
+     "tick": 23
+    },
+    {
+     "frame": 67112,
+     "run": 2957,
+     "tick": 10
+    },
+    {
+     "frame": 549,
+     "run": 24,
+     "tick": 2
+    },
+    {
+     "frame": 130208,
+     "run": 5764,
+     "tick": 8
+    },
+    {
+     "frame": 14678,
+     "run": 643,
+     "tick": 8
+    },
+    {
+     "frame": 7110,
+     "run": 310,
+     "tick": 28
+    },
+    {
+     "frame": 17687,
+     "run": 776,
+     "tick": 26
+    },
+    {
+     "frame": 30567,
+     "run": 1342,
+     "tick": 17
+    },
+    {
+     "frame": 103233,
+     "run": 4546,
+     "tick": 0
+    },
+    {
+     "frame": 1399,
+     "run": 60,
+     "tick": 7
+    },
+    {
+     "frame": 129942,
+     "run": 5751,
+     "tick": 18
+    },
+    {
+     "frame": 10456,
+     "run": 457,
+     "tick": 14
+    },
+    {
+     "frame": 17287,
+     "run": 758,
+     "tick": 19
+    },
+    {
+     "frame": 62782,
+     "run": 2766,
+     "tick": 22
+    },
+    {
+     "frame": 78574,
+     "run": 3470,
+     "tick": 22
+    },
+    {
+     "frame": 95992,
+     "run": 4229,
+     "tick": 14
+    },
+    {
+     "frame": 42648,
+     "run": 1867,
+     "tick": 9
+    },
+    {
+     "frame": 51485,
+     "run": 2257,
+     "tick": 12
+    },
+    {
+     "frame": 4530,
+     "run": 198,
+     "tick": 6
+    },
+    {
+     "frame": 86145,
+     "run": 3798,
+     "tick": 13
+    },
+    {
+     "frame": 45341,
+     "run": 1990,
+     "tick": 2
+    },
+    {
+     "frame": 101458,
+     "run": 4472,
+     "tick": 15
+    },
+    {
+     "frame": 35723,
+     "run": 1567,
+     "tick": 18
+    },
+    {
+     "frame": 30712,
+     "run": 1350,
+     "tick": 0
+    },
+    {
+     "frame": 95173,
+     "run": 4193,
+     "tick": 13
+    },
+    {
+     "frame": 64368,
+     "run": 2836,
+     "tick": 14
+    },
+    {
+     "frame": 58810,
+     "run": 2590,
+     "tick": 21
+    },
+    {
+     "frame": 117763,
+     "run": 5195,
+     "tick": 22
+    },
+    {
+     "frame": 22018,
+     "run": 972,
+     "tick": 25
+    },
+    {
+     "frame": 32521,
+     "run": 1430,
+     "tick": 7
+    },
+    {
+     "frame": 112744,
+     "run": 4972,
+     "tick": 19
+    },
+    {
+     "frame": 82767,
+     "run": 3655,
+     "tick": 6
+    },
+    {
+     "frame": 57921,
+     "run": 2550,
+     "tick": 0
+    },
+    {
+     "frame": 86986,
+     "run": 3834,
+     "tick": 12
+    },
+    {
+     "frame": 31368,
+     "run": 1377,
+     "tick": 4
+    },
+    {
+     "frame": 53117,
+     "run": 2334,
+     "tick": 14
+    },
+    {
+     "frame": 34560,
+     "run": 1518,
+     "tick": 1
+    },
+    {
+     "frame": 80408,
+     "run": 3552,
+     "tick": 20
+    },
+    {
+     "frame": 46908,
+     "run": 2056,
+     "tick": 3
+    },
+    {
+     "frame": 107241,
+     "run": 4730,
+     "tick": 3
+    },
+    {
+     "frame": 82683,
+     "run": 3651,
+     "tick": 17
+    },
+    {
+     "frame": 119083,
+     "run": 5256,
+     "tick": 10
+    },
+    {
+     "frame": 86846,
+     "run": 3828,
+     "tick": 10
+    },
+    {
+     "frame": 47116,
+     "run": 2064,
+     "tick": 17
+    },
+    {
+     "frame": 65226,
+     "run": 2873,
+     "tick": 23
+    },
+    {
+     "frame": 55969,
+     "run": 2461,
+     "tick": 11
+    },
+    {
+     "frame": 77614,
+     "run": 3429,
+     "tick": 2
+    },
+    {
+     "frame": 109729,
+     "run": 4839,
+     "tick": 1
+    },
+    {
+     "frame": 123693,
+     "run": 5469,
+     "tick": 9
+    },
+    {
+     "frame": 55371,
+     "run": 2434,
+     "tick": 21
+    },
+    {
+     "frame": 50895,
+     "run": 2232,
+     "tick": 3
+    },
+    {
+     "frame": 64088,
+     "run": 2824,
+     "tick": 24
+    },
+    {
+     "frame": 1080,
+     "run": 45,
+     "tick": 3
+    },
+    {
+     "frame": 65789,
+     "run": 2898,
+     "tick": 7
+    },
+    {
+     "frame": 51769,
+     "run": 2270,
+     "tick": 11
+    },
+    {
+     "frame": 80110,
+     "run": 3539,
+     "tick": 11
+    },
+    {
+     "frame": 59810,
+     "run": 2636,
+     "tick": 16
+    },
+    {
+     "frame": 124451,
+     "run": 5503,
+     "tick": 29
+    },
+    {
+     "frame": 11068,
+     "run": 484,
+     "tick": 1
+    },
+    {
+     "frame": 127122,
+     "run": 5623,
+     "tick": 3
+    },
+    {
+     "frame": 126571,
+     "run": 5600,
+     "tick": 31
+    },
+    {
+     "frame": 41788,
+     "run": 1830,
+     "tick": 9
+    },
+    {
+     "frame": 48126,
+     "run": 2110,
+     "tick": 8
+    },
+    {
+     "frame": 41770,
+     "run": 1829,
+     "tick": 13
+    },
+    {
+     "frame": 1948,
+     "run": 84,
+     "tick": 23
+    },
+    {
+     "frame": 115644,
+     "run": 5100,
+     "tick": 22
+    },
+    {
+     "frame": 27819,
+     "run": 1225,
+     "tick": 13
+    },
+    {
+     "frame": 121755,
+     "run": 5382,
+     "tick": 3
+    },
+    {
+     "frame": 38822,
+     "run": 1701,
+     "tick": 6
+    },
+    {
+     "frame": 101753,
+     "run": 4484,
+     "tick": 2
+    },
+    {
+     "frame": 131247,
+     "run": 5813,
+     "tick": 10
+    },
+    {
+     "frame": 79762,
+     "run": 3523,
+     "tick": 18
+    },
+    {
+     "frame": 24493,
+     "run": 1084,
+     "tick": 17
+    },
+    {
+     "frame": 91248,
+     "run": 4019,
+     "tick": 31
+    },
+    {
+     "frame": 118369,
+     "run": 5224,
+     "tick": 4
+    },
+    {
+     "frame": 94393,
+     "run": 4160,
+     "tick": 22
+    },
+    {
+     "frame": 79650,
+     "run": 3518,
+     "tick": 11
+    },
+    {
+     "frame": 340,
+     "run": 14,
+     "tick": 12
+    },
+    {
+     "frame": 58389,
+     "run": 2571,
+     "tick": 2
+    },
+    {
+     "frame": 97858,
+     "run": 4314,
+     "tick": 2
+    },
+    {
+     "frame": 99998,
+     "run": 4410,
+     "tick": 6
+    },
+    {
+     "frame": 54214,
+     "run": 2384,
+     "tick": 3
+    },
+    {
+     "frame": 132409,
+     "run": 5864,
+     "tick": 13
+    },
+    {
+     "frame": 26642,
+     "run": 1174,
+     "tick": 11
+    },
+    {
+     "frame": 27843,
+     "run": 1226,
+     "tick": 13
+    },
+    {
+     "frame": 95299,
+     "run": 4198,
+     "tick": 12
+    },
+    {
+     "frame": 105591,
+     "run": 4652,
+     "tick": 7
+    },
+    {
+     "frame": 43154,
+     "run": 1893,
+     "tick": 3
+    },
+    {
+     "frame": 75301,
+     "run": 3322,
+     "tick": 13
+    },
+    {
+     "frame": 5729,
+     "run": 249,
+     "tick": 5
+    },
+    {
+     "frame": 14300,
+     "run": 625,
+     "tick": 21
+    },
+    {
+     "frame": 126443,
+     "run": 5595,
+     "tick": 12
+    },
+    {
+     "frame": 73818,
+     "run": 3259,
+     "tick": 10
+    },
+    {
+     "frame": 101779,
+     "run": 4484,
+     "tick": 28
+    },
+    {
+     "frame": 58218,
+     "run": 2563,
+     "tick": 4
+    },
+    {
+     "frame": 15613,
+     "run": 685,
+     "tick": 20
+    },
+    {
+     "frame": 133442,
+     "run": 5909,
+     "tick": 2
+    },
+    {
+     "frame": 131893,
+     "run": 5843,
+     "tick": 0
+    },
+    {
+     "frame": 54727,
+     "run": 2406,
+     "tick": 4
+    },
+    {
+     "frame": 74702,
+     "run": 3296,
+     "tick": 19
+    },
+    {
+     "frame": 68989,
+     "run": 3042,
+     "tick": 33
+    },
+    {
+     "frame": 129007,
+     "run": 5708,
+     "tick": 17
+    },
+    {
+     "frame": 9306,
+     "run": 410,
+     "tick": 10
+    },
+    {
+     "frame": 24194,
+     "run": 1072,
+     "tick": 20
+    },
+    {
+     "frame": 117317,
+     "run": 5176,
+     "tick": 15
+    },
+    {
+     "frame": 123407,
+     "run": 5457,
+     "tick": 0
+    },
+    {
+     "frame": 82253,
+     "run": 3633,
+     "tick": 9
+    },
+    {
+     "frame": 53494,
+     "run": 2351,
+     "tick": 9
+    },
+    {
+     "frame": 60214,
+     "run": 2652,
+     "tick": 19
+    }
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n12a.json",
+    "field": "batch.lessons",
+    "sha256": "f2bf9de1cc71fe78e1573628aade1c6d4d658a22ade72ba395828f347f0447b2"
+   }
+  },
+  "draws": {
+   "value": {
+    "generator": "train.step_generator(seed 0, step 0) on the CPU: the times first (flow.sample_time), then the noise (torch.randn), as FlowHead.loss draws them",
+    "note": "the GPU run drew from a CUDA generator with the same seed: different numbers, same law"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n12a.json",
+    "field": "draws",
+    "sha256": "f2bf9de1cc71fe78e1573628aade1c6d4d658a22ade72ba395828f347f0447b2"
+   }
+  },
+  "formula": {
+   "value": {
+    "point": "x_t = t x noise + (1 - t) x answer",
+    "true_arrow": "noise - answer (the same all along the line)",
+    "loss": "mean of (arrow - true arrow)^2 over [128 lessons, 8 moves, 3 numbers]",
+    "units": "the model's scale (dx/4, dy/4, magnet -1/+1)",
+    "time": "t = 1 is pure noise, t = 0 the answer (openpi's code convention, film 12's clock)"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n12a.json",
+    "field": "formula",
+    "sha256": "f2bf9de1cc71fe78e1573628aade1c6d4d658a22ade72ba395828f347f0447b2"
+   }
+  },
+  "lesson": {
+   "value": {
+    "role": "ordinary",
+    "batch_position": 4,
+    "frame": 41058,
+    "time": 0.439756,
+    "answer": [
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ]
+    ],
+    "noise": [
+     [
+      0.59928,
+      0.22974,
+      1.17931
+     ],
+     [
+      -1.7396,
+      2.39525,
+      -0.91693
+     ],
+     [
+      0.75905,
+      0.39383,
+      1.01146
+     ],
+     [
+      0.43281,
+      -0.02603,
+      2.15344
+     ],
+     [
+      -0.12552,
+      0.21903,
+      0.55429
+     ],
+     [
+      0.01528,
+      -0.0274,
+      -0.47918
+     ],
+     [
+      -0.45407,
+      -0.79641,
+      -0.28649
+     ],
+     [
+      -0.28382,
+      1.634,
+      -1.45092
+     ]
+    ],
+    "point": [
+     [
+      0.26354,
+      0.10103,
+      1.07885
+     ],
+     [
+      -0.90506,
+      0.49308,
+      0.15702
+     ],
+     [
+      0.19374,
+      -0.38706,
+      1.00504
+     ],
+     [
+      0.05027,
+      -0.57169,
+      1.50723
+     ],
+     [
+      -0.19526,
+      -0.46392,
+      0.804
+     ],
+     [
+      -0.13334,
+      -0.57229,
+      0.34952
+     ],
+     [
+      -0.33974,
+      -0.91047,
+      0.43426
+     ],
+     [
+      -0.26487,
+      0.15832,
+      -0.07781
+     ]
+    ],
+    "true_arrow": [
+     [
+      0.59928,
+      0.22974,
+      0.17931
+     ],
+     [
+      -1.4896,
+      3.39525,
+      -1.91692
+     ],
+     [
+      1.00905,
+      1.39383,
+      0.01146
+     ],
+     [
+      0.68281,
+      0.97397,
+      1.15344
+     ],
+     [
+      0.12448,
+      1.21903,
+      -0.44571
+     ],
+     [
+      0.26528,
+      0.9726,
+      -1.47918
+     ],
+     [
+      -0.20407,
+      0.20359,
+      -1.28649
+     ],
+     [
+      -0.03382,
+      2.634,
+      -2.45092
+     ]
+    ],
+    "arrow_trained": [
+     [
+      0.61992,
+      0.24746,
+      0.16673
+     ],
+     [
+      -1.36868,
+      3.45488,
+      -1.91306
+     ],
+     [
+      0.99561,
+      1.36371,
+      0.00464
+     ],
+     [
+      0.69564,
+      0.95015,
+      1.17782
+     ],
+     [
+      0.16896,
+      1.22309,
+      -0.43911
+     ],
+     [
+      0.31345,
+      0.97396,
+      -1.49163
+     ],
+     [
+      -0.1384,
+      0.20111,
+      -1.29106
+     ],
+     [
+      0.03524,
+      2.63084,
+      -2.48942
+     ]
+    ],
+    "arrow_step0": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      0.0,
+      0.0,
+      0.0
+     ]
+    ],
+    "squares_trained": [
+     [
+      0.0004259,
+      0.0003137,
+      0.0001581
+     ],
+     [
+      0.0146234,
+      0.003555,
+      1.49e-05
+     ],
+     [
+      0.0001807,
+      0.0009067,
+      4.65e-05
+     ],
+     [
+      0.0001645,
+      0.0005674,
+      0.0005943
+     ],
+     [
+      0.0019787,
+      1.64e-05,
+      4.36e-05
+     ],
+     [
+      0.00232,
+      1.8e-06,
+      0.000155
+     ],
+     [
+      0.0043121,
+      6.2e-06,
+      2.09e-05
+     ],
+     [
+      0.0047687,
+      1e-05,
+      0.0014827
+     ]
+    ],
+    "squares_step0": [
+     [
+      0.3591392,
+      0.0527826,
+      0.0321512
+     ],
+     [
+      2.2189193,
+      11.5277519,
+      3.6746013
+     ],
+     [
+      1.0181841,
+      1.9427503,
+      0.0001313
+     ],
+     [
+      0.4662279,
+      0.9486107,
+      1.3304249
+     ],
+     [
+      0.0154959,
+      1.4860426,
+      0.1986599
+     ],
+     [
+      0.0703733,
+      0.9459538,
+      2.1879816
+     ],
+     [
+      0.0416436,
+      0.0414491,
+      1.6550637
+     ],
+     [
+      0.0011437,
+      6.9379725,
+      6.007
+     ]
+    ],
+    "loss_trained": 0.0015278,
+    "loss_step0": 1.7983522,
+    "after_one_update": {
+     "arrow_before": [
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       0.0
+      ]
+     ],
+     "arrow_after": [
+      [
+       0.014944,
+       -0.003682,
+       0.028683
+      ],
+      [
+       -0.016256,
+       0.013807,
+       0.00529
+      ],
+      [
+       0.01418,
+       -0.014141,
+       0.02601
+      ],
+      [
+       0.012196,
+       -0.014776,
+       0.023189
+      ],
+      [
+       0.005887,
+       -0.014713,
+       0.021147
+      ],
+      [
+       0.004637,
+       -0.019155,
+       0.018777
+      ],
+      [
+       0.001283,
+       -0.022998,
+       0.013872
+      ],
+      [
+       -0.005786,
+       0.003449,
+       0.014019
+      ]
+     ],
+     "gap_to_true_arrow_before": 1.341027,
+     "gap_to_true_arrow_after": 1.342047,
+     "closer_after": false,
+     "from": "one_update[0]"
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n12a.json",
+    "field": "lessons.0",
+    "sha256": "f2bf9de1cc71fe78e1573628aade1c6d4d658a22ade72ba395828f347f0447b2"
+   }
+  },
+  "time_histogram": {
+   "value": {
+    "times": 20000,
+    "steps_drawn": 157,
+    "bin_edges": [
+     0.0,
+     0.05,
+     0.1,
+     0.15,
+     0.2,
+     0.25,
+     0.3,
+     0.35,
+     0.4,
+     0.45,
+     0.5,
+     0.55,
+     0.6,
+     0.65,
+     0.7,
+     0.75,
+     0.8,
+     0.85,
+     0.9,
+     0.95,
+     1.0
+    ],
+    "counts": [
+     184,
+     409,
+     523,
+     613,
+     709,
+     757,
+     849,
+     912,
+     958,
+     1024,
+     1166,
+     1141,
+     1197,
+     1195,
+     1326,
+     1315,
+     1371,
+     1480,
+     1359,
+     1512
+    ],
+    "expected_beta_1_5_1": [
+     217.3,
+     406.7,
+     528.1,
+     626.1,
+     710.6,
+     786.1,
+     854.9,
+     918.5,
+     978.1,
+     1034.1,
+     1087.3,
+     1138.1,
+     1186.6,
+     1233.2,
+     1278.2,
+     1321.6,
+     1363.6,
+     1404.4,
+     1444.0,
+     1482.6
+    ],
+    "mean": 0.6026,
+    "share_above_half": 0.6531,
+    "law": "Beta(1.5, 1) scaled to [0.001, 1]: density 1.5 t^0.5, more lessons near the noise end"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n12a.json",
+    "field": "time_histogram",
+    "sha256": "f2bf9de1cc71fe78e1573628aade1c6d4d658a22ade72ba395828f347f0447b2"
+   }
+  },
+  "one_lesson_one_dot": {
+   "value": "a lesson asks for one arrow at one dot: one expert pass at one time; making a plan walks four steps from t = 1 to 0 (film 12)",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n12a.json",
+    "field": "one_lesson_one_dot",
+    "sha256": "f2bf9de1cc71fe78e1573628aade1c6d4d658a22ade72ba395828f347f0447b2"
+   }
+  },
+  "batch_loss": {
+   "value": {
+    "trained": 0.0201793,
+    "step0": 1.6267986,
+    "checked_against": "heads.FlowHead.loss with the same generator: equal to 1e-6"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n12a.json",
+    "field": "batch_loss",
+    "sha256": "f2bf9de1cc71fe78e1573628aade1c6d4d658a22ade72ba395828f347f0447b2"
+   }
+  },
+  "one_update": {
+   "value": {
+    "label": "at the recipe's peak learning rate (3e-4, the size of step 1,000 on), applied at step 0",
+    "learning_rate": 0.0003,
+    "gradient_norm_before_clipping": 2.501,
+    "lessons_closer": {
+     "count": 99,
+     "of": 128,
+     "rule": "a lesson counts when the mean of (arrow - true arrow)^2 over its 24 numbers is smaller after the step than before it (before, every arrow is 0)"
+    },
+    "lessons_same_side": {
+     "count": 100,
+     "of": 128,
+     "rule": "a lesson counts when its arrow after the step points the same way as its true arrow: the dot product of the two over the 24 numbers is above 0"
+    },
+    "loss_before": 1.6267986,
+    "loss_after": 1.6151266,
+    "lessons": [
+     {
+      "batch_position": 4,
+      "arrow_after": [
+       [
+        0.014944,
+        -0.003682,
+        0.028683
+       ],
+       [
+        -0.016256,
+        0.013807,
+        0.00529
+       ],
+       [
+        0.01418,
+        -0.014141,
+        0.02601
+       ],
+       [
+        0.012196,
+        -0.014776,
+        0.023189
+       ],
+       [
+        0.005887,
+        -0.014713,
+        0.021147
+       ],
+       [
+        0.004637,
+        -0.019155,
+        0.018777
+       ],
+       [
+        0.001283,
+        -0.022998,
+        0.013872
+       ],
+       [
+        -0.005786,
+        0.003449,
+        0.014019
+       ]
+      ],
+      "gap_before": 1.341027,
+      "gap_after": 1.342047,
+      "closer_after": false
+     },
+     {
+      "batch_position": 91,
+      "arrow_after": [
+       [
+        -0.011513,
+        -0.004033,
+        0.008956
+       ],
+       [
+        -0.002414,
+        -0.013316,
+        0.014416
+       ],
+       [
+        -0.006324,
+        -0.00229,
+        0.014141
+       ],
+       [
+        -0.002335,
+        -0.011277,
+        0.015526
+       ],
+       [
+        -0.00844,
+        -0.015601,
+        0.00783
+       ],
+       [
+        -0.007033,
+        -0.01843,
+        0.008441
+       ],
+       [
+        -0.004063,
+        -0.016766,
+        0.011599
+       ],
+       [
+        -0.014396,
+        -0.006544,
+        0.005784
+       ]
+      ],
+      "gap_before": 1.560505,
+      "gap_after": 1.562896,
+      "closer_after": false
+     },
+     {
+      "batch_position": 49,
+      "arrow_after": [
+       [
+        0.001098,
+        -0.026027,
+        0.011044
+       ],
+       [
+        0.01125,
+        -0.02855,
+        0.016661
+       ],
+       [
+        0.008774,
+        -0.021369,
+        0.020562
+       ],
+       [
+        -0.000236,
+        0.001222,
+        0.013278
+       ],
+       [
+        -0.000647,
+        -0.006552,
+        0.001499
+       ],
+       [
+        0.001185,
+        0.023484,
+        0.011346
+       ],
+       [
+        -0.01894,
+        0.021429,
+        -0.002243
+       ],
+       [
+        0.004411,
+        -0.019273,
+        0.018598
+       ]
+      ],
+      "gap_before": 1.055625,
+      "gap_after": 1.046111,
+      "closer_after": true
+     }
+    ]
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n12a.json",
+    "field": "one_update.0",
+    "sha256": "f2bf9de1cc71fe78e1573628aade1c6d4d658a22ade72ba395828f347f0447b2"
+   }
+  },
+  "one_update.means": {
+   "value": "the ring turned once on these lessons' own dots (the same times and noise): from the step-0 flow policy, one AdamW step (train.make_optimizer; gradients clipped to norm 1.0; the whole policy open, as in stage 3) on the flow loss of the 128 lessons; then the arrows at the same dots again. gap = root of the mean of (arrow - true arrow)^2 over the lesson's 24 numbers",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n12a.json",
+    "field": "one_update_means",
+    "sha256": "f2bf9de1cc71fe78e1573628aade1c6d4d658a22ade72ba395828f347f0447b2"
+   }
+  },
+  "one_update.first": {
+   "value": {
+    "label": "at the learning rate of the run's own step 0 (3e-7, the warm-up's first)",
+    "learning_rate": 3e-07,
+    "gradient_norm_before_clipping": 2.501,
+    "lessons_closer": {
+     "count": 100,
+     "of": 128,
+     "rule": "a lesson counts when the mean of (arrow - true arrow)^2 over its 24 numbers is smaller after the step than before it (before, every arrow is 0)"
+    },
+    "lessons_same_side": {
+     "count": 100,
+     "of": 128,
+     "rule": "a lesson counts when its arrow after the step points the same way as its true arrow: the dot product of the two over the 24 numbers is above 0"
+    },
+    "loss_before": 1.6267986,
+    "loss_after": 1.6267866,
+    "lessons": [
+     {
+      "batch_position": 4,
+      "arrow_after": [
+       [
+        1.5e-05,
+        -4e-06,
+        2.9e-05
+       ],
+       [
+        -1.6e-05,
+        1.4e-05,
+        5e-06
+       ],
+       [
+        1.4e-05,
+        -1.4e-05,
+        2.6e-05
+       ],
+       [
+        1.2e-05,
+        -1.5e-05,
+        2.3e-05
+       ],
+       [
+        6e-06,
+        -1.5e-05,
+        2.1e-05
+       ],
+       [
+        5e-06,
+        -1.9e-05,
+        1.9e-05
+       ],
+       [
+        1e-06,
+        -2.3e-05,
+        1.4e-05
+       ],
+       [
+        -6e-06,
+        3e-06,
+        1.4e-05
+       ]
+      ],
+      "gap_before": 1.341027,
+      "gap_after": 1.341027,
+      "closer_after": false
+     },
+     {
+      "batch_position": 91,
+      "arrow_after": [
+       [
+        -1.2e-05,
+        -4e-06,
+        9e-06
+       ],
+       [
+        -2e-06,
+        -1.3e-05,
+        1.4e-05
+       ],
+       [
+        -6e-06,
+        -2e-06,
+        1.4e-05
+       ],
+       [
+        -2e-06,
+        -1.1e-05,
+        1.6e-05
+       ],
+       [
+        -8e-06,
+        -1.6e-05,
+        8e-06
+       ],
+       [
+        -7e-06,
+        -1.8e-05,
+        8e-06
+       ],
+       [
+        -4e-06,
+        -1.7e-05,
+        1.2e-05
+       ],
+       [
+        -1.4e-05,
+        -7e-06,
+        6e-06
+       ]
+      ],
+      "gap_before": 1.560505,
+      "gap_after": 1.560507,
+      "closer_after": false
+     },
+     {
+      "batch_position": 49,
+      "arrow_after": [
+       [
+        1e-06,
+        -2.6e-05,
+        1.1e-05
+       ],
+       [
+        1.1e-05,
+        -2.9e-05,
+        1.7e-05
+       ],
+       [
+        9e-06,
+        -2.1e-05,
+        2.1e-05
+       ],
+       [
+        0.0,
+        1e-06,
+        1.3e-05
+       ],
+       [
+        -1e-06,
+        -7e-06,
+        1e-06
+       ],
+       [
+        1e-06,
+        2.3e-05,
+        1.1e-05
+       ],
+       [
+        -1.9e-05,
+        2.1e-05,
+        -2e-06
+       ],
+       [
+        4e-06,
+        -1.9e-05,
+        1.9e-05
+       ]
+      ],
+      "gap_before": 1.055625,
+      "gap_after": 1.055615,
+      "closer_after": true
+     }
+    ]
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n12a.json",
+    "field": "one_update.1",
+    "sha256": "f2bf9de1cc71fe78e1573628aade1c6d4d658a22ade72ba395828f347f0447b2"
+   }
+  },
+  "steps": {
+   "value": 20000,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed0_RUN.json",
+    "field": "step",
+    "sha256": "ef06e5db236cdeb6b3c345d757633ee77a0b66f51703e15f69f721806eb1c85b"
+   }
+  },
+  "weights.step0_trunk.sha256": {
+   "value": "830991bb0be8e63025a3981b13b9561a6a4d890d923bc35ecaf2b859484e512e",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/SHA256SUMS",
+    "field": "trunks/small_seed0/weights.pt",
+    "sha256": "9c25e767170b3c9ae446e0e413744b49db08f20c09cb5ed3d000bdce62a76ab7"
+   }
+  },
+  "weights.trained.sha256": {
+   "value": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/SHA256SUMS",
+    "field": "stage3/flow_seed0/weights.pt",
+    "sha256": "099ab773a33cdc23d8789a4a79bc9638095ffcc790c9623f99d730f9b1e4e823"
+   }
+  }
+ }
+}

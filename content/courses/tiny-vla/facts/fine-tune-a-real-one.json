@@ -1,0 +1,788 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/notebooks/make_facts_a21.py (do not edit)",
+ "module": {
+  "n": 21,
+  "id": "fine-tune-a-real-one",
+  "title": "Fine-tune a real one"
+ },
+ "values": {
+  "pins.lerobot": {
+   "value": {
+    "commit": "97683c4d08f458efd27f6fa67425fddfed0ca6c3",
+    "version": "0.7.2"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "pins.lerobot{commit,version}",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "pins.policy": {
+   "value": {
+    "repo": "lerobot/smolvla_base",
+    "pinned_revision": "5e8d12a6e2975b0e5e5fce7c8caf47c371d257b6",
+    "model_safetensors_sha256": "7cd549ac2351fb069c0ddb3c34ad2d09cfc92b56a15dccdfc2e41467aaca01eb",
+    "model_safetensors_bytes": 906712520
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "pins.hub.policy",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "pins.vlm": {
+   "value": {
+    "repo": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+    "pinned_revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+    "model_safetensors_sha256": "b9bfd456c9472c0acd5719d6e514c4b859891af205ee1a736552fd3497b8b0c3",
+    "model_safetensors_bytes": 2029990624
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "pins.hub.vlm",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "kit.files": {
+   "value": {
+    "PROOFS.md": "8640bbb811082a05e09127b44857f05bccbb3d5e1394b7e7b2f1408117a18936",
+    "README.md": "5f6fd6a0e0d64fe163f533bd604284393f96fcd778c37c527db681ca781a7a96",
+    "check_checkpoint.py": "d66c305ef5f95376d6f036499a6a3912c8d75e59f4876f86ca37fb41be9f6223",
+    "evaluate.py": "c895a260b2ec52bd0d8706fe487300d1263f4fd16fc35e5950db76077cd2ba3f",
+    "fetch.py": "3c220934e1af1a78a0269374c3eba7225ccdddb2e262c2c30437744c614a4706",
+    "finetune.sh": "65672423e17ae3d8a3c5e0153136f0a568da85e354c0895f71aeaafe0d0f5139",
+    "kit.py": "90f837018ad81ecea193db629ee33f4b2c1ebf3c3ec1669a3fbe1c015eaf8905",
+    "load_report.py": "e971499ea742445417ade465e1eaa305ddf07c9ba2adf3d6c7a90d97043f4fe7",
+    "make_bundle.sh": "3928b8cb7b3c91c59b6e8b37d39d9ca7a2dc65b17d39589f5cfcaf2d5e56759d",
+    "make_dataset.py": "e3c9a1e6b40cb1a7bb35a15e112b3ddf5593aa51f9f166af26b6e35d1428042d",
+    "pins.json": "7e0bce03d42e762d0b44e2a6a565cd5eb4dcfd0b8da448d58b04273e72e0e86b",
+    "record_n21.py": "7a90afdbad7c30ecfd1453ec9e3863f41c45647056ee3fa047c4aec6c477465c",
+    "rent_run.sh": "5ccaf28175ec6f03ef80760cd0db96c78c71f73cddd7095576a31acb02ca1dbc",
+    "who_changed.py": "0220a58944ba46a4e0cf6090fdb9717fd0bae8ae4d1235df5f7d164bef544a28"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "kit.files",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "load.loaded": {
+   "value": {
+    "model_tensors": 500,
+    "file_dtypes": {
+     "torch.float32": 26,
+     "torch.bfloat16": 474
+    },
+    "counts": {
+     "loaded, equal": 500
+    },
+    "missing": [],
+    "unexpected": [],
+    "shape_mismatches": [],
+    "not_equal": [],
+    "random": []
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "load_report.loaded",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "load.parts": {
+   "value": {
+    "vision encoder": {
+     "tensors": 197,
+     "numbers": 86433024,
+     "open": false
+    },
+    "connector": {
+     "tensors": 1,
+     "numbers": 11796480,
+     "open": false
+    },
+    "word table": {
+     "tensors": 1,
+     "numbers": 47308800,
+     "open": false
+    },
+    "language layers": {
+     "tensors": 144,
+     "numbers": 157317120,
+     "open": false
+    },
+    "language final norm": {
+     "tensors": 1,
+     "numbers": 960,
+     "open": false
+    },
+    "lm_head": {
+     "tensors": 1,
+     "numbers": 47308800,
+     "open": false
+    },
+    "expert": {
+     "tensors": 145,
+     "numbers": 98245840,
+     "open": true
+    },
+    "state_proj": {
+     "tensors": 2,
+     "numbers": 31680,
+     "open": true
+    },
+    "action_in_proj": {
+     "tensors": 2,
+     "numbers": 23760,
+     "open": true
+    },
+    "action_out_proj": {
+     "tensors": 2,
+     "numbers": 23072,
+     "open": true
+    },
+    "action_time_mlp_in": {
+     "tensors": 2,
+     "numbers": 1037520,
+     "open": true
+    },
+    "action_time_mlp_out": {
+     "tensors": 2,
+     "numbers": 519120,
+     "open": true
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "load_report.parts.*{tensors,numbers,open}",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "load.numbers_total": {
+   "value": 450046176,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "load_report.numbers_total",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "load.numbers_open": {
+   "value": 99880992,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "load_report.numbers_open",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "load.open_parts": {
+   "value": [
+    "action_in_proj",
+    "action_out_proj",
+    "action_time_mlp_in",
+    "action_time_mlp_out",
+    "expert",
+    "state_proj"
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "load_report.open_parts",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "map": {
+   "value": {
+    "image_features_in_order": [
+     "observation.images.camera1",
+     "observation.images.camera2",
+     "observation.images.camera3",
+     "observation.images.empty_camera_0",
+     "observation.images.empty_camera_1"
+    ],
+    "empty_cameras": 2,
+    "resize_imgs_with_padding": [
+     512,
+     512
+    ],
+    "max_state_dim": 32,
+    "max_action_dim": 32,
+    "normalization_mapping": {
+     "VISUAL": "IDENTITY",
+     "STATE": "MEAN_STD",
+     "ACTION": "MEAN_STD"
+    },
+    "preprocessor_steps": [
+     "RenameObservationsProcessorStep",
+     "AddBatchDimensionProcessorStep",
+     "NewLineTaskProcessorStep",
+     "TokenizerProcessorStep",
+     "DeviceProcessorStep",
+     "NormalizerProcessorStep"
+    ],
+    "input_features": {
+     "observation.state": {
+      "type": "STATE",
+      "shape": [
+       6
+      ]
+     },
+     "observation.images.camera1": {
+      "type": "VISUAL",
+      "shape": [
+       3,
+       256,
+       256
+      ]
+     },
+     "observation.images.camera2": {
+      "type": "VISUAL",
+      "shape": [
+       3,
+       256,
+       256
+      ]
+     },
+     "observation.images.camera3": {
+      "type": "VISUAL",
+      "shape": [
+       3,
+       256,
+       256
+      ]
+     },
+     "observation.images.empty_camera_0": {
+      "type": "VISUAL",
+      "shape": [
+       3,
+       480,
+       640
+      ]
+     },
+     "observation.images.empty_camera_1": {
+      "type": "VISUAL",
+      "shape": [
+       3,
+       480,
+       640
+      ]
+     }
+    },
+    "output_features": {
+     "action": {
+      "type": "ACTION",
+      "shape": [
+       3
+      ]
+     }
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "load_report.mapping{image_features_in_order,empty_cameras,resize_imgs_with_padding,max_state_dim,max_action_dim,normalization_mapping,preprocessor_steps,input_features,output_features}",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "chunk": {
+   "value": {
+    "chunk_size": 8,
+    "n_action_steps": 4,
+    "num_steps": 10,
+    "execute": 4
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "chunk",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "dataset": {
+   "value": {
+    "episodes": 6000,
+    "frames": 135530,
+    "fps": 10,
+    "features": {
+     "observation.images.camera1": {
+      "dtype": "image",
+      "shape": [
+       96,
+       96,
+       3
+      ],
+      "names": [
+       "height",
+       "width",
+       "channels"
+      ]
+     },
+     "observation.state": {
+      "dtype": "float32",
+      "shape": [
+       3
+      ],
+      "names": [
+       "x",
+       "y",
+       "magnet"
+      ]
+     },
+     "action": {
+      "dtype": "float32",
+      "shape": [
+       3
+      ],
+      "names": [
+       "dx",
+       "dy",
+       "magnet"
+      ]
+     }
+    },
+    "window_rule": "action window k = the action at tick t+k of the same episode; past the end, the last frame's action repeated and action_is_pad true (the loss leaves those out)"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "dataset{episodes,frames,fps,features,window_rule}",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "statistics.published_file": {
+   "value": {
+    "so100-blue.buffer.action.mean": [
+     1.4211928844451904,
+     125.72054290771484,
+     125.41930389404297,
+     63.783164978027344,
+     -106.54012298583984,
+     3.3484723567962646
+    ],
+    "so100-blue.buffer.action.std": [
+     14.081991195678711,
+     39.43141555786133,
+     18.23808479309082,
+     23.48975372314453,
+     38.111175537109375,
+     5.0482869148254395
+    ],
+    "so100-red.buffer.action.mean": [
+     2.4387083053588867,
+     124.93787384033203,
+     123.55780029296875,
+     66.99261474609375,
+     -103.8768310546875,
+     2.8912413120269775
+    ],
+    "so100-red.buffer.action.std": [
+     14.299178123474121,
+     42.77220916748047,
+     18.876314163208008,
+     21.651918411254883,
+     33.53406524658203,
+     4.47797155380249
+    ],
+    "so100.buffer.action.mean": [
+     1.5959141254425049,
+     119.9442367553711,
+     109.769775390625,
+     56.70551300048828,
+     -27.422693252563477,
+     12.002785682678223
+    ],
+    "so100.buffer.action.std": [
+     26.39177894592285,
+     52.41140365600586,
+     49.85380554199219,
+     36.9983024597168,
+     59.35995101928711,
+     19.039955139160156
+    ]
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "statistics.published_file",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "statistics.ours": {
+   "value": {
+    "observation.state": {
+     "min": [
+      -1.0,
+      -1.0,
+      -1.0
+     ],
+     "max": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mean": [
+      -0.09957425428650195,
+      0.1071424257668256,
+      -0.017885339039327045
+     ],
+     "std": [
+      0.46931099436962764,
+      0.47430681308499356,
+      0.9998400445308462
+     ]
+    },
+    "action": {
+     "min": [
+      -1.0,
+      -1.0,
+      -1.0
+     ],
+     "max": [
+      1.0,
+      1.0,
+      1.0
+     ],
+     "mean": [
+      -0.012312772079982317,
+      0.02597948793625027,
+      -0.017885339039327045
+     ],
+     "std": [
+      0.7498094426336662,
+      0.7580632314857055,
+      0.9998400445308462
+     ]
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "statistics.ours",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "statistics.checkpoints_hold_ours": {
+   "value": {
+    "1000": true,
+    "2500": true,
+    "5000": true,
+    "10000": true,
+    "20000": true
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "statistics.checkpoints_hold_ours",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "run": {
+   "value": {
+    "steps": 20000,
+    "batch": 64,
+    "device": "cuda",
+    "wall_s": 15443,
+    "seconds_per_step": 0.768026282853567
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "training.run",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "run.loss_first": {
+   "value": {
+    "step": 25,
+    "loss": 3.338
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "training.curve.0{step,loss}",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "run.loss_last": {
+   "value": {
+    "step": 20000,
+    "loss": 0.187
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "training.curve.-1{step,loss}",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "run.checkpoints": {
+   "value": [
+    1000,
+    2500,
+    5000,
+    10000,
+    20000
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "training.checkpoints",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "cost": {
+   "value": {
+    "usd": 1.97,
+    "gpu": "NVIDIA GeForce RTX 4090"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "cost{usd,gpu}",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "measures.starts": {
+   "value": {
+    "source": "training/tiny_vla/data.val_layouts(\"6\")",
+    "n": 100,
+    "first_index": 0,
+    "exam": "never read (TINY_VLA_EXAM=closed; exam_layouts is never called)"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "measures.starts",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "measures.settings": {
+   "value": {
+    "seed": 0,
+    "batch": 50,
+    "execute": 4,
+    "max_ticks": 80
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "measures.settings",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "measures.badges_still": {
+   "value": {
+    "published": {
+     "k": 0,
+     "n": 100,
+     "failures": {
+      "wrong badge": 3,
+      "wrong tray": 0,
+      "never picked": 97,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "001000": {
+     "k": 3,
+     "n": 100,
+     "failures": {
+      "wrong badge": 54,
+      "wrong tray": 0,
+      "never picked": 35,
+      "never released": 0,
+      "missed drop": 3,
+      "time": 5
+     }
+    },
+    "002500": {
+     "k": 13,
+     "n": 100,
+     "failures": {
+      "wrong badge": 68,
+      "wrong tray": 0,
+      "never picked": 16,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 3
+     }
+    },
+    "005000": {
+     "k": 21,
+     "n": 100,
+     "failures": {
+      "wrong badge": 63,
+      "wrong tray": 0,
+      "never picked": 12,
+      "never released": 1,
+      "missed drop": 1,
+      "time": 2
+     }
+    },
+    "010000": {
+     "k": 23,
+     "n": 100,
+     "failures": {
+      "wrong badge": 66,
+      "wrong tray": 0,
+      "never picked": 11,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "020000": {
+     "k": 31,
+     "n": 100,
+     "failures": {
+      "wrong badge": 57,
+      "wrong tray": 0,
+      "never picked": 11,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 1
+     }
+    },
+    "ours": {
+     "k": 100,
+     "n": 100,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "measures.jump_off.summary.*{k,n,failures}",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "measures.badge_moves": {
+   "value": {
+    "published": {
+     "k": 0,
+     "n": 100
+    },
+    "001000": {
+     "k": 0,
+     "n": 100
+    },
+    "002500": {
+     "k": 2,
+     "n": 100
+    },
+    "005000": {
+     "k": 8,
+     "n": 100
+    },
+    "010000": {
+     "k": 21,
+     "n": 100
+    },
+    "020000": {
+     "k": 26,
+     "n": 100
+    },
+    "ours": {
+     "k": 98,
+     "n": 100
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "measures.jump_on.summary.*{k,n}",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "measures.limits": {
+   "value": "The same demonstrations taught both: our 6,000 (135,530 frames). Ours also learned from 100,000 pointing scenes; SmolVLA brings its past (pretraining on other robots, a 450-million-number model). The published SmolVLA has never seen this bench: it is run with our mapping and our statistics, as fine-tuning starts.",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "measures.limits",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "who_changed.last": {
+   "value": {
+    "action_in_proj": {
+     "open": true,
+     "largest_change": 0.10576139390468597
+    },
+    "action_out_proj": {
+     "open": true,
+     "largest_change": 0.019690053537487984
+    },
+    "action_time_mlp_in": {
+     "open": true,
+     "largest_change": 0.04280791059136391
+    },
+    "action_time_mlp_out": {
+     "open": true,
+     "largest_change": 0.029999010264873505
+    },
+    "state_proj": {
+     "open": true,
+     "largest_change": 0.03726650029420853
+    },
+    "expert": {
+     "open": true,
+     "largest_change": 0.10355518013238907
+    },
+    "lm_head": {
+     "open": false,
+     "largest_change": 0.0
+    },
+    "connector": {
+     "open": false,
+     "largest_change": 0.0
+    },
+    "word table": {
+     "open": false,
+     "largest_change": 0.0
+    },
+    "language layers": {
+     "open": false,
+     "largest_change": 0.0
+    },
+    "language final norm": {
+     "open": false,
+     "largest_change": 0.0
+    },
+    "vision encoder": {
+     "open": false,
+     "largest_change": 0.0
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21.json",
+    "field": "who_changed.20000.parts.*{open,largest_change}",
+    "sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b"
+   }
+  },
+  "film.pieces": {
+   "value": {
+    "text": "put the gold square in the dotted tray\n",
+    "pieces": [
+     "put",
+     " the",
+     " gold",
+     " square",
+     " in",
+     " the",
+     " dotted",
+     " tray",
+     "\n"
+    ],
+    "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n21_film.json",
+    "field": "pieces{text,pieces,revision}",
+    "sha256": "977c471a62f2a939ad201b03249fdc335f08cf62dd5efa2b9fe8c901a9b26693"
+   }
+  },
+  "ours.setting": {
+   "value": {
+    "execute": 4,
+    "steps": 10,
+    "decode": "likely"
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed0_val.json",
+    "field": "setting",
+    "sha256": "0f0aa185fd7387f58202a73b8eedb5f69fe717c8a52a0970caddc6beb5983ce6"
+   }
+  }
+ }
+}

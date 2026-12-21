@@ -1,0 +1,1972 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 9,
+  "id": "predict-eight-moves-directly",
+  "title": "Predict eight moves directly"
+ },
+ "values": {
+  "bench": {
+   "value": {
+    "camera": 96,
+    "reach_area": [
+     9,
+     86
+    ],
+    "step_max": 4,
+    "reach": 5,
+    "act": 2,
+    "window": [
+     8,
+     6
+    ],
+    "max_ticks": 80,
+    "spacing": 17,
+    "badge_sprite": 15,
+    "tray": [
+     28,
+     24
+    ],
+    "colours": [
+     "coral",
+     "cobalt",
+     "gold",
+     "mint",
+     "plum",
+     "ink"
+    ],
+    "shapes": [
+     "star",
+     "disc",
+     "square",
+     "triangle"
+    ],
+    "trays": [
+     "striped",
+     "dotted"
+    ],
+    "kinds": 24,
+    "badges_per_scene": 4,
+    "hz": 10
+   },
+   "source": {
+    "recompute": "bench_constants",
+    "reads": [
+     "training/tiny_vla/bench.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show bench"
+   }
+  },
+  "model.config": {
+   "value": {
+    "size": "small",
+    "grid": 12,
+    "patches": 144,
+    "patch_size": 8,
+    "patch_numbers": 192,
+    "words": 16,
+    "prefix_tokens": 162,
+    "where_index": 161,
+    "width": 192,
+    "heads": 6,
+    "head_width": 32,
+    "depth": 6,
+    "mark_after": 3,
+    "expert_width": 128,
+    "horizon": 8
+   },
+   "source": {
+    "recompute": "trunk_config",
+    "reads": [
+     "training/tiny_vla/model.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.config"
+   }
+  },
+  "model.parameters": {
+   "value": {
+    "trunk": 2868296,
+    "l1": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "squared": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "tokens": {
+     "expert": 2046848,
+     "last_layer": 2580,
+     "policy": 4917724
+    },
+    "flow": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    }
+   },
+   "source": {
+    "recompute": "parameters",
+    "reads": [
+     "training/tiny_vla/model.py",
+     "training/tiny_vla/expert.py",
+     "training/tiny_vla/heads.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.parameters"
+   }
+  },
+  "weights.squared_seed0.sha256": {
+   "value": "3186dbc29fd21103f12165e114c2962fd171deda6b75788592d08f1a9f16fced",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/SHA256SUMS",
+    "field": "stage3/squared_seed0/weights.pt",
+    "sha256": "de83b9d3539df962e87769fcada0951dbbd674d141ddf1bbd7ac9ce37cc3a4de"
+   }
+  },
+  "sweep.l1.e1": {
+   "value": {
+    "execute": 1,
+    "score": 0.11666666666666667,
+    "score_exact": "7/60",
+    "choosable": false,
+    "plan_ms_per_scene_shared_device": 0.24021145670432686,
+    "checks": {
+     "1": {
+      "k": 36,
+      "n": 200,
+      "rate": 0.18,
+      "wilson95": [
+       0.13294625827141177,
+       0.23911475079672448
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 15,
+       "wrong tray": 0,
+       "never picked": 149,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     },
+     "5": {
+      "k": 8,
+      "n": 200,
+      "rate": 0.04,
+      "wilson95": [
+       0.0204056319610195,
+       0.0769320685744264
+      ],
+      "each_order": {
+       "k": 77,
+       "n": 400,
+       "rate": 0.1925,
+       "wilson95": [
+        0.15686102493595377,
+        0.23398903617104977
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 24,
+       "wrong tray": 0,
+       "never picked": 299,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     },
+     "6": {
+      "k": 26,
+      "n": 200,
+      "rate": 0.13,
+      "wilson95": [
+       0.09028202253521182,
+       0.18366351919982074
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 12,
+       "wrong tray": 0,
+       "never picked": 162,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/l1.json",
+    "field": "sweep.0",
+    "sha256": "73084ffaddd3abccfb0f47bda25d7018e0e408a780ff2402095b63c27ac9c696"
+   }
+  },
+  "sweep.l1.e2": {
+   "value": {
+    "execute": 2,
+    "score": 0.23833333333333334,
+    "score_exact": "143/600",
+    "choosable": false,
+    "plan_ms_per_scene_shared_device": 0.20297639372132043,
+    "checks": {
+     "1": {
+      "k": 68,
+      "n": 200,
+      "rate": 0.34,
+      "wilson95": [
+       0.2779154592508567,
+       0.4081150452832114
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 26,
+       "wrong tray": 0,
+       "never picked": 105,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "5": {
+      "k": 22,
+      "n": 200,
+      "rate": 0.11,
+      "wilson95": [
+       0.07377244436816725,
+       0.16092691043362384
+      ],
+      "each_order": {
+       "k": 147,
+       "n": 400,
+       "rate": 0.3675,
+       "wilson95": [
+        0.32172143817218946,
+        0.4157993198657877
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 53,
+       "wrong tray": 0,
+       "never picked": 198,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "6": {
+      "k": 53,
+      "n": 200,
+      "rate": 0.265,
+      "wilson95": [
+       0.2086815410670056,
+       0.33017576246740693
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 26,
+       "wrong tray": 0,
+       "never picked": 120,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/l1.json",
+    "field": "sweep.1",
+    "sha256": "73084ffaddd3abccfb0f47bda25d7018e0e408a780ff2402095b63c27ac9c696"
+   }
+  },
+  "sweep.l1.e4": {
+   "value": {
+    "execute": 4,
+    "score": 0.30333333333333334,
+    "score_exact": "91/300",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.22201414252918222,
+    "checks": {
+     "1": {
+      "k": 80,
+      "n": 200,
+      "rate": 0.4,
+      "wilson95": [
+       0.3346057851761492,
+       0.46916328015764336
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 38,
+       "wrong tray": 0,
+       "never picked": 77,
+       "never released": 2,
+       "missed drop": 0,
+       "time": 3
+      }
+     },
+     "5": {
+      "k": 33,
+      "n": 200,
+      "rate": 0.165,
+      "wilson95": [
+       0.11996855297651626,
+       0.2226578158916889
+      ],
+      "each_order": {
+       "k": 160,
+       "n": 400,
+       "rate": 0.4,
+       "wilson95": [
+        0.3531615285351559,
+        0.4487409303614307
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 77,
+       "wrong tray": 0,
+       "never picked": 155,
+       "never released": 3,
+       "missed drop": 0,
+       "time": 5
+      }
+     },
+     "6": {
+      "k": 69,
+      "n": 200,
+      "rate": 0.345,
+      "wilson95": [
+       0.2825979433061415,
+       0.41324410796123684
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 40,
+       "wrong tray": 0,
+       "never picked": 88,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 3
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/l1.json",
+    "field": "sweep.2",
+    "sha256": "73084ffaddd3abccfb0f47bda25d7018e0e408a780ff2402095b63c27ac9c696"
+   }
+  },
+  "sweep.l1.e8": {
+   "value": {
+    "execute": 8,
+    "score": 0.22666666666666666,
+    "score_exact": "17/75",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.20414542821014295,
+    "checks": {
+     "1": {
+      "k": 75,
+      "n": 200,
+      "rate": 0.375,
+      "wilson95": [
+       0.310854368105246,
+       0.4438569635619946
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 39,
+       "wrong tray": 0,
+       "never picked": 85,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "5": {
+      "k": 18,
+      "n": 200,
+      "rate": 0.09,
+      "wilson95": [
+       0.05768744866037736,
+       0.13776571920817224
+      ],
+      "each_order": {
+       "k": 124,
+       "n": 400,
+       "rate": 0.31,
+       "wilson95": [
+        0.26666371787409543,
+        0.356950954029419
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 82,
+       "wrong tray": 0,
+       "never picked": 185,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 8
+      }
+     },
+     "6": {
+      "k": 43,
+      "n": 200,
+      "rate": 0.215,
+      "wilson95": [
+       0.16371876218582487,
+       0.277023074015484
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 47,
+       "wrong tray": 0,
+       "never picked": 110,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/l1.json",
+    "field": "sweep.3",
+    "sha256": "73084ffaddd3abccfb0f47bda25d7018e0e408a780ff2402095b63c27ac9c696"
+   }
+  },
+  "sweep.squared.e1": {
+   "value": {
+    "execute": 1,
+    "score": 0.21833333333333332,
+    "score_exact": "131/600",
+    "choosable": false,
+    "plan_ms_per_scene_shared_device": 0.2483871492170649,
+    "checks": {
+     "1": {
+      "k": 65,
+      "n": 200,
+      "rate": 0.325,
+      "wilson95": [
+       0.263915714943814,
+       0.392680149390323
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 11,
+       "wrong tray": 0,
+       "never picked": 124,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     },
+     "5": {
+      "k": 20,
+      "n": 200,
+      "rate": 0.1,
+      "wilson95": [
+       0.06567044845124732,
+       0.14940581288392302
+      ],
+      "each_order": {
+       "k": 118,
+       "n": 400,
+       "rate": 0.295,
+       "wilson95": [
+        0.2524289913543049,
+        0.3414710493836975
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 21,
+       "wrong tray": 0,
+       "never picked": 261,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     },
+     "6": {
+      "k": 46,
+      "n": 200,
+      "rate": 0.23,
+      "wilson95": [
+       0.1770934322171564,
+       0.2930830441840836
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 10,
+       "wrong tray": 0,
+       "never picked": 144,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/squared.json",
+    "field": "sweep.0",
+    "sha256": "0d4b4e6114950282c4f15b5e5d9fa3603144d4896c93046dda6939dffda90d94"
+   }
+  },
+  "sweep.squared.e2": {
+   "value": {
+    "execute": 2,
+    "score": 0.3933333333333333,
+    "score_exact": "59/150",
+    "choosable": false,
+    "plan_ms_per_scene_shared_device": 0.2481514480043806,
+    "checks": {
+     "1": {
+      "k": 97,
+      "n": 200,
+      "rate": 0.485,
+      "wilson95": [
+       0.41667385119216255,
+       0.5538915086079063
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 22,
+       "wrong tray": 0,
+       "never picked": 78,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 2
+      }
+     },
+     "5": {
+      "k": 50,
+      "n": 200,
+      "rate": 0.25,
+      "wilson95": [
+       0.195081679676731,
+       0.3143409836577504
+      ],
+      "each_order": {
+       "k": 191,
+       "n": 400,
+       "rate": 0.4775,
+       "wilson95": [
+        0.42899746035680575,
+        0.5264305928949263
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 52,
+       "wrong tray": 0,
+       "never picked": 157,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     },
+     "6": {
+      "k": 89,
+      "n": 200,
+      "rate": 0.445,
+      "wilson95": [
+       0.377806009517404,
+       0.5142669764161818
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 23,
+       "wrong tray": 0,
+       "never picked": 88,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/squared.json",
+    "field": "sweep.1",
+    "sha256": "0d4b4e6114950282c4f15b5e5d9fa3603144d4896c93046dda6939dffda90d94"
+   }
+  },
+  "sweep.squared.e4": {
+   "value": {
+    "execute": 4,
+    "score": 0.44333333333333336,
+    "score_exact": "133/300",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.2495331731273365,
+    "checks": {
+     "1": {
+      "k": 109,
+      "n": 200,
+      "rate": 0.545,
+      "wilson95": [
+       0.47578611318257474,
+       0.6125178074172186
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 24,
+       "wrong tray": 0,
+       "never picked": 66,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "5": {
+      "k": 57,
+      "n": 200,
+      "rate": 0.285,
+      "wilson95": [
+       0.22695002962622268,
+       0.35115346084143123
+      ],
+      "each_order": {
+       "k": 205,
+       "n": 400,
+       "rate": 0.5125,
+       "wilson95": [
+        0.4636306967020827,
+        0.561131495935844
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 59,
+       "wrong tray": 0,
+       "never picked": 134,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 2
+      }
+     },
+     "6": {
+      "k": 100,
+      "n": 200,
+      "rate": 0.5,
+      "wilson95": [
+       0.43136085907267824,
+       0.5686391409273218
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 29,
+       "wrong tray": 0,
+       "never picked": 70,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/squared.json",
+    "field": "sweep.2",
+    "sha256": "0d4b4e6114950282c4f15b5e5d9fa3603144d4896c93046dda6939dffda90d94"
+   }
+  },
+  "sweep.squared.e8": {
+   "value": {
+    "execute": 8,
+    "score": 0.37166666666666665,
+    "score_exact": "223/600",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.20591455724550461,
+    "checks": {
+     "1": {
+      "k": 93,
+      "n": 200,
+      "rate": 0.465,
+      "wilson95": [
+       0.3971856410502652,
+       0.5341335318165621
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 31,
+       "wrong tray": 0,
+       "never picked": 73,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 3
+      }
+     },
+     "5": {
+      "k": 45,
+      "n": 200,
+      "rate": 0.225,
+      "wilson95": [
+       0.17262369678203637,
+       0.2877412328858932
+      ],
+      "each_order": {
+       "k": 183,
+       "n": 400,
+       "rate": 0.4575,
+       "wilson95": [
+        0.40931357921845224,
+        0.5064949658125971
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 66,
+       "wrong tray": 0,
+       "never picked": 147,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 3
+      }
+     },
+     "6": {
+      "k": 85,
+      "n": 200,
+      "rate": 0.425,
+      "wilson95": [
+       0.3585361249314706,
+       0.4942906740688738
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 32,
+       "wrong tray": 0,
+       "never picked": 81,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 1
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/squared.json",
+    "field": "sweep.3",
+    "sha256": "0d4b4e6114950282c4f15b5e5d9fa3603144d4896c93046dda6939dffda90d94"
+   }
+  },
+  "stage2.l1": {
+   "value": 0.30333333333333334,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/choice.json",
+    "field": "per_head.l1.score",
+    "sha256": "34f2d2512aad058cac025d1d10107285a809b8cffcd33d66b5be77eec3336201"
+   }
+  },
+  "stage2.squared": {
+   "value": 0.44333333333333336,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/choice.json",
+    "field": "per_head.squared.score",
+    "sha256": "34f2d2512aad058cac025d1d10107285a809b8cffcd33d66b5be77eec3336201"
+   }
+  },
+  "stage2.tokens": {
+   "value": 0.4083333333333333,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/choice.json",
+    "field": "per_head.tokens.score",
+    "sha256": "34f2d2512aad058cac025d1d10107285a809b8cffcd33d66b5be77eec3336201"
+   }
+  },
+  "stage2.flow": {
+   "value": 0.6316666666666667,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/choice.json",
+    "field": "per_head.flow.score",
+    "sha256": "34f2d2512aad058cac025d1d10107285a809b8cffcd33d66b5be77eec3336201"
+   }
+  },
+  "stage2.seed": {
+   "value": 0,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/squared.json",
+    "field": "seed",
+    "sha256": "0d4b4e6114950282c4f15b5e5d9fa3603144d4896c93046dda6939dffda90d94"
+   }
+  },
+  "exam.flow.setting": {
+   "value": {
+    "execute": 4,
+    "steps": 10,
+    "decode": "likely"
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/exam/flow_seed0.json",
+    "field": "setting",
+    "sha256": "1b0f793f9cd4067c7ba16d49f0f9aa4ecbf3da56232237334dc5656c90fc00a5"
+   }
+  },
+  "exam.squared.setting": {
+   "value": {
+    "execute": 4,
+    "steps": 4,
+    "decode": "likely"
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/exam/squared_seed0.json",
+    "field": "setting",
+    "sha256": "927d838114f7fa0e09bf4f706bf19aa3d21691a311d6d0dd6d4a19e75e582eb5"
+   }
+  },
+  "exam.flow.seed0": {
+   "value": {
+    "1": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "2": {
+     "k": 199,
+     "n": 200,
+     "rate": 0.995,
+     "wilson95": [
+      0.9722262953035721,
+      0.9991168312941546
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 1,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 199,
+      "n": 200,
+      "rate": 0.995,
+      "wilson95": [
+       0.9722262953035721,
+       0.9991168312941546
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "3": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 200,
+      "n": 200,
+      "rate": 1.0,
+      "wilson95": [
+       0.9811546733310369,
+       0.9999999999999998
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "4": {
+     "k": 199,
+     "n": 200,
+     "rate": 0.995,
+     "wilson95": [
+      0.9722262953035721,
+      0.9991168312941546
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 1,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "5": {
+     "k": 199,
+     "n": 200,
+     "rate": 0.995,
+     "wilson95": [
+      0.9722262953035721,
+      0.9991168312941546
+     ],
+     "each_order": {
+      "k": 399,
+      "n": 400,
+      "rate": 0.9975,
+      "wilson95": [
+       0.9859767147714086,
+       0.9995585522180739
+      ]
+     },
+     "uniform_guess": 0.015625,
+     "failures": {
+      "wrong badge": 1,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "6": {
+     "k": 197,
+     "n": 200,
+     "rate": 0.985,
+     "wilson95": [
+      0.9568342708846106,
+      0.9948857622464952
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 3,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "blank": {
+     "k": 15,
+     "n": 200,
+     "rate": 0.075,
+     "wilson95": [
+      0.04597491700833055,
+      0.12004361066028794
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 114,
+      "wrong tray": 4,
+      "never picked": 47,
+      "never released": 0,
+      "missed drop": 3,
+      "time": 17
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/exam/flow_seed0.json",
+    "field": "checks",
+    "sha256": "1b0f793f9cd4067c7ba16d49f0f9aa4ecbf3da56232237334dc5656c90fc00a5"
+   }
+  },
+  "exam.flow.seed1": {
+   "value": {
+    "1": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "2": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 199,
+      "n": 200,
+      "rate": 0.995,
+      "wilson95": [
+       0.9722262953035721,
+       0.9991168312941546
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "3": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 200,
+      "n": 200,
+      "rate": 1.0,
+      "wilson95": [
+       0.9811546733310369,
+       0.9999999999999998
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "4": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "5": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "each_order": {
+      "k": 400,
+      "n": 400,
+      "rate": 1.0,
+      "wilson95": [
+       0.9904877055170674,
+       1.0000000000000002
+      ]
+     },
+     "uniform_guess": 0.015625,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "6": {
+     "k": 198,
+     "n": 200,
+     "rate": 0.99,
+     "wilson95": [
+      0.9642782379732652,
+      0.997253341891151
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 2,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "blank": {
+     "k": 0,
+     "n": 200,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.018845326668962936
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 23,
+      "wrong tray": 0,
+      "never picked": 170,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 7
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/exam/flow_seed1.json",
+    "field": "checks",
+    "sha256": "da931e09b4a4545a7ac69e63604c1daf6601405f6b36b77a71316a5adf19b188"
+   }
+  },
+  "exam.flow.seed2": {
+   "value": {
+    "1": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "2": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 200,
+      "n": 200,
+      "rate": 1.0,
+      "wilson95": [
+       0.9811546733310369,
+       0.9999999999999998
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "3": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 200,
+      "n": 200,
+      "rate": 1.0,
+      "wilson95": [
+       0.9811546733310369,
+       0.9999999999999998
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "4": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "5": {
+     "k": 199,
+     "n": 200,
+     "rate": 0.995,
+     "wilson95": [
+      0.9722262953035721,
+      0.9991168312941546
+     ],
+     "each_order": {
+      "k": 399,
+      "n": 400,
+      "rate": 0.9975,
+      "wilson95": [
+       0.9859767147714086,
+       0.9995585522180739
+      ]
+     },
+     "uniform_guess": 0.015625,
+     "failures": {
+      "wrong badge": 1,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "6": {
+     "k": 197,
+     "n": 200,
+     "rate": 0.985,
+     "wilson95": [
+      0.9568342708846106,
+      0.9948857622464952
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 3,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "blank": {
+     "k": 0,
+     "n": 200,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.018845326668962936
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 101,
+      "wrong tray": 0,
+      "never picked": 68,
+      "never released": 4,
+      "missed drop": 0,
+      "time": 27
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/exam/flow_seed2.json",
+    "field": "checks",
+    "sha256": "536bd21399ff5b241471dc641971474543d02725f21ab5f422ec4efb45e20320"
+   }
+  },
+  "exam.squared.seed0": {
+   "value": {
+    "1": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "2": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 200,
+      "n": 200,
+      "rate": 1.0,
+      "wilson95": [
+       0.9811546733310369,
+       0.9999999999999998
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "3": {
+     "k": 195,
+     "n": 200,
+     "rate": 0.975,
+     "wilson95": [
+      0.9428216592483453,
+      0.9892752804161398
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 2,
+      "wrong tray": 0,
+      "never picked": 3,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 200,
+      "n": 200,
+      "rate": 1.0,
+      "wilson95": [
+       0.9811546733310369,
+       0.9999999999999998
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "4": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "5": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "each_order": {
+      "k": 400,
+      "n": 400,
+      "rate": 1.0,
+      "wilson95": [
+       0.9904877055170674,
+       1.0000000000000002
+      ]
+     },
+     "uniform_guess": 0.015625,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "6": {
+     "k": 197,
+     "n": 200,
+     "rate": 0.985,
+     "wilson95": [
+      0.9568342708846106,
+      0.9948857622464952
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 3,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "blank": {
+     "k": 20,
+     "n": 200,
+     "rate": 0.1,
+     "wilson95": [
+      0.06567044845124732,
+      0.14940581288392302
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 100,
+      "wrong tray": 12,
+      "never picked": 61,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 7
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/exam/squared_seed0.json",
+    "field": "checks",
+    "sha256": "927d838114f7fa0e09bf4f706bf19aa3d21691a311d6d0dd6d4a19e75e582eb5"
+   }
+  },
+  "exam.squared.seed1": {
+   "value": {
+    "1": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "2": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 199,
+      "n": 200,
+      "rate": 0.995,
+      "wilson95": [
+       0.9722262953035721,
+       0.9991168312941546
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "3": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 200,
+      "n": 200,
+      "rate": 1.0,
+      "wilson95": [
+       0.9811546733310369,
+       0.9999999999999998
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "4": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "5": {
+     "k": 199,
+     "n": 200,
+     "rate": 0.995,
+     "wilson95": [
+      0.9722262953035721,
+      0.9991168312941546
+     ],
+     "each_order": {
+      "k": 399,
+      "n": 400,
+      "rate": 0.9975,
+      "wilson95": [
+       0.9859767147714086,
+       0.9995585522180739
+      ]
+     },
+     "uniform_guess": 0.015625,
+     "failures": {
+      "wrong badge": 1,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "6": {
+     "k": 197,
+     "n": 200,
+     "rate": 0.985,
+     "wilson95": [
+      0.9568342708846106,
+      0.9948857622464952
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 3,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "blank": {
+     "k": 0,
+     "n": 200,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.018845326668962936
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 40,
+      "wrong tray": 0,
+      "never picked": 145,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 15
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/exam/squared_seed1.json",
+    "field": "checks",
+    "sha256": "b7ec94db5a108b428d176b9b26f19fd530ce4c383a32b5e9280814b4517d652f"
+   }
+  },
+  "exam.squared.seed2": {
+   "value": {
+    "1": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "2": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 200,
+      "n": 200,
+      "rate": 1.0,
+      "wilson95": [
+       0.9811546733310369,
+       0.9999999999999998
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "3": {
+     "k": 195,
+     "n": 200,
+     "rate": 0.975,
+     "wilson95": [
+      0.9428216592483453,
+      0.9892752804161398
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 3,
+      "wrong tray": 0,
+      "never picked": 2,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     },
+     "control_order_success": {
+      "k": 200,
+      "n": 200,
+      "rate": 1.0,
+      "wilson95": [
+       0.9811546733310369,
+       0.9999999999999998
+      ]
+     },
+     "odd_badge_when_another_is_named": {
+      "k": 0,
+      "n": 200,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.018845326668962936
+      ]
+     }
+    },
+    "4": {
+     "k": 199,
+     "n": 200,
+     "rate": 0.995,
+     "wilson95": [
+      0.9722262953035721,
+      0.9991168312941546
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 1,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "5": {
+     "k": 200,
+     "n": 200,
+     "rate": 1.0,
+     "wilson95": [
+      0.9811546733310369,
+      0.9999999999999998
+     ],
+     "each_order": {
+      "k": 400,
+      "n": 400,
+      "rate": 1.0,
+      "wilson95": [
+       0.9904877055170674,
+       1.0000000000000002
+      ]
+     },
+     "uniform_guess": 0.015625,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "6": {
+     "k": 198,
+     "n": 200,
+     "rate": 0.99,
+     "wilson95": [
+      0.9642782379732652,
+      0.997253341891151
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 2,
+      "wrong tray": 0,
+      "never picked": 0,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "blank": {
+     "k": 2,
+     "n": 200,
+     "rate": 0.01,
+     "wilson95": [
+      0.0027466581088489593,
+      0.035721762026734716
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 133,
+      "wrong tray": 0,
+      "never picked": 31,
+      "never released": 2,
+      "missed drop": 1,
+      "time": 31
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/exam/squared_seed2.json",
+    "field": "checks",
+    "sha256": "940ed0767d60abf965637a95b3f718a6b16b17135bcc6c520a8d6ffa70cbc5f5"
+   }
+  },
+  "run.squared.seed0.final": {
+   "value": {
+    "point_demo_badge": 1.0,
+    "point_demo_tray": 1.0,
+    "point_scene_badge": 0.9921875,
+    "point_scene_tray": 1.0,
+    "squared_loss": 0.013296640943735838,
+    "squared_first_command": 0.8125,
+    "squared_whole_chunk": 0.265625,
+    "eval_scene_badge_within5": 0.9990000128746033,
+    "eval_scene_tray_within5": 1.0,
+    "eval_scene_n": 2000,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 1.0,
+    "eval_demo_n": 2000
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/stage3/squared_seed0_RUN.json",
+    "field": "final",
+    "sha256": "0ee1ee12146af7c05b5642a982ae4aa714d8b9104849a6dcea83f50997e0f542"
+   }
+  },
+  "run.squared.seed1.final": {
+   "value": {
+    "point_demo_badge": 1.0,
+    "point_demo_tray": 1.0,
+    "point_scene_badge": 1.0,
+    "point_scene_tray": 1.0,
+    "squared_loss": 0.011621755547821522,
+    "squared_first_command": 0.796875,
+    "squared_whole_chunk": 0.2578125,
+    "eval_scene_badge_within5": 0.9980000257492065,
+    "eval_scene_tray_within5": 1.0,
+    "eval_scene_n": 2000,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 1.0,
+    "eval_demo_n": 2000
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/stage3/squared_seed1_RUN.json",
+    "field": "final",
+    "sha256": "a38a932d3c4f6e1e5dd4d1d0e91bd802791e9b9b28d47af7c8cdcabde3bc8dc2"
+   }
+  },
+  "run.squared.seed2.final": {
+   "value": {
+    "point_demo_badge": 1.0,
+    "point_demo_tray": 1.0,
+    "point_scene_badge": 1.0,
+    "point_scene_tray": 1.0,
+    "squared_loss": 0.009808097966015339,
+    "squared_first_command": 0.80078125,
+    "squared_whole_chunk": 0.2578125,
+    "eval_scene_badge_within5": 0.9990000128746033,
+    "eval_scene_tray_within5": 1.0,
+    "eval_scene_n": 2000,
+    "eval_demo_badge_within5": 1.0,
+    "eval_demo_tray_within5": 1.0,
+    "eval_demo_n": 2000
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p4/stage3/squared_seed2_RUN.json",
+    "field": "final",
+    "sha256": "6fec5f9a335e751c141c902e5a1e9210be088a8fcf88fd2b66ae4e4e327c1dd8"
+   }
+  }
+ }
+}

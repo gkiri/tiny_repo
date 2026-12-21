@@ -1,0 +1,43 @@
+{
+  "about": "Tiny VLA training data as compact states (data.py). Rebuild and compare: python -m training.tiny_vla.data --check",
+  "exam_sha256": "ac0ad3e481e79e42a8a3448692ba0e15ff040ef131496470fb47d6945a4170fd",
+  "demos": {
+    "count": 6000,
+    "frames": 135530,
+    "sha256": "33d1857928e3ab2b4fd228d93d95e609a4b4da78475e1712989528d1df9af845",
+    "outcomes": {
+      "success": 6000
+    },
+    "per_level": {
+      "0": {
+        "demos": 1495,
+        "frames": 32538,
+        "success": 1495
+      },
+      "1": {
+        "demos": 1474,
+        "frames": 32317,
+        "success": 1474
+      },
+      "2": {
+        "demos": 1494,
+        "frames": 33469,
+        "success": 1494
+      },
+      "3": {
+        "demos": 1537,
+        "frames": 37206,
+        "success": 1537
+      }
+    }
+  },
+  "pointing": {
+    "count": 100000,
+    "holding": 33582,
+    "sha256": "1be1738a188b6f30dfc86f7c7fe726e99ebb2259bf345385f1bae40a7a9c0192"
+  },
+  "files": {
+    "demos.npz": "88c20bfe762bfce1570f9893f91dd10a50ac4b5d5c5ff1c8b1bfbca0ad6fb82a",
+    "pointing.npz": "9ba8118c214485254e61ec7455ae82517e4fb5e6444b926b536a767a739619ec"
+  }
+}

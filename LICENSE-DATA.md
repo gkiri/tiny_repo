@@ -8,7 +8,7 @@ and `training/doodlevit/labdata/manifest.json`), and the prose
 of the notebooks and documents in this repository are licensed under the Creative Commons Attribution 4.0 International licence
 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
-Attribution: "Tiny AI courses, Tiny Transformer (https://github.com/gkiri/tiny_repo)", or "Tiny AI courses, Tiny LLM" for `tiny-llm/`, or "Tiny AI courses, Tiny Vision Transformer (https://github.com/gkiri/tiny_repo)" for `tiny-vit/` and `training/doodlevit/`, or "Tiny AI courses, Tiny Diffusion (https://github.com/gkiri/tiny_repo)" for `tiny-diffusion/`, or "Tiny AI courses, Tiny VLM (https://github.com/gkiri/tiny_repo)" for `tiny-vlm/`, or "Tiny AI courses, Tiny MoE (https://github.com/gkiri/tiny_repo)" for `tiny-moe/`.
+Attribution: "Tiny AI courses, Tiny Transformer (https://github.com/gkiri/tiny_repo)", or "Tiny AI courses, Tiny LLM" for `tiny-llm/`, or "Tiny AI courses, Tiny Vision Transformer (https://github.com/gkiri/tiny_repo)" for `tiny-vit/` and `training/doodlevit/`, or "Tiny AI courses, Tiny Diffusion (https://github.com/gkiri/tiny_repo)" for `tiny-diffusion/`, or "Tiny AI courses, Tiny VLM (https://github.com/gkiri/tiny_repo)" for `tiny-vlm/`, or "Tiny AI courses, Tiny MoE (https://github.com/gkiri/tiny_repo)" for `tiny-moe/`, or "Tiny AI courses, Tiny VLA (https://github.com/gkiri/tiny_repo)" for `tiny-vla/`.
 
 `tiny-transformer/data/tinyshakespeare.txt` is not covered by this licence: it is Shakespeare's plays (public domain), as
 collected by Andrej Karpathy for char-rnn (https://github.com/karpathy/char-rnn, MIT licence).
@@ -87,3 +87,13 @@ Additional change: append 4500 unused drawings per class to training; preserve h
   Wikinews and Wikipedia articles it read they keep each article's title and the measured numbers; `x23_routes.json` also
   holds the opening words of two Wikipedia articles, which stay under Wikipedia's licence (CC BY-SA 4.0): the file gives
   each one's contributors, address and licence.
+
+## Tiny VLA
+
+- The bench's pictures, its layouts and the recorded demonstrations and runs (`content/courses/tiny-vla/`,
+  `docs/track1/tiny-vla/runs/`, `training/tiny_vla/`) are made by the course's own code. No outside dataset is stored here.
+- The weights the notebooks download (the release `tiny-vla-weights-v1`, its sha256s in `tiny-vla/README.md`) are the
+  course's models, trained on that data.
+- A21's kit (`training/tiny_vla/capstone/`) stores no file of another project. It downloads SmolVLA
+  (`lerobot/smolvla_base`), SmolVLM2-500M-Video-Instruct and lerobot at the revisions its `pins.json` names; each keeps
+  its own licence.

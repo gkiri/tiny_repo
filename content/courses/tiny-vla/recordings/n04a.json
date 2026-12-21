@@ -1,0 +1,2669 @@
+{
+ "about": "Tiny VLA module 4a: three lessons of the recorded batch, front (picture, words, hand) and back (the demonstrator's 8 moves from exactly this state, in a noise-free copy), and the decks. Written by video/courses/tiny_vla/recorders/n04a.py; never edit by hand.",
+ "recorder": {
+  "script": "video/courses/tiny_vla/recorders/n04a.py",
+  "sha256": "2240d58e6b889a655959306bd46cfba3d10735001fd86af0b3a47d38bfcdbe9b",
+  "common_sha256": "dec45a7b27444585447967185aedd7c94e7003c63360f809529f0d44f3aa297e",
+  "commit": "cc750a3f34fd3fca5ffdb15a493fde3fd5429763",
+  "render_py_sha256": "c36162c3c3db5446b82b2aed116f5e6083bdf60c6a0c008bce5de6be4a180ee1",
+  "sprites_sha256": "017fa14ece68babdcd1040edf5cd9b9d92942accd8ac9fd2de3976f489652fb4",
+  "torch": "2.10.0+cpu",
+  "threads": 4,
+  "exam": "closed (TINY_VLA_EXAM=closed); exam_layouts never called, no model run on the exam",
+  "net_common_sha256": "a7e9853b0ca1fcfaff3373d8965754444262048946fc057aeb31754d5b92d0fd",
+  "training_code_sha256": {
+   "bench.py": "ad0666749994458c",
+   "data.py": "6383818db5a32c84",
+   "demonstrator.py": "5371b75a2c5a2f2a",
+   "exam_run.py": "1ad2b2e70f747943",
+   "expert.py": "90a270bd59aad9bf",
+   "export_onnx.py": "d97bcf27f374c9de",
+   "flow.py": "ccfba00f25c438cb",
+   "heads.py": "47eb629a71bdcc95",
+   "model.py": "b3f5e009ddceabc5",
+   "pointing.py": "12c3124d8134a01e",
+   "record_release.py": "9ba3422423ff463f",
+   "release.py": "f24eb91120cad089",
+   "render.py": "c36162c3c3db5446",
+   "splits.py": "068dd37206a39f4f",
+   "sprites.json": "017fa14ece68babd",
+   "train.py": "9655d4e671bda8dc",
+   "words.py": "59a4b4979e15d697"
+  },
+  "precision": "float32 on the CPU, 4 threads; the runs themselves trained in bfloat16 on a GPU, so a recomputed training number agrees with the run's own to bfloat16 precision, not to the last digit"
+ },
+ "units": {
+  "bench": "dx, dy in whole pixels, -4..4; magnet 0 = off, 1 = on",
+  "scaled": "the model's scale: dx/4, dy/4, magnet off -1, on +1 (heads.actions_to_unit)",
+  "hand_raw": "magnet x, y in pixels (reachable 9..86), magnet 0/1",
+  "hand_scaled": "(2x - 95) / 77, (2y - 95) / 77, 2 magnet - 1 (bench.scaled_state)"
+ },
+ "batch": {
+  "seed": 0,
+  "step": 0,
+  "lessons": [
+   {
+    "frame": 70767,
+    "run": 3119,
+    "tick": 13
+   },
+   {
+    "frame": 120586,
+    "run": 5326,
+    "tick": 8
+   },
+   {
+    "frame": 134574,
+    "run": 5959,
+    "tick": 1
+   },
+   {
+    "frame": 75508,
+    "run": 3331,
+    "tick": 21
+   },
+   {
+    "frame": 41058,
+    "run": 1799,
+    "tick": 15
+   },
+   {
+    "frame": 108547,
+    "run": 4786,
+    "tick": 0
+   },
+   {
+    "frame": 30994,
+    "run": 1361,
+    "tick": 7
+   },
+   {
+    "frame": 129636,
+    "run": 5735,
+    "tick": 5
+   },
+   {
+    "frame": 120795,
+    "run": 5336,
+    "tick": 17
+   },
+   {
+    "frame": 7944,
+    "run": 347,
+    "tick": 5
+   },
+   {
+    "frame": 8587,
+    "run": 376,
+    "tick": 7
+   },
+   {
+    "frame": 32039,
+    "run": 1408,
+    "tick": 11
+   },
+   {
+    "frame": 33994,
+    "run": 1492,
+    "tick": 3
+   },
+   {
+    "frame": 106772,
+    "run": 4707,
+    "tick": 8
+   },
+   {
+    "frame": 34326,
+    "run": 1507,
+    "tick": 22
+   },
+   {
+    "frame": 41,
+    "run": 2,
+    "tick": 7
+   },
+   {
+    "frame": 5252,
+    "run": 227,
+    "tick": 17
+   },
+   {
+    "frame": 98357,
+    "run": 4336,
+    "tick": 12
+   },
+   {
+    "frame": 129713,
+    "run": 5738,
+    "tick": 29
+   },
+   {
+    "frame": 83861,
+    "run": 3703,
+    "tick": 23
+   },
+   {
+    "frame": 67112,
+    "run": 2957,
+    "tick": 10
+   },
+   {
+    "frame": 549,
+    "run": 24,
+    "tick": 2
+   },
+   {
+    "frame": 130208,
+    "run": 5764,
+    "tick": 8
+   },
+   {
+    "frame": 14678,
+    "run": 643,
+    "tick": 8
+   },
+   {
+    "frame": 7110,
+    "run": 310,
+    "tick": 28
+   },
+   {
+    "frame": 17687,
+    "run": 776,
+    "tick": 26
+   },
+   {
+    "frame": 30567,
+    "run": 1342,
+    "tick": 17
+   },
+   {
+    "frame": 103233,
+    "run": 4546,
+    "tick": 0
+   },
+   {
+    "frame": 1399,
+    "run": 60,
+    "tick": 7
+   },
+   {
+    "frame": 129942,
+    "run": 5751,
+    "tick": 18
+   },
+   {
+    "frame": 10456,
+    "run": 457,
+    "tick": 14
+   },
+   {
+    "frame": 17287,
+    "run": 758,
+    "tick": 19
+   },
+   {
+    "frame": 62782,
+    "run": 2766,
+    "tick": 22
+   },
+   {
+    "frame": 78574,
+    "run": 3470,
+    "tick": 22
+   },
+   {
+    "frame": 95992,
+    "run": 4229,
+    "tick": 14
+   },
+   {
+    "frame": 42648,
+    "run": 1867,
+    "tick": 9
+   },
+   {
+    "frame": 51485,
+    "run": 2257,
+    "tick": 12
+   },
+   {
+    "frame": 4530,
+    "run": 198,
+    "tick": 6
+   },
+   {
+    "frame": 86145,
+    "run": 3798,
+    "tick": 13
+   },
+   {
+    "frame": 45341,
+    "run": 1990,
+    "tick": 2
+   },
+   {
+    "frame": 101458,
+    "run": 4472,
+    "tick": 15
+   },
+   {
+    "frame": 35723,
+    "run": 1567,
+    "tick": 18
+   },
+   {
+    "frame": 30712,
+    "run": 1350,
+    "tick": 0
+   },
+   {
+    "frame": 95173,
+    "run": 4193,
+    "tick": 13
+   },
+   {
+    "frame": 64368,
+    "run": 2836,
+    "tick": 14
+   },
+   {
+    "frame": 58810,
+    "run": 2590,
+    "tick": 21
+   },
+   {
+    "frame": 117763,
+    "run": 5195,
+    "tick": 22
+   },
+   {
+    "frame": 22018,
+    "run": 972,
+    "tick": 25
+   },
+   {
+    "frame": 32521,
+    "run": 1430,
+    "tick": 7
+   },
+   {
+    "frame": 112744,
+    "run": 4972,
+    "tick": 19
+   },
+   {
+    "frame": 82767,
+    "run": 3655,
+    "tick": 6
+   },
+   {
+    "frame": 57921,
+    "run": 2550,
+    "tick": 0
+   },
+   {
+    "frame": 86986,
+    "run": 3834,
+    "tick": 12
+   },
+   {
+    "frame": 31368,
+    "run": 1377,
+    "tick": 4
+   },
+   {
+    "frame": 53117,
+    "run": 2334,
+    "tick": 14
+   },
+   {
+    "frame": 34560,
+    "run": 1518,
+    "tick": 1
+   },
+   {
+    "frame": 80408,
+    "run": 3552,
+    "tick": 20
+   },
+   {
+    "frame": 46908,
+    "run": 2056,
+    "tick": 3
+   },
+   {
+    "frame": 107241,
+    "run": 4730,
+    "tick": 3
+   },
+   {
+    "frame": 82683,
+    "run": 3651,
+    "tick": 17
+   },
+   {
+    "frame": 119083,
+    "run": 5256,
+    "tick": 10
+   },
+   {
+    "frame": 86846,
+    "run": 3828,
+    "tick": 10
+   },
+   {
+    "frame": 47116,
+    "run": 2064,
+    "tick": 17
+   },
+   {
+    "frame": 65226,
+    "run": 2873,
+    "tick": 23
+   },
+   {
+    "frame": 55969,
+    "run": 2461,
+    "tick": 11
+   },
+   {
+    "frame": 77614,
+    "run": 3429,
+    "tick": 2
+   },
+   {
+    "frame": 109729,
+    "run": 4839,
+    "tick": 1
+   },
+   {
+    "frame": 123693,
+    "run": 5469,
+    "tick": 9
+   },
+   {
+    "frame": 55371,
+    "run": 2434,
+    "tick": 21
+   },
+   {
+    "frame": 50895,
+    "run": 2232,
+    "tick": 3
+   },
+   {
+    "frame": 64088,
+    "run": 2824,
+    "tick": 24
+   },
+   {
+    "frame": 1080,
+    "run": 45,
+    "tick": 3
+   },
+   {
+    "frame": 65789,
+    "run": 2898,
+    "tick": 7
+   },
+   {
+    "frame": 51769,
+    "run": 2270,
+    "tick": 11
+   },
+   {
+    "frame": 80110,
+    "run": 3539,
+    "tick": 11
+   },
+   {
+    "frame": 59810,
+    "run": 2636,
+    "tick": 16
+   },
+   {
+    "frame": 124451,
+    "run": 5503,
+    "tick": 29
+   },
+   {
+    "frame": 11068,
+    "run": 484,
+    "tick": 1
+   },
+   {
+    "frame": 127122,
+    "run": 5623,
+    "tick": 3
+   },
+   {
+    "frame": 126571,
+    "run": 5600,
+    "tick": 31
+   },
+   {
+    "frame": 41788,
+    "run": 1830,
+    "tick": 9
+   },
+   {
+    "frame": 48126,
+    "run": 2110,
+    "tick": 8
+   },
+   {
+    "frame": 41770,
+    "run": 1829,
+    "tick": 13
+   },
+   {
+    "frame": 1948,
+    "run": 84,
+    "tick": 23
+   },
+   {
+    "frame": 115644,
+    "run": 5100,
+    "tick": 22
+   },
+   {
+    "frame": 27819,
+    "run": 1225,
+    "tick": 13
+   },
+   {
+    "frame": 121755,
+    "run": 5382,
+    "tick": 3
+   },
+   {
+    "frame": 38822,
+    "run": 1701,
+    "tick": 6
+   },
+   {
+    "frame": 101753,
+    "run": 4484,
+    "tick": 2
+   },
+   {
+    "frame": 131247,
+    "run": 5813,
+    "tick": 10
+   },
+   {
+    "frame": 79762,
+    "run": 3523,
+    "tick": 18
+   },
+   {
+    "frame": 24493,
+    "run": 1084,
+    "tick": 17
+   },
+   {
+    "frame": 91248,
+    "run": 4019,
+    "tick": 31
+   },
+   {
+    "frame": 118369,
+    "run": 5224,
+    "tick": 4
+   },
+   {
+    "frame": 94393,
+    "run": 4160,
+    "tick": 22
+   },
+   {
+    "frame": 79650,
+    "run": 3518,
+    "tick": 11
+   },
+   {
+    "frame": 340,
+    "run": 14,
+    "tick": 12
+   },
+   {
+    "frame": 58389,
+    "run": 2571,
+    "tick": 2
+   },
+   {
+    "frame": 97858,
+    "run": 4314,
+    "tick": 2
+   },
+   {
+    "frame": 99998,
+    "run": 4410,
+    "tick": 6
+   },
+   {
+    "frame": 54214,
+    "run": 2384,
+    "tick": 3
+   },
+   {
+    "frame": 132409,
+    "run": 5864,
+    "tick": 13
+   },
+   {
+    "frame": 26642,
+    "run": 1174,
+    "tick": 11
+   },
+   {
+    "frame": 27843,
+    "run": 1226,
+    "tick": 13
+   },
+   {
+    "frame": 95299,
+    "run": 4198,
+    "tick": 12
+   },
+   {
+    "frame": 105591,
+    "run": 4652,
+    "tick": 7
+   },
+   {
+    "frame": 43154,
+    "run": 1893,
+    "tick": 3
+   },
+   {
+    "frame": 75301,
+    "run": 3322,
+    "tick": 13
+   },
+   {
+    "frame": 5729,
+    "run": 249,
+    "tick": 5
+   },
+   {
+    "frame": 14300,
+    "run": 625,
+    "tick": 21
+   },
+   {
+    "frame": 126443,
+    "run": 5595,
+    "tick": 12
+   },
+   {
+    "frame": 73818,
+    "run": 3259,
+    "tick": 10
+   },
+   {
+    "frame": 101779,
+    "run": 4484,
+    "tick": 28
+   },
+   {
+    "frame": 58218,
+    "run": 2563,
+    "tick": 4
+   },
+   {
+    "frame": 15613,
+    "run": 685,
+    "tick": 20
+   },
+   {
+    "frame": 133442,
+    "run": 5909,
+    "tick": 2
+   },
+   {
+    "frame": 131893,
+    "run": 5843,
+    "tick": 0
+   },
+   {
+    "frame": 54727,
+    "run": 2406,
+    "tick": 4
+   },
+   {
+    "frame": 74702,
+    "run": 3296,
+    "tick": 19
+   },
+   {
+    "frame": 68989,
+    "run": 3042,
+    "tick": 33
+   },
+   {
+    "frame": 129007,
+    "run": 5708,
+    "tick": 17
+   },
+   {
+    "frame": 9306,
+    "run": 410,
+    "tick": 10
+   },
+   {
+    "frame": 24194,
+    "run": 1072,
+    "tick": 20
+   },
+   {
+    "frame": 117317,
+    "run": 5176,
+    "tick": 15
+   },
+   {
+    "frame": 123407,
+    "run": 5457,
+    "tick": 0
+   },
+   {
+    "frame": 82253,
+    "run": 3633,
+    "tick": 9
+   },
+   {
+    "frame": 53494,
+    "run": 2351,
+    "tick": 9
+   },
+   {
+    "frame": 60214,
+    "run": 2652,
+    "tick": 19
+   }
+  ],
+  "pointing_scenes": [
+   97946,
+   8082,
+   28690,
+   40243,
+   22900,
+   60128,
+   89238,
+   14510,
+   43614,
+   11531,
+   4888,
+   32693,
+   95700,
+   11834,
+   95229,
+   37682,
+   6505,
+   47952,
+   38756,
+   26137,
+   39358,
+   48164,
+   34353,
+   87035,
+   66567,
+   64996,
+   60402,
+   67320,
+   29933,
+   7333,
+   29797,
+   87429
+  ],
+  "rule": "the batch train.py draws at step 0 of a stage 3 run of seed 0: lessons from batch_rng(0, \"demo\", 0), pointing scenes from batch_rng(0, \"point\", 0) (train.Batches); the first batch the squared head of job p4 seed 0 and the flow head of job p3 seed 0 learned from (the batches depend on the seed and the step only)",
+  "ids_mean": "frame: the row of data.demo_frames(\"train\") (every frame of the 6,000 training runs, run by run); run: the training demonstration (manifests/demos.npz row); tick: the frame inside its run; pointing scene: the row of manifests/pointing.npz"
+ },
+ "lessons": [
+  {
+   "role": "ordinary",
+   "rule": "the first lesson in batch order from a run without pushes (level 0) with 8 recorded ticks after it and at least 6 of its 8 answer moves moving",
+   "batch_position": 4,
+   "frame": 41058,
+   "run": 1799,
+   "tick": 15,
+   "run_length": 31,
+   "run_outcome": "success",
+   "push_level": 0,
+   "layout": {
+    "kinds": [
+     0,
+     2,
+     10,
+     8
+    ],
+    "names": [
+     "coral star",
+     "coral square",
+     "gold square",
+     "gold star"
+    ],
+    "badges": [
+     [
+      44,
+      33
+     ],
+     [
+      32,
+      70
+     ],
+     [
+      74,
+      53
+     ],
+     [
+      56,
+      72
+     ]
+    ],
+    "trays": [
+     [
+      38,
+      13
+     ],
+     [
+      80,
+      76
+     ]
+    ],
+    "magnet": [
+     59,
+     11
+    ]
+   },
+   "order": {
+    "badge": 3,
+    "tray": 0,
+    "template": 9
+   },
+   "sentence": "find the striped tray and put the gold star in it",
+   "words": [
+    "find",
+    "the",
+    "striped",
+    "tray",
+    "and",
+    "put",
+    "the",
+    "gold",
+    "star",
+    "in",
+    "it",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>"
+   ],
+   "word_ids": [
+    24,
+    5,
+    20,
+    9,
+    25,
+    2,
+    5,
+    12,
+    16,
+    6,
+    26,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "picture": "n04a-lesson-ordinary.png",
+   "hand_raw": {
+    "x": 56,
+    "y": 71,
+    "magnet": 0,
+    "held": -1
+   },
+   "hand_scaled": [
+    0.220779,
+    0.61039,
+    -1.0
+   ],
+   "answer": {
+    "bench": [
+     [
+      0,
+      0,
+      1
+     ],
+     [
+      -1,
+      -4,
+      1
+     ],
+     [
+      -1,
+      -4,
+      1
+     ],
+     [
+      -1,
+      -4,
+      1
+     ],
+     [
+      -1,
+      -4,
+      1
+     ],
+     [
+      -1,
+      -4,
+      1
+     ],
+     [
+      -1,
+      -4,
+      1
+     ],
+     [
+      -1,
+      -4,
+      1
+     ]
+    ],
+    "scaled": [
+     [
+      0.0,
+      0.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ],
+     [
+      -0.25,
+      -1.0,
+      1.0
+     ]
+    ],
+    "still_off": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "clean_copy": [
+    {
+     "magnet": [
+      56,
+      71
+     ],
+     "on": 1,
+     "held": 3,
+     "named_badge": [
+      56,
+      71
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      55,
+      67
+     ],
+     "on": 1,
+     "held": 3,
+     "named_badge": [
+      55,
+      67
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      54,
+      63
+     ],
+     "on": 1,
+     "held": 3,
+     "named_badge": [
+      54,
+      63
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      53,
+      59
+     ],
+     "on": 1,
+     "held": 3,
+     "named_badge": [
+      53,
+      59
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      52,
+      55
+     ],
+     "on": 1,
+     "held": 3,
+     "named_badge": [
+      52,
+      55
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      51,
+      51
+     ],
+     "on": 1,
+     "held": 3,
+     "named_badge": [
+      51,
+      51
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      50,
+      47
+     ],
+     "on": 1,
+     "held": 3,
+     "named_badge": [
+      50,
+      47
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      49,
+      43
+     ],
+     "on": 1,
+     "held": 3,
+     "named_badge": [
+      49,
+      43
+     ],
+     "named_badge_in_tray": false
+    }
+   ],
+   "run_did_next": [
+    {
+     "tick": 15,
+     "command": [
+      0,
+      0,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "magnet_before": [
+      56,
+      71
+     ],
+     "magnet_after": [
+      56,
+      71
+     ],
+     "moved": [
+      0,
+      0
+     ],
+     "on_after": 1,
+     "held_after": 3
+    },
+    {
+     "tick": 16,
+     "command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "magnet_before": [
+      56,
+      71
+     ],
+     "magnet_after": [
+      55,
+      67
+     ],
+     "moved": [
+      -1,
+      -4
+     ],
+     "on_after": 1,
+     "held_after": 3
+    },
+    {
+     "tick": 17,
+     "command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "magnet_before": [
+      55,
+      67
+     ],
+     "magnet_after": [
+      54,
+      63
+     ],
+     "moved": [
+      -1,
+      -4
+     ],
+     "on_after": 1,
+     "held_after": 3
+    },
+    {
+     "tick": 18,
+     "command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "magnet_before": [
+      54,
+      63
+     ],
+     "magnet_after": [
+      53,
+      59
+     ],
+     "moved": [
+      -1,
+      -4
+     ],
+     "on_after": 1,
+     "held_after": 3
+    },
+    {
+     "tick": 19,
+     "command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "magnet_before": [
+      53,
+      59
+     ],
+     "magnet_after": [
+      52,
+      55
+     ],
+     "moved": [
+      -1,
+      -4
+     ],
+     "on_after": 1,
+     "held_after": 3
+    },
+    {
+     "tick": 20,
+     "command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "magnet_before": [
+      52,
+      55
+     ],
+     "magnet_after": [
+      51,
+      51
+     ],
+     "moved": [
+      -1,
+      -4
+     ],
+     "on_after": 1,
+     "held_after": 3
+    },
+    {
+     "tick": 21,
+     "command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "magnet_before": [
+      51,
+      51
+     ],
+     "magnet_after": [
+      50,
+      47
+     ],
+     "moved": [
+      -1,
+      -4
+     ],
+     "on_after": 1,
+     "held_after": 3
+    },
+    {
+     "tick": 22,
+     "command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "magnet_before": [
+      50,
+      47
+     ],
+     "magnet_after": [
+      49,
+      43
+     ],
+     "moved": [
+      -1,
+      -4
+     ],
+     "on_after": 1,
+     "held_after": 3
+    }
+   ],
+   "answer_vs_run": [
+    {
+     "answer_command": [
+      0,
+      0,
+      1
+     ],
+     "run_command": [
+      0,
+      0,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -1,
+      -4,
+      1
+     ],
+     "run_command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -1,
+      -4,
+      1
+     ],
+     "run_command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -1,
+      -4,
+      1
+     ],
+     "run_command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -1,
+      -4,
+      1
+     ],
+     "run_command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -1,
+      -4,
+      1
+     ],
+     "run_command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -1,
+      -4,
+      1
+     ],
+     "run_command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -1,
+      -4,
+      1
+     ],
+     "run_command": [
+      -1,
+      -4,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "same_command": true
+    }
+   ]
+  },
+  {
+   "role": "pushed",
+   "rule": "among lessons from runs pushed at level 2 or 3 with 8 recorded ticks after them and at least 6 moving answer moves: the one whose push two ticks later is largest against the pushes of the first two ticks (max |bump t+2|_1 - |bump t|_1 - |bump t+1|_1); ties to batch order",
+   "batch_position": 91,
+   "frame": 24493,
+   "run": 1084,
+   "tick": 17,
+   "run_length": 32,
+   "run_outcome": "success",
+   "push_level": 2,
+   "layout": {
+    "kinds": [
+     11,
+     8,
+     12,
+     15
+    ],
+    "names": [
+     "gold triangle",
+     "gold star",
+     "mint star",
+     "mint triangle"
+    ],
+    "badges": [
+     [
+      69,
+      36
+     ],
+     [
+      59,
+      18
+     ],
+     [
+      86,
+      75
+     ],
+     [
+      73,
+      53
+     ]
+    ],
+    "trays": [
+     [
+      18,
+      31
+     ],
+     [
+      17,
+      80
+     ]
+    ],
+    "magnet": [
+     34,
+     74
+    ]
+   },
+   "order": {
+    "badge": 2,
+    "tray": 0,
+    "template": 2
+   },
+   "sentence": "drop the mint star into the striped tray",
+   "words": [
+    "drop",
+    "the",
+    "mint",
+    "star",
+    "into",
+    "the",
+    "striped",
+    "tray",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>"
+   ],
+   "word_ids": [
+    4,
+    5,
+    13,
+    16,
+    8,
+    5,
+    20,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "picture": "n04a-lesson-pushed.png",
+   "hand_raw": {
+    "x": 72,
+    "y": 64,
+    "magnet": 1,
+    "held": 2
+   },
+   "hand_scaled": [
+    0.636364,
+    0.428571,
+    1.0
+   ],
+   "answer": {
+    "bench": [
+     [
+      -4,
+      -2,
+      1
+     ],
+     [
+      -4,
+      -2,
+      1
+     ],
+     [
+      -4,
+      -3,
+      1
+     ],
+     [
+      -4,
+      -2,
+      1
+     ],
+     [
+      -4,
+      -3,
+      1
+     ],
+     [
+      -4,
+      -2,
+      1
+     ],
+     [
+      -4,
+      -3,
+      1
+     ],
+     [
+      -4,
+      -2,
+      1
+     ]
+    ],
+    "scaled": [
+     [
+      -1.0,
+      -0.5,
+      1.0
+     ],
+     [
+      -1.0,
+      -0.5,
+      1.0
+     ],
+     [
+      -1.0,
+      -0.75,
+      1.0
+     ],
+     [
+      -1.0,
+      -0.5,
+      1.0
+     ],
+     [
+      -1.0,
+      -0.75,
+      1.0
+     ],
+     [
+      -1.0,
+      -0.5,
+      1.0
+     ],
+     [
+      -1.0,
+      -0.75,
+      1.0
+     ],
+     [
+      -1.0,
+      -0.5,
+      1.0
+     ]
+    ],
+    "still_off": [
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false,
+     false
+    ]
+   },
+   "clean_copy": [
+    {
+     "magnet": [
+      68,
+      62
+     ],
+     "on": 1,
+     "held": 2,
+     "named_badge": [
+      68,
+      62
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      64,
+      60
+     ],
+     "on": 1,
+     "held": 2,
+     "named_badge": [
+      64,
+      60
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      60,
+      57
+     ],
+     "on": 1,
+     "held": 2,
+     "named_badge": [
+      60,
+      57
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      56,
+      55
+     ],
+     "on": 1,
+     "held": 2,
+     "named_badge": [
+      56,
+      55
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      52,
+      52
+     ],
+     "on": 1,
+     "held": 2,
+     "named_badge": [
+      52,
+      52
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      48,
+      50
+     ],
+     "on": 1,
+     "held": 2,
+     "named_badge": [
+      48,
+      50
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      44,
+      47
+     ],
+     "on": 1,
+     "held": 2,
+     "named_badge": [
+      44,
+      47
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      40,
+      45
+     ],
+     "on": 1,
+     "held": 2,
+     "named_badge": [
+      40,
+      45
+     ],
+     "named_badge_in_tray": false
+    }
+   ],
+   "run_did_next": [
+    {
+     "tick": 17,
+     "command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "magnet_before": [
+      72,
+      64
+     ],
+     "magnet_after": [
+      68,
+      62
+     ],
+     "moved": [
+      -4,
+      -2
+     ],
+     "on_after": 1,
+     "held_after": 2
+    },
+    {
+     "tick": 18,
+     "command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "magnet_before": [
+      68,
+      62
+     ],
+     "magnet_after": [
+      64,
+      60
+     ],
+     "moved": [
+      -4,
+      -2
+     ],
+     "on_after": 1,
+     "held_after": 2
+    },
+    {
+     "tick": 19,
+     "command": [
+      -4,
+      -3,
+      1
+     ],
+     "push": [
+      -1,
+      -1
+     ],
+     "magnet_before": [
+      64,
+      60
+     ],
+     "magnet_after": [
+      59,
+      56
+     ],
+     "moved": [
+      -5,
+      -4
+     ],
+     "on_after": 1,
+     "held_after": 2
+    },
+    {
+     "tick": 20,
+     "command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      2,
+      -1
+     ],
+     "magnet_before": [
+      59,
+      56
+     ],
+     "magnet_after": [
+      57,
+      53
+     ],
+     "moved": [
+      -2,
+      -3
+     ],
+     "on_after": 1,
+     "held_after": 2
+    },
+    {
+     "tick": 21,
+     "command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      1,
+      -2
+     ],
+     "magnet_before": [
+      57,
+      53
+     ],
+     "magnet_after": [
+      54,
+      49
+     ],
+     "moved": [
+      -3,
+      -4
+     ],
+     "on_after": 1,
+     "held_after": 2
+    },
+    {
+     "tick": 22,
+     "command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      0,
+      2
+     ],
+     "magnet_before": [
+      54,
+      49
+     ],
+     "magnet_after": [
+      50,
+      49
+     ],
+     "moved": [
+      -4,
+      0
+     ],
+     "on_after": 1,
+     "held_after": 2
+    },
+    {
+     "tick": 23,
+     "command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      1,
+      2
+     ],
+     "magnet_before": [
+      50,
+      49
+     ],
+     "magnet_after": [
+      47,
+      49
+     ],
+     "moved": [
+      -3,
+      0
+     ],
+     "on_after": 1,
+     "held_after": 2
+    },
+    {
+     "tick": 24,
+     "command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      2,
+      1
+     ],
+     "magnet_before": [
+      47,
+      49
+     ],
+     "magnet_after": [
+      45,
+      48
+     ],
+     "moved": [
+      -2,
+      -1
+     ],
+     "on_after": 1,
+     "held_after": 2
+    }
+   ],
+   "answer_vs_run": [
+    {
+     "answer_command": [
+      -4,
+      -2,
+      1
+     ],
+     "run_command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -4,
+      -2,
+      1
+     ],
+     "run_command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      0,
+      0
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -4,
+      -3,
+      1
+     ],
+     "run_command": [
+      -4,
+      -3,
+      1
+     ],
+     "push": [
+      -1,
+      -1
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -4,
+      -2,
+      1
+     ],
+     "run_command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      2,
+      -1
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -4,
+      -3,
+      1
+     ],
+     "run_command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      1,
+      -2
+     ],
+     "same_command": false
+    },
+    {
+     "answer_command": [
+      -4,
+      -2,
+      1
+     ],
+     "run_command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      0,
+      2
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -4,
+      -3,
+      1
+     ],
+     "run_command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      1,
+      2
+     ],
+     "same_command": false
+    },
+    {
+     "answer_command": [
+      -4,
+      -2,
+      1
+     ],
+     "run_command": [
+      -4,
+      -2,
+      1
+     ],
+     "push": [
+      2,
+      1
+     ],
+     "same_command": true
+    }
+   ]
+  },
+  {
+   "role": "near_end",
+   "rule": "among lessons whose run ends within their 8 answer moves (tick + 8 > the run's length): the one with 4 recorded ticks left, else the closest to 4; ties to batch order",
+   "batch_position": 49,
+   "frame": 112744,
+   "run": 4972,
+   "tick": 19,
+   "run_length": 23,
+   "run_outcome": "success",
+   "push_level": 1,
+   "layout": {
+    "kinds": [
+     22,
+     21,
+     2,
+     1
+    ],
+    "names": [
+     "ink square",
+     "ink disc",
+     "coral square",
+     "coral disc"
+    ],
+    "badges": [
+     [
+      20,
+      9
+     ],
+     [
+      22,
+      40
+     ],
+     [
+      82,
+      83
+     ],
+     [
+      53,
+      86
+     ]
+    ],
+    "trays": [
+     [
+      34,
+      66
+     ],
+     [
+      81,
+      55
+     ]
+    ],
+    "magnet": [
+     46,
+     57
+    ]
+   },
+   "order": {
+    "badge": 2,
+    "tray": 0,
+    "template": 0
+   },
+   "sentence": "put the coral square in the striped tray",
+   "words": [
+    "put",
+    "the",
+    "coral",
+    "square",
+    "in",
+    "the",
+    "striped",
+    "tray",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>",
+    "<pad>"
+   ],
+   "word_ids": [
+    2,
+    5,
+    10,
+    18,
+    6,
+    5,
+    20,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "picture": "n04a-lesson-near-end.png",
+   "hand_raw": {
+    "x": 47,
+    "y": 70,
+    "magnet": 1,
+    "held": 2
+   },
+   "hand_scaled": [
+    -0.012987,
+    0.584416,
+    1.0
+   ],
+   "answer": {
+    "bench": [
+     [
+      -4,
+      -1,
+      1
+     ],
+     [
+      -4,
+      -1,
+      1
+     ],
+     [
+      -4,
+      -2,
+      1
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    "scaled": [
+     [
+      -1.0,
+      -0.25,
+      1.0
+     ],
+     [
+      -1.0,
+      -0.25,
+      1.0
+     ],
+     [
+      -1.0,
+      -0.5,
+      1.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0
+     ],
+     [
+      0.0,
+      0.0,
+      -1.0
+     ]
+    ],
+    "still_off": [
+     false,
+     false,
+     false,
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "clean_copy": [
+    {
+     "magnet": [
+      43,
+      69
+     ],
+     "on": 1,
+     "held": 2,
+     "named_badge": [
+      43,
+      69
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      39,
+      68
+     ],
+     "on": 1,
+     "held": 2,
+     "named_badge": [
+      39,
+      68
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      35,
+      66
+     ],
+     "on": 1,
+     "held": 2,
+     "named_badge": [
+      35,
+      66
+     ],
+     "named_badge_in_tray": false
+    },
+    {
+     "magnet": [
+      35,
+      66
+     ],
+     "on": 0,
+     "held": -1,
+     "named_badge": [
+      35,
+      66
+     ],
+     "named_badge_in_tray": true
+    },
+    {
+     "magnet": [
+      35,
+      66
+     ],
+     "on": 0,
+     "held": -1,
+     "named_badge": [
+      35,
+      66
+     ],
+     "named_badge_in_tray": true
+    },
+    {
+     "magnet": [
+      35,
+      66
+     ],
+     "on": 0,
+     "held": -1,
+     "named_badge": [
+      35,
+      66
+     ],
+     "named_badge_in_tray": true
+    },
+    {
+     "magnet": [
+      35,
+      66
+     ],
+     "on": 0,
+     "held": -1,
+     "named_badge": [
+      35,
+      66
+     ],
+     "named_badge_in_tray": true
+    },
+    {
+     "magnet": [
+      35,
+      66
+     ],
+     "on": 0,
+     "held": -1,
+     "named_badge": [
+      35,
+      66
+     ],
+     "named_badge_in_tray": true
+    }
+   ],
+   "run_did_next": [
+    {
+     "tick": 19,
+     "command": [
+      -4,
+      -1,
+      1
+     ],
+     "push": [
+      0,
+      -1
+     ],
+     "magnet_before": [
+      47,
+      70
+     ],
+     "magnet_after": [
+      43,
+      68
+     ],
+     "moved": [
+      -4,
+      -2
+     ],
+     "on_after": 1,
+     "held_after": 2
+    },
+    {
+     "tick": 20,
+     "command": [
+      -4,
+      -1,
+      1
+     ],
+     "push": [
+      1,
+      0
+     ],
+     "magnet_before": [
+      43,
+      68
+     ],
+     "magnet_after": [
+      40,
+      67
+     ],
+     "moved": [
+      -3,
+      -1
+     ],
+     "on_after": 1,
+     "held_after": 2
+    },
+    {
+     "tick": 21,
+     "command": [
+      -4,
+      -1,
+      1
+     ],
+     "push": [
+      -1,
+      0
+     ],
+     "magnet_before": [
+      40,
+      67
+     ],
+     "magnet_after": [
+      35,
+      66
+     ],
+     "moved": [
+      -5,
+      -1
+     ],
+     "on_after": 1,
+     "held_after": 2
+    },
+    {
+     "tick": 22,
+     "command": [
+      0,
+      0,
+      0
+     ],
+     "push": [
+      -1,
+      0
+     ],
+     "magnet_before": [
+      35,
+      66
+     ],
+     "magnet_after": [
+      34,
+      66
+     ],
+     "moved": [
+      -1,
+      0
+     ],
+     "on_after": 0,
+     "held_after": -1
+    },
+    null,
+    null,
+    null,
+    null
+   ],
+   "answer_vs_run": [
+    {
+     "answer_command": [
+      -4,
+      -1,
+      1
+     ],
+     "run_command": [
+      -4,
+      -1,
+      1
+     ],
+     "push": [
+      0,
+      -1
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -4,
+      -1,
+      1
+     ],
+     "run_command": [
+      -4,
+      -1,
+      1
+     ],
+     "push": [
+      1,
+      0
+     ],
+     "same_command": true
+    },
+    {
+     "answer_command": [
+      -4,
+      -2,
+      1
+     ],
+     "run_command": [
+      -4,
+      -1,
+      1
+     ],
+     "push": [
+      -1,
+      0
+     ],
+     "same_command": false
+    },
+    {
+     "answer_command": [
+      0,
+      0,
+      0
+     ],
+     "run_command": [
+      0,
+      0,
+      0
+     ],
+     "push": [
+      -1,
+      0
+     ],
+     "same_command": true
+    },
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ ],
+ "decks": {
+  "training": {
+   "runs": 6000,
+   "lessons": 135530,
+   "pointing_scenes": 100000,
+   "source": "training/tiny_vla/manifests/MANIFEST.json (demos.count, demos.frames, pointing.count)"
+  },
+  "validation": {
+   "runs": 300,
+   "lessons": 6789,
+   "pointing_scenes": 5000,
+   "source": "data.SIZES[\"val\"]; lessons counted on data.demo_frames(\"val\"), its runs rebuilt from their own streams"
+  },
+  "exam": {
+   "checks": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "blank"
+   ],
+   "starts_per_check": 200,
+   "starts": 1400,
+   "source": "splits.EXAM_SIZE x splits.EXAM_CHECKS (constants; the exam file is never opened). The exam holds bench starts to be driven, not lessons: it has no answers"
+  },
+  "batch": {
+   "lessons": 128,
+   "pointing_scenes": 32
+  }
+ },
+ "definitions": {
+  "answer": "demonstrator.chunk(state, order): the operator's next 8 commands from this exact state, each played in a noise-free copy of the bench (no pushes); data.py stores it as the frame's label",
+  "clean_copy": "the state after each answer move in that noise-free copy",
+  "run_did_next": "what the recorded run did from this frame: the operator's command at each tick, the push added to it (bench.tick's bump, level n: a whole number in [-n, n] per axis), and the magnet's real move; null past the run's end",
+  "filled_past_the_end": "once the clean copy has let go over the tray, the demonstrator itself says \"still, magnet off\" (0, 0, 0): every answer has 8 moves"
+ },
+ "arrays": {
+  "file": "n04a.npz",
+  "contents": {
+   "lesson_images": {
+    "shape": [
+     128,
+     96,
+     96,
+     3
+    ],
+    "dtype": "uint8"
+   },
+   "lesson_words": {
+    "shape": [
+     128,
+     16
+    ],
+    "dtype": "int64"
+   },
+   "lesson_hand_scaled": {
+    "shape": [
+     128,
+     3
+    ],
+    "dtype": "float32"
+   },
+   "lesson_answers_bench": {
+    "shape": [
+     128,
+     8,
+     3
+    ],
+    "dtype": "int8"
+   },
+   "pointing_images": {
+    "shape": [
+     32,
+     96,
+     96,
+     3
+    ],
+    "dtype": "uint8"
+   },
+   "pointing_words": {
+    "shape": [
+     32,
+     16
+    ],
+    "dtype": "int64"
+   },
+   "pointing_hand_scaled": {
+    "shape": [
+     32,
+     3
+    ],
+    "dtype": "float32"
+   },
+   "pointing_badge_xy": {
+    "shape": [
+     32,
+     2
+    ],
+    "dtype": "int16"
+   },
+   "pointing_tray_xy": {
+    "shape": [
+     32,
+     2
+    ],
+    "dtype": "int16"
+   },
+   "lesson_badge_xy": {
+    "shape": [
+     128,
+     2
+    ],
+    "dtype": "int16"
+   },
+   "lesson_tray_xy": {
+    "shape": [
+     128,
+     2
+    ],
+    "dtype": "int16"
+   }
+  }
+ }
+}

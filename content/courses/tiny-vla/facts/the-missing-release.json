@@ -1,0 +1,973 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 11,
+  "id": "the-missing-release",
+  "title": "The missing release"
+ },
+ "values": {
+  "labels": {
+   "value": [
+    "00111111",
+    "01111111",
+    "11111111"
+   ],
+   "source": {
+    "record": "training/tiny_vla/jobs/release_predictions.json",
+    "field": "label_chunks_open",
+    "sha256": "f5c02a6a356334d32c6591cba49b1dc77b5f3fda1a01769e61825e5a0b46414b"
+   }
+  },
+  "predicted.first_three": {
+   "value": {
+    "l1": [
+     0,
+     1,
+     1
+    ],
+    "squared": [
+     0.3333333333,
+     0.6666666667,
+     1
+    ],
+    "tokens_likely": [
+     0,
+     1,
+     1
+    ],
+    "tokens_sampled_marginals": [
+     0.3333333333,
+     0.6666666667,
+     1
+    ]
+   },
+   "source": {
+    "record": "training/tiny_vla/jobs/release_predictions.json",
+    "field": "spec_predictions.first_three_slots_open",
+    "sha256": "f5c02a6a356334d32c6591cba49b1dc77b5f3fda1a01769e61825e5a0b46414b"
+   }
+  },
+  "predicted.flow_patterns": {
+   "value": {
+    "001": 0.3333333333,
+    "011": 0.3333333333,
+    "111": 0.3333333333,
+    "101": 0
+   },
+   "source": {
+    "record": "training/tiny_vla/jobs/release_predictions.json",
+    "field": "spec_predictions.flow_ideal_patterns",
+    "sha256": "f5c02a6a356334d32c6591cba49b1dc77b5f3fda1a01769e61825e5a0b46414b"
+   }
+  },
+  "predicted.mean_release_tick": {
+   "value": {
+    "tokens_sampled": 3.0,
+    "flow": 3.0
+   },
+   "source": {
+    "record": "training/tiny_vla/jobs/release_predictions.json",
+    "field": "spec_predictions.mean_release_tick_replan_every_tick",
+    "sha256": "f5c02a6a356334d32c6591cba49b1dc77b5f3fda1a01769e61825e5a0b46414b"
+   }
+  },
+  "predicted.release_ticks": {
+   "value": {
+    "note": "tick counted from 1; 'never' = not released within the probe horizon",
+    "l1": {
+     "1": "never",
+     "2": 2,
+     "4": 2,
+     "8": 2
+    },
+    "squared": {
+     "1": "never",
+     "2": 2,
+     "4": 2,
+     "8": 2
+    },
+    "tokens_likely": {
+     "1": "never",
+     "2": 2,
+     "4": 2,
+     "8": 2
+    },
+    "tokens_expected": {
+     "1": "never",
+     "2": 2,
+     "4": 2,
+     "8": 2
+    },
+    "tokens_sampled_mean": {
+     "1": 3.0,
+     "2": 2.1428571429,
+     "4": 1.8888888889,
+     "8": 1.8888888889
+    },
+    "flow_mean": {
+     "1": 3.0,
+     "2": 2.5,
+     "4": 2.0,
+     "8": 2.0
+    }
+   },
+   "source": {
+    "record": "training/tiny_vla/jobs/release_predictions.json",
+    "field": "derived_predictions.release_tick_by_commands_carried_out",
+    "sha256": "f5c02a6a356334d32c6591cba49b1dc77b5f3fda1a01769e61825e5a0b46414b"
+   }
+  },
+  "predicted.sampled_patterns": {
+   "value": {
+    "000": 0,
+    "001": 0.2222222222,
+    "010": 0,
+    "011": 0.4444444444,
+    "100": 0,
+    "101": 0.1111111111,
+    "110": 0,
+    "111": 0.2222222222
+   },
+   "source": {
+    "record": "training/tiny_vla/jobs/release_predictions.json",
+    "field": "derived_predictions.first_plan_pattern_probabilities.tokens_sampled",
+    "sha256": "f5c02a6a356334d32c6591cba49b1dc77b5f3fda1a01769e61825e5a0b46414b"
+   }
+  },
+  "predictions.sha256": {
+   "value": "f5c02a6a356334d32c6591cba49b1dc77b5f3fda1a01769e61825e5a0b46414b",
+   "source": {
+    "recompute": "predictions_sha",
+    "reads": [
+     "training/tiny_vla/jobs/release_predictions.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show predictions.sha256"
+   }
+  },
+  "predictions.sha256_in_run": {
+   "value": "f5c02a6a356334d32c6591cba49b1dc77b5f3fda1a01769e61825e5a0b46414b",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "release.predictions_sha256",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "run.steps": {
+   "value": 3000,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/train/RUN.json",
+    "field": "config.steps",
+    "sha256": "766f7cf511101cd34378ae0f6ea1359f6d34af2383946513626e4eccda1566d3"
+   }
+  },
+  "run.seed": {
+   "value": 0,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/train/RUN.json",
+    "field": "seed",
+    "sha256": "766f7cf511101cd34378ae0f6ea1359f6d34af2383946513626e4eccda1566d3"
+   }
+  },
+  "run.batch": {
+   "value": 128,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/train/RUN.json",
+    "field": "config.demo_batch",
+    "sha256": "766f7cf511101cd34378ae0f6ea1359f6d34af2383946513626e4eccda1566d3"
+   }
+  },
+  "run.trunk": {
+   "value": "/workspace/jobs/tvla_p2/output/trunks/small_seed0/weights.pt",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/train/RUN.json",
+    "field": "config.trunk",
+    "sha256": "766f7cf511101cd34378ae0f6ea1359f6d34af2383946513626e4eccda1566d3"
+   }
+  },
+  "probe.n": {
+   "value": 200,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "probes",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "probe.samples": {
+   "value": 10,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "samples",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "probe.horizon": {
+   "value": 30,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "horizon",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.squared.first_values": {
+   "value": [
+    0.31859293580055237,
+    0.6681273579597473,
+    1.0011773109436035
+   ],
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.squared.first_values_open",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.l1.first_values": {
+   "value": [
+    -0.0007945650722831488,
+    0.9991124272346497,
+    1.0014432668685913
+   ],
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.l1.first_values_open",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.sampled.patterns": {
+   "value": {
+    "001": 0.2375,
+    "011": 0.4315,
+    "101": 0.12,
+    "111": 0.211
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.tokens_sampled.patterns",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.flow.patterns": {
+   "value": {
+    "001": 0.329,
+    "011": 0.3805,
+    "101": 0.001,
+    "111": 0.2895
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.flow.patterns",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.flow_k1.patterns": {
+   "value": {
+    "011": 0.9935,
+    "111": 0.0065
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.flow_k1.patterns",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.flow_k1.first_values": {
+   "value": [
+    0.34715577960014343,
+    0.663534939289093,
+    1.0068919658660889
+   ],
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.flow_k1.first_values_open",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.l1.by_execute": {
+   "value": {
+    "1": {
+     "never": 1.0,
+     "mean_release_tick": null,
+     "release_tick_histogram": {
+      "0": 200
+     },
+     "dropped_in_tray": 0.0
+    },
+    "2": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    },
+    "4": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    },
+    "8": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.l1.by_execute",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.squared.by_execute": {
+   "value": {
+    "1": {
+     "never": 1.0,
+     "mean_release_tick": null,
+     "release_tick_histogram": {
+      "0": 200
+     },
+     "dropped_in_tray": 0.0
+    },
+    "2": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    },
+    "4": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    },
+    "8": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.squared.by_execute",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.tokens_likely.by_execute": {
+   "value": {
+    "1": {
+     "never": 1.0,
+     "mean_release_tick": null,
+     "release_tick_histogram": {
+      "0": 200
+     },
+     "dropped_in_tray": 0.0
+    },
+    "2": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    },
+    "4": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    },
+    "8": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.tokens_likely.by_execute",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.sampled.by_execute": {
+   "value": {
+    "1": {
+     "never": 0.0,
+     "mean_release_tick": 3.18,
+     "release_tick_histogram": {
+      "1": 61,
+      "2": 48,
+      "3": 25,
+      "4": 23,
+      "5": 16,
+      "6": 9,
+      "7": 7,
+      "8": 2,
+      "9": 1,
+      "10": 4,
+      "11": 1,
+      "12": 2,
+      "29": 1
+     },
+     "dropped_in_tray": 1.0
+    },
+    "2": {
+     "never": 0.0,
+     "mean_release_tick": 2.215,
+     "release_tick_histogram": {
+      "1": 67,
+      "2": 87,
+      "3": 12,
+      "4": 23,
+      "5": 2,
+      "6": 5,
+      "7": 1,
+      "8": 2,
+      "11": 1
+     },
+     "dropped_in_tray": 1.0
+    },
+    "4": {
+     "never": 0.0,
+     "mean_release_tick": 1.86,
+     "release_tick_histogram": {
+      "1": 69,
+      "2": 90,
+      "3": 41
+     },
+     "dropped_in_tray": 1.0
+    },
+    "8": {
+     "never": 0.0,
+     "mean_release_tick": 1.85,
+     "release_tick_histogram": {
+      "1": 66,
+      "2": 98,
+      "3": 36
+     },
+     "dropped_in_tray": 1.0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.tokens_sampled.by_execute",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.flow.by_execute": {
+   "value": {
+    "1": {
+     "never": 0.0,
+     "mean_release_tick": 3.18,
+     "release_tick_histogram": {
+      "1": 66,
+      "2": 35,
+      "3": 30,
+      "4": 20,
+      "5": 19,
+      "6": 12,
+      "7": 5,
+      "8": 5,
+      "9": 1,
+      "10": 3,
+      "11": 1,
+      "12": 2,
+      "14": 1
+     },
+     "dropped_in_tray": 1.0
+    },
+    "2": {
+     "never": 0.0,
+     "mean_release_tick": 2.385,
+     "release_tick_histogram": {
+      "1": 60,
+      "2": 83,
+      "3": 17,
+      "4": 25,
+      "5": 4,
+      "6": 6,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 2
+     },
+     "dropped_in_tray": 1.0
+    },
+    "4": {
+     "never": 0.0,
+     "mean_release_tick": 2.005,
+     "release_tick_histogram": {
+      "1": 60,
+      "2": 79,
+      "3": 61
+     },
+     "dropped_in_tray": 1.0
+    },
+    "8": {
+     "never": 0.0,
+     "mean_release_tick": 2.015,
+     "release_tick_histogram": {
+      "1": 58,
+      "2": 81,
+      "3": 61
+     },
+     "dropped_in_tray": 1.0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.flow.by_execute",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.flow_k1.by_execute": {
+   "value": {
+    "1": {
+     "never": 0.84,
+     "mean_release_tick": 16.34375,
+     "release_tick_histogram": {
+      "0": 168,
+      "2": 1,
+      "3": 2,
+      "4": 1,
+      "5": 1,
+      "6": 2,
+      "7": 1,
+      "8": 1,
+      "10": 1,
+      "11": 1,
+      "12": 1,
+      "14": 1,
+      "16": 3,
+      "17": 1,
+      "18": 1,
+      "19": 2,
+      "20": 2,
+      "23": 1,
+      "24": 1,
+      "26": 2,
+      "27": 1,
+      "28": 2,
+      "29": 1,
+      "30": 2
+     },
+     "dropped_in_tray": 0.16
+    },
+    "2": {
+     "never": 0.0,
+     "mean_release_tick": 1.99,
+     "release_tick_histogram": {
+      "1": 2,
+      "2": 198
+     },
+     "dropped_in_tray": 1.0
+    },
+    "4": {
+     "never": 0.0,
+     "mean_release_tick": 2.0,
+     "release_tick_histogram": {
+      "2": 200
+     },
+     "dropped_in_tray": 1.0
+    },
+    "8": {
+     "never": 0.0,
+     "mean_release_tick": 1.995,
+     "release_tick_histogram": {
+      "1": 1,
+      "2": 199
+     },
+     "dropped_in_tray": 1.0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.flow_k1.by_execute",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "measured.flow_k10.by_execute": {
+   "value": {
+    "1": {
+     "never": 0.0,
+     "mean_release_tick": 3.285,
+     "release_tick_histogram": {
+      "1": 56,
+      "2": 41,
+      "3": 28,
+      "4": 23,
+      "5": 15,
+      "6": 16,
+      "7": 10,
+      "8": 6,
+      "9": 3,
+      "12": 1,
+      "15": 1
+     },
+     "dropped_in_tray": 1.0
+    },
+    "2": {
+     "never": 0.0,
+     "mean_release_tick": 2.53,
+     "release_tick_histogram": {
+      "1": 54,
+      "2": 75,
+      "3": 20,
+      "4": 32,
+      "5": 8,
+      "6": 8,
+      "7": 1,
+      "8": 1,
+      "11": 1
+     },
+     "dropped_in_tray": 1.0
+    },
+    "4": {
+     "never": 0.0,
+     "mean_release_tick": 2.06,
+     "release_tick_histogram": {
+      "1": 61,
+      "2": 66,
+      "3": 73
+     },
+     "dropped_in_tray": 1.0
+    },
+    "8": {
+     "never": 0.0,
+     "mean_release_tick": 2.015,
+     "release_tick_histogram": {
+      "1": 61,
+      "2": 75,
+      "3": 64
+     },
+     "dropped_in_tray": 1.0
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.flow_k10.by_execute",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "controls.countdown": {
+   "value": {
+    "rule": "countdown · every head, every number carried out: >= 95% release at tick 3",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/RESULTS.json",
+    "field": "verdicts.13",
+    "sha256": "52277a72ca1d7f3fa85776f995229c6d414f73fcfabfcff3bf8e5f1ef53277df"
+   }
+  },
+  "controls.immediate": {
+   "value": {
+    "rule": "immediate · every head, every number carried out: >= 95% release at tick 1",
+    "measured": 1.0,
+    "verdict": "APPEARS"
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/RESULTS.json",
+    "field": "verdicts.14",
+    "sha256": "52277a72ca1d7f3fa85776f995229c6d414f73fcfabfcff3bf8e5f1ef53277df"
+   }
+  },
+  "verdicts.appear": {
+   "value": 15,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "release.appears",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "verdicts.rules": {
+   "value": 15,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "release.rules",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "motor.l1": {
+   "value": {
+    "steps": 4000,
+    "final_validation": {
+     "point_demo_badge": 1.0,
+     "point_demo_tray": 1.0,
+     "point_scene_badge": 0.9921875,
+     "point_scene_tray": 0.9921875,
+     "l1_loss": 0.42990660667419434,
+     "l1_first_command": 0.109375,
+     "l1_whole_chunk": 0.0390625,
+     "eval_scene_badge_within5": 0.9975000023841858,
+     "eval_scene_tray_within5": 0.9990000128746033,
+     "eval_scene_n": 2000,
+     "eval_demo_badge_within5": 1.0,
+     "eval_demo_tray_within5": 0.9990000128746033,
+     "eval_demo_n": 2000
+    },
+    "own_128_layouts": {
+     "k": 117,
+     "n": 128,
+     "rate": 0.9140625,
+     "wilson95": [
+      0.8526590888721747,
+      0.9513368688442636
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 4,
+      "wrong tray": 0,
+      "never picked": 7,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "fresh_val_check1": {
+     "k": 12,
+     "n": 200,
+     "rate": 0.06,
+     "wilson95": [
+      0.03465219410651454,
+      0.10193169336217282
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 43,
+      "wrong tray": 0,
+      "never picked": 142,
+      "never released": 0,
+      "missed drop": 2,
+      "time": 1
+     }
+    },
+    "setting": {
+     "execute": 4,
+     "steps": 4,
+     "decode": "likely"
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "motor_pilot.l1",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "motor.squared": {
+   "value": {
+    "steps": 4000,
+    "final_validation": {
+     "point_demo_badge": 1.0,
+     "point_demo_tray": 1.0,
+     "point_scene_badge": 0.9921875,
+     "point_scene_tray": 0.9921875,
+     "squared_loss": 0.5324351787567139,
+     "squared_first_command": 0.109375,
+     "squared_whole_chunk": 0.015625,
+     "eval_scene_badge_within5": 0.9959999918937683,
+     "eval_scene_tray_within5": 0.9994999766349792,
+     "eval_scene_n": 2000,
+     "eval_demo_badge_within5": 1.0,
+     "eval_demo_tray_within5": 0.9990000128746033,
+     "eval_demo_n": 2000
+    },
+    "own_128_layouts": {
+     "k": 125,
+     "n": 128,
+     "rate": 0.9765625,
+     "wilson95": [
+      0.9333562544609976,
+      0.991997583665469
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 3,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "fresh_val_check1": {
+     "k": 10,
+     "n": 200,
+     "rate": 0.05,
+     "wilson95": [
+      0.027382645473457017,
+      0.08957814852860962
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 52,
+      "wrong tray": 0,
+      "never picked": 135,
+      "never released": 0,
+      "missed drop": 3,
+      "time": 0
+     }
+    },
+    "setting": {
+     "execute": 4,
+     "steps": 4,
+     "decode": "likely"
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "motor_pilot.squared",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "motor.tokens": {
+   "value": {
+    "steps": 4000,
+    "final_validation": {
+     "point_demo_badge": 1.0,
+     "point_demo_tray": 1.0,
+     "point_scene_badge": 0.9921875,
+     "point_scene_tray": 1.0,
+     "tokens_loss": 7.506052017211914,
+     "tokens_first_command": 0.0546875,
+     "tokens_whole_chunk": 0.015625,
+     "eval_scene_badge_within5": 0.996999979019165,
+     "eval_scene_tray_within5": 0.9984999895095825,
+     "eval_scene_n": 2000,
+     "eval_demo_badge_within5": 1.0,
+     "eval_demo_tray_within5": 0.9975000023841858,
+     "eval_demo_n": 2000
+    },
+    "own_128_layouts": {
+     "k": 109,
+     "n": 128,
+     "rate": 0.8515625,
+     "wilson95": [
+      0.7797727081324192,
+      0.9028653691739906
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 8,
+      "wrong tray": 0,
+      "never picked": 8,
+      "never released": 0,
+      "missed drop": 2,
+      "time": 1
+     }
+    },
+    "fresh_val_check1": {
+     "k": 11,
+     "n": 200,
+     "rate": 0.055,
+     "wilson95": [
+      0.03098534156570805,
+      0.09578699916966896
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 65,
+      "wrong tray": 0,
+      "never picked": 117,
+      "never released": 1,
+      "missed drop": 3,
+      "time": 3
+     }
+    },
+    "setting": {
+     "execute": 4,
+     "steps": 4,
+     "decode": "likely"
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "motor_pilot.tokens",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  },
+  "motor.flow": {
+   "value": {
+    "steps": 4000,
+    "final_validation": {
+     "point_demo_badge": 1.0,
+     "point_demo_tray": 1.0,
+     "point_scene_badge": 0.9921875,
+     "point_scene_tray": 1.0,
+     "flow_loss": 1.2428010702133179,
+     "flow_first_command": 0.1328125,
+     "flow_whole_chunk": 0.03125,
+     "eval_scene_badge_within5": 0.9965000152587891,
+     "eval_scene_tray_within5": 0.9994999766349792,
+     "eval_scene_n": 2000,
+     "eval_demo_badge_within5": 1.0,
+     "eval_demo_tray_within5": 0.9994999766349792,
+     "eval_demo_n": 2000
+    },
+    "own_128_layouts": {
+     "k": 126,
+     "n": 128,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9448190228492296,
+      0.9957045503284908
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 0,
+      "wrong tray": 0,
+      "never picked": 2,
+      "never released": 0,
+      "missed drop": 0,
+      "time": 0
+     }
+    },
+    "fresh_val_check1": {
+     "k": 19,
+     "n": 200,
+     "rate": 0.095,
+     "wilson95": [
+      0.061663102507449205,
+      0.14360161209441077
+     ],
+     "uniform_guess": 0.125,
+     "failures": {
+      "wrong badge": 40,
+      "wrong tray": 0,
+      "never picked": 139,
+      "never released": 0,
+      "missed drop": 1,
+      "time": 1
+     }
+    },
+    "setting": {
+     "execute": 4,
+     "steps": 4,
+     "decode": "likely"
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/metrics.json",
+    "field": "motor_pilot.flow",
+    "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657"
+   }
+  }
+ }
+}

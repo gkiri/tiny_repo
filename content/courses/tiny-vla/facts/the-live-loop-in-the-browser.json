@@ -1,0 +1,875 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 15,
+  "id": "the-live-loop-in-the-browser",
+  "title": "The live loop in the browser"
+ },
+ "values": {
+  "bench": {
+   "value": {
+    "camera": 96,
+    "reach_area": [
+     9,
+     86
+    ],
+    "step_max": 4,
+    "reach": 5,
+    "act": 2,
+    "window": [
+     8,
+     6
+    ],
+    "max_ticks": 80,
+    "spacing": 17,
+    "badge_sprite": 15,
+    "tray": [
+     28,
+     24
+    ],
+    "colours": [
+     "coral",
+     "cobalt",
+     "gold",
+     "mint",
+     "plum",
+     "ink"
+    ],
+    "shapes": [
+     "star",
+     "disc",
+     "square",
+     "triangle"
+    ],
+    "trays": [
+     "striped",
+     "dotted"
+    ],
+    "kinds": 24,
+    "badges_per_scene": 4,
+    "hz": 10
+   },
+   "source": {
+    "recompute": "bench_constants",
+    "reads": [
+     "training/tiny_vla/bench.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show bench"
+   }
+  },
+  "weights.seed0.sha256": {
+   "value": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/SHA256SUMS",
+    "field": "stage3/flow_seed0/weights.pt",
+    "sha256": "099ab773a33cdc23d8789a4a79bc9638095ffcc790c9623f99d730f9b1e4e823"
+   }
+  },
+  "browser.bench": {
+   "value": {
+    "runs": 1000,
+    "lines": {
+     "python": 53307,
+     "typescript": 53307
+    },
+    "ticks": 52105,
+    "identical": true,
+    "first_difference": null,
+    "sha256": {
+     "python": "63eb8775052b328b7b1b6e61f426bfa81efb0be20263428208af345d9f78f034",
+     "typescript": "63eb8775052b328b7b1b6e61f426bfa81efb0be20263428208af345d9f78f034"
+    },
+    "node": "v24.20.0",
+    "how": "training/tiny_vla/tests/test_bench_parity.py's two halves, compared line by line",
+    "seconds": 87
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/browser.json",
+    "field": "bench",
+    "sha256": "c49995b694e6d6304886c444aa8280f26295a4e5cd27c6d772bfa69c88270cc8"
+   }
+  },
+  "browser.model": {
+   "value": {
+    "head": "flow",
+    "graph": {
+     "style": "clean",
+     "lean": true,
+     "words": "trim",
+     "int8": false,
+     "opset": 17,
+     "exporter": "torchscript, opset 17",
+     "seconds": 7.3
+    },
+    "files": {
+     "trunk": {
+      "name": "trunk.onnx",
+      "sha256": "594a6e8bf370e6b4dd7fbf197dbb1cdd39e4cc85e7b2b4d6a5dd1f83b9dfca54",
+      "bytes": 10030994
+     },
+     "expert": {
+      "name": "expert_flow.onnx",
+      "sha256": "1e5014f2e6e7026c6a0b386106f109468dea958716d48c49d82577e1b5b92a41",
+      "bytes": 8288007
+     },
+     "tail": {
+      "name": "tail.onnx",
+      "sha256": "abff81e3ea1e0f09e0c31a6e112020506c4bf379ee053255f60f80987b4f3f50",
+      "bytes": 1645790
+     }
+    },
+    "weightsSha256": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+    "sameWeights": true,
+    "episodes": 60,
+    "identicalEpisodes": 60,
+    "outcomesEqual": 60,
+    "ticks": 1399,
+    "looks": 368,
+    "commandsCarriedOut": 1472,
+    "commandsCarriedOutDiffer": 0,
+    "chunkCommands": 2944,
+    "chunkCommandsDiffer": 0,
+    "values": 8832,
+    "maxAbsDifference": 0.00014304369688034058,
+    "nearEdge": {
+     "below1e6": 0,
+     "below1e5": 0,
+     "below1e4": 3
+    },
+    "differingValuesNearEdge": 0,
+    "divergenceCount": 0,
+    "policy": "training/tiny_vla/browser/models/p3-flow-seed0",
+    "manifest_sha256": "82107faf41c74e0d95a81703c81657cd3c350f0fa66e283c07607a6e47556a78",
+    "source": {
+     "what": "EMA weights",
+     "checkpoint": "rented-server-output/stage3/flow_seed0/weights.pt",
+     "sha256": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+     "step": 20000,
+     "stage": 3,
+     "demos": 0
+    },
+    "episodes_from": "validation layouts, checks 1, 5, 6: 20 each (parity.py)",
+    "runtime": "onnxruntime-web 1.31.1 WebAssembly, one thread, run by Node",
+    "steps": 4,
+    "execute": 4,
+    "seconds": 106
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/browser.json",
+    "field": "model",
+    "sha256": "c49995b694e6d6304886c444aa8280f26295a4e5cd27c6d772bfa69c88270cc8"
+   }
+  },
+  "pilot": {
+   "value": {
+    "flow": {
+     "episodes": 60,
+     "identicalEpisodes": 60,
+     "commandsCarriedOut": 3716,
+     "commandsCarriedOutDiffer": 0,
+     "maxAbsDifference": 0.0001093447208404541
+    },
+    "l1": {
+     "episodes": 60,
+     "identicalEpisodes": 60,
+     "commandsCarriedOut": 3960,
+     "commandsCarriedOutDiffer": 0,
+     "maxAbsDifference": 4.4927000999450684e-05
+    },
+    "squared": {
+     "episodes": 60,
+     "identicalEpisodes": 60,
+     "commandsCarriedOut": 3700,
+     "commandsCarriedOutDiffer": 0,
+     "maxAbsDifference": 3.067031502723694e-05
+    },
+    "tokens": {
+     "episodes": 60,
+     "identicalEpisodes": 60,
+     "commandsCarriedOut": 3844,
+     "commandsCarriedOutDiffer": 0,
+     "maxAbsDifference": 0
+    }
+   },
+   "source": {
+    "recompute": "exactness_pilot",
+    "reads": [
+     "training/tiny_vla/browser/results/exactness.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show pilot"
+   }
+  },
+  "pilot.weights": {
+   "value": "rented-server-output/motor/<head>/weights.pt (job p2 motor pilot, 128 demonstrations)",
+   "source": {
+    "record": "training/tiny_vla/browser/results/exactness.json",
+    "field": "weights",
+    "sha256": "4dd6d647c4025ada382bb3a551223314983d2da5c02b363ff08f70fef998acd8"
+   }
+  },
+  "speed.default": {
+   "value": {
+    "variant": "flow-trim",
+    "threads": 1,
+    "graphOptimizationLevel": "all",
+    "plan_ms": {
+     "median": [
+      128.8,
+      102.1
+     ],
+     "p95": [
+      345.2,
+      179.2
+     ],
+     "min": [
+      79.7,
+      76.6
+     ]
+    },
+    "trunk_ms": {
+     "median": [
+      87.5,
+      71.1
+     ],
+     "p95": [
+      276,
+      139.9
+     ],
+     "min": [
+      57.6,
+      55.3
+     ]
+    },
+    "expert_step_ms": {
+     "median": [
+      6.5,
+      6.5
+     ],
+     "p95": [
+      36.9,
+      16.1
+     ],
+     "min": [
+      4.4,
+      5.0
+     ]
+    },
+    "tail_ms_after_plan": {
+     "median": [
+      10.8,
+      10.4
+     ]
+    },
+    "download_MB": 19.96,
+    "commands_carried_out_differ": "0/3716",
+    "episodes_identical": "60/60",
+    "load_before_after": [
+     [
+      10.38,
+      8.83
+     ],
+     [
+      10.74,
+      10.41
+     ]
+    ]
+   },
+   "source": {
+    "record": "training/tiny_vla/browser/results/speed-2026-12-17.json",
+    "field": "summary.3",
+    "sha256": "b7666fca4e6494ce7b6caf0821b3f820dfe3edf38c561024b5c1daca1e54cc4a"
+   }
+  },
+  "speed.label": {
+   "value": "shared server, stand-in for a laptop. 8-core AMD EPYC shared with other sessions: load 8 to 13 during these runs, our processes at nice 10, so medians and p95 are inflated by contention; min is the least-contended plan.",
+   "source": {
+    "record": "training/tiny_vla/browser/results/speed-2026-12-17.json",
+    "field": "label",
+    "sha256": "b7666fca4e6494ce7b6caf0821b3f820dfe3edf38c561024b5c1daca1e54cc4a"
+   }
+  },
+  "overlap": {
+   "value": {
+    "rule": "1. Looks are on a fixed clock: at ticks 0, 4, 8, ... (every 4 ticks), the camera picture, the words and the\n     magnet's numbers of that moment go to the model, for every task not yet done. The clock does not wait for a plan.\n  2. A plan made from the look at tick t ARRIVES `delay` ticks later: it can steer the hand from tick t + delay on.\n     With delay 0 it steers the very tick it was looked at, as in the waiting loop.\n  3. At every tick the hand carries out, of the plans that have arrived, the NEWEST one's move for that tick: move\n     number (tick - t), counted from 0, of the plan looked at tick t. A newer plan replaces an older one the tick it\n     arrives, so a late plan starts `delay` moves into its own 8.\n  4. While a plan is being made, the hand goes on with the old plan's moves (rule 3). When no arrived plan reaches\n     this tick (before the first plan arrives, or when the newest plan's 8 moves are used up), the hand STANDS STILL:\n     dx = dy = 0 and the magnet stays as it is (on stays on, off stays off).\n  5. The task ends as the bench says (success, a wrong badge or tray, a missed drop, or 80 ticks). Ticks include the\n     ticks spent standing still.\n  So delay 0 is the waiting loop's schedule (plan at tick t, its moves 0 to 3 at ticks t to t + 3); delays up to 4\n  never leave the hand without a move after the first plan arrives; delay 6 leaves 2 still ticks in every 4.",
+    "checks": [
+     "1",
+     "6"
+    ],
+    "delays": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "layouts": 200,
+    "look_every": 4,
+    "flow_steps": 4,
+    "tick_ms": 100,
+    "weights_sha256": {
+     "flow_seed0": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+     "flow_seed1": "e9e3b0e69cda9a7c501cdb7d6ce01b5ba8e534fb9dbf463c028d5385380357f4",
+     "flow_seed2": "e412a863c8f0573acf980180e1623c76c40c2012a4d6a839d5f2185ff1d31b1f"
+    },
+    "table": {
+     "0": {
+      "1": {
+       "0": {
+        "k": 200,
+        "n": 200,
+        "rate": 1.0,
+        "wilson95": [
+         0.9811546733310369,
+         0.9999999999999998
+        ],
+        "failures": {},
+        "mean_ticks": 21.32,
+        "mean_still": 0.0
+       },
+       "1": {
+        "k": 200,
+        "n": 200,
+        "rate": 1.0,
+        "wilson95": [
+         0.9811546733310369,
+         0.9999999999999998
+        ],
+        "failures": {},
+        "mean_ticks": 22.86,
+        "mean_still": 1.0
+       },
+       "2": {
+        "k": 199,
+        "n": 200,
+        "rate": 0.995,
+        "wilson95": [
+         0.9722262953035721,
+         0.9991168312941546
+        ],
+        "failures": {
+         "never picked": 1
+        },
+        "mean_ticks": 25.7,
+        "mean_still": 2.0
+       },
+       "3": {
+        "k": 199,
+        "n": 200,
+        "rate": 0.995,
+        "wilson95": [
+         0.9722262953035721,
+         0.9991168312941546
+        ],
+        "failures": {
+         "wrong badge": 1
+        },
+        "mean_ticks": 28.17,
+        "mean_still": 3.0
+       },
+       "4": {
+        "k": 194,
+        "n": 200,
+        "rate": 0.97,
+        "wilson95": [
+         0.9361057071903662,
+         0.9861796857408085
+        ],
+        "failures": {
+         "missed drop": 1,
+         "never picked": 1,
+         "time": 1,
+         "wrong badge": 3
+        },
+        "mean_ticks": 33.35,
+        "mean_still": 4.0
+       },
+       "6": {
+        "k": 0,
+        "n": 200,
+        "rate": 0.0,
+        "wilson95": [
+         0.0,
+         0.018845326668962936
+        ],
+        "failures": {
+         "missed drop": 2,
+         "never picked": 163,
+         "wrong badge": 35
+        },
+        "mean_ticks": 71.38,
+        "mean_still": 37.73
+       }
+      },
+      "6": {
+       "0": {
+        "k": 198,
+        "n": 200,
+        "rate": 0.99,
+        "wilson95": [
+         0.9642782379732652,
+         0.997253341891151
+        ],
+        "failures": {
+         "wrong badge": 2
+        },
+        "mean_ticks": 25.93,
+        "mean_still": 0.0
+       },
+       "1": {
+        "k": 194,
+        "n": 200,
+        "rate": 0.97,
+        "wilson95": [
+         0.9361057071903662,
+         0.9861796857408085
+        ],
+        "failures": {
+         "wrong badge": 6
+        },
+        "mean_ticks": 32.09,
+        "mean_still": 1.0
+       },
+       "2": {
+        "k": 188,
+        "n": 200,
+        "rate": 0.94,
+        "wilson95": [
+         0.8980683066378271,
+         0.9653478058934853
+        ],
+        "failures": {
+         "never picked": 2,
+         "wrong badge": 10
+        },
+        "mean_ticks": 39.47,
+        "mean_still": 2.0
+       },
+       "3": {
+        "k": 179,
+        "n": 200,
+        "rate": 0.895,
+        "wilson95": [
+         0.8448196796327683,
+         0.930292512298751
+        ],
+        "failures": {
+         "never picked": 2,
+         "never released": 1,
+         "time": 2,
+         "wrong badge": 16
+        },
+        "mean_ticks": 44.66,
+        "mean_still": 3.0
+       },
+       "4": {
+        "k": 141,
+        "n": 200,
+        "rate": 0.705,
+        "wilson95": [
+         0.638412854206739,
+         0.7638605618589861
+        ],
+        "failures": {
+         "missed drop": 1,
+         "never picked": 19,
+         "never released": 6,
+         "time": 12,
+         "wrong badge": 21
+        },
+        "mean_ticks": 58.24,
+        "mean_still": 4.0
+       },
+       "6": {
+        "k": 0,
+        "n": 200,
+        "rate": 0.0,
+        "wilson95": [
+         0.0,
+         0.018845326668962936
+        ],
+        "failures": {
+         "never picked": 171,
+         "wrong badge": 29
+        },
+        "mean_ticks": 73.15,
+        "mean_still": 38.61
+       }
+      }
+     },
+     "1": {
+      "1": {
+       "0": {
+        "k": 200,
+        "n": 200,
+        "rate": 1.0,
+        "wilson95": [
+         0.9811546733310369,
+         0.9999999999999998
+        ],
+        "failures": {},
+        "mean_ticks": 21.27,
+        "mean_still": 0.0
+       },
+       "1": {
+        "k": 200,
+        "n": 200,
+        "rate": 1.0,
+        "wilson95": [
+         0.9811546733310369,
+         0.9999999999999998
+        ],
+        "failures": {},
+        "mean_ticks": 22.77,
+        "mean_still": 1.0
+       },
+       "2": {
+        "k": 200,
+        "n": 200,
+        "rate": 1.0,
+        "wilson95": [
+         0.9811546733310369,
+         0.9999999999999998
+        ],
+        "failures": {},
+        "mean_ticks": 24.98,
+        "mean_still": 2.0
+       },
+       "3": {
+        "k": 197,
+        "n": 200,
+        "rate": 0.985,
+        "wilson95": [
+         0.9568342708846106,
+         0.9948857622464952
+        ],
+        "failures": {
+         "wrong badge": 3
+        },
+        "mean_ticks": 27.62,
+        "mean_still": 3.0
+       },
+       "4": {
+        "k": 193,
+        "n": 200,
+        "rate": 0.965,
+        "wilson95": [
+         0.9295293881131225,
+         0.9829444580847421
+        ],
+        "failures": {
+         "never picked": 3,
+         "time": 2,
+         "wrong badge": 2
+        },
+        "mean_ticks": 33.57,
+        "mean_still": 4.0
+       },
+       "6": {
+        "k": 0,
+        "n": 200,
+        "rate": 0.0,
+        "wilson95": [
+         0.0,
+         0.018845326668962936
+        ],
+        "failures": {
+         "missed drop": 2,
+         "never picked": 163,
+         "wrong badge": 35
+        },
+        "mean_ticks": 71.47,
+        "mean_still": 37.77
+       }
+      },
+      "6": {
+       "0": {
+        "k": 199,
+        "n": 200,
+        "rate": 0.995,
+        "wilson95": [
+         0.9722262953035721,
+         0.9991168312941546
+        ],
+        "failures": {
+         "wrong badge": 1
+        },
+        "mean_ticks": 25.88,
+        "mean_still": 0.0
+       },
+       "1": {
+        "k": 192,
+        "n": 200,
+        "rate": 0.96,
+        "wilson95": [
+         0.9230679314255735,
+         0.9795943680389805
+        ],
+        "failures": {
+         "wrong badge": 8
+        },
+        "mean_ticks": 31.22,
+        "mean_still": 1.0
+       },
+       "2": {
+        "k": 187,
+        "n": 200,
+        "rate": 0.935,
+        "wilson95": [
+         0.8919809202896168,
+         0.9616236455083855
+        ],
+        "failures": {
+         "never picked": 3,
+         "never released": 1,
+         "wrong badge": 9
+        },
+        "mean_ticks": 39.77,
+        "mean_still": 2.0
+       },
+       "3": {
+        "k": 179,
+        "n": 200,
+        "rate": 0.895,
+        "wilson95": [
+         0.8448196796327683,
+         0.930292512298751
+        ],
+        "failures": {
+         "never picked": 1,
+         "time": 1,
+         "wrong badge": 19
+        },
+        "mean_ticks": 44.84,
+        "mean_still": 3.0
+       },
+       "4": {
+        "k": 145,
+        "n": 200,
+        "rate": 0.725,
+        "wilson95": [
+         0.6593166058798847,
+         0.7822029971190819
+        ],
+        "failures": {
+         "missed drop": 1,
+         "never picked": 17,
+         "never released": 7,
+         "time": 13,
+         "wrong badge": 17
+        },
+        "mean_ticks": 58.1,
+        "mean_still": 4.0
+       },
+       "6": {
+        "k": 0,
+        "n": 200,
+        "rate": 0.0,
+        "wilson95": [
+         0.0,
+         0.018845326668962936
+        ],
+        "failures": {
+         "never picked": 171,
+         "wrong badge": 29
+        },
+        "mean_ticks": 73.9,
+        "mean_still": 38.99
+       }
+      }
+     },
+     "2": {
+      "1": {
+       "0": {
+        "k": 200,
+        "n": 200,
+        "rate": 1.0,
+        "wilson95": [
+         0.9811546733310369,
+         0.9999999999999998
+        ],
+        "failures": {},
+        "mean_ticks": 21.3,
+        "mean_still": 0.0
+       },
+       "1": {
+        "k": 200,
+        "n": 200,
+        "rate": 1.0,
+        "wilson95": [
+         0.9811546733310369,
+         0.9999999999999998
+        ],
+        "failures": {},
+        "mean_ticks": 22.79,
+        "mean_still": 1.0
+       },
+       "2": {
+        "k": 199,
+        "n": 200,
+        "rate": 0.995,
+        "wilson95": [
+         0.9722262953035721,
+         0.9991168312941546
+        ],
+        "failures": {
+         "never picked": 1
+        },
+        "mean_ticks": 25.2,
+        "mean_still": 2.0
+       },
+       "3": {
+        "k": 197,
+        "n": 200,
+        "rate": 0.985,
+        "wilson95": [
+         0.9568342708846106,
+         0.9948857622464952
+        ],
+        "failures": {
+         "wrong badge": 3
+        },
+        "mean_ticks": 27.43,
+        "mean_still": 3.0
+       },
+       "4": {
+        "k": 195,
+        "n": 200,
+        "rate": 0.975,
+        "wilson95": [
+         0.9428216592483453,
+         0.9892752804161398
+        ],
+        "failures": {
+         "never picked": 2,
+         "wrong badge": 3
+        },
+        "mean_ticks": 33.03,
+        "mean_still": 4.0
+       },
+       "6": {
+        "k": 0,
+        "n": 200,
+        "rate": 0.0,
+        "wilson95": [
+         0.0,
+         0.018845326668962936
+        ],
+        "failures": {
+         "missed drop": 2,
+         "never picked": 165,
+         "wrong badge": 33
+        },
+        "mean_ticks": 71.99,
+        "mean_still": 38.03
+       }
+      },
+      "6": {
+       "0": {
+        "k": 198,
+        "n": 200,
+        "rate": 0.99,
+        "wilson95": [
+         0.9642782379732652,
+         0.997253341891151
+        ],
+        "failures": {
+         "wrong badge": 2
+        },
+        "mean_ticks": 26.02,
+        "mean_still": 0.0
+       },
+       "1": {
+        "k": 195,
+        "n": 200,
+        "rate": 0.975,
+        "wilson95": [
+         0.9428216592483453,
+         0.9892752804161398
+        ],
+        "failures": {
+         "wrong badge": 5
+        },
+        "mean_ticks": 32.0,
+        "mean_still": 1.0
+       },
+       "2": {
+        "k": 187,
+        "n": 200,
+        "rate": 0.935,
+        "wilson95": [
+         0.8919809202896168,
+         0.9616236455083855
+        ],
+        "failures": {
+         "never picked": 2,
+         "wrong badge": 11
+        },
+        "mean_ticks": 39.77,
+        "mean_still": 2.0
+       },
+       "3": {
+        "k": 175,
+        "n": 200,
+        "rate": 0.875,
+        "wilson95": [
+         0.8219857495007822,
+         0.9138802554974955
+        ],
+        "failures": {
+         "never picked": 3,
+         "never released": 1,
+         "time": 4,
+         "wrong badge": 17
+        },
+        "mean_ticks": 45.59,
+        "mean_still": 3.0
+       },
+       "4": {
+        "k": 144,
+        "n": 200,
+        "rate": 0.72,
+        "wilson95": [
+         0.6540769535890598,
+         0.7776311026765964
+        ],
+        "failures": {
+         "missed drop": 2,
+         "never picked": 13,
+         "never released": 8,
+         "time": 14,
+         "wrong badge": 19
+        },
+        "mean_ticks": 58.88,
+        "mean_still": 4.0
+       },
+       "6": {
+        "k": 0,
+        "n": 200,
+        "rate": 0.0,
+        "wilson95": [
+         0.0,
+         0.018845326668962936
+        ],
+        "failures": {
+         "never picked": 167,
+         "wrong badge": 33
+        },
+        "mean_ticks": 72.73,
+        "mean_still": 38.41
+       }
+      }
+     }
+    }
+   },
+   "source": {
+    "recompute": "overlap_rollouts",
+    "reads": [
+     "content/courses/tiny-vla/facts/records/overlap.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show overlap"
+   }
+  }
+ }
+}

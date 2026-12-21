@@ -1,0 +1,327 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 4,
+  "id": "record-the-demonstrator",
+  "title": "Record the demonstrator, lock away the exam"
+ },
+ "values": {
+  "demo": {
+   "value": {
+    "chunk": 8,
+    "levels": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "still_off": [
+     0,
+     0,
+     0
+    ]
+   },
+   "source": {
+    "recompute": "demo_basics",
+    "reads": [
+     "training/tiny_vla/demonstrator.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show demo"
+   }
+  },
+  "scene": {
+   "value": {
+    "index": 4,
+    "kinds": [
+     1,
+     13,
+     3,
+     15
+    ],
+    "badges": [
+     [
+      13,
+      56
+     ],
+     [
+      83,
+      77
+     ],
+     [
+      11,
+      76
+     ],
+     [
+      33,
+      72
+     ]
+    ],
+    "trays": [
+     [
+      23,
+      25
+     ],
+     [
+      56,
+      62
+     ]
+    ],
+    "magnet": [
+     31,
+     28
+    ],
+    "order": [
+     2,
+     1,
+     0
+    ],
+    "sentence": "put the coral triangle in the dotted tray",
+    "ticks": 25,
+    "held_from_tick": 13,
+    "outcome": "success"
+   },
+   "source": {
+    "recompute": "lab_scene_fact",
+    "reads": [
+     "training/tiny_vla/splits.py",
+     "training/tiny_vla/demonstrator.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show scene"
+   }
+  },
+  "ruling1.exact": {
+   "value": {
+    "success": [
+     1000,
+     990,
+     707,
+     372
+    ],
+    "near3_share_level3": 0.749,
+    "failures_level3": {
+     "never picked": 210,
+     "never released": 361,
+     "time": 57
+    },
+    "runs": 1000,
+    "streams": "train-demo 0..999"
+   },
+   "source": {
+    "recompute": "ruling1_exact",
+    "reads": [
+     "training/tiny_vla/demonstrator.py",
+     "content/courses/tiny-vla/facts/make_facts.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show ruling1.exact"
+   }
+  },
+  "ruling1.within2": {
+   "value": {
+    "success": [
+     1000,
+     1000,
+     1000,
+     1000
+    ],
+    "near3_share_level3": 0.158,
+    "runs": 1000,
+    "streams": "train-demo 0..999"
+   },
+   "source": {
+    "recompute": "ruling1_within2",
+    "reads": [
+     "training/tiny_vla/demonstrator.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show ruling1.within2"
+   }
+  },
+  "manifest.demos": {
+   "value": {
+    "count": 6000,
+    "frames": 135530,
+    "sha256": "33d1857928e3ab2b4fd228d93d95e609a4b4da78475e1712989528d1df9af845",
+    "outcomes": {
+     "success": 6000
+    },
+    "per_level": {
+     "0": {
+      "demos": 1495,
+      "frames": 32538,
+      "success": 1495
+     },
+     "1": {
+      "demos": 1474,
+      "frames": 32317,
+      "success": 1474
+     },
+     "2": {
+      "demos": 1494,
+      "frames": 33469,
+      "success": 1494
+     },
+     "3": {
+      "demos": 1537,
+      "frames": 37206,
+      "success": 1537
+     }
+    }
+   },
+   "source": {
+    "record": "training/tiny_vla/manifests/MANIFEST.json",
+    "field": "demos",
+    "sha256": "9140bbc32839d6ed747bbf03adc53d22397a1d4b99a7cd820a7d7d63cb60b88f"
+   }
+  },
+  "manifest.pointing": {
+   "value": {
+    "count": 100000,
+    "holding": 33582,
+    "sha256": "1be1738a188b6f30dfc86f7c7fe726e99ebb2259bf345385f1bae40a7a9c0192"
+   },
+   "source": {
+    "record": "training/tiny_vla/manifests/MANIFEST.json",
+    "field": "pointing",
+    "sha256": "9140bbc32839d6ed747bbf03adc53d22397a1d4b99a7cd820a7d7d63cb60b88f"
+   }
+  },
+  "manifest.exam_sha256": {
+   "value": "ac0ad3e481e79e42a8a3448692ba0e15ff040ef131496470fb47d6945a4170fd",
+   "source": {
+    "record": "training/tiny_vla/manifests/MANIFEST.json",
+    "field": "exam_sha256",
+    "sha256": "9140bbc32839d6ed747bbf03adc53d22397a1d4b99a7cd820a7d7d63cb60b88f"
+   }
+  },
+  "manifest.bytes": {
+   "value": {
+    "demos.npz": 798562,
+    "pointing.npz": 1630510
+   },
+   "source": {
+    "recompute": "file_sizes",
+    "reads": [
+     "training/tiny_vla/manifests/demos.npz",
+     "training/tiny_vla/manifests/pointing.npz"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show manifest.bytes"
+   }
+  },
+  "balance": {
+   "value": {
+    "orders": [
+     752,
+     739,
+     752,
+     748,
+     712,
+     806,
+     755,
+     736
+    ],
+    "nearest_is_named": 0.2462,
+    "n": 6000
+   },
+   "source": {
+    "recompute": "demo_balance",
+    "reads": [
+     "training/tiny_vla/manifests/demos.npz"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show balance"
+   }
+  },
+  "held_out": {
+   "value": {
+    "kinds": [
+     "cobalt star",
+     "gold disc",
+     "mint square",
+     "plum triangle"
+    ],
+    "pairs_all": 90,
+    "pairs_train": 36,
+    "pairs_odd": 48,
+    "region": [
+     60,
+     0,
+     95,
+     35
+    ],
+    "pairs_per_kind": {
+     "coral": 9,
+     "cobalt": 6,
+     "gold": 6,
+     "mint": 6,
+     "plum": 6,
+     "ink": 9
+    },
+    "held_out_templates": [
+     "in the {p} tray put the {c} {s}",
+     "into the {p} tray drop the {c} {s}",
+     "to the {p} tray move the {c} {s}"
+    ],
+    "train_data_templates": [
+     "put the {c} {s} in the {p} tray",
+     "move the {c} {s} to the {p} tray",
+     "drop the {c} {s} into the {p} tray",
+     "the {c} {s} goes in the {p} tray",
+     "the {p} tray gets the {c} {s}",
+     "find the {p} tray and put the {c} {s} in it"
+    ]
+   },
+   "source": {
+    "recompute": "held_out_sets",
+    "reads": [
+     "training/tiny_vla/splits.py",
+     "training/tiny_vla/words.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show held_out"
+   }
+  },
+  "leaks": {
+   "value": {
+    "frames": 135530,
+    "held_out_kind": 0,
+    "badge_in_corner": 0
+   },
+   "source": {
+    "recompute": "leak_count",
+    "reads": [
+     "training/tiny_vla/manifests/demos.npz",
+     "training/tiny_vla/splits.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show leaks"
+   }
+  },
+  "exam.sha256": {
+   "value": "ac0ad3e481e79e42a8a3448692ba0e15ff040ef131496470fb47d6945a4170fd",
+   "source": {
+    "record": "training/tiny_vla/exam/SHA256SUMS",
+    "field": "exam.jsonl",
+    "sha256": "5513b2f6a4176eab042dddd0e0d7e205b25739cc8d679c682d319c797adfc71f"
+   }
+  },
+  "exam.recipe": {
+   "value": {
+    "checks": [
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "blank"
+    ],
+    "size": 200,
+    "items": 1400
+   },
+   "source": {
+    "recompute": "exam_recipe",
+    "reads": [
+     "training/tiny_vla/splits.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show exam.recipe"
+   }
+  }
+ }
+}

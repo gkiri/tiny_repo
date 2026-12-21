@@ -1,0 +1,267 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/notebooks/make_facts_a05c.py (do not edit)",
+ "module": {
+  "n": 24,
+  "id": "old-plus-update",
+  "title": "Old plus update"
+ },
+ "values": {
+  "weights.sha256": {
+   "value": "0a7db9f5d8b59e0eaa8aeae0460957ff45ad5006387ffa3983010c9c93c47cee",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "weights.sha256",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "precision": {
+   "value": "float32 on the CPU, 4 threads; the runs themselves trained in bfloat16 on a GPU, so a recomputed training number agrees with the run's own to bfloat16 precision, not to the last digit",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "recorder.precision",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "recording.npz.sha256": {
+   "value": "089d05ed7eaa7aed26dd2e97867b00be9c35b6898be4b5204632a76ca21c786c",
+   "source": {
+    "recompute": "npz_sha256",
+    "reads": [
+     "content/courses/tiny-vla/recordings/n05c.npz"
+    ],
+    "command": "python -B content/courses/tiny-vla/notebooks/make_facts_a05c.py --show recording.npz.sha256"
+   }
+  },
+  "scene": {
+   "value": {
+    "check": "1",
+    "index": 0,
+    "kinds": [
+     12,
+     0,
+     13,
+     1
+    ],
+    "names": [
+     "mint star",
+     "coral star",
+     "mint disc",
+     "coral disc"
+    ],
+    "badges": [
+     [
+      82,
+      86
+     ],
+     [
+      53,
+      12
+     ],
+     [
+      49,
+      83
+     ],
+     [
+      83,
+      63
+     ]
+    ],
+    "trays": [
+     [
+      43,
+      58
+     ],
+     [
+      15,
+      27
+     ]
+    ],
+    "magnet": [
+     20,
+     21
+    ],
+    "order": {
+     "badge": 0,
+     "tray": 0,
+     "template": 0
+    },
+    "sentence": "put the mint star in the striped tray"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "scene",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "star.token": {
+   "value": "badge word \"star\"",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "tokens.0.token",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "star.index": {
+   "value": 147,
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "tokens.0.index",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "star.floor1.sizes": {
+   "value": {
+    "in": 0.62471,
+    "attention_update": 1.71327,
+    "between": 1.81784,
+    "mlp_update": 11.09487,
+    "out": 11.26884,
+    "evened_copy_for_attention": 12.67884,
+    "evened_copy_for_mlp": 14.55295
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "tokens.0.floors.0.sizes",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "star.floor2.sizes": {
+   "value": {
+    "in": 11.26884,
+    "attention_update": 3.88467,
+    "between": 12.38255,
+    "mlp_update": 9.22877,
+    "out": 18.83427,
+    "evened_copy_for_attention": 13.25267,
+    "evened_copy_for_mlp": 14.77395
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "tokens.0.floors.1.sizes",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "star.floor3.sizes": {
+   "value": {
+    "in": 18.83427,
+    "attention_update": 3.41806,
+    "between": 19.36488,
+    "mlp_update": 12.0973,
+    "out": 27.60941,
+    "evened_copy_for_attention": 13.72045,
+    "evened_copy_for_mlp": 14.57268
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "tokens.0.floors.2.sizes",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "star.floor4.sizes": {
+   "value": {
+    "in": 27.60941,
+    "attention_update": 4.56652,
+    "between": 28.32112,
+    "mlp_update": 6.76995,
+    "out": 32.43277,
+    "evened_copy_for_attention": 13.37093,
+    "evened_copy_for_mlp": 14.19783
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "tokens.0.floors.3.sizes",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "star.floor5.sizes": {
+   "value": {
+    "in": 32.43277,
+    "attention_update": 2.90728,
+    "between": 32.57257,
+    "mlp_update": 5.14421,
+    "out": 35.27674,
+    "evened_copy_for_attention": 13.44288,
+    "evened_copy_for_mlp": 14.18435
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "tokens.0.floors.4.sizes",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "star.floor6.sizes": {
+   "value": {
+    "in": 35.27674,
+    "attention_update": 12.26224,
+    "between": 41.63612,
+    "mlp_update": 8.8039,
+    "out": 47.76277,
+    "evened_copy_for_attention": 13.79425,
+    "evened_copy_for_mlp": 13.87821
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "tokens.0.floors.5.sizes",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "star.floor4.mlp_inside": {
+   "value": {
+    "after_first_layer_norm": 30.53581,
+    "after_the_bend_norm": 7.45232,
+    "width": 768,
+    "after_the_bend_zero_or_less": 630,
+    "npz": "star_floor4_mlp_after_first_layer, star_floor4_mlp_after_the_bend [768]; the bend is GELU (tanh form); the second layer turns the 768 back into the 192 of the MLP update"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "tokens.0.floors.3.mlp_inside",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "star.floor4.one_number_2dp": {
+   "value": {
+    "channel": 5,
+    "rule": "the first channel of the star's token on floor 4 where in, both updates and out, each rounded to two places, add up exactly, and all four are at least 0.3 in size",
+    "in": -6.42,
+    "attention_update": -0.34,
+    "mlp_update": -0.92,
+    "out": -7.68,
+    "unrounded": {
+     "in": -6.42178,
+     "attention_update": -0.33538,
+     "mlp_update": -0.9246,
+     "out": -7.68176
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "tokens.0.floors.3.one_number_2dp",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "block_code.norm": {
+   "value": "RMSNorm with a learned scale per channel (Gemma's), not LayerNorm: the evened-out copy goes into the side room; the token itself is never normalised",
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "block_code.norm",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  },
+  "checked.largest_difference": {
+   "value": {
+    "last_hidden": 0.0,
+    "cache": 0.0,
+    "block_output_vs_TrunkBlock_finish": 0.0,
+    "out_eq_in_plus_both_updates": 0.0,
+    "mlp_inner_rebuilt_vs_mlp_update": 4.77e-07
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/n05c.json",
+    "field": "checked.largest_difference",
+    "sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77"
+   }
+  }
+ }
+}

@@ -1,0 +1,375 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 20,
+  "id": "the-family-map",
+  "title": "The family map, and how to read a new paper"
+ },
+ "values": {
+  "model.config": {
+   "value": {
+    "size": "small",
+    "grid": 12,
+    "patches": 144,
+    "patch_size": 8,
+    "patch_numbers": 192,
+    "words": 16,
+    "prefix_tokens": 162,
+    "where_index": 161,
+    "width": 192,
+    "heads": 6,
+    "head_width": 32,
+    "depth": 6,
+    "mark_after": 3,
+    "expert_width": 128,
+    "horizon": 8
+   },
+   "source": {
+    "recompute": "trunk_config",
+    "reads": [
+     "training/tiny_vla/model.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.config"
+   }
+  },
+  "model.parameters": {
+   "value": {
+    "trunk": 2868296,
+    "l1": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "squared": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "tokens": {
+     "expert": 2046848,
+     "last_layer": 2580,
+     "policy": 4917724
+    },
+    "flow": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    }
+   },
+   "source": {
+    "recompute": "parameters",
+    "reads": [
+     "training/tiny_vla/model.py",
+     "training/tiny_vla/expert.py",
+     "training/tiny_vla/heads.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.parameters"
+   }
+  },
+  "p3.setting": {
+   "value": {
+    "execute": 4,
+    "steps": 10,
+    "decode": "likely"
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/stage3/flow_seed0_val.json",
+    "field": "setting",
+    "sha256": "0f0aa185fd7387f58202a73b8eedb5f69fe717c8a52a0970caddc6beb5983ce6"
+   }
+  },
+  "papers.boxes": {
+   "value": {
+    "pictures": "camera pictures that go in at each look: a number, or the numbers it uses on different robots",
+    "state": "does the robot's own state (joint angles, gripper, magnet) go in? True, False, or NOT_STATED",
+    "move": "how many numbers one move is made of (for models that pad every robot to one size, that size)",
+    "made_by": "how the moves are produced: tokens (written like words), flow (from noise, in steps) or direct (one guess)",
+    "flow_steps": "flow steps per plan; None for a model that does not use flow",
+    "planned": "moves produced by one look",
+    "carried_out": "moves carried out before it looks again: a number, the numbers it uses on different robots or settings, or NOT_STATED",
+    "exam": "where it was tested: real (robots), simulated, or both"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/papers.json",
+    "field": "boxes",
+    "sha256": "e6da589d77730dfdd64dc7cfb39d0cf95f7a362b1a38ab9c14d2891449a67b8e"
+   }
+  },
+  "papers.models": {
+   "value": [
+    {
+     "name": "RT-2",
+     "year": 2023,
+     "size": "5B to 55B (three variants)",
+     "paper": "arXiv 2307.15818",
+     "read": "arxiv.org/html/2307.15818 (v1), whole text",
+     "boxes": {
+      "pictures": {
+       "value": 1,
+       "how": "stated",
+       "where": "Sec 3.2: the inputs are a robot camera image (one, singular) and the task text; which camera is not stated"
+      },
+      "state": {
+       "value": "not stated",
+       "how": "not stated",
+       "where": "searched Sec 3.1, 3.2, 4 and App B, D, E: only the camera image and the text are named as inputs"
+      },
+      "move": {
+       "value": 8,
+       "how": "stated",
+       "where": "Sec 3.2: terminate, 3 position changes, 3 rotation changes, gripper; 8 integers (an example in the same section shows 7, called a possible instantiation)"
+      },
+      "made_by": {
+       "value": "tokens",
+       "how": "stated",
+       "where": "abstract and Sec 3.2: each of the 7 continuous parts cut into 256 bins, written as text tokens; App D: generated one after another"
+      },
+      "flow_steps": {
+       "value": null,
+       "how": "stated",
+       "where": "no flow: tokens (Sec 3.2)"
+      },
+      "planned": {
+       "value": 1,
+       "how": "stated",
+       "where": "Sec 3.2: the model's answer is a string standing for one robot action; no chunk is described"
+      },
+      "carried_out": {
+       "value": 1,
+       "how": "follows",
+       "where": "follows from planning one action a look; the paper gives no other number (Sec 3.3 describes only the cloud setup)"
+      },
+      "exam": {
+       "value": "both",
+       "how": "stated",
+       "where": "Sec 4 and App F: about 6,000 real-robot trials (seen tasks; unseen objects, backgrounds, environments; emergent skills); Table 3: the simulated Language-Table tasks"
+      }
+     },
+     "also": "55B runs at 1 to 3 Hz, 5B at about 5 Hz (Sec 3.3)"
+    },
+    {
+     "name": "OpenVLA",
+     "year": 2024,
+     "size": "7B",
+     "paper": "arXiv 2406.09246",
+     "read": "arxiv.org/html/2406.09246 (v3), whole text",
+     "boxes": {
+      "pictures": {
+       "value": 1,
+       "how": "stated",
+       "where": "Sec 6: single-image observations only; App E.1: third-person camera; Sec 3.4: 224 x 224"
+      },
+      "state": {
+       "value": false,
+       "how": "stated",
+       "where": "Sec 6 lists proprioceptive inputs as future work; Sec 5.2 fn 3: its matched baseline, like it, has no proprioception"
+      },
+      "move": {
+       "value": 7,
+       "how": "stated",
+       "where": "Fig 2 caption: 7-dimensional actions; the meaning of each is not listed beyond translation, rotation and gripper (App E.1)"
+      },
+      "made_by": {
+       "value": "tokens",
+       "how": "stated",
+       "where": "Sec 3.2: each dimension cut into 256 bins between the 1st and 99th quantile, each bin one of the 256 least used Llama tokens, next-token training; the decoding procedure itself is not described"
+      },
+      "flow_steps": {
+       "value": null,
+       "how": "stated",
+       "where": "no flow: tokens (Sec 3.2)"
+      },
+      "planned": {
+       "value": 1,
+       "how": "stated",
+       "where": "Sec 5.2 fn 3: the baseline matched to OpenVLA's outputs predicts a single action without chunking; Sec 6 lists chunking as future work"
+      },
+      "carried_out": {
+       "value": 1,
+       "how": "follows",
+       "where": "follows from one action a look; App D.4 (a blocking-control ablation) executes each action fully before the next is predicted"
+      },
+      "exam": {
+       "value": "both",
+       "how": "stated",
+       "where": "Sec 5.1: WidowX (17 tasks x 10) and Google robot (12 tasks x 5); Sec 5.2: Franka fine-tuning; App E.2, Table 12: LIBERO in simulation"
+      }
+     },
+     "also": "trained on 970k episodes from Open X-Embodiment (Fig 1); about 6 Hz on one RTX 4090 (Sec 3.5)"
+    },
+    {
+     "name": "π0",
+     "year": 2024,
+     "size": "3.3B (PaliGemma 3B + ~300M action expert)",
+     "paper": "arXiv 2410.24164",
+     "read": "arxiv.org/html/2410.24164 (v4), whole text",
+     "boxes": {
+      "pictures": {
+       "value": [
+        2,
+        3
+       ],
+       "how": "stated",
+       "where": "Sec IV: 2 or 3 images per robot; Sec V-A: missing image slots are masked"
+      },
+      "state": {
+       "value": true,
+       "how": "stated",
+       "where": "Sec IV and App A-B: the joint angles q_t, through a linear projection, one block of the mask"
+      },
+      "move": {
+       "value": 18,
+       "how": "stated",
+       "where": "Sec V-A: padded to the largest robot's size, 18 in their data (the robots listed in Sec V-C use 7 to 17)"
+      },
+      "made_by": {
+       "value": "flow",
+       "how": "stated",
+       "where": "Sec IV: flow matching in a separate action expert of ~300M (App A-B)"
+      },
+      "flow_steps": {
+       "value": 10,
+       "how": "stated",
+       "where": "Sec IV: 10 integration steps"
+      },
+      "planned": {
+       "value": 50,
+       "how": "stated",
+       "where": "Sec IV: H = 50"
+      },
+      "carried_out": {
+       "value": [
+        16,
+        25
+       ],
+       "how": "stated",
+       "where": "App A-D: 16 actions on 20 Hz robots, 25 on 50 Hz robots, open loop, no temporal ensembling"
+      },
+      "exam": {
+       "value": "real",
+       "how": "stated",
+       "where": "Sec VI: real robots only (no simulation found in Sec I to VII, App A); 10 episodes a task; baselines OpenVLA, Octo and others"
+      }
+     },
+     "also": "73 ms for one plan with 3 pictures on an RTX 4090 (Table I)"
+    },
+    {
+     "name": "GR00T N1",
+     "year": 2025,
+     "size": "2.2B (1.34B in the vision-language part)",
+     "paper": "arXiv 2503.14734",
+     "read": "arxiv.org/html/2503.14734 (v2), whole text",
+     "boxes": {
+      "pictures": {
+       "value": [
+        1,
+        3
+       ],
+       "how": "stated",
+       "where": "Sec 2.1: possibly multiple images; Sec 3.1: one head camera on the real GR-1; Sec 4.1: three images in RoboCasa, one in GR-1 simulation; 64 tokens a picture"
+      },
+      "state": {
+       "value": true,
+       "how": "stated",
+       "where": "Sec 2.1: the proprioceptive state, through an MLP made for each embodiment"
+      },
+      "move": {
+       "value": "not stated",
+       "how": "not stated",
+       "where": "searched the whole paper: the size depends on the embodiment and no number is given (Sec 2.1, 4.1)"
+      },
+      "made_by": {
+       "value": "flow",
+       "how": "stated",
+       "where": "Sec 2.1: flow matching in a diffusion transformer, cross-attending to the 12th layer of the language model"
+      },
+      "flow_steps": {
+       "value": 4,
+       "how": "stated",
+       "where": "Sec 2.1: K = 4 inference steps"
+      },
+      "planned": {
+       "value": 16,
+       "how": "stated",
+       "where": "Sec 2.1: H = 16"
+      },
+      "carried_out": {
+       "value": "not stated",
+       "how": "not stated",
+       "where": "searched Sec 1 to 6, App A to F, Tables 1 to 7: no number of actions carried out before the next observation"
+      },
+      "exam": {
+       "value": "both",
+       "how": "stated",
+       "where": "Sec 4.1 to 4.4: RoboCasa, DexMimicGen and GR-1 tabletop in simulation; 13 tasks on the real GR-1, 10 trials a task; baseline Diffusion Policy"
+      }
+     },
+     "also": "63.9 ms to sample a chunk of 16 actions on an L40 (Sec 2)"
+    },
+    {
+     "name": "SmolVLA",
+     "year": 2025,
+     "size": "0.45B (~100M action expert)",
+     "paper": "arXiv 2506.01844",
+     "read": "arxiv.org/html/2506.01844 (v1), Sec 1 to 6; and its code at lerobot 97683c4d (R9)",
+     "boxes": {
+      "pictures": {
+       "value": [
+        1,
+        2,
+        3
+       ],
+       "how": "stated",
+       "where": "code: at least one camera, three in the base settings (R9 sec 3); paper Sec 3.1: multiple cameras; Fig 4: two on each real robot"
+      },
+      "state": {
+       "value": true,
+       "how": "stated",
+       "where": "paper Sec 3.1: one token through a linear layer; code mod:561-563"
+      },
+      "move": {
+       "value": 32,
+       "how": "stated",
+       "where": "code: padded to 32 (cfg:42, mod:470); the base robot uses 6"
+      },
+      "made_by": {
+       "value": "flow",
+       "how": "stated",
+       "where": "paper Sec 3.1; code fm"
+      },
+      "flow_steps": {
+       "value": 10,
+       "how": "stated",
+       "where": "paper Sec 4.3; code cfg:63"
+      },
+      "planned": {
+       "value": 50,
+       "how": "stated",
+       "where": "paper Sec 4.3; code cfg:29"
+      },
+      "carried_out": {
+       "value": [
+        1,
+        50
+       ],
+       "how": "stated",
+       "where": "paper Sec 4.3: one in simulation, the whole chunk on real robots; the code's default is 50 (cfg:30); a published LIBERO setting uses 10 (module 19)"
+      },
+      "exam": {
+       "value": "both",
+       "how": "stated",
+       "where": "paper Sec 4.1, Table 2: LIBERO and Meta-World, 10 trials a task; Tables 3 and 4: SO100 and SO101 robots"
+      }
+     },
+     "also": "the code and the paper disagree on some settings (R9 section 10)"
+    }
+   ],
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/papers.json",
+    "field": "models",
+    "sha256": "e6da589d77730dfdd64dc7cfb39d0cf95f7a362b1a38ab9c14d2891449a67b8e"
+   }
+  }
+ }
+}

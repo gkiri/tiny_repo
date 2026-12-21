@@ -1,0 +1,1173 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 10,
+  "id": "moves-as-tokens",
+  "title": "Moves as tokens"
+ },
+ "values": {
+  "bench": {
+   "value": {
+    "camera": 96,
+    "reach_area": [
+     9,
+     86
+    ],
+    "step_max": 4,
+    "reach": 5,
+    "act": 2,
+    "window": [
+     8,
+     6
+    ],
+    "max_ticks": 80,
+    "spacing": 17,
+    "badge_sprite": 15,
+    "tray": [
+     28,
+     24
+    ],
+    "colours": [
+     "coral",
+     "cobalt",
+     "gold",
+     "mint",
+     "plum",
+     "ink"
+    ],
+    "shapes": [
+     "star",
+     "disc",
+     "square",
+     "triangle"
+    ],
+    "trays": [
+     "striped",
+     "dotted"
+    ],
+    "kinds": 24,
+    "badges_per_scene": 4,
+    "hz": 10
+   },
+   "source": {
+    "recompute": "bench_constants",
+    "reads": [
+     "training/tiny_vla/bench.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show bench"
+   }
+  },
+  "model.config": {
+   "value": {
+    "size": "small",
+    "grid": 12,
+    "patches": 144,
+    "patch_size": 8,
+    "patch_numbers": 192,
+    "words": 16,
+    "prefix_tokens": 162,
+    "where_index": 161,
+    "width": 192,
+    "heads": 6,
+    "head_width": 32,
+    "depth": 6,
+    "mark_after": 3,
+    "expert_width": 128,
+    "horizon": 8
+   },
+   "source": {
+    "recompute": "trunk_config",
+    "reads": [
+     "training/tiny_vla/model.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.config"
+   }
+  },
+  "model.parameters": {
+   "value": {
+    "trunk": 2868296,
+    "l1": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "squared": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "tokens": {
+     "expert": 2046848,
+     "last_layer": 2580,
+     "policy": 4917724
+    },
+    "flow": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    }
+   },
+   "source": {
+    "recompute": "parameters",
+    "reads": [
+     "training/tiny_vla/model.py",
+     "training/tiny_vla/expert.py",
+     "training/tiny_vla/heads.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.parameters"
+   }
+  },
+  "weights.stage2.sha256": {
+   "value": "b8d2455ffe117f62c560f44412552a6d8a86ae4de493dfbaab80379689ad642b",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/SHA256SUMS",
+    "field": "stage2/weights.pt",
+    "sha256": "099ab773a33cdc23d8789a4a79bc9638095ffcc790c9623f99d730f9b1e4e823"
+   }
+  },
+  "sweep.tokens.e1.likely": {
+   "value": {
+    "execute": 1,
+    "decode": "likely",
+    "score": 0.13166666666666665,
+    "score_exact": "79/600",
+    "choosable": false,
+    "plan_ms_per_scene_shared_device": 0.24769370749557498,
+    "checks": {
+     "1": {
+      "k": 41,
+      "n": 200,
+      "rate": 0.205,
+      "wilson95": [
+       0.15486176168906182,
+       0.2662569810456263
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 5,
+       "wrong tray": 0,
+       "never picked": 154,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     },
+     "5": {
+      "k": 6,
+      "n": 200,
+      "rate": 0.03,
+      "wilson95": [
+       0.013820314259191429,
+       0.06389429280963374
+      ],
+      "each_order": {
+       "k": 75,
+       "n": 400,
+       "rate": 0.1875,
+       "wilson95": [
+        0.15228915430762288,
+        0.22865602974421
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 16,
+       "wrong tray": 0,
+       "never picked": 308,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 0
+      }
+     },
+     "6": {
+      "k": 32,
+      "n": 200,
+      "rate": 0.16,
+      "wilson95": [
+       0.11567412001614788,
+       0.2171407021187469
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 8,
+       "wrong tray": 0,
+       "never picked": 160,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.0",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "sweep.tokens.e1.expected": {
+   "value": {
+    "execute": 1,
+    "decode": "expected",
+    "score": 0.17333333333333334,
+    "score_exact": "13/75",
+    "choosable": false,
+    "plan_ms_per_scene_shared_device": 0.21297040392636338,
+    "checks": {
+     "1": {
+      "k": 51,
+      "n": 200,
+      "rate": 0.255,
+      "wilson95": [
+       0.19960495132458245,
+       0.3196292587432093
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 13,
+       "wrong tray": 0,
+       "never picked": 136,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     },
+     "5": {
+      "k": 16,
+      "n": 200,
+      "rate": 0.08,
+      "wilson95": [
+       0.04984058570487163,
+       0.12598948869705726
+      ],
+      "each_order": {
+       "k": 100,
+       "n": 400,
+       "rate": 0.25,
+       "wilson95": [
+        0.2100790139421128,
+        0.2946771332993536
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 18,
+       "wrong tray": 0,
+       "never picked": 281,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 0
+      }
+     },
+     "6": {
+      "k": 37,
+      "n": 200,
+      "rate": 0.185,
+      "wilson95": [
+       0.1373019276778717,
+       0.24457062812357494
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 10,
+       "wrong tray": 0,
+       "never picked": 153,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.1",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "sweep.tokens.e1.sampled": {
+   "value": {
+    "execute": 1,
+    "decode": "sampled",
+    "score": 0.29333333333333333,
+    "score_exact": "22/75",
+    "choosable": false,
+    "plan_ms_per_scene_shared_device": 0.19640628095902055,
+    "checks": {
+     "1": {
+      "k": 77,
+      "n": 200,
+      "rate": 0.385,
+      "wilson95": [
+       0.3203330967849892,
+       0.4540013283488722
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 21,
+       "wrong tray": 0,
+       "never picked": 101,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "5": {
+      "k": 41,
+      "n": 200,
+      "rate": 0.205,
+      "wilson95": [
+       0.15486176168906182,
+       0.2662569810456263
+      ],
+      "each_order": {
+       "k": 165,
+       "n": 400,
+       "rate": 0.4125,
+       "wilson95": [
+        0.3653121437363539,
+        0.4613525077981594
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 40,
+       "wrong tray": 0,
+       "never picked": 192,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 3
+      }
+     },
+     "6": {
+      "k": 58,
+      "n": 200,
+      "rate": 0.29,
+      "wilson95": [
+       0.23154025564693195,
+       0.3563747815540324
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 25,
+       "wrong tray": 0,
+       "never picked": 117,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.2",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "sweep.tokens.e2.likely": {
+   "value": {
+    "execute": 2,
+    "decode": "likely",
+    "score": 0.35833333333333334,
+    "score_exact": "43/120",
+    "choosable": false,
+    "plan_ms_per_scene_shared_device": 0.18159812806662495,
+    "checks": {
+     "1": {
+      "k": 90,
+      "n": 200,
+      "rate": 0.45,
+      "wilson95": [
+       0.38264068350836655,
+       0.5192438491585296
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 22,
+       "wrong tray": 0,
+       "never picked": 87,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "5": {
+      "k": 48,
+      "n": 200,
+      "rate": 0.24,
+      "wilson95": [
+       0.1860661595414933,
+       0.30373341032636736
+      ],
+      "each_order": {
+       "k": 191,
+       "n": 400,
+       "rate": 0.4775,
+       "wilson95": [
+        0.42899746035680575,
+        0.5264305928949263
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 56,
+       "wrong tray": 0,
+       "never picked": 152,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "6": {
+      "k": 77,
+      "n": 200,
+      "rate": 0.385,
+      "wilson95": [
+       0.3203330967849892,
+       0.4540013283488722
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 27,
+       "wrong tray": 0,
+       "never picked": 96,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.3",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "sweep.tokens.e2.expected": {
+   "value": {
+    "execute": 2,
+    "decode": "expected",
+    "score": 0.3466666666666667,
+    "score_exact": "26/75",
+    "choosable": false,
+    "plan_ms_per_scene_shared_device": 0.18690268976673677,
+    "checks": {
+     "1": {
+      "k": 91,
+      "n": 200,
+      "rate": 0.455,
+      "wilson95": [
+       0.3874821925827813,
+       0.5242138868174252
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 18,
+       "wrong tray": 0,
+       "never picked": 90,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "5": {
+      "k": 47,
+      "n": 200,
+      "rate": 0.235,
+      "wilson95": [
+       0.18157433377419854,
+       0.2984136893603518
+      ],
+      "each_order": {
+       "k": 186,
+       "n": 400,
+       "rate": 0.465,
+       "wilson95": [
+        0.41668591701131785,
+        0.5139799436024876
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 51,
+       "wrong tray": 0,
+       "never picked": 161,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 2
+      }
+     },
+     "6": {
+      "k": 70,
+      "n": 200,
+      "rate": 0.35,
+      "wilson95": [
+       0.28728824080917403,
+       0.4183653571915147
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 26,
+       "wrong tray": 0,
+       "never picked": 102,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 2
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.4",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "sweep.tokens.e2.sampled": {
+   "value": {
+    "execute": 2,
+    "decode": "sampled",
+    "score": 0.38333333333333336,
+    "score_exact": "23/60",
+    "choosable": false,
+    "plan_ms_per_scene_shared_device": 0.19011408710389924,
+    "checks": {
+     "1": {
+      "k": 101,
+      "n": 200,
+      "rate": 0.505,
+      "wilson95": [
+       0.4362699998026278,
+       0.5735415469306826
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 25,
+       "wrong tray": 0,
+       "never picked": 71,
+       "never released": 2,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "5": {
+      "k": 45,
+      "n": 200,
+      "rate": 0.225,
+      "wilson95": [
+       0.17262369678203637,
+       0.2877412328858932
+      ],
+      "each_order": {
+       "k": 193,
+       "n": 400,
+       "rate": 0.4825,
+       "wilson95": [
+        0.4339305626667315,
+        0.5314023676401711
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 63,
+       "wrong tray": 0,
+       "never picked": 136,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 7
+      }
+     },
+     "6": {
+      "k": 84,
+      "n": 200,
+      "rate": 0.42,
+      "wilson95": [
+       0.3537359911147436,
+       0.48927926115229037
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 31,
+       "wrong tray": 0,
+       "never picked": 83,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 2
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.5",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "sweep.tokens.e4.likely": {
+   "value": {
+    "execute": 4,
+    "decode": "likely",
+    "score": 0.405,
+    "score_exact": "81/200",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.1603644288175734,
+    "checks": {
+     "1": {
+      "k": 110,
+      "n": 200,
+      "rate": 0.55,
+      "wilson95": [
+       0.48075615084147033,
+       0.6173593164916334
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 23,
+       "wrong tray": 0,
+       "never picked": 65,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 2
+      }
+     },
+     "5": {
+      "k": 47,
+      "n": 200,
+      "rate": 0.235,
+      "wilson95": [
+       0.18157433377419854,
+       0.2984136893603518
+      ],
+      "each_order": {
+       "k": 190,
+       "n": 400,
+       "rate": 0.475,
+       "wilson95": [
+        0.42653272560438843,
+        0.5239428891197583
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 64,
+       "wrong tray": 0,
+       "never picked": 140,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 5
+      }
+     },
+     "6": {
+      "k": 86,
+      "n": 200,
+      "rate": 0.43,
+      "wilson95": [
+       0.36334322282848375,
+       0.4992951229051709
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 33,
+       "wrong tray": 0,
+       "never picked": 79,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 2
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.6",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "sweep.tokens.e4.expected": {
+   "value": {
+    "execute": 4,
+    "decode": "expected",
+    "score": 0.38,
+    "score_exact": "19/50",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.1593801725626058,
+    "checks": {
+     "1": {
+      "k": 100,
+      "n": 200,
+      "rate": 0.5,
+      "wilson95": [
+       0.43136085907267824,
+       0.5686391409273218
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 22,
+       "wrong tray": 0,
+       "never picked": 73,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 5
+      }
+     },
+     "5": {
+      "k": 45,
+      "n": 200,
+      "rate": 0.225,
+      "wilson95": [
+       0.17262369678203637,
+       0.2877412328858932
+      ],
+      "each_order": {
+       "k": 193,
+       "n": 400,
+       "rate": 0.4825,
+       "wilson95": [
+        0.4339305626667315,
+        0.5314023676401711
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 67,
+       "wrong tray": 0,
+       "never picked": 135,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 4
+      }
+     },
+     "6": {
+      "k": 83,
+      "n": 200,
+      "rate": 0.415,
+      "wilson95": [
+       0.34894285399844827,
+       0.4842608515352753
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 33,
+       "wrong tray": 0,
+       "never picked": 83,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.7",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "sweep.tokens.e4.sampled": {
+   "value": {
+    "execute": 4,
+    "decode": "sampled",
+    "score": 0.4083333333333333,
+    "score_exact": "49/120",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.16870572463696826,
+    "checks": {
+     "1": {
+      "k": 108,
+      "n": 200,
+      "rate": 0.54,
+      "wilson95": [
+       0.4708228913482581,
+       0.607669482518225
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 28,
+       "wrong tray": 0,
+       "never picked": 60,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 4
+      }
+     },
+     "5": {
+      "k": 53,
+      "n": 200,
+      "rate": 0.265,
+      "wilson95": [
+       0.2086815410670056,
+       0.33017576246740693
+      ],
+      "each_order": {
+       "k": 209,
+       "n": 400,
+       "rate": 0.5225,
+       "wilson95": [
+        0.4735694071050737,
+        0.5710025396431943
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 60,
+       "wrong tray": 0,
+       "never picked": 127,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 4
+      }
+     },
+     "6": {
+      "k": 84,
+      "n": 200,
+      "rate": 0.42,
+      "wilson95": [
+       0.3537359911147436,
+       0.48927926115229037
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 42,
+       "wrong tray": 0,
+       "never picked": 70,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 4
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.8",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "sweep.tokens.e8.likely": {
+   "value": {
+    "execute": 8,
+    "decode": "likely",
+    "score": 0.31166666666666665,
+    "score_exact": "187/600",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.16025607804773428,
+    "checks": {
+     "1": {
+      "k": 85,
+      "n": 200,
+      "rate": 0.425,
+      "wilson95": [
+       0.3585361249314706,
+       0.4942906740688738
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 34,
+       "wrong tray": 0,
+       "never picked": 77,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 4
+      }
+     },
+     "5": {
+      "k": 34,
+      "n": 200,
+      "rate": 0.17,
+      "wilson95": [
+       0.12427907881439243,
+       0.22815883678712312
+      ],
+      "each_order": {
+       "k": 174,
+       "n": 400,
+       "rate": 0.435,
+       "wilson95": [
+        0.3872626741286685,
+        0.48397392415411283
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 68,
+       "wrong tray": 0,
+       "never picked": 155,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 3
+      }
+     },
+     "6": {
+      "k": 68,
+      "n": 200,
+      "rate": 0.34,
+      "wilson95": [
+       0.2779154592508567,
+       0.4081150452832114
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 44,
+       "wrong tray": 0,
+       "never picked": 87,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 1
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.9",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "sweep.tokens.e8.expected": {
+   "value": {
+    "execute": 8,
+    "decode": "expected",
+    "score": 0.31,
+    "score_exact": "31/100",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.17123510055508048,
+    "checks": {
+     "1": {
+      "k": 82,
+      "n": 200,
+      "rate": 0.41,
+      "wilson95": [
+       0.3441567485880499,
+       0.4792354102123633
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 33,
+       "wrong tray": 0,
+       "never picked": 82,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 3
+      }
+     },
+     "5": {
+      "k": 43,
+      "n": 200,
+      "rate": 0.215,
+      "wilson95": [
+       0.16371876218582487,
+       0.277023074015484
+      ],
+      "each_order": {
+       "k": 174,
+       "n": 400,
+       "rate": 0.435,
+       "wilson95": [
+        0.3872626741286685,
+        0.48397392415411283
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 77,
+       "wrong tray": 0,
+       "never picked": 145,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 4
+      }
+     },
+     "6": {
+      "k": 61,
+      "n": 200,
+      "rate": 0.305,
+      "wilson95": [
+       0.2453641558726048,
+       0.3719855215282907
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 42,
+       "wrong tray": 0,
+       "never picked": 91,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 6
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.10",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "sweep.tokens.e8.sampled": {
+   "value": {
+    "execute": 8,
+    "decode": "sampled",
+    "score": 0.32,
+    "score_exact": "8/25",
+    "choosable": true,
+    "plan_ms_per_scene_shared_device": 0.1734589975101312,
+    "checks": {
+     "1": {
+      "k": 91,
+      "n": 200,
+      "rate": 0.455,
+      "wilson95": [
+       0.3874821925827813,
+       0.5242138868174252
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 35,
+       "wrong tray": 0,
+       "never picked": 72,
+       "never released": 1,
+       "missed drop": 0,
+       "time": 1
+      }
+     },
+     "5": {
+      "k": 42,
+      "n": 200,
+      "rate": 0.21,
+      "wilson95": [
+       0.15928412034547004,
+       0.2716461691225284
+      ],
+      "each_order": {
+       "k": 180,
+       "n": 400,
+       "rate": 0.45,
+       "wilson95": [
+        0.4019522276423318,
+        0.49899900180596163
+       ]
+      },
+      "uniform_guess": 0.015625,
+      "failures": {
+       "wrong badge": 68,
+       "wrong tray": 0,
+       "never picked": 144,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 8
+      }
+     },
+     "6": {
+      "k": 59,
+      "n": 200,
+      "rate": 0.295,
+      "wilson95": [
+       0.2361394381410138,
+       0.3615871457932609
+      ],
+      "uniform_guess": 0.125,
+      "failures": {
+       "wrong badge": 53,
+       "wrong tray": 0,
+       "never picked": 88,
+       "never released": 0,
+       "missed drop": 0,
+       "time": 0
+      }
+     }
+    }
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/sweep/tokens.json",
+    "field": "sweep.11",
+    "sha256": "1b6311d3d9f93b5a3bb45185167f27b6066df1df2258dfb4d2af8ef469beae00"
+   }
+  },
+  "stage2.l1": {
+   "value": 0.30333333333333334,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/choice.json",
+    "field": "per_head.l1.score",
+    "sha256": "34f2d2512aad058cac025d1d10107285a809b8cffcd33d66b5be77eec3336201"
+   }
+  },
+  "stage2.squared": {
+   "value": 0.44333333333333336,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/choice.json",
+    "field": "per_head.squared.score",
+    "sha256": "34f2d2512aad058cac025d1d10107285a809b8cffcd33d66b5be77eec3336201"
+   }
+  },
+  "stage2.tokens": {
+   "value": 0.4083333333333333,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/choice.json",
+    "field": "per_head.tokens.score",
+    "sha256": "34f2d2512aad058cac025d1d10107285a809b8cffcd33d66b5be77eec3336201"
+   }
+  },
+  "stage2.flow": {
+   "value": 0.6316666666666667,
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/choice.json",
+    "field": "per_head.flow.score",
+    "sha256": "34f2d2512aad058cac025d1d10107285a809b8cffcd33d66b5be77eec3336201"
+   }
+  },
+  "stage2.tokens.setting": {
+   "value": "sampled",
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p3/choice.json",
+    "field": "per_head.tokens.decode",
+    "sha256": "34f2d2512aad058cac025d1d10107285a809b8cffcd33d66b5be77eec3336201"
+   }
+  },
+  "release.predicted.sampled_patterns": {
+   "value": {
+    "000": 0,
+    "001": 0.2222222222,
+    "010": 0,
+    "011": 0.4444444444,
+    "100": 0,
+    "101": 0.1111111111,
+    "110": 0,
+    "111": 0.2222222222
+   },
+   "source": {
+    "record": "training/tiny_vla/jobs/release_predictions.json",
+    "field": "derived_predictions.first_plan_pattern_probabilities.tokens_sampled",
+    "sha256": "f5c02a6a356334d32c6591cba49b1dc77b5f3fda1a01769e61825e5a0b46414b"
+   }
+  },
+  "release.measured.sampled.patterns": {
+   "value": {
+    "001": 0.2375,
+    "011": 0.4315,
+    "101": 0.12,
+    "111": 0.211
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.tokens_sampled.patterns",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  },
+  "release.measured.flow.patterns": {
+   "value": {
+    "001": 0.329,
+    "011": 0.3805,
+    "101": 0.001,
+    "111": 0.2895
+   },
+   "source": {
+    "record": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+    "field": "rows.flow.patterns",
+    "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52"
+   }
+  }
+ }
+}

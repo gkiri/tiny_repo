@@ -334,6 +334,276 @@
    "bytes": 142,
    "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
   },
+  "content/courses/tiny-vla/facts/build-the-badge-bench.json": {
+   "source": "content/courses/tiny-vla/facts/build-the-badge-bench.json",
+   "sha256": "6f096897f7df13f00a21e38b1f75e38e9580d699d9c5f9401f61346ed35dec0b",
+   "bytes": 4033,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/change-a-learned-number.json": {
+   "source": "content/courses/tiny-vla/facts/change-a-learned-number.json",
+   "sha256": "b14d51258286f5c3185a735d7f3fe557f883ccda81fe731319c7f13cb38e9363",
+   "bytes": 30911,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/fine-tune-a-real-one.json": {
+   "source": "content/courses/tiny-vla/facts/fine-tune-a-real-one.json",
+   "sha256": "1bf7e53a8ebc637cff0da2633d06b5e2fa77397b603b6489a892a16790cf7ee2",
+   "bytes": 19164,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/flow-time-and-robot-time.json": {
+   "source": "content/courses/tiny-vla/facts/flow-time-and-robot-time.json",
+   "sha256": "4cc168c9381e985b285956eb3c80167e142b910dca140f0923b8791d171ae080",
+   "bytes": 8474,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/from-noise-to-a-run-of-moves.json": {
+   "source": "content/courses/tiny-vla/facts/from-noise-to-a-run-of-moves.json",
+   "sha256": "bcc695e23461fc01ca57a8238168b99eeea5b867fef05abb3cfe5bce5c546700",
+   "bytes": 10038,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/from-pictures-and-words-to-actions.json": {
+   "source": "content/courses/tiny-vla/facts/from-pictures-and-words-to-actions.json",
+   "sha256": "7ac4b98353ba88f5f8f0369d2b7936a58c41544a9f9f8f01ab32f0cb3a9f2ecc",
+   "bytes": 6524,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/give-it-a-body.json": {
+   "source": "content/courses/tiny-vla/facts/give-it-a-body.json",
+   "sha256": "be02ce126f95a1bbf1ccdfb46c4d3c7af609e56a5f3dcb2cb65e2943bb50d2c4",
+   "bytes": 12320,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/inside-its-action-expert.json": {
+   "source": "content/courses/tiny-vla/facts/inside-its-action-expert.json",
+   "sha256": "e251a75c374a0570928c74b9554b72caa381ed392a4df52999386573e6cdcac9",
+   "bytes": 46183,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/moves-as-tokens.json": {
+   "source": "content/courses/tiny-vla/facts/moves-as-tokens.json",
+   "sha256": "ab4f7aea0052332c9bfe9c01112fa28b75085c36dabd3036fa1fb5da388d9a4e",
+   "bytes": 25467,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/old-plus-update.json": {
+   "source": "content/courses/tiny-vla/facts/old-plus-update.json",
+   "sha256": "5adbfe06d8e1a48445fff9068d67da457222e0915da078778086407d14177cbb",
+   "bytes": 7458,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/one-arrow-a-lesson.json": {
+   "source": "content/courses/tiny-vla/facts/one-arrow-a-lesson.json",
+   "sha256": "e18e3e3fcd4caa511cb217fc894b277a25a3c725890fbfa7ee7ec262098a0ab7",
+   "bytes": 25726,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/pixels-to-tokens.json": {
+   "source": "content/courses/tiny-vla/facts/pixels-to-tokens.json",
+   "sha256": "ab66d7782a02cfef6ba80db07e1993b40d5a827562e5a2f47e0e59f914eae9e4",
+   "bytes": 2123,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/predict-eight-moves-directly.json": {
+   "source": "content/courses/tiny-vla/facts/predict-eight-moves-directly.json",
+   "sha256": "62870732d12837b72c0d7eec5e8103420a77463a6a543cad89ac35bd321acbc3",
+   "bytes": 40698,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/record-the-demonstrator.json": {
+   "source": "content/courses/tiny-vla/facts/record-the-demonstrator.json",
+   "sha256": "c407c7fa6606cf81431baa46896850e4bebdd2209096de3613b3c8ad13ba45ec",
+   "bytes": 6658,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/settings-that-bite.json": {
+   "source": "content/courses/tiny-vla/facts/settings-that-bite.json",
+   "sha256": "74f1ec50707e063fa81b818b9bf501b0b4cca59445fae2d7f8cb894fb1b12b33",
+   "bytes": 59330,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/smolvlas-eyes-and-language-part.json": {
+   "source": "content/courses/tiny-vla/facts/smolvlas-eyes-and-language-part.json",
+   "sha256": "2df1f3a9de0d0f271ac27a5235304fdca2e0c0ab6dc1ef8201de393c11a61f21",
+   "bytes": 16180,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/teach-it-to-point.json": {
+   "source": "content/courses/tiny-vla/facts/teach-it-to-point.json",
+   "sha256": "977e0665594df22e06847d47f1707fc087301b695f9615b2d726c517943660ce",
+   "bytes": 8973,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/the-action-expert-layer-by-layer.json": {
+   "source": "content/courses/tiny-vla/facts/the-action-expert-layer-by-layer.json",
+   "sha256": "17383f01cca47dde2e522f3e6a91eb14421481280b694a7fec1fbb94001ed684",
+   "bytes": 3308,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/the-exam.json": {
+   "source": "content/courses/tiny-vla/facts/the-exam.json",
+   "sha256": "f5e2b4687ceea1b1939dd92185d422d20742a393032256038decf7b6db4be581",
+   "bytes": 30757,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/the-family-map.json": {
+   "source": "content/courses/tiny-vla/facts/the-family-map.json",
+   "sha256": "c298f918f26594f8dbe616ab48936aea46e77c1f3893ef0f3fb08b6ea8ca630d",
+   "bytes": 12199,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/the-live-loop-in-the-browser.json": {
+   "source": "content/courses/tiny-vla/facts/the-live-loop-in-the-browser.json",
+   "source_sha256": "0714d88b60eda8f8cd4b73e2a4ccc94a75f0684329d2ad6c2991f2063e05c6a5",
+   "sha256": "d3499a40c336936eb3b2b9654b4dd01f51d2342779598b34380864ae38bb9c89",
+   "bytes": 20508,
+   "rewritten": "the rented server's output folder and job id replaced by rented-server-output/ (a provenance path; this changes the file's sha256, see source_sha256)",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/the-machine-that-refuses-to-let-go.json": {
+   "source": "content/courses/tiny-vla/facts/the-machine-that-refuses-to-let-go.json",
+   "sha256": "eb18d4102202df742031378684858acd0526b191413694411687b8070684577d",
+   "bytes": 6760,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/the-missing-release.json": {
+   "source": "content/courses/tiny-vla/facts/the-missing-release.json",
+   "sha256": "d2befc0f9f436fff8df1f105f6e020f5f1bdf964bc3d9b114ea497ac49562e8e",
+   "bytes": 22668,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/three-trainings-one-family-tree.json": {
+   "source": "content/courses/tiny-vla/facts/three-trainings-one-family-tree.json",
+   "sha256": "b2a1ebeffbccb5de592fd4a8e913ffd61bce1670593821bbc93b515c67d23b36",
+   "bytes": 42062,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/three-ways-in-one-row.json": {
+   "source": "content/courses/tiny-vla/facts/three-ways-in-one-row.json",
+   "sha256": "be4c24b62fe7ba0c6243dff6cd71aa0a74916fd8de370b30723dec0b4a1ec2ac",
+   "bytes": 8795,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/facts/tie-the-words-to-a-badge-and-a-tray.json": {
+   "source": "content/courses/tiny-vla/facts/tie-the-words-to-a-badge-and-a-tray.json",
+   "sha256": "b931e26732ef4961d021497f9cb37296632be7c7639f3c226056950306fd592c",
+   "bytes": 2001,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/notebooks/vlalook.py": {
+   "source": "content/courses/tiny-vla/notebooks/vlalook.py",
+   "sha256": "e6a19bd184a72376de90cac9f08934c8ee232ac263ae87cda69ba07d5e4942d4",
+   "bytes": 8088,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/notebooks/vlamodel.py": {
+   "source": "content/courses/tiny-vla/notebooks/vlamodel.py",
+   "sha256": "6040be0d21198773cc47aa8309c0b42baa786468ed08b2b280ca9873a35ef89e",
+   "bytes": 8163,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/m02.json": {
+   "source": "content/courses/tiny-vla/recordings/m02.json",
+   "source_sha256": "b343d598ab74b8fd8a25ea515ff0e377e2c28371b1ed995f07c2821b31a8ec59",
+   "sha256": "6eff8b44d45186ba1ebc7fe0f4409b5911f260d0e88a3ac21a1ce2b3a2c67074",
+   "bytes": 214251,
+   "rewritten": "the rented server's output folder and job id replaced by rented-server-output/ (a provenance path; this changes the file's sha256, see source_sha256)",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/m02/m02-layout023-badge0-pickup-t08.png": {
+   "source": "content/courses/tiny-vla/recordings/m02/m02-layout023-badge0-pickup-t08.png",
+   "sha256": "8789f711a2376cd01062f4d395ddb8e1536018da8dc7f96df91317e16077c267",
+   "bytes": 1851,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/m17/m17-landscape-512.png": {
+   "source": "content/courses/tiny-vla/recordings/m17/m17-landscape-512.png",
+   "sha256": "358510b5bb5de94d220957c12b2473bdad6ae8c5c7832483680f48b2dfe8235d",
+   "bytes": 72323,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/m17/m17-portrait-512.png": {
+   "source": "content/courses/tiny-vla/recordings/m17/m17-portrait-512.png",
+   "sha256": "a24085657ec4495b74e6daa5d49ef5cc9450b035e63e5a8bc147d1ba3eadcc4c",
+   "bytes": 74309,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/m17/m17-square-512.png": {
+   "source": "content/courses/tiny-vla/recordings/m17/m17-square-512.png",
+   "sha256": "9ad04a1412a1b1cae87c106b73a48daf938c4ab75ab6ebf0de6dd80134a1af93",
+   "bytes": 85288,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/n04a.json": {
+   "source": "content/courses/tiny-vla/recordings/n04a.json",
+   "sha256": "9dda3476ba4e998fe07f338e02c90c537ab5360b2cf5fae92fa445c25d7c7a60",
+   "bytes": 35598,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/n04a.npz": {
+   "source": "content/courses/tiny-vla/recordings/n04a.npz",
+   "sha256": "ed732a0084d8889e90abc4f240fe7e3a9617dd92e3fd48b93c97476b8a56c519",
+   "bytes": 230724,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/n05a.json": {
+   "source": "content/courses/tiny-vla/recordings/n05a.json",
+   "source_sha256": "69fc40af5073b7984534e4b37b2cc74ce1fe6e91c659138027f2eb22570d94e1",
+   "sha256": "2e6a18a81cc115a51df78a7c0e5fc96bb490a082e921bab86a92a7a57f1f7257",
+   "bytes": 19447,
+   "rewritten": "the rented server's output folder and job id replaced by rented-server-output/ (a provenance path; this changes the file's sha256, see source_sha256)",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/n05a.npz": {
+   "source": "content/courses/tiny-vla/recordings/n05a.npz",
+   "sha256": "1ecab81e4ba49d7389e82a9c31f55c4e73a2af47f41024daf3ddd1411727b2bd",
+   "bytes": 325930,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/n05c.json": {
+   "source": "content/courses/tiny-vla/recordings/n05c.json",
+   "source_sha256": "4365255c92c597bb47a6a79a26c3bf6ede81a9e842062faa40c1f8bafc389a77",
+   "sha256": "f5527d5734147f65aa6cfb281567720fc46228df9ac769453dae1e18c483a21e",
+   "bytes": 57317,
+   "rewritten": "the rented server's output folder and job id replaced by rented-server-output/ (a provenance path; this changes the file's sha256, see source_sha256)",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/n05c.npz": {
+   "source": "content/courses/tiny-vla/recordings/n05c.npz",
+   "sha256": "089d05ed7eaa7aed26dd2e97867b00be9c35b6898be4b5204632a76ca21c786c",
+   "bytes": 60682,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/n21.SHA256SUMS": {
+   "source": "content/courses/tiny-vla/recordings/n21.SHA256SUMS",
+   "sha256": "b1886e82162bd91b459240ce17433d3070d60ade45b808716e12a4354136b0f7",
+   "bytes": 9719,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/n21.json": {
+   "source": "content/courses/tiny-vla/recordings/n21.json",
+   "source_sha256": "31f065b0b49a878163dd206c30e6f68221b0055e5a11eb43bdb408d2e1a3635b",
+   "sha256": "c60f044f2c4e4d1140ccd9a1fc465074542e5249056d5b1c7635290d14e34435",
+   "bytes": 234848,
+   "rewritten": "the rented server's output folder and job id replaced by rented-server-output/ (a provenance path; this changes the file's sha256, see source_sha256)",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/n21.npz": {
+   "source": "content/courses/tiny-vla/recordings/n21.npz",
+   "sha256": "992d034bd133500dad04e4caf71c3658557c5815000513146474fb4de1cd742b",
+   "bytes": 2401776,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "content/courses/tiny-vla/recordings/release.json": {
+   "source": "content/courses/tiny-vla/recordings/release.json",
+   "source_sha256": "3dd5406c7be29bf9f87eab260d4eaa4e88d0051433a5168d4a1497271b3c52ee",
+   "sha256": "b257beb9d9047a39f1c7582c4898e79c691877a2262e0d7f242c1383f83e7a6e",
+   "bytes": 112527,
+   "rewritten": "the rented server's output folder and job id replaced by rented-server-output/ (a provenance path; this changes the file's sha256, see source_sha256)",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
   "content/courses/tiny-vlm/facts/from-tiny-to-real.json": {
    "source": "content/courses/tiny-vlm/facts/from-tiny-to-real.json",
    "sha256": "1fd202050e9c300b2521d2630a1914d0f02488b8e45fd110a513faab4fc1a844",
@@ -353,6 +623,78 @@
    "sha256": "767f3369e5c4ea7493cb8ca9e52eeb315ab41da3f6e830a0a8fef0bbe3c03d54",
    "bytes": 14346,
    "commit": "230b70d02545d7c4600c6299fba541e0f72db62f"
+  },
+  "docs/track1/tiny-vla/runs/p1/metrics.json": {
+   "source": "docs/track1/tiny-vla/runs/p1/metrics.json",
+   "sha256": "f782126aeb5171f6eb8afd6f2025b8aeb419a3c0f20f434d24fee357476f91be",
+   "bytes": 9056,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "docs/track1/tiny-vla/runs/p2/SHA256SUMS": {
+   "source": "docs/track1/tiny-vla/runs/p2/SHA256SUMS",
+   "sha256": "9c25e767170b3c9ae446e0e413744b49db08f20c09cb5ed3d000bdce62a76ab7",
+   "bytes": 6528,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "docs/track1/tiny-vla/runs/p2/metrics.json": {
+   "source": "docs/track1/tiny-vla/runs/p2/metrics.json",
+   "sha256": "58478ad8cd5a91d39608077d2caf11617da9af233476b628593ace524aa81657",
+   "bytes": 13962,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "docs/track1/tiny-vla/runs/p2/release/main/probe.json": {
+   "source": "docs/track1/tiny-vla/runs/p2/release/main/probe.json",
+   "sha256": "2cef39b249d75d99b299df3de0a65decc4e62a53cf0ea8873843f22d824bff52",
+   "bytes": 8706,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "docs/track1/tiny-vla/runs/p3/SHA256SUMS": {
+   "source": "docs/track1/tiny-vla/runs/p3/SHA256SUMS",
+   "sha256": "099ab773a33cdc23d8789a4a79bc9638095ffcc790c9623f99d730f9b1e4e823",
+   "bytes": 4815,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "docs/track1/tiny-vla/runs/p4/SHA256SUMS": {
+   "source": "docs/track1/tiny-vla/runs/p4/SHA256SUMS",
+   "sha256": "de83b9d3539df962e87769fcada0951dbbd674d141ddf1bbd7ac9ce37cc3a4de",
+   "bytes": 5340,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "docs/track1/tiny-vla/runs/p4/exam/flow_seed0.episodes.jsonl.gz": {
+   "source": "docs/track1/tiny-vla/runs/p4/exam/flow_seed0.episodes.jsonl.gz",
+   "sha256": "1fe23e1671ce8d54da962f786e93a3547aa834fb41a64c1bbad8f57e8999e4fc",
+   "bytes": 15979,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "docs/track1/tiny-vla/runs/p4/exam/flow_seed1.episodes.jsonl.gz": {
+   "source": "docs/track1/tiny-vla/runs/p4/exam/flow_seed1.episodes.jsonl.gz",
+   "sha256": "96986a634098a1d3c850148e505e9fd71753724bb52b5df903601d9852c32d55",
+   "bytes": 15610,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "docs/track1/tiny-vla/runs/p4/exam/flow_seed2.episodes.jsonl.gz": {
+   "source": "docs/track1/tiny-vla/runs/p4/exam/flow_seed2.episodes.jsonl.gz",
+   "sha256": "9df71cf5b919f2e1f04f45eac3516e6e7fa254e3897694bf755669cc97f8b260",
+   "bytes": 15753,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "docs/track1/tiny-vla/runs/p4/exam/squared_seed0.episodes.jsonl.gz": {
+   "source": "docs/track1/tiny-vla/runs/p4/exam/squared_seed0.episodes.jsonl.gz",
+   "sha256": "515b547a3b431c874ee801d17b0123e079cefcfe6861bd19102e2481b19b360a",
+   "bytes": 15939,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "docs/track1/tiny-vla/runs/p4/exam/squared_seed1.episodes.jsonl.gz": {
+   "source": "docs/track1/tiny-vla/runs/p4/exam/squared_seed1.episodes.jsonl.gz",
+   "sha256": "28fb6e0f205763f0d30113c37c31bbca194e0b4942d7befe73af83a6446a0945",
+   "bytes": 15604,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "docs/track1/tiny-vla/runs/p4/exam/squared_seed2.episodes.jsonl.gz": {
+   "source": "docs/track1/tiny-vla/runs/p4/exam/squared_seed2.episodes.jsonl.gz",
+   "sha256": "66f43cdae5e4efd420ce06b52e8649ae4a8c32808c91a3a3f82deec39dc0ec25",
+   "bytes": 15889,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
   },
   "src/specimen/tiny-vlm/lab/data/pope.json": {
    "source": "src/specimen/tiny-vlm/lab/data/pope.json",
@@ -1072,6 +1414,174 @@
    "sha256": "b6d4fbbde121acd18e3c514773740f272c5126a297881cd9e539677a356bfd2e",
    "bytes": 539
   },
+  "tiny-vla/README.md": {
+   "source": "content/courses/tiny-vla/notebooks/LABS-README.md",
+   "sha256": "7c0d2d9efb5db96b005ae09d0f0cb6993c56c3bc0e7e529be4b2dbe7075ef0b4",
+   "bytes": 7130,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A1-the-machine-that-refuses-to-let-go.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A1-the-machine-that-refuses-to-let-go.ipynb",
+   "sha256": "43e6cc4b18eaf752350f3e5a879c63dad14747d2a2557e35782d1b33d85ccb7f",
+   "bytes": 328346,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A10-moves-as-tokens.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A10-moves-as-tokens.ipynb",
+   "sha256": "f70a790192919fc8b3dbba769cd11ba7955ded6847420b0ec64af6731b590e60",
+   "bytes": 230714,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A11-the-missing-release.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A11-the-missing-release.ipynb",
+   "sha256": "65df214ffab9984e12671fb3d8083a5df17bc65daafd7cd6489dce9fc9b01122",
+   "bytes": 395520,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A12-from-noise-to-a-run-of-moves.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A12-from-noise-to-a-run-of-moves.ipynb",
+   "sha256": "cf7b546d0e5153d3d755ec659b6e95af26ccea67e476d10621ad80b0a1072793",
+   "bytes": 229885,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A12a-one-arrow-a-lesson.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A12a-one-arrow-a-lesson.ipynb",
+   "sha256": "1708d2e2b486a9a5c713f82d0578c08938a5c1092f10373af45db17b6ba09e93",
+   "bytes": 161912,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A13-the-action-expert-layer-by-layer.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A13-the-action-expert-layer-by-layer.ipynb",
+   "sha256": "f404a4fda27c1edd4ea6ac4ee4a9735d1ec65d48308dff97a632e30aeb91a081",
+   "bytes": 236612,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A14-flow-time-and-robot-time.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A14-flow-time-and-robot-time.ipynb",
+   "sha256": "15077a39c70760b28d46026dc82b1246a70a661dffc6d185837fb7e1a0330d13",
+   "bytes": 423661,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A14b-three-trainings-one-family-tree.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A14b-three-trainings-one-family-tree.ipynb",
+   "sha256": "6db72010c83849dbe77cd76939a0bfd5447331395cd42937bbb9891ed8e77024",
+   "bytes": 490932,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A15-the-live-loop-in-the-browser.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A15-the-live-loop-in-the-browser.ipynb",
+   "sha256": "36f4b1ac9bebf57102e1c1c99a8d53586c40fb2df9b103e7bf8ebbdf21b46ea8",
+   "bytes": 130728,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A16-the-exam.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A16-the-exam.ipynb",
+   "sha256": "17509874c94d611ee413af5a8d3de08bddcdc98687c656249a46dc9a47c423ce",
+   "bytes": 172176,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A17-smolvlas-eyes-and-language-part.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A17-smolvlas-eyes-and-language-part.ipynb",
+   "sha256": "5df8b6df4abf510df69e09076ce3717fca528d272da0597d95d646fdc1f1a84b",
+   "bytes": 207451,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A18-inside-its-action-expert.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A18-inside-its-action-expert.ipynb",
+   "sha256": "12a310f2c9398b1330091818dffaab0bdd2a348177c47d85162fedf464287eef",
+   "bytes": 92708,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A19-settings-that-bite.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A19-settings-that-bite.ipynb",
+   "sha256": "496ef57e6fe0cf6002d6da6cb5443a3c494a5466a84152a841ec51bc0f8a5553",
+   "bytes": 128757,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A2-from-pictures-and-words-to-actions.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A2-from-pictures-and-words-to-actions.ipynb",
+   "sha256": "3c67452e8f0f2cf5edcca859b332abc5ea0beedcd1b0ecf58f0070b64b6db5f0",
+   "bytes": 120646,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A20-the-family-map.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A20-the-family-map.ipynb",
+   "sha256": "9c21f7ebd9f3c60695a8c72b7268db497415df9c846e3f4213aab4c40cd62190",
+   "bytes": 174241,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A21-fine-tune-a-real-one.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A21-fine-tune-a-real-one.ipynb",
+   "sha256": "45fc6f1a4e26160e180b999ddad9ef08afc2ff083df4b994ff561f99d65c31c6",
+   "bytes": 471952,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A3-build-the-badge-bench.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A3-build-the-badge-bench.ipynb",
+   "sha256": "8f84dd82b35914778b7fc3e0db393427e3ed5b5cb2d9c7b850bbc2d685f57d9b",
+   "bytes": 185827,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A4-record-the-demonstrator.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A4-record-the-demonstrator.ipynb",
+   "sha256": "2e836d48f29ae6eb23a93071b0f1fa280236ad8a52a2ea78aa353b6c04589014",
+   "bytes": 382604,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A5-pixels-to-tokens.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A5-pixels-to-tokens.ipynb",
+   "sha256": "30c23b0909c25c6d22fffda1947195dd1178310ab0551405f21195b4eec3b81e",
+   "bytes": 118401,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A5a-three-ways-in-one-row.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A5a-three-ways-in-one-row.ipynb",
+   "sha256": "a213352d687eb4403b80ad6b0fb31051e7c779dd4bb5231960eb1fd688693269",
+   "bytes": 185784,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A5c-old-plus-update.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A5c-old-plus-update.ipynb",
+   "sha256": "b8fa6fcd971d7cc3f084e85b7acdfdf007502a5cfef91f428eded22fd07f5229",
+   "bytes": 136854,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A6-tie-the-words-to-a-badge-and-a-tray.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A6-tie-the-words-to-a-badge-and-a-tray.ipynb",
+   "sha256": "f043f1a50e16b3b8fb87553fa76f119b914e497589372c283d8f9edc86d4853f",
+   "bytes": 291355,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A6b-change-a-learned-number.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A6b-change-a-learned-number.ipynb",
+   "sha256": "6e451de57731108a9ebbd036d95c583ed1a4279cb2433db3ef6a2ec8f582ea67",
+   "bytes": 293387,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A7-teach-it-to-point.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A7-teach-it-to-point.ipynb",
+   "sha256": "e153660eaf79c8ea783a5161dd3cd4311d7281ba38d3908043e241baffc1d4c8",
+   "bytes": 380265,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A8-give-it-a-body.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A8-give-it-a-body.ipynb",
+   "sha256": "cbb1188912d9d3137585196ae7d1c3512c0b48d7d5c0b998d4eb1cd6573e7105",
+   "bytes": 229536,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/A9-predict-eight-moves-directly.ipynb": {
+   "source": "content/courses/tiny-vla/notebooks/A9-predict-eight-moves-directly.ipynb",
+   "sha256": "51328710ed5ab3d592b35883111355735684e0436e3b0bf7d9ebcb9fa127e83a",
+   "bytes": 228310,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "tiny-vla/notebooks/requirements.txt": {
+   "source": "content/courses/tiny-vla/notebooks/requirements.txt",
+   "sha256": "82c327d98dca8bdabfac07433d4766aaa20050401ae7a980b2a24b05bcc53d9c",
+   "bytes": 626,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
   "tiny-vlm/notebooks/V1-what-a-vlm-does.ipynb": {
    "source": "content/courses/tiny-vlm/notebooks/V1-what-a-vlm-does.ipynb",
    "sha256": "b8070f394c97f057ff35ac8dad9b7c1c8579bf775b2ed640fd33ffbd17990e9d",
@@ -1488,6 +1998,234 @@
    "sha256": "c58ade52176c496c97545a79ea88d10a604e51f22cf65ae6dcdd9ac0089d9d6e",
    "bytes": 5150,
    "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_vla/bench.py": {
+   "source": "training/tiny_vla/bench.py",
+   "sha256": "ad0666749994458cdb33581a957fbb7d119d672c88c6e92dcd6d9df4eac2d156",
+   "bytes": 21139,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/PROOFS.md": {
+   "source": "training/tiny_vla/capstone/PROOFS.md",
+   "source_sha256": "8640bbb811082a05e09127b44857f05bccbb3d5e1394b7e7b2f1408117a18936",
+   "sha256": "2fdca2d1c8c6995fa429e247c3932cb7386d8a9351d46a9b767aea6b117bc22e",
+   "bytes": 9653,
+   "rewritten": "the rented server's output folder and job id replaced by rented-server-output/ (a provenance path; this changes the file's sha256, see source_sha256); the kit's data area paths (the course machine's home folder dropped); the record's fingerprint is kept in MANIFEST.json",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/README.md": {
+   "source": "training/tiny_vla/capstone/README.md",
+   "source_sha256": "5f6fd6a0e0d64fe163f533bd604284393f96fcd778c37c527db681ca781a7a96",
+   "sha256": "3935278c01b253d3955e9a0486cd3462f7f9fc326462cb131dd6da10a24be9b0",
+   "bytes": 7996,
+   "rewritten": "the kit's data area and worktree paths (the course machine's home folder dropped); the record's fingerprint is kept in MANIFEST.json",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/check_checkpoint.py": {
+   "source": "training/tiny_vla/capstone/check_checkpoint.py",
+   "sha256": "d66c305ef5f95376d6f036499a6a3912c8d75e59f4876f86ca37fb41be9f6223",
+   "bytes": 4290,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/evaluate.py": {
+   "source": "training/tiny_vla/capstone/evaluate.py",
+   "source_sha256": "c895a260b2ec52bd0d8706fe487300d1263f4fd16fc35e5950db76077cd2ba3f",
+   "sha256": "37cacccec7681ff9d55e6dd31b3928f6d63e983a872b7f82d1747eba6adbd2a5",
+   "bytes": 13570,
+   "rewritten": "the rented server's output folder and job id replaced by rented-server-output/ (a provenance path; this changes the file's sha256, see source_sha256)",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/fetch.py": {
+   "source": "training/tiny_vla/capstone/fetch.py",
+   "sha256": "3c220934e1af1a78a0269374c3eba7225ccdddb2e262c2c30437744c614a4706",
+   "bytes": 4267,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/finetune.sh": {
+   "source": "training/tiny_vla/capstone/finetune.sh",
+   "source_sha256": "65672423e17ae3d8a3c5e0153136f0a568da85e354c0895f71aeaafe0d0f5139",
+   "sha256": "8b37df1757e3c3eea8b5899717e8b714aab333027d34bd4a2c7acd6ca49acb62",
+   "bytes": 7568,
+   "rewritten": "the kit's data area path (the course machine's home folder dropped); the record's fingerprint is kept in MANIFEST.json",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/kit.py": {
+   "source": "training/tiny_vla/capstone/kit.py",
+   "source_sha256": "90f837018ad81ecea193db629ee33f4b2c1ebf3c3ec1669a3fbe1c015eaf8905",
+   "sha256": "0187b4f22cc78d8b11868e41344611e0efcf434e2cd574b288dc0d7c456700cb",
+   "bytes": 12849,
+   "rewritten": "the kit's default data area (the course machine's home folder dropped, so it reads relative to it); the record's fingerprint is kept in MANIFEST.json",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/load_report.py": {
+   "source": "training/tiny_vla/capstone/load_report.py",
+   "sha256": "e971499ea742445417ade465e1eaa305ddf07c9ba2adf3d6c7a90d97043f4fe7",
+   "bytes": 14319,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/make_bundle.sh": {
+   "source": "training/tiny_vla/capstone/make_bundle.sh",
+   "source_sha256": "3928b8cb7b3c91c59b6e8b37d39d9ca7a2dc65b17d39589f5cfcaf2d5e56759d",
+   "sha256": "f71feda5173ae25924b9d9f5dbf115157852ef9fd6f41cdff8751cff9bdc1496",
+   "bytes": 4363,
+   "rewritten": "the kit's data area path (the course machine's home folder dropped); the record's fingerprint is kept in MANIFEST.json",
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/make_dataset.py": {
+   "source": "training/tiny_vla/capstone/make_dataset.py",
+   "sha256": "e3c9a1e6b40cb1a7bb35a15e112b3ddf5593aa51f9f166af26b6e35d1428042d",
+   "bytes": 12155,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/pins.json": {
+   "source": "training/tiny_vla/capstone/pins.json",
+   "sha256": "7e0bce03d42e762d0b44e2a6a565cd5eb4dcfd0b8da448d58b04273e72e0e86b",
+   "bytes": 1505,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/record_n21.py": {
+   "source": "training/tiny_vla/capstone/record_n21.py",
+   "sha256": "7a90afdbad7c30ecfd1453ec9e3863f41c45647056ee3fa047c4aec6c477465c",
+   "bytes": 10520,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/rent_run.sh": {
+   "source": "training/tiny_vla/capstone/rent_run.sh",
+   "sha256": "5ccaf28175ec6f03ef80760cd0db96c78c71f73cddd7095576a31acb02ca1dbc",
+   "bytes": 9887,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/capstone/who_changed.py": {
+   "source": "training/tiny_vla/capstone/who_changed.py",
+   "sha256": "0220a58944ba46a4e0cf6090fdb9717fd0bae8ae4d1235df5f7d164bef544a28",
+   "bytes": 5560,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/data.py": {
+   "source": "training/tiny_vla/data.py",
+   "sha256": "6383818db5a32c847b079cca8036a80378c127daa068ffea1af623c2eb6b3007",
+   "bytes": 15675,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/demonstrator.py": {
+   "source": "training/tiny_vla/demonstrator.py",
+   "sha256": "5371b75a2c5a2f2aab4eb166657ad8e79cf9e2fc794fb48297054a82e3de4e44",
+   "bytes": 7621,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/exam/SHA256SUMS": {
+   "source": "training/tiny_vla/exam/SHA256SUMS",
+   "sha256": "5513b2f6a4176eab042dddd0e0d7e205b25739cc8d679c682d319c797adfc71f",
+   "bytes": 77,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/exam/exam.jsonl": {
+   "source": "training/tiny_vla/exam/exam.jsonl",
+   "sha256": "ac0ad3e481e79e42a8a3448692ba0e15ff040ef131496470fb47d6945a4170fd",
+   "bytes": 221275,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/exam_run.py": {
+   "source": "training/tiny_vla/exam_run.py",
+   "sha256": "1ad2b2e70f747943510f50257b864ee16605dac96933c46e2785be6a9fd2c19a",
+   "bytes": 33699,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/expert.py": {
+   "source": "training/tiny_vla/expert.py",
+   "sha256": "90a270bd59aad9bf81096c8ed7bb4a681e0b29859695dae07b9bf9f590f68e7c",
+   "bytes": 9896,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/export_onnx.py": {
+   "source": "training/tiny_vla/export_onnx.py",
+   "sha256": "d97bcf27f374c9dee6ef29de983969a35820e5bb153bf1ce577ea0d5aea12639",
+   "bytes": 26994,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/flow.py": {
+   "source": "training/tiny_vla/flow.py",
+   "sha256": "ccfba00f25c438cb3b704608ed784434b7151038916681cad42bbcdbee7b81a5",
+   "bytes": 2961,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/heads.py": {
+   "source": "training/tiny_vla/heads.py",
+   "sha256": "47eb629a71bdcc955414484b7320661e0eb320c198ae097c82c31d5d1fdc8a92",
+   "bytes": 12504,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/jobs/release_predictions.json": {
+   "source": "training/tiny_vla/jobs/release_predictions.json",
+   "sha256": "f5c02a6a356334d32c6591cba49b1dc77b5f3fda1a01769e61825e5a0b46414b",
+   "bytes": 3991,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/manifests/MANIFEST.json": {
+   "source": "training/tiny_vla/manifests/MANIFEST.json",
+   "sha256": "9140bbc32839d6ed747bbf03adc53d22397a1d4b99a7cd820a7d7d63cb60b88f",
+   "bytes": 1139,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/manifests/demos.npz": {
+   "source": "training/tiny_vla/manifests/demos.npz",
+   "sha256": "88c20bfe762bfce1570f9893f91dd10a50ac4b5d5c5ff1c8b1bfbca0ad6fb82a",
+   "bytes": 798562,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/manifests/pointing.npz": {
+   "source": "training/tiny_vla/manifests/pointing.npz",
+   "sha256": "9ba8118c214485254e61ec7455ae82517e4fb5e6444b926b536a767a739619ec",
+   "bytes": 1630510,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/model.py": {
+   "source": "training/tiny_vla/model.py",
+   "sha256": "b3f5e009ddceabc510f0cdcb0df24e7a5b49d7b054a5bc3a8ce48cacd16e9220",
+   "bytes": 15948,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/pointing.py": {
+   "source": "training/tiny_vla/pointing.py",
+   "sha256": "12c3124d8134a01ede471ad8ec5342ce67d238c07068268dffe3c41e1082945c",
+   "bytes": 6485,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/release.py": {
+   "source": "training/tiny_vla/release.py",
+   "sha256": "f24eb91120cad089fe36f854faeef5e792be9ff8529b81954e87eacc416a4702",
+   "bytes": 19926,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/render.py": {
+   "source": "training/tiny_vla/render.py",
+   "sha256": "c36162c3c3db5446b82b2aed116f5e6083bdf60c6a0c008bce5de6be4a180ee1",
+   "bytes": 20216,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/splits.py": {
+   "source": "training/tiny_vla/splits.py",
+   "sha256": "068dd37206a39f4fbec13d0568bac85edd35477b7ee93c0253fe2124d7c2b9fb",
+   "bytes": 12455,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/sprites.json": {
+   "source": "training/tiny_vla/sprites.json",
+   "sha256": "017fa14ece68babdcd1040edf5cd9b9d92942accd8ac9fd2de3976f489652fb4",
+   "bytes": 20158,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/train.py": {
+   "source": "training/tiny_vla/train.py",
+   "sha256": "9655d4e671bda8dcef27949f345e7998c48f86cd95f609b8cf458a8c8c8ca26b",
+   "bytes": 28803,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+  },
+  "training/tiny_vla/words.py": {
+   "source": "training/tiny_vla/words.py",
+   "sha256": "59a4b4979e15d697a02540009d6ae7487144b09af7dce1a87b8eb24263ab24d4",
+   "bytes": 3669,
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
   },
   "training/tiny_vlm/__init__.py": {
    "source": "training/tiny_vlm/__init__.py",
@@ -20344,6 +21082,11 @@
    "commit": "b796ffa77ab28a24936e118db4e186381fe284c9",
    "files": 109,
    "how": "tools/labs/publish.py --only tiny-moe; each Tiny MoE entry names its course commit"
+  },
+  "tiny-vla": {
+   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960",
+   "files": 119,
+   "how": "tools/labs/publish.py --only tiny-vla; each Tiny VLA entry names its course commit"
   }
  }
 }

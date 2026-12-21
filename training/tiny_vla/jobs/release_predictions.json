@@ -1,0 +1,51 @@
+{
+  "what": "The release experiment's predictions, written before any training (SPEC section 8). release.py reads this file, records its sha256, and compares every result with it. Nothing here may change after the first release run.",
+  "written": "2026-12-17, lane B, before any model was trained",
+  "dataset": "A SEPARATE diagnostic dataset (the release set), never part of bench training. The magnet holds the named badge, still, exactly over the named tray's centre. The three frames are identical, and so is every other input. Motion zero, no disturbance.",
+  "coding": "Slots are counted from 1. 'open' = 1 means the magnet is OFF (it lets go). In data.py's actions the magnet column is 1 = on, so open-pattern 00111111 is magnet column 1,1,0,0,0,0,0,0. In the model's scale the magnet is on = +1, off = -1, so open fraction = (1 - value) / 2.",
+  "label_chunks_open": ["00111111", "01111111", "11111111"],
+  "spec_predictions": {
+    "source": "SPEC section 8, verbatim in meaning",
+    "first_three_slots_open": {
+      "l1": [0, 1, 1],
+      "squared": [0.3333333333, 0.6666666667, 1],
+      "tokens_likely": [0, 1, 1],
+      "tokens_sampled_marginals": [0.3333333333, 0.6666666667, 1]
+    },
+    "tokens_sampled_can_give_101": true,
+    "flow_ideal_patterns": {"001": 0.3333333333, "011": 0.3333333333, "111": 0.3333333333, "101": 0},
+    "replan_every_command": "traps l1, squared and tokens_likely for ever",
+    "replan_after_2_or_more": "frees them",
+    "mean_release_tick_replan_every_tick": {"tokens_sampled": 3.0, "flow": 3.0}
+  },
+  "derived_predictions": {
+    "source": "lane B arithmetic from the spec's ideal heads (exact fractions); labelled as derived, not as the spec's",
+    "first_plan_pattern_probabilities": {
+      "tokens_sampled": {"000": 0, "001": 0.2222222222, "010": 0, "011": 0.4444444444, "100": 0, "101": 0.1111111111, "110": 0, "111": 0.2222222222},
+      "flow": {"001": 0.3333333333, "011": 0.3333333333, "111": 0.3333333333, "other": 0},
+      "deterministic_executed": "l1, squared, tokens_likely and tokens_expected all execute 011 (tokens_expected's magnet value is 2*p_on - 1 = +1/3, -1/3, -1)"
+    },
+    "release_tick_by_commands_carried_out": {
+      "note": "tick counted from 1; 'never' = not released within the probe horizon",
+      "l1":             {"1": "never", "2": 2, "4": 2, "8": 2},
+      "squared":        {"1": "never", "2": 2, "4": 2, "8": 2},
+      "tokens_likely":  {"1": "never", "2": 2, "4": 2, "8": 2},
+      "tokens_expected":{"1": "never", "2": 2, "4": 2, "8": 2},
+      "tokens_sampled_mean": {"1": 3.0, "2": 2.1428571429, "4": 1.8888888889, "8": 1.8888888889},
+      "flow_mean":           {"1": 3.0, "2": 2.5, "4": 2.0, "8": 2.0}
+    },
+    "controls": {
+      "countdown_lamp": "the lamp shows 2, 1, 0 on the three frames and counts down while the magnet holds; label 00111111 at 2, 01111111 at 1, 11111111 at 0. Every head and decode releases at tick 3, whatever the number of commands carried out; no 101.",
+      "immediate_release": "every label is 11111111. Every head and decode releases at tick 1."
+    }
+  },
+  "decision_rules": {
+    "note": "fixed before training; release.py applies them and prints APPEARS or DOES NOT APPEAR per row. If a row does not appear, the report says so.",
+    "probe_horizon_ticks": 30,
+    "deterministic_trap": "for l1, squared, tokens_likely, tokens_expected: replanning every command, at least 95% of probes never release; carrying out 2, at least 95% release at tick 2",
+    "stochastic_release": "for tokens_sampled and flow, replanning every command: mean release tick in [2.5, 3.5] and at most 5% never release",
+    "squared_values": "squared's first three magnet outputs, as open fractions, within 0.1 of 1/3, 2/3, 1",
+    "pattern_101": "flow's first plans show 101 in at most 3% of samples; tokens_sampled shows it in 1/9 +- 0.05",
+    "controls": "countdown: at least 95% of probes of every row release at tick 3; immediate: at least 95% release at tick 1"
+  }
+}

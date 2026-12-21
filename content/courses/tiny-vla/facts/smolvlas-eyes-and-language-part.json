@@ -1,0 +1,575 @@
+{
+ "course": "tiny-vla",
+ "generatedBy": "python -B content/courses/tiny-vla/facts/make_facts.py --write (do not edit)",
+ "module": {
+  "n": 17,
+  "id": "smolvlas-eyes-and-language-part",
+  "title": "SmolVLA's eyes and language part"
+ },
+ "values": {
+  "model.config": {
+   "value": {
+    "size": "small",
+    "grid": 12,
+    "patches": 144,
+    "patch_size": 8,
+    "patch_numbers": 192,
+    "words": 16,
+    "prefix_tokens": 162,
+    "where_index": 161,
+    "width": 192,
+    "heads": 6,
+    "head_width": 32,
+    "depth": 6,
+    "mark_after": 3,
+    "expert_width": 128,
+    "horizon": 8
+   },
+   "source": {
+    "recompute": "trunk_config",
+    "reads": [
+     "training/tiny_vla/model.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.config"
+   }
+  },
+  "model.parameters": {
+   "value": {
+    "trunk": 2868296,
+    "l1": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "squared": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    },
+    "tokens": {
+     "expert": 2046848,
+     "last_layer": 2580,
+     "policy": 4917724
+    },
+    "flow": {
+     "expert": 2046848,
+     "last_layer": 387,
+     "policy": 4915531
+    }
+   },
+   "source": {
+    "recompute": "parameters",
+    "reads": [
+     "training/tiny_vla/model.py",
+     "training/tiny_vla/expert.py",
+     "training/tiny_vla/heads.py"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show model.parameters"
+   }
+  },
+  "smolvla.pin": {
+   "value": {
+    "repository": "huggingface/lerobot",
+    "commit": "97683c4d08f458efd27f6fa67425fddfed0ca6c3",
+    "short_names": {
+     "cfg": "src/lerobot/policies/smolvla/configuration_smolvla.py",
+     "mod": "src/lerobot/policies/smolvla/modeling_smolvla.py",
+     "smv": "src/lerobot/policies/smolvla/smolvlm_with_expert.py",
+     "proc": "src/lerobot/policies/smolvla/processor_smolvla.py",
+     "fm": "src/lerobot/policies/common/flow_matching.py",
+     "vla": "src/lerobot/policies/common/vla_utils.py"
+    },
+    "weights_header": "lerobot/smolvla_base model.safetensors, header only (73,056 bytes, read by range request in R9)",
+    "paper": "arXiv 2506.01844"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/smolvla.json",
+    "field": "pin",
+    "sha256": "fbd156ce29dd887ff85a0d25ac7b9e12c655bdff6577446757436cfc49be6a32"
+   }
+  },
+  "smolvla.picture": {
+   "value": {
+    "size": 512,
+    "patch": 16,
+    "patches": 1024,
+    "grid": 32,
+    "fold": 4,
+    "tokens": 64,
+    "patch_numbers": 768,
+    "folded_numbers": 12288,
+    "token_width": 960,
+    "source": "cfg:45 and mod:403-410 (resize to 512 x 512, padding left and top, vla:218-241); header: patch embedding [768, 3, 16, 16], position table 1,024 rows, connector [960, 12288]; paper Sec 3.1 ('64 tokens per frame'). The fold factor 4 is inferred from shapes: the shuffle code lives in the transformers package and was not read (R9 sections 3 and 11)."
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/smolvla.json",
+    "field": "picture",
+    "sha256": "fbd156ce29dd887ff85a0d25ac7b9e12c655bdff6577446757436cfc49be6a32"
+   }
+  },
+  "smolvla.cameras": {
+   "value": {
+    "base_config": 3,
+    "at_least": 1,
+    "missing_add_tokens": 0,
+    "source": "base config input_features camera1 to camera3; mod:391-397, mod:366-369 (at least one); cfg:49 empty_cameras 0 and mod:426-432 (a missing camera adds no tokens)"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/smolvla.json",
+    "field": "cameras",
+    "sha256": "fbd156ce29dd887ff85a0d25ac7b9e12c655bdff6577446757436cfc49be6a32"
+   }
+  },
+  "smolvla.words": {
+   "value": {
+    "places": 48,
+    "padded_in_base": "max_length",
+    "code_default": "longest",
+    "source": "cfg:60 tokenizer_max_length 48; proc:69-74; base config pad_language_to max_length; cfg:94 default longest"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/smolvla.json",
+    "field": "words",
+    "sha256": "fbd156ce29dd887ff85a0d25ac7b9e12c655bdff6577446757436cfc49be6a32"
+   }
+  },
+  "smolvla.state": {
+   "value": {
+    "numbers": 32,
+    "robot_numbers": 6,
+    "tokens": 1,
+    "scaling": "MEAN_STD from a saved statistics file",
+    "source": "mod:462-466 and cfg:41 (zero-padded to 32); mod:561-563 (one linear layer 32 to 960); mod:671-673 (one token after the words); base config (6 state values); cfg:35 and proc:76 (MEAN_STD)"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/smolvla.json",
+    "field": "state",
+    "sha256": "fbd156ce29dd887ff85a0d25ac7b9e12c655bdff6577446757436cfc49be6a32"
+   }
+  },
+  "smolvla.vlm": {
+   "value": {
+    "name": "SmolVLM2-500M-Video-Instruct",
+    "layers_kept": 16,
+    "layers_of": 32,
+    "width": 960,
+    "mlp": 2560,
+    "q_width": 960,
+    "kv_width": 320,
+    "vocabulary": 49280,
+    "source": "cfg:85, cfg:97, smv:106-108 (first 16 text layers); header (text layers 0 to 15 stored; MLP [2560, 960]); paper Sec 3.1 and 4.3 ('first 16 layers'). q and kv widths and the vocabulary are read from the header's sums by smolvla_shapes, not stated in R9's text.",
+    "last_output_discarded": "mod:802 and smv:515-523: the last layer and the final norm run, their output is thrown away; only each layer's keys and values are used"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/smolvla.json",
+    "field": "vlm",
+    "sha256": "fbd156ce29dd887ff85a0d25ac7b9e12c655bdff6577446757436cfc49be6a32"
+   }
+  },
+  "smolvla.vision": {
+   "value": {
+    "name": "SigLIP",
+    "layers": 12,
+    "width": 768,
+    "mlp": 3072,
+    "source": "mod:387 (named in a comment); header (12 layers, width 768). The MLP width 3,072 is read from the header's sum by smolvla_shapes."
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/facts/records/smolvla.json",
+    "field": "vision",
+    "sha256": "fbd156ce29dd887ff85a0d25ac7b9e12c655bdff6577446757436cfc49be6a32"
+   }
+  },
+  "smolvla.parameters": {
+   "value": {
+    "per_part": {
+     "vision": 86433024,
+     "connector": 11796480,
+     "embeddings": 47308800,
+     "text_layers": 157317120,
+     "final_norm": 960,
+     "lm_head": 47308800,
+     "expert_layers": 98245120,
+     "expert_norm": 720,
+     "state_proj": 31680,
+     "action_and_time": 1603472
+    },
+    "stored": 450046176,
+    "used": 402737376,
+    "trained": 99880992,
+    "frozen_used": 302856384,
+    "trained_share_of_stored": 0.2219,
+    "cache_numbers_per_token": 10240,
+    "siglip_layer": 7087872,
+    "text_layer": 9832320
+   },
+   "source": {
+    "recompute": "smolvla_shapes",
+    "reads": [
+     "content/courses/tiny-vla/facts/records/smolvla.json"
+    ],
+    "command": "python -B content/courses/tiny-vla/facts/make_facts.py --show smolvla.parameters"
+   }
+  },
+  "m17.pinned": {
+   "value": {
+    "repository": "huggingface/lerobot",
+    "commit": "97683c4d08f458efd27f6fa67425fddfed0ca6c3",
+    "file": "src/lerobot/policies/common/vla_utils.py",
+    "url": "https://raw.githubusercontent.com/huggingface/lerobot/97683c4d08f458efd27f6fa67425fddfed0ca6c3/src/lerobot/policies/common/vla_utils.py",
+    "file_sha256": "88efbc82314a0ffd826f4693ff42fc580a5385424370b271351e2674cf0e33cb",
+    "functions": {
+     "make_att_2d_masks": {
+      "lines": [
+       60,
+       89
+      ],
+      "source_sha256": "c97c14595d1a61ec6a10957df73741774dc76504555e9018dc002494bc2b515c"
+     },
+     "resize_with_pad": {
+      "lines": [
+       218,
+       242
+      ],
+      "source_sha256": "86ee0ef496dc6917f085deb9332d5b002a5c468ff3807df5d1014b31afbbf72e"
+     }
+    },
+    "copied_by": "video/courses/tiny_vla/recorders/smolvla_pin.py (verbatim; verify() compares)"
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/m17.json",
+    "field": "pinned_code",
+    "sha256": "55181c647885f2124957ff7c54e898b11d21dd85eb146563e49e53e05fde07a5"
+   }
+  },
+  "m17.layout": {
+   "value": {
+    "rule": "module 2's layout at tick 0, read from recordings/m02.json",
+    "check": "1",
+    "index": 23,
+    "kinds": [
+     3,
+     7,
+     1,
+     5
+    ],
+    "names": [
+     "coral triangle",
+     "cobalt triangle",
+     "coral disc",
+     "cobalt disc"
+    ],
+    "badges": [
+     [
+      38,
+      85
+     ],
+     [
+      57,
+      42
+     ],
+     [
+      13,
+      10
+     ],
+     [
+      14,
+      66
+     ]
+    ],
+    "trays": [
+     [
+      28,
+      39
+     ],
+     [
+      78,
+      70
+     ]
+    ],
+    "magnet": [
+     36,
+     68
+    ]
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/m17.json",
+    "field": "layout",
+    "sha256": "55181c647885f2124957ff7c54e898b11d21dd85eb146563e49e53e05fde07a5"
+   }
+  },
+  "m17.pictures": {
+   "value": {
+    "square": {
+     "what": "our camera's own picture, 96 x 96",
+     "in": [
+      96,
+      96
+     ],
+     "resized": [
+      512,
+      512
+     ],
+     "padding": {
+      "top": 0,
+      "left": 0,
+      "right": 0,
+      "bottom": 0
+     },
+     "padding_value": "black: 0 before x 2 - 1, so -1 as the encoder sees it",
+     "bench_pixels_per_patch": 3.0,
+     "patches": 1024,
+     "patches_all_padding": 0,
+     "tokens": 64,
+     "tokens_all_padding": 0,
+     "patch_padding_rows": [
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000"
+     ],
+     "token_padding_rows": [
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "out_shape": [
+      3,
+      512,
+      512
+     ],
+     "out_range": [
+      -0.8552,
+      0.9608
+     ],
+     "out_sha256": "7eef6ec4d4fce8057970e3cd80125b7c16b5157bbcb4dec3ebdcf9882630746a",
+     "camera": "m17-square-512.png",
+     "crop": {
+      "rows": [
+       0,
+       95
+      ],
+      "columns": [
+       0,
+       95
+      ]
+     }
+    },
+    "landscape": {
+     "what": "a crop made for the film: rows 12 to 83, 96 wide x 72 tall",
+     "in": [
+      96,
+      72
+     ],
+     "resized": [
+      512,
+      384
+     ],
+     "padding": {
+      "top": 128,
+      "left": 0,
+      "right": 0,
+      "bottom": 0
+     },
+     "padding_value": "black: 0 before x 2 - 1, so -1 as the encoder sees it",
+     "bench_pixels_per_patch": 3.0,
+     "patches": 1024,
+     "patches_all_padding": 256,
+     "tokens": 64,
+     "tokens_all_padding": 16,
+     "patch_padding_rows": [
+      "11111111111111111111111111111111",
+      "11111111111111111111111111111111",
+      "11111111111111111111111111111111",
+      "11111111111111111111111111111111",
+      "11111111111111111111111111111111",
+      "11111111111111111111111111111111",
+      "11111111111111111111111111111111",
+      "11111111111111111111111111111111",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000",
+      "00000000000000000000000000000000"
+     ],
+     "token_padding_rows": [
+      "11111111",
+      "11111111",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000",
+      "00000000"
+     ],
+     "out_shape": [
+      3,
+      512,
+      512
+     ],
+     "out_range": [
+      -1.0,
+      0.9301
+     ],
+     "out_sha256": "75030087329560a7e3dadf3526de1d9e913a02b29aa637a575fc5ef2694c944b",
+     "camera": "m17-landscape-512.png",
+     "crop": {
+      "rows": [
+       12,
+       83
+      ],
+      "columns": [
+       0,
+       95
+      ]
+     }
+    },
+    "portrait": {
+     "what": "a crop made for the film: columns 12 to 83, 72 wide x 96 tall",
+     "in": [
+      72,
+      96
+     ],
+     "resized": [
+      384,
+      512
+     ],
+     "padding": {
+      "top": 0,
+      "left": 128,
+      "right": 0,
+      "bottom": 0
+     },
+     "padding_value": "black: 0 before x 2 - 1, so -1 as the encoder sees it",
+     "bench_pixels_per_patch": 3.0,
+     "patches": 1024,
+     "patches_all_padding": 256,
+     "tokens": 64,
+     "tokens_all_padding": 16,
+     "patch_padding_rows": [
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000",
+      "11111111000000000000000000000000"
+     ],
+     "token_padding_rows": [
+      "11000000",
+      "11000000",
+      "11000000",
+      "11000000",
+      "11000000",
+      "11000000",
+      "11000000",
+      "11000000"
+     ],
+     "out_shape": [
+      3,
+      512,
+      512
+     ],
+     "out_range": [
+      -1.0,
+      0.9608
+     ],
+     "out_sha256": "6fe74db452b3a73c1349709aaa5249aabbaa60a50730699428f846690bf07d82",
+     "camera": "m17-portrait-512.png",
+     "crop": {
+      "rows": [
+       0,
+       95
+      ],
+      "columns": [
+       12,
+       83
+      ]
+     }
+    }
+   },
+   "source": {
+    "record": "content/courses/tiny-vla/recordings/m17.json",
+    "field": "pictures",
+    "sha256": "55181c647885f2124957ff7c54e898b11d21dd85eb146563e49e53e05fde07a5"
+   }
+  }
+ }
+}
