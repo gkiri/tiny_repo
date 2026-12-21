@@ -500,9 +500,9 @@
   },
   "content/courses/tiny-vla/notebooks/vlamodel.py": {
    "source": "content/courses/tiny-vla/notebooks/vlamodel.py",
-   "sha256": "6040be0d21198773cc47aa8309c0b42baa786468ed08b2b280ca9873a35ef89e",
-   "bytes": 8163,
-   "commit": "ea015e2675ec0866f61cdad20b44dfc2fd900960"
+   "sha256": "f94d2835ec0a1de31a860df0209230028db641279403f9cb1e21799329f877a3",
+   "bytes": 8472,
+   "commit": "8299b745794764b3875020b440d194ca7ea7c4f0"
   },
   "content/courses/tiny-vla/recordings/m02.json": {
    "source": "content/courses/tiny-vla/recordings/m02.json",

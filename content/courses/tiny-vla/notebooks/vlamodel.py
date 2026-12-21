@@ -108,7 +108,9 @@ def path_of(name):
         if os.path.exists(path):
             if sha256(path) != want:
                 raise SystemExit(f"{path} is not the recorded file (sha256 should start {want[:12]})")
-            return path
+            if os.path.dirname(path) == weights_dir() and not os.environ.get("TINY_VLA_WEIGHTS"):
+                os.environ["TINY_VLA_WEIGHTS"] = weights_dir()     # kept from an earlier download: the notebook's own
+            return path                                            # lookups read this folder, as after a fresh one
     return fetch(name, want)
 
 
