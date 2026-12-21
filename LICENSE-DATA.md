@@ -73,7 +73,9 @@ Additional change: append 4500 unused drawings per class to training; preserve h
   model), drawings from the Quick, Draw! Dataset (Google, Inc., CC BY 4.0; see the Tiny ViT section) and tunes from
   IrishMAN (`sander-wood/irishman` on the Hugging Face Hub, MIT).
 - `tiny-moe/data/` holds rows of that data as token numbers, for X9: the rows of the first 1,200 training steps in the
-  order the course's run read them, and the whole held-back split. `content/courses/tiny-moe/notebooks/data/` holds small
+  order the course's run read them, and the whole held-back split. The release `tiny-moe-rows-v1` holds the rows of all
+  11,926 steps the same way (`training/tiny_moe/rows-release.json` lists its files), under the same sources and
+  licences. `content/courses/tiny-moe/notebooks/data/` holds small
   pieces of it for the other notebooks (a few held-back rows, scenes, doodles and tunes; its `fixtures.json` names each
   source and licence), beside the course's own records and measurements.
 - The weights the notebooks download (the release `tiny-moe-weights-v1`, its sha256 in

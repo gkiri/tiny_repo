@@ -1,0 +1,94 @@
+{
+ "what": "The rows of Troupe's whole training run, for X9 (train your own Troupe): 16 assets of a release of the public labs repository. X9-train-your-own.ipynb downloads them in its section 2 when QUICK = False; the quick run needs none of them.",
+ "repo": "gkiri/tiny_repo",
+ "tag": "tiny-moe-rows-v1",
+ "url": "https://github.com/gkiri/tiny_repo/releases/download/tiny-moe-rows-v1/",
+ "steps": 11926,
+ "rows_per_step": 64,
+ "rows": 763264,
+ "parts": 8,
+ "bytes": 373511249,
+ "is": "the rows of all 11,926 steps of the course's run (seed 1) in the order it read them (train.py's row_order(seed 1, epoch 0)), cut into 8 parts of whole steps; full.tokens.<n> holds each position's token id (uint16), full.doc.<n> its document's number in the row (uint8). Part 1 starts with the quick run's 76,800 rows (tiny-moe/data/quick.*.npy.gz). Written by content/courses/tiny-moe/notebooks/make_x9_labs.py --full (gzip level 9, no name or time in the header) and checked row by row against the run's own train files before the upload.",
+ "files": {
+  "full.tokens.1.npy.gz": {
+   "bytes": 46355944,
+   "sha256": "d743523010ede33cca16581d816939f716aa92fd2f3628dbc5f11b232fbd77c8",
+   "rows": 95424
+  },
+  "full.doc.1.npy.gz": {
+   "bytes": 372263,
+   "sha256": "35c01358d816d031b0e2126d612193890207b4b916dcb6c17f5892fd9f22cfce",
+   "rows": 95424
+  },
+  "full.tokens.2.npy.gz": {
+   "bytes": 46291445,
+   "sha256": "0a0516c31ae254d785f300c3216c06f8efe99b4831fca6d7db72bbf66aeb123d",
+   "rows": 95424
+  },
+  "full.doc.2.npy.gz": {
+   "bytes": 372937,
+   "sha256": "52c37f4df89a2d2290893be7c8319fb7202f7a7c005ec0535efbe8426b4f730a",
+   "rows": 95424
+  },
+  "full.tokens.3.npy.gz": {
+   "bytes": 46348362,
+   "sha256": "159d589396061cf779fcccfbd58de6b26aa45ccab04ac0a88cdfa49bfb0e4009",
+   "rows": 95424
+  },
+  "full.doc.3.npy.gz": {
+   "bytes": 371866,
+   "sha256": "3b0e704cc07a40b5370355a256aaaaad3c7b8720d2c8e53830f7887207ed4e97",
+   "rows": 95424
+  },
+  "full.tokens.4.npy.gz": {
+   "bytes": 46303890,
+   "sha256": "86e5732fcef7800cf9666d9bf2cac883714fb72ebaddb238a022bee94fe42cd0",
+   "rows": 95424
+  },
+  "full.doc.4.npy.gz": {
+   "bytes": 371978,
+   "sha256": "5386a7bf903a4a804962aab29e7c7fbfa6baa9f301519df28f3d066900457faf",
+   "rows": 95424
+  },
+  "full.tokens.5.npy.gz": {
+   "bytes": 46358124,
+   "sha256": "ded441d4bc63ef39c53776f9fe9b7890ed1a2d97cce3b7782f0c0bf4af08b25a",
+   "rows": 95424
+  },
+  "full.doc.5.npy.gz": {
+   "bytes": 372422,
+   "sha256": "911808fd2b7c480feab3daa45c2023a6a70cf2df2e5b865dbb08727b7e992592",
+   "rows": 95424
+  },
+  "full.tokens.6.npy.gz": {
+   "bytes": 46351981,
+   "sha256": "65c78f4d60cf8c1a1a14f5664ac03f371e023b3b267915fe1bf1b653ccf9fa69",
+   "rows": 95424
+  },
+  "full.doc.6.npy.gz": {
+   "bytes": 372482,
+   "sha256": "6043cb93d34d4a378a28b7d991593678d968ddfac37076fdd0b42a42ceec4dfb",
+   "rows": 95424
+  },
+  "full.tokens.7.npy.gz": {
+   "bytes": 46329951,
+   "sha256": "604b2299aabf97120b18b0454aa5ba2e0093311f7b73afc1aa74d83263bad7ae",
+   "rows": 95424
+  },
+  "full.doc.7.npy.gz": {
+   "bytes": 372162,
+   "sha256": "92fb20df45f8ddbdaab98b467addda75fa5de450c2cc0a246397f8a31b7741a5",
+   "rows": 95424
+  },
+  "full.tokens.8.npy.gz": {
+   "bytes": 46192618,
+   "sha256": "352570f9712a251a8a91c9aea171090b5f644ebe3b81e3e02e3ff6fe22184dbc",
+   "rows": 95296
+  },
+  "full.doc.8.npy.gz": {
+   "bytes": 372824,
+   "sha256": "bbe26b8e5f7558a67feaa1c60e44b647d9776cf4120b4a8d1e7a6bf1f4987549",
+   "rows": 95296
+  }
+ }
+}

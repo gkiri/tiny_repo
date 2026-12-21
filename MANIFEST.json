@@ -324,9 +324,9 @@
   },
   "content/courses/tiny-moe/notebooks/data/x9_run.json": {
    "source": "content/courses/tiny-moe/notebooks/data/x9_run.json",
-   "sha256": "5e4476a74d55da71a81547a839371ac08ef66cfc497e5e07647fa47f3fd13c93",
+   "sha256": "3850ac56a756e1ef9d8db24647f0d78e40a939e7a8c43bb5b210b753714d4a29",
    "bytes": 765,
-   "commit": "0ea3f127001ca96ae364eb9cfea50967b77dc7d1"
+   "commit": "b796ffa77ab28a24936e118db4e186381fe284c9"
   },
   "content/courses/tiny-moe/notebooks/requirements.txt": {
    "source": "content/courses/tiny-moe/notebooks/requirements.txt",
@@ -417,37 +417,43 @@
    "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
   },
   "tiny-moe/data/quick.doc.npy.gz": {
-   "source": "make_x9_labs.py",
+   "source": "content/courses/tiny-moe/notebooks/make_x9_labs.py",
+   "made": true,
    "sha256": "be762ae117ebc9357f2f8032abf8b94cbd458896f6a1f5e62e5ead825bb47ac1",
    "bytes": 299521,
    "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
   },
   "tiny-moe/data/quick.tokens.npy.gz": {
-   "source": "make_x9_labs.py",
+   "source": "content/courses/tiny-moe/notebooks/make_x9_labs.py",
+   "made": true,
    "sha256": "87087b7df03232ebfabb1420e4275b91068a51df583877424b84341664f861f1",
    "bytes": 37323007,
    "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
   },
   "tiny-moe/data/val.craft.npy.gz": {
-   "source": "make_x9_labs.py",
+   "source": "content/courses/tiny-moe/notebooks/make_x9_labs.py",
+   "made": true,
    "sha256": "59f3d7860a2c6aaa8e9840578aafde7fe751b104b3c5850ea799e4f0f2f6cd34",
    "bytes": 16848,
    "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
   },
   "tiny-moe/data/val.doc.npy.gz": {
-   "source": "make_x9_labs.py",
+   "source": "content/courses/tiny-moe/notebooks/make_x9_labs.py",
+   "made": true,
    "sha256": "9aa1554041b33e9d24213797b5ccf7924d784ab41a83dff101184ee92100e735",
    "bytes": 12219,
    "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
   },
   "tiny-moe/data/val.tokens.npy.gz": {
-   "source": "make_x9_labs.py",
+   "source": "content/courses/tiny-moe/notebooks/make_x9_labs.py",
+   "made": true,
    "sha256": "0847a4dd6c5c1919f161ce0f1fe05d4b244f207b537f0e4c76483a05527411b9",
    "bytes": 1483913,
    "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
   },
   "tiny-moe/model/troupe-s1-record.json": {
-   "source": "make_x9_labs.py",
+   "source": "content/courses/tiny-moe/notebooks/make_x9_labs.py",
+   "made": true,
    "sha256": "3a4d2b184dc7908b716c724fa2bae721c8c6ba31a471bd579a28bdd377f6d5b9",
    "bytes": 24582,
    "commit": "cbce56e5d29ad1bcad3eb5285a9ae580a846ec40"
@@ -586,9 +592,9 @@
   },
   "tiny-moe/notebooks/X9-train-your-own.ipynb": {
    "source": "content/courses/tiny-moe/notebooks/X9-train-your-own.ipynb",
-   "sha256": "1b2c2ff07d88dd6068cd33a9203d7599ab719a50954cb3e4ae75f9ff634728ae",
-   "bytes": 189263,
-   "commit": "0ea3f127001ca96ae364eb9cfea50967b77dc7d1"
+   "sha256": "76c8bceb350ced2cbadf8afa3fdff39e4d799a872ff417227710a1f57b751130",
+   "bytes": 189580,
+   "commit": "b796ffa77ab28a24936e118db4e186381fe284c9"
   },
   "tiny-moe/notebooks/requirements.txt": {
    "source": "content/courses/tiny-moe/notebooks/requirements.txt",
@@ -1410,6 +1416,12 @@
    "sha256": "84dc705417fd59c8714ea81ed82b45f0b7bf70bbb856bbac4aa73fc2737142f8",
    "bytes": 11815,
    "commit": "9587b2d21b9c5aa8d3fe583e2d4c1ad4b08984c5"
+  },
+  "training/tiny_moe/rows-release.json": {
+   "source": "training/tiny_moe/rows-release.json",
+   "sha256": "f94e91c2ee5ab8bb5c0da7935db747e76074e2475a0e27f5f99d223460c53dc9",
+   "bytes": 3453,
+   "commit": "b796ffa77ab28a24936e118db4e186381fe284c9"
   },
   "training/tiny_moe/scenes.py": {
    "source": "training/tiny_moe/scenes.py",
@@ -20329,8 +20341,8 @@
    "how": "tools/labs/publish.py --only tiny-vlm; each Tiny VLM entry names its course commit"
   },
   "tiny-moe": {
-   "commit": "0ea3f127001ca96ae364eb9cfea50967b77dc7d1",
-   "files": 108,
+   "commit": "b796ffa77ab28a24936e118db4e186381fe284c9",
+   "files": 109,
    "how": "tools/labs/publish.py --only tiny-moe; each Tiny MoE entry names its course commit"
   }
  }
