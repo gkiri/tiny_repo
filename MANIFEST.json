@@ -862,9 +862,9 @@
   },
   "tiny-moe/notebooks/X11-send-an-expert-home.ipynb": {
    "source": "content/courses/tiny-moe/notebooks/X11-send-an-expert-home.ipynb",
-   "sha256": "9a4d731f6faa2b51fcae710ee4b02b053fea0d843327acb409261be2301f4da2",
+   "sha256": "87a60e4b77ed94a65183ce825123c217e91be35879ab6889f72d90a876e09799",
    "bytes": 308736,
-   "commit": "b69147e059ffcf420935a439cc6f33adab44f0b9"
+   "commit": "fd4b0ef01b94915bfa4e90b2cc1a4833f950a98b"
   },
   "tiny-moe/notebooks/X12-race-three-models.ipynb": {
    "source": "content/courses/tiny-moe/notebooks/X12-race-three-models.ipynb",
@@ -904,9 +904,9 @@
   },
   "tiny-moe/notebooks/X18-sort-the-tokens.ipynb": {
    "source": "content/courses/tiny-moe/notebooks/X18-sort-the-tokens.ipynb",
-   "sha256": "d60d035a71574aac372ea167e6f762a6bcce56fc765f20f95de34a751a80976b",
+   "sha256": "5d544c12387933b08009cdcef2fa81139e95189e33ba06854030d55fa7dbdf38",
    "bytes": 48838,
-   "commit": "b69147e059ffcf420935a439cc6f33adab44f0b9"
+   "commit": "fd4b0ef01b94915bfa4e90b2cc1a4833f950a98b"
   },
   "tiny-moe/notebooks/X19-expert-capacity.ipynb": {
    "source": "content/courses/tiny-moe/notebooks/X19-expert-capacity.ipynb",
@@ -1000,9 +1000,9 @@
   },
   "tiny-moe/notebooks/X4-build-a-mixture.ipynb": {
    "source": "content/courses/tiny-moe/notebooks/X4-build-a-mixture.ipynb",
-   "sha256": "bafbe130cd5dfebaa15a013d191cda318e5551b293e2c01b0ac417fa5f664f50",
+   "sha256": "85b00487afb41c8102b15a393f11c043870594ec2a3f38c09a2dc455977c38aa",
    "bytes": 58775,
-   "commit": "b69147e059ffcf420935a439cc6f33adab44f0b9"
+   "commit": "fd4b0ef01b94915bfa4e90b2cc1a4833f950a98b"
   },
   "tiny-moe/notebooks/X5-train-a-router.ipynb": {
    "source": "content/courses/tiny-moe/notebooks/X5-train-a-router.ipynb",
@@ -1024,9 +1024,9 @@
   },
   "tiny-moe/notebooks/X8-assemble-troupe.ipynb": {
    "source": "content/courses/tiny-moe/notebooks/X8-assemble-troupe.ipynb",
-   "sha256": "d0f4a29c2625b60de9969248c878c8990112761012efd29c71579243ef445c43",
+   "sha256": "1abed8ddafc67f3a347fe3e97c820e2d40b835016cc4a62e8abcb4fa8184e9b1",
    "bytes": 60917,
-   "commit": "b69147e059ffcf420935a439cc6f33adab44f0b9"
+   "commit": "fd4b0ef01b94915bfa4e90b2cc1a4833f950a98b"
   },
   "tiny-moe/notebooks/X9-train-your-own.ipynb": {
    "source": "content/courses/tiny-moe/notebooks/X9-train-your-own.ipynb",
