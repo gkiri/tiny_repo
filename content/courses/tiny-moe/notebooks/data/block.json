@@ -1,0 +1,31 @@
+{
+ "what": "One block of three models, counted from their own files: the ordinary model's, Troupe's (the mixture) and the wide ordinary model's. Parameters of each part; hidden: how wide one feed-forward network is in the middle; chosen: the two experts Troupe's router chose for the followed token in layer 1.",
+ "ordinary": {
+  "hidden": 1024,
+  "experts": 0,
+  "attention": 262144,
+  "norms": 512,
+  "router": 0,
+  "feedForward": 786432
+ },
+ "mixture": {
+  "hidden": 512,
+  "experts": 8,
+  "attention": 262144,
+  "norms": 512,
+  "router": 2048,
+  "feedForward": 3145728
+ },
+ "wide": {
+  "hidden": 4096,
+  "experts": 0,
+  "attention": 262144,
+  "norms": 512,
+  "router": 0,
+  "feedForward": 3145728
+ },
+ "chosen": [
+  5,
+  0
+ ]
+}

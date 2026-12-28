@@ -1,0 +1,37 @@
+{
+ "what": "One token's own loss sent back through the trained Troupe (seed 1, step 11,926), the token before the story's last word: the probability and the place of the token that really came, the loss, and in layer 1 the size of the gradient at the layer's output and at the two experts' outputs, the routing weights and the gradient on the router's eight scores. alpha: what the run multiplied the load balancing loss by.",
+ "weightsSha256": "695a36dfc24bc7a981805aa3aaa82e5fbb46ae88ef7422dd9cbb938df8294d2c",
+ "token": " lost",
+ "next": " cat",
+ "p": 0.027711,
+ "rank": 8,
+ "loss": 3.5859,
+ "alpha": 0.005,
+ "chosen": [
+  0,
+  6
+ ],
+ "weights": [
+  0.74326,
+  0.25674
+ ],
+ "line": 2.7239,
+ "outputs": [
+  2.0246,
+  0.69934
+ ],
+ "scoreGradient": [
+  0.11591,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  -0.11591,
+  0.0
+ ],
+ "reached": [
+  0,
+  6
+ ]
+}

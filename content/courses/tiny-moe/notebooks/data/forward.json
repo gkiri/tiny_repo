@@ -1,0 +1,136 @@
+{
+ "what": "The last token before the guest's word, and one letter of the same scene's drawing, in the trained Troupe (seed 1, step 11,926): the two experts each layer chose, the five most probable next tokens and the token that really came. Probabilities are rounded to 4 places.",
+ "weightsSha256": "695a36dfc24bc7a981805aa3aaa82e5fbb46ae88ef7422dd9cbb938df8294d2c",
+ "vocabulary": 4096,
+ "word": {
+  "text": " lost",
+  "id": 430,
+  "position": 66,
+  "experts": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    4,
+    5
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    4,
+    2
+   ]
+  ],
+  "next": {
+   "id": 951,
+   "text": " cat",
+   "p": 0.0277,
+   "rank": 8,
+   "loss": 3.5859
+  },
+  "top5": [
+   {
+    "id": 1479,
+    "text": " brother",
+    "p": 0.2274
+   },
+   {
+    "id": 476,
+    "text": " dreams",
+    "p": 0.1243
+   },
+   {
+    "id": 983,
+    "text": " memories",
+    "p": 0.091
+   },
+   {
+    "id": 881,
+    "text": " past",
+    "p": 0.069
+   },
+   {
+    "id": 245,
+    "text": " friend",
+    "p": 0.0657
+   }
+  ]
+ },
+ "letter": {
+  "text": "S",
+  "id": 60,
+  "position": 78,
+  "drawing": "VQSQRRQSS",
+  "experts": [
+   [
+    5,
+    7
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    5,
+    4
+   ]
+  ],
+  "next": {
+   "id": 61,
+   "text": "T",
+   "p": 0.1557,
+   "rank": 3,
+   "loss": 1.8599
+  },
+  "top5": [
+   {
+    "id": 62,
+    "text": "U",
+    "p": 0.257
+   },
+   {
+    "id": 63,
+    "text": "V",
+    "p": 0.1881
+   },
+   {
+    "id": 61,
+    "text": "T",
+    "p": 0.1557
+   },
+   {
+    "id": 64,
+    "text": "W",
+    "p": 0.128
+   },
+   {
+    "id": 65,
+    "text": "X",
+    "p": 0.079
+   }
+  ]
+ }
+}

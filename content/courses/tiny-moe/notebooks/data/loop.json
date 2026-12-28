@@ -1,0 +1,25 @@
+{
+ "what": "The recorded run of Troupe, seed 1: how many steps it took, its settings, and its cross-entropy loss at its first step, on that step's own 64 training rows, before the step (4 decimals). And the parameter the lesson follows: its table and its place there.",
+ "steps": 11926,
+ "rowsPerStep": 64,
+ "alpha": 0.005,
+ "limit": 1.0,
+ "peakRate": 0.0012,
+ "climb": 358,
+ "weightDecay": 0.1,
+ "betas": [
+  0.9,
+  0.95
+ ],
+ "checkRows": 3038,
+ "firstLoss": 8.3742,
+ "parameters": 21511424,
+ "followed": {
+  "layer": 1,
+  "expert": 5,
+  "place": [
+   213,
+   203
+  ]
+ }
+}

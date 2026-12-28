@@ -1,0 +1,283 @@
+{
+ "what": "The settings that give a size, from the config.json of the lesson's 14 models, and two counts made from them",
+ "script": "training/tiny_moe/x31_configs.py",
+ "read": "2026-12-27",
+ "attention": "query heads that share key and value heads",
+ "activeWithoutInputTable": {
+  "models": [
+   "gpt-oss-20b",
+   "gpt-oss-120b"
+  ],
+  "url": "https://arxiv.org/html/2508.10925v1",
+  "quote": "Unembedding parameters are counted towards active, but not embeddings.",
+  "read": "2026-12-27"
+ },
+ "models": [
+  {
+   "id": "mixtral-8x7b",
+   "name": "Mixtral 8x7B",
+   "url": "https://huggingface.co/mistralai/Mixtral-8x7B-v0.1/blob/fc7ac94680e38d7348cfa806e51218e6273104b0/config.json",
+   "config": {
+    "hidden_size": 4096,
+    "num_hidden_layers": 32,
+    "num_attention_heads": 32,
+    "num_key_value_heads": 8,
+    "vocab_size": 32000,
+    "tie_word_embeddings": false,
+    "intermediate_size": 14336,
+    "num_local_experts": 8,
+    "num_experts_per_tok": 2
+   },
+   "unused": 33822867456,
+   "total": 46702792704
+  },
+  {
+   "id": "mixtral-8x22b",
+   "name": "Mixtral 8x22B",
+   "url": "https://huggingface.co/mistralai/Mixtral-8x22B-v0.1/blob/e1cd34ff1747406fb2277635ed25242803009bc2/config.json",
+   "config": {
+    "hidden_size": 6144,
+    "num_hidden_layers": 56,
+    "num_attention_heads": 48,
+    "num_key_value_heads": 8,
+    "vocab_size": 32000,
+    "tie_word_embeddings": false,
+    "intermediate_size": 16384,
+    "num_local_experts": 8,
+    "num_experts_per_tok": 2
+   },
+   "unused": 101468602368,
+   "total": 140620634112
+  },
+  {
+   "id": "deepseek-v2",
+   "name": "DeepSeek-V2",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V2/blob/4461458f186c35188585855f28f77af5661ad489/config.json",
+   "config": {
+    "hidden_size": 5120,
+    "num_hidden_layers": 60,
+    "num_attention_heads": 128,
+    "num_key_value_heads": 128,
+    "vocab_size": 102400,
+    "tie_word_embeddings": false,
+    "intermediate_size": 12288,
+    "moe_intermediate_size": 1536,
+    "n_routed_experts": 160,
+    "num_experts_per_tok": 6,
+    "first_k_dense_replace": 1,
+    "n_shared_experts": 2
+   },
+   "unused": 214365634560
+  },
+  {
+   "id": "deepseek-v3",
+   "name": "DeepSeek-V3",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3/blob/e815299b0bcbac849fa540c768ef21845365c9eb/config.json",
+   "config": {
+    "hidden_size": 7168,
+    "num_hidden_layers": 61,
+    "num_attention_heads": 128,
+    "num_key_value_heads": 128,
+    "vocab_size": 129280,
+    "tie_word_embeddings": false,
+    "intermediate_size": 18432,
+    "moe_intermediate_size": 2048,
+    "n_routed_experts": 256,
+    "num_experts_per_tok": 8,
+    "first_k_dense_replace": 3,
+    "n_shared_experts": 1
+   },
+   "unused": 633474121728
+  },
+  {
+   "id": "deepseek-v4-flash",
+   "name": "DeepSeek-V4-Flash",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash/blob/60d8d70770c6776ff598c94bb586a859a38244f1/config.json",
+   "config": {
+    "hidden_size": 4096,
+    "num_hidden_layers": 43,
+    "num_attention_heads": 64,
+    "num_key_value_heads": 1,
+    "head_dim": 512,
+    "vocab_size": 129280,
+    "tie_word_embeddings": false,
+    "moe_intermediate_size": 2048,
+    "n_routed_experts": 256,
+    "num_experts_per_tok": 6,
+    "n_shared_experts": 1
+   },
+   "unused": 270532608000
+  },
+  {
+   "id": "qwen1.5-moe-a2.7b",
+   "name": "Qwen1.5-MoE-A2.7B",
+   "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B/blob/1a758c50ecb6350748b9ce0a99d2352fd9fc11c9/config.json",
+   "config": {
+    "hidden_size": 2048,
+    "num_hidden_layers": 24,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 16,
+    "vocab_size": 151936,
+    "tie_word_embeddings": false,
+    "intermediate_size": 5632,
+    "moe_intermediate_size": 1408,
+    "num_experts": 60,
+    "num_experts_per_tok": 4,
+    "shared_expert_intermediate_size": 5632
+   },
+   "unused": 11626610688,
+   "total": 14315587584
+  },
+  {
+   "id": "qwen3-30b-a3b",
+   "name": "Qwen3-30B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen3-30B-A3B/blob/ad44e777bcd18fa416d9da3bd8f70d33ebb85d39/config.json",
+   "config": {
+    "hidden_size": 2048,
+    "num_hidden_layers": 48,
+    "num_attention_heads": 32,
+    "num_key_value_heads": 4,
+    "head_dim": 128,
+    "vocab_size": 151936,
+    "tie_word_embeddings": false,
+    "intermediate_size": 6144,
+    "moe_intermediate_size": 768,
+    "num_experts": 128,
+    "num_experts_per_tok": 8
+   },
+   "unused": 27179089920,
+   "total": 30532110336
+  },
+  {
+   "id": "olmoe-1b-7b",
+   "name": "OLMoE-1B-7B (0924)",
+   "url": "https://huggingface.co/allenai/OLMoE-1B-7B-0924/blob/6d84c48581ece794365f2b8e9cfb043c68ade9c5/config.json",
+   "config": {
+    "hidden_size": 2048,
+    "num_hidden_layers": 16,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 16,
+    "vocab_size": 50304,
+    "tie_word_embeddings": false,
+    "intermediate_size": 1024,
+    "num_experts": 64,
+    "num_experts_per_tok": 8
+   },
+   "unused": 5637144576,
+   "total": 6919096320
+  },
+  {
+   "id": "granite-3.1-1b-a400m",
+   "name": "Granite 3.1 1B-A400M",
+   "url": "https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base/blob/408b6e90baab8cf24f4aa9f8e19703ffa0a53b29/config.json",
+   "config": {
+    "hidden_size": 1024,
+    "num_hidden_layers": 24,
+    "num_attention_heads": 16,
+    "num_key_value_heads": 8,
+    "vocab_size": 49152,
+    "tie_word_embeddings": true,
+    "intermediate_size": 512,
+    "num_local_experts": 32,
+    "num_experts_per_tok": 8
+   },
+   "unused": 905969664,
+   "total": 1334625280
+  },
+  {
+   "id": "granite-3.1-3b-a800m",
+   "name": "Granite 3.1 3B-A800M",
+   "url": "https://huggingface.co/ibm-granite/granite-3.1-3b-a800m-base/blob/d4dd87aa3a6c201bc374851d7d7ff4cf39a0b82a/config.json",
+   "config": {
+    "hidden_size": 1536,
+    "num_hidden_layers": 32,
+    "num_attention_heads": 24,
+    "num_key_value_heads": 8,
+    "vocab_size": 49152,
+    "tie_word_embeddings": true,
+    "intermediate_size": 512,
+    "num_local_experts": 40,
+    "num_experts_per_tok": 8
+   },
+   "unused": 2415919104,
+   "total": 3298788864
+  },
+  {
+   "id": "gpt-oss-20b",
+   "name": "gpt-oss-20b",
+   "url": "https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83917806bbde320786a8fb61efebee/config.json",
+   "config": {
+    "hidden_size": 2880,
+    "num_hidden_layers": 24,
+    "num_attention_heads": 64,
+    "num_key_value_heads": 8,
+    "head_dim": 64,
+    "vocab_size": 201088,
+    "tie_word_embeddings": false,
+    "intermediate_size": 2880,
+    "num_local_experts": 32,
+    "num_experts_per_tok": 4
+   },
+   "unused": 16721510400,
+   "total": 20907927360
+  },
+  {
+   "id": "gpt-oss-120b",
+   "name": "gpt-oss-120b",
+   "url": "https://huggingface.co/openai/gpt-oss-120b/blob/b5c939de8f754692c1647ca79fbf85e8c1e70f8a/config.json",
+   "config": {
+    "hidden_size": 2880,
+    "num_hidden_layers": 36,
+    "num_attention_heads": 64,
+    "num_key_value_heads": 8,
+    "head_dim": 64,
+    "vocab_size": 201088,
+    "tie_word_embeddings": false,
+    "intermediate_size": 2880,
+    "num_local_experts": 128,
+    "num_experts_per_tok": 4
+   },
+   "unused": 111078604800,
+   "total": 116789048640
+  },
+  {
+   "id": "deepseek-v4-pro",
+   "name": "DeepSeek-V4-Pro",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/b5968e9190ef611bbf34a7229255be88a0e937c1/config.json",
+   "config": {
+    "hidden_size": 7168,
+    "num_hidden_layers": 61,
+    "num_attention_heads": 128,
+    "num_key_value_heads": 1,
+    "head_dim": 512,
+    "vocab_size": 129280,
+    "tie_word_embeddings": false,
+    "moe_intermediate_size": 3072,
+    "n_routed_experts": 384,
+    "num_experts_per_tok": 6,
+    "n_shared_experts": 1
+   },
+   "unused": 1523218120704
+  },
+  {
+   "id": "qwen3-235b-a22b",
+   "name": "Qwen3-235B-A22B",
+   "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B/blob/8efa61729e24bd65b1d152b5ab5409052aa80e65/config.json",
+   "config": {
+    "hidden_size": 4096,
+    "num_hidden_layers": 94,
+    "num_attention_heads": 64,
+    "num_key_value_heads": 4,
+    "head_dim": 128,
+    "vocab_size": 151936,
+    "tie_word_embeddings": false,
+    "intermediate_size": 12288,
+    "moe_intermediate_size": 1536,
+    "num_experts": 128,
+    "num_experts_per_tok": 8
+   },
+   "unused": 212902871040,
+   "total": 235093610496
+  }
+ ]
+}
